@@ -117,12 +117,50 @@ export function toCdliAscii(atf) {
   return out.replace(/\u2E22/g, "").replace(/\u2E23/g, "#").replace(/##/g, "#");
 }
 
+// ORACC / eBL / CDLI language-protocol tags. Longest codes first.
+// Applied after toCdliAscii so %šu has already become %szu.
+// Also listed: šu, for the raw v4e path that skips CDLI-ASCII.
+const LANG_TAG_RE = /(?<!\w)%(?:sux(?:-x-[\w]+)?|akk(?:-x-[\w]+)?|szu|šu|nshu|elx|arc|qpc|qcu|qeb|hit|hur|uga|peo|grc|es|sb|su|n|e|a)\b/gi;
+
+export function stripOraccLangTags(s) {
+  if (!s) return s || "";
+  s = String(s).replace(LANG_TAG_RE, " ");
+  s = s.replace(/[ 	]{2,}/g, " ").replace(/ *& */g, " & ").replace(/ += +/g, " = ");
+  return s.trim();
+}
+
 export function normalizeAtf(s) {
   if (!s) return s || "";
   s = s.normalize("NFC");
   let out = "";
   for (const c of s) out += Object.prototype.hasOwnProperty.call(EXTRA, c) ? EXTRA[c] : c;
-  return toCdliAscii(out);
+  return stripOraccLangTags(toCdliAscii(out));
+}
+
+// Output backstop: peel (Sum)/(Akk); drop leak headers / %sú / es priest
+// when the ATF has no šunigin / szu-nigin2 / diri cue.
+const GENUINE_TOTAL_RE = /(?:szu\s*\+?\s*nije?n[0-9]*|szu\s*-?\s*nigin[0-9]*|szunigin[0-9]*|šu\s*\+?\s*nijen[0-9]*|šu\s*-?\s*nigin[0-9]*|šunigin[0-9]*)/i;
+const DIRI_RE = /(?<![A-Za-z0-9])_?diri[0-9]*_?(?![A-Za-z0-9])/i;
+const HEADER_LEAK_RE = /^[\s"'(\[]*(?:sub[\s-]*totals?|surplus|substitute)\s*:\s*[)\]]*\s*/i;
+const SU_COPY_RE = /%\s*s[uúùû](?:x)?\b/gi;
+const SUM_AKK_RE = /\(\s*(?:Sum|Akk)\s*:?\s*\)/gi;
+const ES_PRIEST_RE = /\bes\s+priest\b/gi;
+
+export function applyBackstop(atf, hyp) {
+  if (hyp == null) return hyp;
+  let h = String(hyp);
+  const genuine = GENUINE_TOTAL_RE.test(atf || "") || DIRI_RE.test(atf || "");
+  GENUINE_TOTAL_RE.lastIndex = 0;
+  DIRI_RE.lastIndex = 0;
+  if (HEADER_LEAK_RE.test(h) && !genuine) h = h.replace(HEADER_LEAK_RE, "");
+  HEADER_LEAK_RE.lastIndex = 0;
+  h = h.replace(SU_COPY_RE, " ").replace(SUM_AKK_RE, " ").replace(ES_PRIEST_RE, " ");
+  SU_COPY_RE.lastIndex = 0;
+  SUM_AKK_RE.lastIndex = 0;
+  ES_PRIEST_RE.lastIndex = 0;
+  if (h === String(hyp)) return hyp;
+  h = h.replace(/[ 	]{2,}/g, " ").replace(/\s+([,.;:])/g, "$1").replace(/^[,.;:\s]+/, "");
+  return h.trim();
 }
 
 function escChar(ch) {

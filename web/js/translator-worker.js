@@ -1,6 +1,6 @@
 // Web Worker: loads the ATF->English T5 model with Transformers.js v3 and translates one line per request.
-import { pipeline, env } from "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.5";
-import { modelInput, decode, PREFIX } from "./tokfix.js";
+import { pipeline, env } from "../vendor/transformers@3.7.5/transformers.web.js";
+import { modelInput, decode, PREFIX, stripOraccLangTags, applyBackstop } from "./tokfix.js";
 
 // Note: Transformers.js 3.7 has no beam search; num_beams is ignored and decoding is greedy
 // (verified: output == PyTorch greedy, token for token). Python/server drafts use 4 beams.
@@ -23,6 +23,16 @@ let pipePromise = null;
 
 function load(cfg) {
   if (pipePromise) return pipePromise;
+  // Self-hosted ORT wasm (Transformers.js 3.7.5); model weights stay on Hugging Face.
+  try {
+    const wasmBase = new URL("../vendor/transformers@3.7.5/", self.location.href).href;
+    env.backends = env.backends || {};
+    env.backends.onnx = env.backends.onnx || {};
+    env.backends.onnx.wasm = env.backends.onnx.wasm || {};
+    if (!env.backends.onnx.wasm.wasmPaths) {
+      env.backends.onnx.wasm.wasmPaths = wasmBase;
+    }
+  } catch (_) { /* ignore */ }
   if (cfg.remote) {
     env.allowRemoteModels = true;
     env.allowLocalModels = false;
@@ -63,10 +73,12 @@ self.onmessage = async (e) => {
     if (m.type === "translate") {
       const pipe = await load(cfgSeen);
       const v4e = isV4e(cfgSeen);
-      // B2c: Unicode ATF → CDLI-ASCII + &-escapes (tokfix). v4e: prefix + raw text (legacy browser path).
-      const prompt = v4e ? (PREFIX + m.text) : modelInput(m.text);
+      // B2c: Unicode ATF → CDLI-ASCII + &-escapes (tokfix, tags stripped).
+      // v4e: prefix + tag-stripped raw text (legacy browser path).
+      const prompt = v4e ? (PREFIX + stripOraccLangTags(m.text)) : modelInput(m.text);
       const out = await pipe(prompt, v4e ? GEN_V4E : GEN_B2C);
-      const text = v4e ? out[0].generated_text : decode(out[0].generated_text);
+      const raw = v4e ? out[0].generated_text : decode(out[0].generated_text);
+      const text = applyBackstop(m.text, raw);
       self.postMessage({ type: "result", text });
     }
   } catch (err) {

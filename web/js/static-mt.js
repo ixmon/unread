@@ -6,6 +6,19 @@
 (function () {
   "use strict";
 
+  // Defense-in-depth: peel (Sum)/(Akk) and leak headers on served MT (API should already be clean).
+  var HEADER_LEAK_RE = /^[\s"'(\[]*(?:sub[\s-]*totals?|surplus|substitute)\s*:\s*[)\]]*\s*/i;
+  var SU_COPY_RE = /%\s*s[uúùû](?:x)?\b/gi;
+  var SUM_AKK_RE = /\(\s*(?:Sum|Akk)\s*:?\s*\)/gi;
+  var ES_PRIEST_RE = /\bes\s+priest\b/gi;
+  function applyMtBackstop(s) {
+    if (s == null || s === "") return s;
+    var h = String(s);
+    h = h.replace(HEADER_LEAK_RE, "").replace(SU_COPY_RE, " ").replace(SUM_AKK_RE, " ").replace(ES_PRIEST_RE, " ");
+    if (h === String(s)) return s;
+    return h.replace(/[ \t]{2,}/g, " ").replace(/\s+([,.;:])/g, "$1").replace(/^[,.;:\s]+/, "").trim();
+  }
+
   var CONF_TITLES = {
     1: "lower confidence: line is broken",
     2: "low confidence: few signs survive",
@@ -36,6 +49,7 @@
   }
 
   function fillCell(td, text, conf) {
+    text = applyMtBackstop(text);
     var c = confLevel(conf);
     td.className = "mt";
     if (c) td.classList.add("conf-" + c);
