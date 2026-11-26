@@ -687,9 +687,8 @@ def main():
     )
     idx = page(
         "Research",
-        "Hand-picked cuneiform texts with machine-draft English, grouped into remedies, omens, epics, math, love and music.",
-        "<h1>Research</h1><p class=\"lede\">Curated texts and topic pages (Sumeripedia) for the unread ancient world. Hand-picked tablets with machine translation, grouped by theme. "
-        "Each text page is plain HTML: transliteration (where licensing allows), line-by-line machine English, and metadata.</p>"
+        "Hand-picked cuneiform texts with machine translation, grouped into remedies, omens, epics, math, love and music.",
+        "<h1>Research</h1><p class=\"lede\">Explore by topic. Each page draws on the original documents to summarize what they say and trace connections across texts and cultures.</p>"
         f'<ul class="cat-grid">{"".join(tiles)}</ul>{other_html}',
         f"{base}t/index.html",
         typ="website",
