@@ -283,6 +283,18 @@ def main():
         write_urlset(out / name, turls[i:i + SITEMAP_MAX], tmod)
         parts.append((name, tmod))
     idx = [("sitemap-core.xml", core_mod), ("sitemap-signs.xml", smod)] + parts
+    # Atlas Encyclopedia (scripts/atlas): one URL per page directory; page-N/ listing pages stay out
+    ap_ = out / "atlas"
+    if ap_.is_dir():
+        a_urls = []
+        for p in ap_.rglob("index.html"):
+            rel = p.parent.relative_to(ap_).as_posix()
+            if re.search(r"(^|/)page-\d+$", rel):
+                continue
+            a_urls.append(f"{base}atlas/" + (rel + "/" if rel != "." else ""))
+        a_urls.sort(key=lambda u: (u != f"{base}atlas/", u.count("/"), u))
+        write_urlset(out / "sitemap-atlas.xml", a_urls, tmod)
+        idx.append(("sitemap-atlas.xml", tmod))
     core.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                     + "".join(f"  <sitemap><loc>{base}{n}</loc><lastmod>{m}</lastmod></sitemap>\n" for n, m in idx) + "</sitemapindex>\n")
     rep = {"tablet_pages": build_tablets.counts, "tablet_sitemap_urls": len(turls), "index_min_lines": a.index_min_lines,

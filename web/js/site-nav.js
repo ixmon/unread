@@ -4,6 +4,7 @@
     { href: "map.html", label: "Search", keys: ["search", "map", "list", "explore"] },
     { href: "signs.html", label: "Signs", keys: ["signs"] },
     { href: "t/index.html", label: "Research", keys: ["research", "t"] },
+    { href: "atlas/", label: "Encyclopedia", keys: ["atlas"] },
     { href: "translate.html", label: "Translator", keys: ["translate", "translator"] },
     { href: "map.html?view=stats", label: "Stats", keys: ["stats"] },
     { href: "credits.html", label: "Credits", keys: ["credits"] },

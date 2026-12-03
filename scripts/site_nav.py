@@ -11,6 +11,7 @@ NAV: list[tuple[str, str, tuple[str, ...]]] = [
     ("map.html", "Search", ("search", "map", "list", "explore")),
     ("signs.html", "Signs", ("signs",)),
     ("t/index.html", "Research", ("research", "t")),
+    ("atlas/", "Encyclopedia", ("atlas",)),
     ("translate.html", "Translator", ("translate", "translator")),
     ("map.html?view=stats", "Stats", ("stats",)),
     ("credits.html", "Credits", ("credits",)),

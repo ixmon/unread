@@ -1,0 +1,466 @@
+{
+  "images": [
+    {
+      "id": "udug-illustration",
+      "file": "udug-illustration.jpg",
+      "alt": "Modern illustration of the evil udug: a towering, formless shadow in a dark Mesopotamian room",
+      "kind": "modern-illustration",
+      "style": "dark-painterly",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern illustration. It draws on the textual attributes: nameless, formless, shadowy, bile-dripping claws. Ancient texts stress that the udug is nameless and formless; no secure ancient image is known.",
+      "caption_short": "The evil udug as a formless shadow",
+      "caption_notes": "Modern illustration. It draws on the textual attributes: nameless, formless, shadowy, bile-dripping claws. Ancient texts stress that the udug is nameless and formless; no secure ancient image is known.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "pazuzu-illustration",
+      "file": "pazuzu-illustration.jpg",
+      "alt": "Modern reconstruction in the manner of a Neo-Assyrian palace relief of Pazuzu: a lion-faced wind-demon with horns, four wings, a scorpion tail and bird talons, with traces of polychrome paint",
+      "kind": "modern-illustration",
+      "style": "assyrian-palace-relief",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It follows bronze and stone figurines: a lion-like face, horns, four wings, a scorpion tail, and raptor talons, shown as a protective figure of that type — a different image from the later film devil.",
+      "caption_short": "Pazuzu, a four-winged wind-demon",
+      "caption_notes": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It follows bronze and stone figurines: a lion-like face, horns, four wings, a scorpion tail, and raptor talons, shown as a protective figure of that type — a different image from the later film devil.",
+      "region": "mesopotamia",
+      "cultures": [
+        "akkadian"
+      ]
+    },
+    {
+      "id": "lamashtu-illustration",
+      "file": "lamashtu-illustration.jpg",
+      "alt": "Modern reconstruction in the manner of a palace relief of Lamaštu: a lion-headed woman with donkey ears and bird talons, standing on a donkey, holding snakes, with a pig and a dog at her chest, a comb and a spindle",
+      "kind": "modern-illustration",
+      "style": "assyrian-palace-relief",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It follows the visual programme of Lamaštu amulets: a mixed female figure with a lion-like head and donkey ears, bird talons, standing on a donkey, holding snakes, with a pig and a dog at her breasts, and with a comb and spindle among her attributes. Artistic liberties: a palace-relief treatment of a type usually found on bronze and stone amulets. The donkey’s tack is somewhat modern. The pig and dog sit at her chest.",
+      "caption_short": "Lamaštu standing on a donkey, with her attributes",
+      "caption_notes": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It follows the visual programme of Lamaštu amulets: a mixed female figure with a lion-like head and donkey ears, bird talons, standing on a donkey, holding snakes, with a pig and a dog at her breasts, and with a comb and spindle among her attributes. Artistic liberties: a palace-relief treatment of a type usually found on bronze and stone amulets. The donkey’s tack is somewhat modern. The pig and dog sit at her chest.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "gilgamesh-illustration",
+      "file": "gilgamesh-illustration.jpg",
+      "alt": "Modern reconstruction in the manner of a palace relief of Gilgamesh as a king of Uruk, in a tufted kaunakes kilt, tightly curled beard and royal fillet, standing on mudbrick city walls with palms beyond",
+      "kind": "modern-illustration",
+      "style": "assyrian-palace-relief",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. There is no securely identified ancient portrait of Gilgamesh. The picture is a literary reconstruction of the king of Uruk on the city’s mudbrick walls, in a tufted kaunakes kilt, tightly curled beard, and simple fillet, without a divine horned crown. The tufted kilt follows Sumerian kaunakes statues such as Walters 21.4; the king’s cap, without horns, follows the royal type on the Stele of Ur-Nammu. Artistic liberties: the walls and city are a generic later-Mesopotamian setting.",
+      "caption_short": "Gilgamesh as a king of Uruk, on the city walls",
+      "caption_notes": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. There is no securely identified ancient portrait of Gilgamesh. The picture is a literary reconstruction of the king of Uruk on the city’s mudbrick walls, in a tufted kaunakes kilt, tightly curled beard, and simple fillet, without a divine horned crown. The tufted kilt follows Sumerian kaunakes statues such as Walters 21.4; the king’s cap, without horns, follows the royal type on the Stele of Ur-Nammu. Artistic liberties: the walls and city are a generic later-Mesopotamian setting.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "enkidu-illustration",
+      "file": "enkidu-illustration.jpg",
+      "alt": "Modern reconstruction in the manner of a palace relief of Enkidu as a hairy wild man kneeling at a watering hole, with two wild asses or onagers drinking beside him",
+      "kind": "modern-illustration",
+      "style": "assyrian-palace-relief",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It draws on the Akkadian epic’s account of Enkidu formed from clay, living in the wilderness with the animals, his body covered with hair, at a watering hole before he is brought into human society. The animals are wild asses or onagers, as in the epic. Artistic liberties: a short fur kilt is added, and the torso is less hair-covered than the epic describes.",
+      "caption_short": "Enkidu at a watering hole with wild asses",
+      "caption_notes": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It draws on the Akkadian epic’s account of Enkidu formed from clay, living in the wilderness with the animals, his body covered with hair, at a watering hole before he is brought into human society. The animals are wild asses or onagers, as in the epic. Artistic liberties: a short fur kilt is added, and the torso is less hair-covered than the epic describes.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "the-flood-illustration",
+      "file": "the-flood-illustration.jpg",
+      "alt": "Natural-colour cinematic reconstruction of the Mesopotamian flood: a giant round, bitumen-coated coracle with a roofed deck, and animals boarding two by two",
+      "kind": "modern-illustration",
+      "style": "cinematic-concept-art",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern cinematic reconstruction in natural colour of a Mesopotamian flood ark: a giant round coracle of coiled palm-fibre rope, coated in bitumen, with a roofed deck, and animals boarding two by two, after Irving Finkel’s reading of the Old Babylonian Ark Tablet (The Ark Before Noah, 2014). Artistic liberties: the vessel is shown at a large, approximate scale; some of the boarding animals are generic herd animals.",
+      "caption_short": "The Flood: a round, bitumen-coated ark",
+      "caption_notes": "Modern cinematic reconstruction in natural colour of a Mesopotamian flood ark: a giant round coracle of coiled palm-fibre rope, coated in bitumen, with a roofed deck, and animals boarding two by two, after Irving Finkel’s reading of the Old Babylonian Ark Tablet (The Ark Before Noah, 2014). Artistic liberties: the vessel is shown at a large, approximate scale; some of the boarding animals are generic herd animals.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "the-flood-ark-cutaway",
+      "file": "the-flood-ark-cutaway.jpg",
+      "alt": "Archaeological ink cutaway of a giant round coracle: coiled rope hull, bitumen-darkened skin, wooden ribs and stanchions, and a roofed upper deck",
+      "kind": "modern-illustration",
+      "style": "archaeological-ink-drawing",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Archaeological ink cutaway based on the Old Babylonian Ark Tablet as read by Irving Finkel (The Ark Before Noah, 2014): a circular plan of one ikû (about 3,600 m², roughly 70 m across), walls one nindan (about 6 m) high, a hull of coiled palm-fibre rope coated in bitumen, with wooden ribs, stanchions, and a roofed upper deck. Artistic liberties: the cabin boxes and the arrangement of decks are a reconstruction; bitumen is suggested by dark hatching; the cutaway bite is a drawing convention.",
+      "caption_short": "Cutaway of the round ark, after the Ark Tablet",
+      "caption_notes": "Archaeological ink cutaway based on the Old Babylonian Ark Tablet as read by Irving Finkel (The Ark Before Noah, 2014): a circular plan of one ikû (about 3,600 m², roughly 70 m across), walls one nindan (about 6 m) high, a hull of coiled palm-fibre rope coated in bitumen, with wooden ribs, stanchions, and a roofed upper deck. Artistic liberties: the cabin boxes and the arrangement of decks are a reconstruction; bitumen is suggested by dark hatching; the cutaway bite is a drawing convention.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "anunnaki-illustration",
+      "file": "anunnaki-illustration.jpg",
+      "alt": "Modern reconstruction in the manner of a palace relief of the Anunna as a council of gods and goddesses in stacked horned crowns and flounced robes, with a sun disk, a crescent, a rod-and-ring, and an offering table",
+      "kind": "modern-illustration",
+      "style": "assyrian-palace-relief",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It shows the Anunna as a council of great gods and goddesses in horned crowns and flounced robes, with a sun disk, a crescent, and the rod-and-ring symbol, as in Mesopotamian presentation scenes and temple art. The picture follows that ancient conception of a divine collective, not a modern alien or spaceship scene. Horned mitres and flounced robes follow the Stele of Ur-Nammu and the headdress of the Burney Relief. Artistic liberties: the crowns show about two stacked horn pairs; a classic mitre has four tiers.",
+      "caption_short": "The Anunna as a council of gods and goddesses",
+      "caption_notes": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It shows the Anunna as a council of great gods and goddesses in horned crowns and flounced robes, with a sun disk, a crescent, and the rod-and-ring symbol, as in Mesopotamian presentation scenes and temple art. The picture follows that ancient conception of a divine collective, not a modern alien or spaceship scene. Horned mitres and flounced robes follow the Stele of Ur-Nammu and the headdress of the Burney Relief. Artistic liberties: the crowns show about two stacked horn pairs; a classic mitre has four tiers.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "inanna-ishtar-illustration",
+      "file": "inanna-ishtar-illustration.jpg",
+      "alt": "Modern reconstruction in the manner of a palace relief of Inanna/Ištar in a horned crown and a tufted flounced dress, with an eight-pointed star, a lion, a bow, a sickle-sword, and a pair of ring-topped gate-posts",
+      "kind": "modern-illustration",
+      "style": "assyrian-palace-relief",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It draws on the armed-goddess type of terracotta plaques and seals: a horned crown, a clearly eight-pointed star of Venus, Inanna’s reed-bundle gate-posts, a lion, and weapons — a clothed cult-image type. The crown follows the four-tiered headdress of the Burney Relief (British Museum 2003,0718.1); the flounced robe follows the type on the Stele of Ur-Nammu. Artistic liberties: the upper part of the crown is more compact than the Relief’s four distinct horn pairs; the gate-posts are stylized as ringed columns.",
+      "caption_short": "Inanna/Ištar with her star, lion, and gate-posts",
+      "caption_notes": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It draws on the armed-goddess type of terracotta plaques and seals: a horned crown, a clearly eight-pointed star of Venus, Inanna’s reed-bundle gate-posts, a lion, and weapons — a clothed cult-image type. The crown follows the four-tiered headdress of the Burney Relief (British Museum 2003,0718.1); the flounced robe follows the type on the Stele of Ur-Nammu. Artistic liberties: the upper part of the crown is more compact than the Relief’s four distinct horn pairs; the gate-posts are stylized as ringed columns.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "marduk-illustration",
+      "file": "marduk-illustration.jpg",
+      "alt": "Modern reconstruction in the manner of a palace relief of Marduk in a stacked horned crown and a flounced robe, holding a triangular spade, with a scaly snake-dragon at his side and a stepped ziggurat behind him",
+      "kind": "modern-illustration",
+      "style": "assyrian-palace-relief",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It shows Marduk as patron god of Babylon: a god in a stacked horned crown and a tufted flounced robe, holding his emblem, the marru spade, with a mušḫuššu companion (horned head, forked tongue, scaly body, lion foreleg and bird hind talon) and a stepped temple-tower behind him. Visual types after the mušḫuššu of the Ishtar Gate and the stacked horned crown of the Burney Relief. Artistic liberties: the marru is a pointed triangular blade; kudurru emblems often show a broader spade. The dragon’s head is a little stockier than the slender snake head of the Gate bricks, and a flap at the hindquarters is an addition here. The horned crown is a spiral stack of horns.",
+      "caption_short": "Marduk with his mušḫuššu and the marru spade",
+      "caption_notes": "Modern illustration in the manner of a Neo-Assyrian palace relief, with traces of polychrome paint. It shows Marduk as patron god of Babylon: a god in a stacked horned crown and a tufted flounced robe, holding his emblem, the marru spade, with a mušḫuššu companion (horned head, forked tongue, scaly body, lion foreleg and bird hind talon) and a stepped temple-tower behind him. Visual types after the mušḫuššu of the Ishtar Gate and the stacked horned crown of the Burney Relief. Artistic liberties: the marru is a pointed triangular blade; kudurru emblems often show a broader spade. The dragon’s head is a little stockier than the slender snake head of the Gate bricks, and a flap at the hindquarters is an addition here. The horned crown is a spiral stack of horns.",
+      "region": "mesopotamia",
+      "cultures": [
+        "akkadian"
+      ]
+    },
+    {
+      "id": "beer-illustration",
+      "file": "beer-illustration.jpg",
+      "alt": "Archaeological ink cutaway of a Mesopotamian beer jar with long reed and metal drinking tubes, and a detail of a perforated strainer tip",
+      "kind": "modern-illustration",
+      "style": "archaeological-ink-drawing",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Archaeological ink drawing of a beer jar with long drinking tubes — one reed, one metal, with a perforated strainer tip — based on banquet scenes on cylinder seals and on metal or reed drinking tubes from burials at Ur and elsewhere.",
+      "caption_short": "Cutaway of a beer jar with drinking tubes",
+      "caption_notes": "Archaeological ink drawing of a beer jar with long drinking tubes — one reed, one metal, with a perforated strainer tip — based on banquet scenes on cylinder seals and on metal or reed drinking tubes from burials at Ur and elsewhere.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "afterlife-illustration",
+      "file": "afterlife-illustration.jpg",
+      "alt": "Natural-colour cinematic reconstruction of the Mesopotamian netherworld: a dusty hall of blank mudbrick, Ereškigal in a stacked horned crown and flounced robe on a dais, gatekeepers at dark doorways, and pale shades of the dead, with bowls of dust on the floor",
+      "kind": "modern-illustration",
+      "style": "cinematic-concept-art",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern cinematic reconstruction in natural colour. It follows the account of Kurnugi, the land of no return: a gloomy dusty place below, with gates and gatekeepers, Ereškigal’s court, and the dead as weary shades whose food is dust or clay. The walls are shown blank. Ereškigal’s horned crown follows the headdress of the Burney Relief; the flounced robe follows the type on the Stele of Ur-Nammu. Artistic liberties: the shades are somewhat statue-like; the stacked horns form a taller tower than the compact four-pair mitre of the Relief; the throne hall is a schematic setting.",
+      "caption_short": "The netherworld: Ereškigal’s court and the shades of the dead",
+      "caption_notes": "Modern cinematic reconstruction in natural colour. It follows the account of Kurnugi, the land of no return: a gloomy dusty place below, with gates and gatekeepers, Ereškigal’s court, and the dead as weary shades whose food is dust or clay. The walls are shown blank. Ereškigal’s horned crown follows the headdress of the Burney Relief; the flounced robe follows the type on the Stele of Ur-Nammu. Artistic liberties: the shades are somewhat statue-like; the stacked horns form a taller tower than the compact four-pair mitre of the Relief; the throne hall is a schematic setting.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "enuma-elish-illustration",
+      "file": "enuma-elish-illustration.jpg",
+      "alt": "Natural-colour cinematic reconstruction of Marduk confronting Tiamat over a primordial sea: Marduk with a bow and a net, a snake-dragon at his side, and Tiamat as a watery chaos-being",
+      "kind": "modern-illustration",
+      "style": "cinematic-concept-art",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern cinematic reconstruction in natural colour. It shows Marduk’s confrontation with Tiamat in Enūma eliš: Marduk armed with bow and net, winds about him, and a dragon companion, facing a primordial watery chaos-being. It is a scene from the poem, not evidence for a hidden planet. The mušḫuššu draws on the Ishtar Gate brick-dragons. Artistic liberties: Tiamat is shown as a watery monster-body, a modern visualization of a figure the poem does not fix in one pictorial type; Marduk’s crown is a cap with a horn pair and a disc; his robe is a wrapped tunic; the dragon has a stockier head than the Gate snake-dragon and a ray-like tail membrane.",
+      "caption_short": "Marduk confronting Tiamat in Enūma eliš",
+      "caption_notes": "Modern cinematic reconstruction in natural colour. It shows Marduk’s confrontation with Tiamat in Enūma eliš: Marduk armed with bow and net, winds about him, and a dragon companion, facing a primordial watery chaos-being. It is a scene from the poem, not evidence for a hidden planet. The mušḫuššu draws on the Ishtar Gate brick-dragons. Artistic liberties: Tiamat is shown as a watery monster-body, a modern visualization of a figure the poem does not fix in one pictorial type; Marduk’s crown is a cap with a horn pair and a disc; his robe is a wrapped tunic; the dragon has a stockier head than the Gate snake-dragon and a ray-like tail membrane.",
+      "region": "mesopotamia",
+      "cultures": [
+        "akkadian"
+      ]
+    },
+    {
+      "id": "guardian-dogs-illustration",
+      "file": "guardian-dogs-illustration.jpg",
+      "alt": "Archaeological ink cutaway of a Neo-Assyrian doorway and paved threshold, with clay dog figurines buried under the floor, and a typological row of uninscribed clay dogs",
+      "kind": "modern-illustration",
+      "style": "archaeological-ink-drawing",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Archaeological ink drawing of a Neo-Assyrian doorway and paved threshold, with clay dog figurines (ṣalmu) buried in pits under the floor so that they watch the entrance from below, as described in the ritual tablet KAR 298 (P369267, from Assur) and as excavated under pavements at Nineveh and other Assyrian sites. A typological row of uninscribed clay dogs is shown beside the cutaway. Artistic liberties: the dogs are generalized from excavated examples; the brick boxes are schematic.",
+      "caption_short": "Clay guardian dogs buried under a doorway",
+      "caption_notes": "Archaeological ink drawing of a Neo-Assyrian doorway and paved threshold, with clay dog figurines (ṣalmu) buried in pits under the floor so that they watch the entrance from below, as described in the ritual tablet KAR 298 (P369267, from Assur) and as excavated under pavements at Nineveh and other Assyrian sites. A typological row of uninscribed clay dogs is shown beside the cutaway. Artistic liberties: the dogs are generalized from excavated examples; the brick boxes are schematic.",
+      "region": "mesopotamia",
+      "cultures": [
+        "akkadian"
+      ]
+    },
+    {
+      "id": "scribes-illustration",
+      "file": "scribes-illustration.jpg",
+      "alt": "Archaeological ink cutaway of a mudbrick tablet house: a courtyard with a reed roof, benches, baskets of clay, blank practice tablets, and seated student scribes",
+      "kind": "modern-illustration",
+      "style": "archaeological-ink-drawing",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Archaeological ink cutaway of a tablet house (e₂-dub-ba-a). It follows what Sumerian school texts imply about the institution: a mudbrick place of training with clay, reed styli, practice tablets, and a courtyard. The tablets are shown blank. Artistic liberties: the plan, benches, and roof are a schematic reconstruction.",
+      "caption_short": "Cutaway of a tablet house (e₂-dub-ba-a)",
+      "caption_notes": "Archaeological ink cutaway of a tablet house (e₂-dub-ba-a). It follows what Sumerian school texts imply about the institution: a mudbrick place of training with clay, reed styli, practice tablets, and a courtyard. The tablets are shown blank. Artistic liberties: the plan, benches, and roof are a schematic reconstruction.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "nippur-illustration",
+      "file": "nippur-illustration.jpg",
+      "alt": "Archaeological ink reconstruction of the Ekur at Nippur, with a cutaway through a mudbrick temple-tower showing its core and facing, and lower courtyard buildings",
+      "kind": "modern-illustration",
+      "style": "archaeological-ink-drawing",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Archaeological ink reconstruction of the Ekur, Enlil’s temple at Nippur (Nibru; modern Nuffar), the “mountain house,” with a cutaway through a mudbrick temple-tower showing a core and a baked-brick facing, and lower courtyard buildings. It is based on the temple’s role in the texts and on the excavated sacred area at Nuffar. Artistic liberties: the ziggurat profile and the layout of the lower rooms are schematic and combine periods.",
+      "caption_short": "The Ekur at Nippur, with a cutaway ziggurat",
+      "caption_notes": "Archaeological ink reconstruction of the Ekur, Enlil’s temple at Nippur (Nibru; modern Nuffar), the “mountain house,” with a cutaway through a mudbrick temple-tower showing a core and a baked-brick facing, and lower courtyard buildings. It is based on the temple’s role in the texts and on the excavated sacred area at Nuffar. Artistic liberties: the ziggurat profile and the layout of the lower rooms are schematic and combine periods.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "uruk-illustration",
+      "file": "uruk-illustration.jpg",
+      "alt": "Archaeological ink reconstruction of Uruk: a rectilinear battered terrace with a rectangular White Temple, a walled precinct of temples and houses, and canals",
+      "kind": "modern-illustration",
+      "style": "archaeological-ink-drawing",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Archaeological ink reconstruction of Uruk (Unug; modern Warka), showing the Anu ziggurat as a rectilinear battered terrace with a rectangular White Temple on top, a walled precinct of temples and houses standing in for the Eanna and settlement, mudbrick walls, and a canal. The Standard Babylonian Gilgamesh epic frames its story with the walls of Uruk and the layout of its precincts; the site is also the find-spot of the earliest proto-cuneiform tablets. The Anu terrace and White Temple follow the 1898 restored elevation by Banister Fletcher. Stepped mudbrick massing is informed by a reconstruction of the Ziggurat of Ur after Woolley. Artistic liberties: the Eanna precinct is shown as a dense cluster of temples and houses inside the walls; periods are combined schematically.",
+      "caption_short": "Uruk: the Anu terrace and the White Temple",
+      "caption_notes": "Archaeological ink reconstruction of Uruk (Unug; modern Warka), showing the Anu ziggurat as a rectilinear battered terrace with a rectangular White Temple on top, a walled precinct of temples and houses standing in for the Eanna and settlement, mudbrick walls, and a canal. The Standard Babylonian Gilgamesh epic frames its story with the walls of Uruk and the layout of its precincts; the site is also the find-spot of the earliest proto-cuneiform tablets. The Anu terrace and White Temple follow the 1898 restored elevation by Banister Fletcher. Stepped mudbrick massing is informed by a reconstruction of the Ziggurat of Ur after Woolley. Artistic liberties: the Eanna precinct is shown as a dense cluster of temples and houses inside the walls; periods are combined schematically.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "igigi-strike-illustration",
+      "file": "igigi-strike-illustration.jpg",
+      "alt": "Natural-colour cinematic reconstruction of the Igigi strike at night: laborers burn wooden spades and wicker baskets in courtyard fires and surround the shut mudbrick gateway of Ekur, with a stepped ziggurat behind the walls",
+      "kind": "modern-illustration",
+      "style": "cinematic-concept-art",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern cinematic reconstruction in natural colour. It follows Atra-ḫasīs: in the middle of the night watch the junior gods, the Igigi, set fire to their spades and carrying-baskets and surround Ekur, Enlil’s temple, while the god does not yet know. The temple-tower is a stepped, rectilinear mudbrick ziggurat, informed by reconstructions of Mesopotamian ziggurats after Woolley. Artistic liberties: the ziggurat has more terraces than the usual three-stage reconstruction of the Ekur at Nippur; the gateway and courtyard are schematic; the laborers’ kilts are generic work-cloth.",
+      "caption_short": "The Igigi burn their tools and surround the gate of Ekur",
+      "caption_notes": "Modern cinematic reconstruction in natural colour. It follows Atra-ḫasīs: in the middle of the night watch the junior gods, the Igigi, set fire to their spades and carrying-baskets and surround Ekur, Enlil’s temple, while the god does not yet know. The temple-tower is a stepped, rectilinear mudbrick ziggurat, informed by reconstructions of Mesopotamian ziggurats after Woolley. Artistic liberties: the ziggurat has more terraces than the usual three-stage reconstruction of the Ekur at Nippur; the gateway and courtyard are schematic; the laborers’ kilts are generic work-cloth.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "mami-clay-illustration",
+      "file": "mami-clay-illustration.jpg",
+      "alt": "Modern palace-relief reconstruction of the mother-goddess Mami in a horned crown and flounced robe, pinching clay at a table where fourteen lumps are set seven and seven with a mudbrick between them, attended by birth-goddesses",
+      "kind": "modern-illustration",
+      "style": "assyrian-palace-relief",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern illustration in the manner of a Neo-Assyrian palace relief. It follows Atra-ḫasīs: in the house of destiny Mami (Nintu, Bēlet-ilī) pinches off fourteen pieces of clay, sets seven on the right and seven on the left, and places a brick between them, with birth-goddesses attending. The stacked horned crown of the central goddess follows the headdress type of the Burney Relief; flounced robes follow the type on the Stele of Ur-Nammu. All figures are clothed. Artistic liberties: the standing attendants wear tall caps with a single horn pair; Mami’s crown is a spiral stack of horns; ten birth-goddesses are shown, while the poem names fourteen; the slab is largely unpainted.",
+      "caption_short": "Mami pinches off fourteen clay pieces, with a brick between",
+      "caption_notes": "Modern illustration in the manner of a Neo-Assyrian palace relief. It follows Atra-ḫasīs: in the house of destiny Mami (Nintu, Bēlet-ilī) pinches off fourteen pieces of clay, sets seven on the right and seven on the left, and places a brick between them, with birth-goddesses attending. The stacked horned crown of the central goddess follows the headdress type of the Burney Relief; flounced robes follow the type on the Stele of Ur-Nammu. All figures are clothed. Artistic liberties: the standing attendants wear tall caps with a single horn pair; Mami’s crown is a spiral stack of horns; ten birth-goddesses are shown, while the poem names fourteen; the slab is largely unpainted.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "kalkal-gate-illustration",
+      "file": "kalkal-gate-illustration.jpg",
+      "alt": "Natural-colour cinematic reconstruction of Kalkal and Nusku, two bearded gods in flounced robes and horned caps, at the heavy wooden bolted doors of Ekur by torchlight, with firelight visible beyond the gate",
+      "kind": "modern-illustration",
+      "style": "cinematic-concept-art",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern cinematic reconstruction in natural colour. It follows Atra-ḫasīs: in the night watch Kalkal, the doorkeeper of Ekur, hears the commotion at the gate and wakes Nusku, Enlil’s vizier. The doors are closed with a heavy wooden beam-bolt; firelight from the courtyard is visible beyond. Horned crowns and flounced robes follow types on the Stele of Ur-Nammu and the headdress of the Burney Relief. The walls and doors are shown blank. Artistic liberties: the crowns are tall caps with a horn pair; the gods’ surfaces are somewhat statue-like; the doors stand slightly ajar while the bolt still spans both leaves.",
+      "caption_short": "Kalkal at Ekur’s bolted gate wakes Nusku",
+      "caption_notes": "Modern cinematic reconstruction in natural colour. It follows Atra-ḫasīs: in the night watch Kalkal, the doorkeeper of Ekur, hears the commotion at the gate and wakes Nusku, Enlil’s vizier. The doors are closed with a heavy wooden beam-bolt; firelight from the courtyard is visible beyond. Horned crowns and flounced robes follow types on the Stele of Ur-Nammu and the headdress of the Burney Relief. The walls and doors are shown blank. Artistic liberties: the crowns are tall caps with a horn pair; the gods’ surfaces are somewhat statue-like; the doors stand slightly ajar while the bolt still spans both leaves.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "nippur-city-map",
+      "file": "nippur-city-map.jpg",
+      "alt": "Modern schematic map of Nippur, north up, showing the city wall and seven named gates, the Euphrates and the Canal in the Heart of the City, the Ekur and Ekiur, gardens, the One-Fifth Enclosure, and excavated areas including Tablet Hill and Area WC",
+      "kind": "map",
+      "style": "atlas-schematic",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern map of Nippur (Nibru; modern Nuffar), based on the ancient clay plan HS 197 and on excavation plans. Walls, gates, watercourses, the Ekur and Ekiur, the gardens, and the One-Fifth Enclosure follow names and positions on the clay plan as reconstructed against the mounds. Letter codes (TA, WA, WC, and the rest) mark excavated areas. The outline is schematic.",
+      "caption_short": "Modern map of Nippur, based on HS 197 and excavation plans",
+      "caption_notes": "Original schematic by Unread Atlas. Feature names and relative positions follow the inscriptions of HS 197 as discussed in the archaeological literature, together with excavated areas from the Nippur expedition reports. The wall outline is a new drawing.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "nippur-hs197",
+      "file": "nippur-hs197.jpg",
+      "alt": "Photograph of the clay city plan of Nippur, tablet HS 197, showing incised walls, canals, temple enclosures, and cuneiform labels on an irregularly broken tablet",
+      "kind": "object-photo",
+      "style": "photograph",
+      "creator": "H. V. Hilprecht",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clay_tablet_containing_plan_of_Nippur_(Hilprecht_EBL_1903).jpg",
+      "caption": "The clay city plan of Nippur, tablet HS 197, in a photograph published by H. V. Hilprecht in 1903. Hilprecht Collection, Friedrich Schiller University Jena. The tablet is about 21.5 × 17 cm. Public domain.",
+      "caption_short": "HS 197, the clay city plan of Nippur, photographed in 1903",
+      "caption_notes": "From H. V. Hilprecht, Explorations in Bible Lands during the 19th Century (Philadelphia, 1903). The tablet is HS 197 in the Frau Professor Hilprecht Collection of Babylonian Antiquities, Friedrich Schiller University Jena. The photograph shows the object in the tablet’s own orientation, as published in 1903.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "architecture-door-pivot",
+      "file": "architecture-door-pivot.jpg",
+      "alt": "Schematic side section of a Mesopotamian door turning on a vertical pivot post set into a stone cup in the floor, with the door leaf, lintel, wall, and floor labeled",
+      "kind": "line-art",
+      "style": "atlas-schematic",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern diagram of a door turning on a stone pivot socket set in the floor. The leaf is hung from a vertical post; the post foot turns in a stone cup.",
+      "caption_short": "A door turning on a stone pivot socket in the floor",
+      "caption_notes": "Original schematic by Unread Atlas. The type is the standard Mesopotamian pivot door, known from stone sockets and from excavated thresholds.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "architecture-courtyard-house",
+      "file": "architecture-courtyard-house.jpg",
+      "alt": "Schematic north-up plan of an Old Babylonian courtyard house, with a bent-axis street door, a central courtyard labeled kisal, and rooms around all four sides",
+      "kind": "map",
+      "style": "atlas-schematic",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern plan of a courtyard house: a street door leads through an entrance room into a central court (kisal, Akkadian kisallu), with rooms on every side. The layout is schematic, based on excavated Old Babylonian houses.",
+      "caption_short": "Schematic plan of a courtyard house, north up",
+      "caption_notes": "Original schematic by Unread Atlas. Room labels (reception, store, kitchen, wash) are typical functions for rooms of this kind.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "ubaid-figurine-nursing",
+      "file": "ubaid-figurine-nursing.jpg",
+      "alt": "Terracotta female figurine from Ur with an elongated head, slit eyes, a bitumen hairpiece, and a child held at the breast; late Ubaid period, Iraq Museum",
+      "kind": "object-photo",
+      "style": "photograph",
+      "creator": "Osama Shukir Muhammed Amin",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lizard-headed_nude_woman_nursing_a_child,_from_Ur,_Iraq,_c._4000_BCE._Iraq_Museum.jpg",
+      "caption": "A terracotta figurine of a woman nursing a child, from early graves at Ur, late Ubaid period (late fifth millennium BCE; often cited around 4000 BCE). Height about 14 cm. The woman’s head is elongated, with slit eyes and a bitumen hairpiece; the child is modeled in the same style. Woolley’s excavations at Ur, 1929–30. Iraq Museum, Baghdad. Photograph by Osama Shukir Muhammed Amin, CC BY-SA 4.0.",
+      "caption_short": "Ubaid figurine of a woman nursing a child, from Ur. Iraq Museum",
+      "caption_notes": "Photograph by Osama Shukir Muhammed Amin, 14 March 2019, published on Wikimedia Commons under CC BY-SA 4.0. Object: terracotta figurine from Ur, late Ubaid, Woolley 1929–30, Graves of the Period al-Ubaid II; height about 14 cm; Iraq Museum, Baghdad. Inventory number not given on the Commons file page.",
+      "region": "mesopotamia",
+      "cultures": [
+        "ubaid"
+      ]
+    },
+    {
+      "id": "ubaid-figurine-standing",
+      "file": "ubaid-figurine-standing.jpg",
+      "alt": "Terracotta female figurine from Ur with an elongated head, slit eyes, a bitumen hairpiece, and hands on the hips; late Ubaid period, British Museum 122872",
+      "kind": "object-photo",
+      "style": "photograph",
+      "creator": "Zunkir",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Female_clay_figurine_-_Ubaid_period_-_Ur_-_ME_122872.jpg",
+      "caption": "A terracotta figurine of a woman standing with her hands on her hips, from early graves at Ur, late Ubaid period. Height about 15 cm. Elongated head, slit eyes, bitumen hair, and applied pellets on the shoulders. British Museum 122872 (excavation no. U.15380; from PFG/Q). Photograph by Zunkir, CC BY-SA 4.0.",
+      "caption_short": "Ubaid standing figurine from Ur, British Museum 122872",
+      "caption_notes": "Photograph by Zunkir, 30 September 2019, published on Wikimedia Commons under CC BY-SA 4.0. Visitor photograph of British Museum 122872; registration 1930,1213.172; Ur excavation U.15380, PFG/Q.",
+      "region": "mesopotamia",
+      "cultures": [
+        "ubaid"
+      ]
+    }
+  ]
+}

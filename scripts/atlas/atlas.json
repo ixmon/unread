@@ -1,0 +1,985 @@
+{
+ "_doc": {
+  "brand": "Visible name of the encyclopedia. Change it here; the generator uses it for titles, headings, breadcrumbs, the search box and the nav label default.",
+  "root": "Set at build time (--root). Live: /atlas/. Preview: /preview/atlas/.",
+  "slug_rule": "One canonical URL per article: <root><slug>/. Slugs are lower-case ASCII words joined by hyphens. Keep the plain name (enlil, uruk). Add a tradition suffix only when two traditions need the same slug, e.g. hermes-greek beside hermes-egyptian; the first article keeps its plain slug only if no clash exists when it is added. A slug may not equal a tradition id, an era id, a top-level type id, or a reserved name (collections, sources, media, page-N). The generator refuses to build on a clash.",
+  "articles": "slug, label, kind_label (shown in lists), blurb, tradition (one id from traditions; omit for kind=topic), eras (ids from eras, in order; empty when the subject predates them), type (path of type ids, any depth, e.g. gods-and-demons/gods), kind (optional: 'topic' = cross-cultural overview; then list cultures: tradition ids it links to).",
+  "collections": "Curated tablet sets. local: true means the pages are built under <root>collections/<id>/ from content/<id>/; otherwise href points at an existing page.",
+  "types": "Type tree. Every type id is a flat URL segment (<root><id>/, <root><era>/<id>/), so ids must be unique across the whole tree and may not equal a slug, tradition, era or reserved name; the build fails on a clash. old_id keeps the pre-flattening id for the legacy #type- redirects.",
+  "eras": "Ordered oldest first. 'prehistoric' covers material before writing (Ubaid and earlier); an article with an empty eras list appears in no era listing."
+ },
+ "brand": "Atlas Encyclopedia",
+ "nav_label": "Encyclopedia",
+ "traditions": [
+  {
+   "id": "mesopotamia",
+   "label": "Mesopotamia",
+   "glyph": "𒆠",
+   "blurb": "Sumer, Akkad, Babylonia and Assyria: gods, rulers, cities, works and ideas from the cuneiform record."
+  }
+ ],
+ "eras": [
+  {
+   "id": "prehistoric",
+   "label": "Prehistoric",
+   "dates": "before c. 2900 BCE"
+  },
+  {
+   "id": "early-dynastic",
+   "label": "Early Dynastic",
+   "dates": "c. 2900–2350 BCE"
+  },
+  {
+   "id": "akkad-ur-iii",
+   "label": "Akkad and Ur III",
+   "dates": "c. 2350–2000 BCE"
+  },
+  {
+   "id": "old-babylonian",
+   "label": "Old Babylonian",
+   "dates": "c. 2000–1600 BCE"
+  },
+  {
+   "id": "middle",
+   "label": "Middle Babylonian and Assyrian",
+   "dates": "c. 1600–1000 BCE"
+  },
+  {
+   "id": "neo-assyrian",
+   "label": "Neo-Assyrian",
+   "dates": "c. 911–609 BCE"
+  },
+  {
+   "id": "neo-babylonian",
+   "label": "Neo-Babylonian",
+   "dates": "626–539 BCE"
+  },
+  {
+   "id": "late",
+   "label": "Late (Persian to Parthian)",
+   "dates": "539 BCE – 1st century CE"
+  }
+ ],
+ "types": [
+  {
+   "id": "gods-and-demons",
+   "label": "Gods and demons",
+   "glyph": "𒀭",
+   "count_extra": "3,946 divine names",
+   "blurb": "Gods, goddesses, demons and protective spirits, from Enlil and Inanna to the udug and Lamaštu.",
+   "children": [
+    {
+     "id": "gods",
+     "label": "Gods",
+     "blurb": ""
+    },
+    {
+     "id": "groups",
+     "label": "Groups and sages",
+     "blurb": ""
+    },
+    {
+     "id": "demons",
+     "label": "Demons",
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "label": "People",
+   "glyph": "𒇽",
+   "count_extra": "36,408 personal names",
+   "blurb": "Officials, scribes, merchants and the better-known individuals.",
+   "children": [
+    {
+     "id": "literary-figures",
+     "label": "Literary figures",
+     "blurb": ""
+    },
+    {
+     "id": "scribes-and-schools",
+     "label": "Scribes",
+     "blurb": "",
+     "old_id": "scribes"
+    }
+   ]
+  },
+  {
+   "id": "rulers",
+   "label": "Rulers",
+   "glyph": "𒈗",
+   "count_extra": "1,268 royal names",
+   "blurb": "Kings and governors from Early Dynastic Lagash to the Neo-Babylonian empire, linked to their inscriptions."
+  },
+  {
+   "id": "places",
+   "label": "Places",
+   "glyph": "𒆠",
+   "count_extra": "7,629 settlements, regions, temples and waterways",
+   "blurb": "3,703 settlements, 2,139 regions, 1,270 temples and 517 rivers and canals, tied to the 465 sites on the map.",
+   "children": [
+    {
+     "id": "settlements",
+     "label": "Settlements",
+     "blurb": ""
+    },
+    {
+     "id": "temples",
+     "label": "Temples",
+     "blurb": ""
+    },
+    {
+     "id": "regions",
+     "label": "Regions",
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "id": "works",
+   "label": "Works",
+   "glyph": "𒁾",
+   "count_extra": "597 literary compositions",
+   "blurb": "Epics, hymns, laments, proverbs and incantation series, written from the editions and linked to their manuscripts, along with themed tablet collections of remedies, omens, mathematics, music, and love lyrics.",
+   "children": [
+    {
+     "id": "literary",
+     "label": "Literary compositions",
+     "blurb": ""
+    },
+    {
+     "id": "law-and-kingship",
+     "label": "Law and kingship",
+     "blurb": ""
+    },
+    {
+     "id": "royal-inscriptions",
+     "label": "Royal inscriptions",
+     "blurb": ""
+    }
+   ]
+  },
+  {
+   "id": "ideas",
+   "label": "Ideas",
+   "glyph": "𒈨",
+   "count_extra": "Concepts like me, nam-lugal, nam-tar",
+   "blurb": "The abstract vocabulary of Mesopotamian thought: the divine powers (me), kingship, fate, purity and order.",
+   "children": [
+    {
+     "id": "myth-and-cosmology",
+     "label": "Myth and cosmology",
+     "blurb": ""
+    },
+    {
+     "id": "divine-powers",
+     "label": "Divine powers",
+     "blurb": ""
+    },
+    {
+     "id": "medicine-and-healing",
+     "label": "Medicine",
+     "blurb": "",
+     "old_id": "medicine"
+    },
+    {
+     "id": "astrology-and-sky",
+     "label": "Astrology and the sky",
+     "blurb": "",
+     "old_id": "astrology"
+    },
+    {
+     "id": "social-life",
+     "label": "Society",
+     "blurb": "",
+     "old_id": "society"
+    }
+   ]
+  },
+  {
+   "id": "things",
+   "label": "Things",
+   "glyph": "𒃻",
+   "count_extra": "31,702 glossary words",
+   "blurb": "Professions, animals, plants, materials, objects and measures, drawn from the ORACC glossaries.",
+   "children": [
+    {
+     "id": "buildings",
+     "label": "Buildings",
+     "blurb": ""
+    },
+    {
+     "id": "food-and-drink",
+     "label": "Food and drink",
+     "blurb": ""
+    },
+    {
+     "id": "images-and-symbols",
+     "label": "Images and symbols",
+     "blurb": ""
+    },
+    {
+     "id": "medicinal-ingredients",
+     "label": "Medicinal ingredients",
+     "blurb": ""
+    },
+    {
+     "id": "sky-and-stars",
+     "label": "Sky and stars",
+     "blurb": ""
+    },
+    {
+     "id": "numbers-and-measures",
+     "label": "Numbers and measures",
+     "blurb": ""
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "slug": "enki",
+   "label": "Enki / Ea",
+   "kind_label": "Deity",
+   "blurb": "Enki (Sumerian {d}en-ki; Akkadian Ea, {d}e2-a) is the god of wisdom, cunning, craft and fresh water.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/gods"
+  },
+  {
+   "slug": "enlil",
+   "label": "Enlil",
+   "kind_label": "Deity",
+   "blurb": "Enlil (Sumerian {d}en-lil2; Akkadian Ellil) is the chief god of the classical Sumerian pantheon, “lord of the air” or “lord Wind,” and master of the Ekur temple in Nippur.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/gods"
+  },
+  {
+   "slug": "inanna",
+   "label": "Inanna / Ištar",
+   "kind_label": "Deity",
+   "blurb": "Inanna (Sumerian {d}inana) and Akkadian Ištar ({d}iš-tar, also {d}u-dar) are the principal names of the goddess of love, sexual allure and war.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/gods"
+  },
+  {
+   "slug": "kalkal",
+   "label": "Kalkal",
+   "kind_label": "Deity",
+   "blurb": "Kalkal is the doorkeeper of Enlil’s house. He has a short, sharp part in Atra-ḫasīs: in the middle of the night watch the Igigi have surrounded Ekur, and Enlil does not yet know.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian"
+   ],
+   "type": "gods-and-demons/gods"
+  },
+  {
+   "slug": "mami",
+   "label": "Mami / Nintu",
+   "kind_label": "Deity",
+   "blurb": "Mami, Nintu (also Nintur), and Bēlet-ilī (“Lady of the gods”) are names for a mother and midwife of the gods.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian"
+   ],
+   "type": "gods-and-demons/gods"
+  },
+  {
+   "slug": "marduk",
+   "label": "Marduk",
+   "kind_label": "Deity",
+   "blurb": "Marduk (written {d}amar-utu, AMAR.UTU; also called Bēl, “lord”) is the patron god of Babylon.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/gods"
+  },
+  {
+   "slug": "ninurta",
+   "label": "Ninurta and Šarur",
+   "kind_label": "Deity",
+   "blurb": "Ninurta (Sumerian {d}nin-urta; also identified with Ningirsu of Lagaš) is a warrior and farmer god, son of Enlil, with a major centre of worship at Nippur.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/gods"
+  },
+  {
+   "slug": "nusku",
+   "label": "Nusku",
+   "kind_label": "Deity",
+   "blurb": "Nusku (Sumerian Nuska, Akkadian also Nušku) is the vizier of Enlil and a god of the lamp and of night-time light.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/gods"
+  },
+  {
+   "slug": "anunnaki",
+   "label": "The Anunnaki",
+   "kind_label": "Deities",
+   "blurb": "The Anunna (Sumerian a-nun-na, later also a-nun-na-ke4-ne) or Akkadian Anunnakū are a collective of great gods in Sumerian and Akkadian texts.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/groups"
+  },
+  {
+   "slug": "igigi",
+   "label": "The Igigi",
+   "kind_label": "Deities",
+   "blurb": "The Igigi (Akkadian Igigū) are a collective of gods, usually the junior or working company, set over against the senior Anunnaki.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian"
+   ],
+   "type": "gods-and-demons/groups"
+  },
+  {
+   "slug": "seven",
+   "label": "The Seven",
+   "kind_label": "Deities",
+   "blurb": "On a stele from Tell al-Rimah, seven raised dots sit beside a star and a crescent, just behind the crown of Adad-nirari III (810–783 BCE).",
+   "tradition": "mesopotamia",
+   "eras": [
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/groups"
+  },
+  {
+   "slug": "apkallu",
+   "label": "The Apkallu",
+   "kind_label": "Sages",
+   "blurb": "The apkallu (Sumerian abgal) are the seven sages of Mesopotamian tradition: wise figures who belong to the time before the Flood, taught by Enki (Akkadian Ea), and later set in palaces and houses as guardians.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/groups"
+  },
+  {
+   "slug": "lamashtu",
+   "label": "Lamaštu",
+   "kind_label": "Demon",
+   "blurb": "Lamaštu (Akkadian; Sumerian {d}dim3-me, Dimme) is a demoness who attacks pregnant women, mothers and infants.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/demons"
+  },
+  {
+   "slug": "pazuzu",
+   "label": "Pazuzu",
+   "kind_label": "Demon",
+   "blurb": "Pazuzu ({d}pa-zu-zu) is a first-millennium Mesopotamian wind-demon, called king of the evil winds in the short inscriptions that name him.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/demons"
+  },
+  {
+   "slug": "udug",
+   "label": "The Udug Demon",
+   "kind_label": "Demon",
+   "blurb": "The udug (Sumerian; Akkadian utukku) is a class of spirit in ancient Mesopotamian belief — sometimes a guardian, more often a disease-bearing demon, and sometimes an umbrella word for demons in general.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "gods-and-demons/demons"
+  },
+  {
+   "slug": "enkidu",
+   "label": "Enkidu",
+   "kind_label": "Literary figure",
+   "blurb": "Enkidu (en-ki-du10) is Gilgamesh’s companion and counterpart. In the Akkadian epic he is formed from clay in the wilderness, lives with the animals, is brought into human society, and becomes the king’s friend.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian"
+   ],
+   "type": "people/literary-figures"
+  },
+  {
+   "slug": "scribes",
+   "label": "Scribes and the tablet house",
+   "kind_label": "Profession",
+   "blurb": "From the archaic offices of Uruk to the last royal inscriptions of Xerxes, the craft was learned, practised and, in many periods, taught in a place the texts call the e2-dub-ba-a, the tablet house.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "people/scribes-and-schools"
+  },
+  {
+   "slug": "gilgamesh",
+   "label": "Gilgamesh",
+   "kind_label": "King / hero",
+   "blurb": "Gilgamesh (Sumerian Bilgames; written {d}bil3-ga-mes, later {d}GIŠ.GIN2.MAŠ and related writings) is the king of Uruk in a group of Sumerian narrative poems and, in Akkadian, in the Standard Babylonian epic that grew out of them.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "rulers"
+  },
+  {
+   "slug": "hammurapi",
+   "label": "Hammurapi",
+   "kind_label": "Ruler",
+   "blurb": "Hammurapi (Akkadian Ḫammu-rāpi; often written Hammurabi in older books) was king of Babylon.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian"
+   ],
+   "type": "rulers"
+  },
+  {
+   "slug": "kug-bau",
+   "label": "Kug-Bau",
+   "kind_label": "Ruler",
+   "blurb": "On the Weld-Blundell prism, kingship at Kish is held by a single ruler: Kug-Bau, a woman tavern-keeper, written ku3-{d}ba-ba6.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic"
+   ],
+   "type": "rulers"
+  },
+  {
+   "slug": "sargon",
+   "label": "Sargon of Akkad",
+   "kind_label": "Ruler",
+   "blurb": "Sargon of Akkad (Akkadian Šarrukīn, “the king is legitimate”; written šar-ru-gi, šar-ru-ki-in, Sumerian lugal-gi-na) founded the Akkadian dynasty in the twenty-fourth century BCE (about 2334–2279 BCE on the middle chronology).",
+   "tradition": "mesopotamia",
+   "eras": [
+    "akkad-ur-iii",
+    "old-babylonian",
+    "neo-assyrian"
+   ],
+   "type": "rulers"
+  },
+  {
+   "slug": "nippur",
+   "label": "Nippur",
+   "kind_label": "Settlement",
+   "blurb": "Nippur (Sumerian Nibru, written NIBRU{ki} and also EN.LIL2{ki}; Akkadian Nippūru) was the city of Enlil and of his temple the Ekur, the “mountain house.”",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "places/settlements"
+  },
+  {
+   "slug": "uruk",
+   "label": "Uruk",
+   "kind_label": "Settlement",
+   "blurb": "Uruk (Sumerian Unug, written unug{ki}, UNUG; Akkadian Uruk; modern Warka) is one of the oldest cities of southern Mesopotamia.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "places/settlements"
+  },
+  {
+   "slug": "ekur",
+   "label": "Ekur",
+   "kind_label": "Temple",
+   "blurb": "The Ekur (Sumerian e2-kur, “mountain house”) was the temple of Enlil at Nippur.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian"
+   ],
+   "type": "places/temples"
+  },
+  {
+   "slug": "meluhha",
+   "label": "Meluhha",
+   "kind_label": "Region",
+   "blurb": "Meluhha (Sumerian and Akkadian me-luḫ-ḫa{ki}) is the name Mesopotamian sources give to a distant eastern land, now generally identified with the Indus or Harappan world.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "akkad-ur-iii",
+    "old-babylonian"
+   ],
+   "type": "places/regions"
+  },
+  {
+   "slug": "atrahasis",
+   "label": "Atra-ḫasīs",
+   "kind_label": "Composition",
+   "blurb": "Atra-ḫasīs (“Extra-wise”) is an Akkadian poem of the Old Babylonian period, usually copied on three tablets.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian"
+   ],
+   "type": "works/literary"
+  },
+  {
+   "slug": "enuma-elish",
+   "label": "Enūma eliš",
+   "kind_label": "Composition",
+   "blurb": "Enūma eliš (“When on high,” from its opening words) is the Babylonian creation epic in seven tablets.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "works/literary"
+  },
+  {
+   "slug": "kar-307",
+   "label": "The Three Heavens and Three Earths",
+   "kind_label": "Work",
+   "blurb": "On a tablet from Assur, copied in the seventh century BCE by the exorcist Kiṣir-Aššur, the universe is stacked in six layers: three stone heavens above three earths.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "neo-assyrian"
+   ],
+   "type": "works/literary"
+  },
+  {
+   "slug": "laws-of-hammurapi",
+   "label": "The Laws of Hammurapi",
+   "kind_label": "Composition",
+   "blurb": "The Laws of Hammurapi (Akkadian often called dīnāt mīšarim, “just verdicts”) are a royal monument: a prologue, a long series of casuistic paragraphs (conventionally numbered 1–282 in modern editions), and an epilogue.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "neo-assyrian",
+    "neo-babylonian"
+   ],
+   "type": "works/law-and-kingship"
+  },
+  {
+   "slug": "king-list",
+   "label": "The Sumerian King List and kingship",
+   "kind_label": "Composition",
+   "blurb": "The Sumerian King List is a composition, not an archive. It states that nam-lugal, “kingship,” descended from heaven, passed from city to city, and was interrupted by the flood.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "akkad-ur-iii",
+    "old-babylonian"
+   ],
+   "type": "works/law-and-kingship"
+  },
+  {
+   "slug": "xerxes-van",
+   "label": "Xerxes’ inscriptions, including Van XV",
+   "kind_label": "Composition",
+   "blurb": "The inscriptions of Xerxes I (Old Persian Xšayāršā; Babylonian ḫi-ši-ʾ-ar-ši and related writings) are trilingual royal texts in Old Persian, Elamite and Babylonian cuneiform.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "late"
+   ],
+   "type": "works/royal-inscriptions"
+  },
+  {
+   "slug": "afterlife",
+   "label": "The afterlife (Kurnugi)",
+   "kind_label": "Idea",
+   "blurb": "Mesopotamian texts call the world of the dead the kur, Arali, or Kurnugi / kur-nu-gi4-a, the “land of no return.”",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian"
+   ],
+   "type": "ideas/myth-and-cosmology"
+  },
+  {
+   "slug": "creation-of-humankind",
+   "label": "The creation of humankind",
+   "kind_label": "Idea",
+   "blurb": "In Mesopotamian literature, humankind is made so that the gods may rest from work.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian"
+   ],
+   "type": "ideas/myth-and-cosmology"
+  },
+  {
+   "slug": "flood",
+   "label": "The Flood",
+   "kind_label": "Idea",
+   "blurb": "Mesopotamian literature tells of a flood sent by the gods to wipe out humankind, and of one man who is warned in time to build a boat.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "ideas/myth-and-cosmology"
+  },
+  {
+   "slug": "me",
+   "label": "The me (divine powers)",
+   "kind_label": "Idea",
+   "blurb": "The Sumerian word me (pronounced roughly “may”) names the divine powers, decrees or essential offices that make the world and human institutions work.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian"
+   ],
+   "type": "ideas/divine-powers"
+  },
+  {
+   "slug": "hand-of-a-god",
+   "label": "“Hand of a god”: diagnosis in Mesopotamian medicine",
+   "kind_label": "Idea",
+   "blurb": "In Mesopotamian medical and omen texts, an illness can be assigned to the hand of a god, a ghost, or a named demon: ŠU.DINGIR.RA / qāt ili (“hand of a god”), “hand of Ištar,” ŠU.GIDIM.MA / qāt eṭemmi (“hand of a ghost”), and others.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "ideas/medicine-and-healing"
+  },
+  {
+   "slug": "medicine",
+   "label": "Medicine in Sumer and Babylonia",
+   "kind_label": "Idea",
+   "blurb": "Mesopotamian healing is written down as recipes, fees, omens, and letters, not as a single profession with a modern syllabus.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "ideas/medicine-and-healing"
+  },
+  {
+   "slug": "astrology",
+   "label": "Astrology and the sky",
+   "kind_label": "Idea",
+   "blurb": "Mesopotamian scholars named stars and constellations, tracked the planets, and treated the sky as a written omen of the gods’ will.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "ideas/astrology-and-sky"
+  },
+  {
+   "slug": "society",
+   "label": "Society",
+   "kind_label": "Society",
+   "blurb": "One of the oldest surviving lists from Uruk is a list of jobs.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "ideas/social-life"
+  },
+  {
+   "slug": "architecture",
+   "label": "Architecture",
+   "kind_label": "Building",
+   "blurb": "A Mesopotamian door did not hang from side hinges. It turned on a stone cup set in the floor, and kings had their names cut into that stone.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "things/buildings"
+  },
+  {
+   "slug": "beer",
+   "label": "Beer, Ninkasi and the drinking straw",
+   "kind_label": "Thing",
+   "blurb": "Beer (Sumerian kaš, Akkadian šikaru) is everywhere in the cuneiform record: rations, wages, offerings, and a drink taken through long tubes from a jar.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "things/food-and-drink"
+  },
+  {
+   "slug": "guardian-dogs",
+   "label": "Guardian dogs and protective figurines",
+   "kind_label": "Thing",
+   "blurb": "Neo-Assyrian houses and palaces could be guarded by objects you were not meant to see.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "neo-assyrian",
+    "neo-babylonian"
+   ],
+   "type": "things/images-and-symbols"
+  },
+  {
+   "slug": "ubaid-figurines",
+   "label": "Ubaid figurines",
+   "kind_label": "Things",
+   "blurb": "Leonard Woolley took these strange-headed clay figures from early graves at Ur, centuries before anyone in Mesopotamia wrote a word.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "prehistoric"
+   ],
+   "type": "things/images-and-symbols"
+  },
+  {
+   "slug": "winged-disk",
+   "label": "Winged disk",
+   "kind_label": "Symbol",
+   "blurb": "In the throne room of Ashurnasirpal II at Nimrud, a winged disk hovers over a sacred tree.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "middle",
+    "neo-assyrian",
+    "late"
+   ],
+   "type": "things/images-and-symbols"
+  },
+  {
+   "slug": "materia-medica",
+   "label": "Medicinal ingredients",
+   "kind_label": "Things",
+   "blurb": "Mesopotamian healing names a long shelf of plants, resins, minerals, and animal products.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "things/medicinal-ingredients"
+  },
+  {
+   "slug": "nibiru",
+   "label": "Nibiru",
+   "kind_label": "Thing",
+   "blurb": "Nēberu (also written Nibiru in popular spelling; ne2-bi-ru, {mul}ne2-bi-ru, {d}ne-bi-ru) is an Akkadian word whose ordinary meaning is a crossing, a ferry, or a ford.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "things/sky-and-stars"
+  },
+  {
+   "slug": "numbering-system",
+   "label": "The numbering system (sexagesimal)",
+   "kind_label": "Thing",
+   "blurb": "Mesopotamian scribes wrote numbers in a sexagesimal (base-60) place-value system.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "things/numbers-and-measures"
+  }
+ ],
+ "collections": [
+  {
+   "id": "love-texts",
+   "label": "Akkadian love texts",
+   "count": "15 tablets",
+   "local": true,
+   "blurb": "Old Babylonian and Old Akkadian love songs and charms, with transliteration and machine translation."
+  },
+  {
+   "id": "epic-hunt",
+   "label": "Epic Hunt",
+   "count": "9 tablets",
+   "blurb": "Narrative and mythological fragments: gods in council, monsters defeated, floods and a goddess's self-praise.",
+   "href": "/t/c/epic-hunt.html"
+  },
+  {
+   "id": "remedies",
+   "label": "Remedies",
+   "count": "9 tablets",
+   "blurb": "Medical prescriptions from Assyrian and Babylonian healers: plants, oils, beer and the occasional incantation, with instructions for preparing and applying them.",
+   "href": "/t/c/remedies.html"
+  },
+  {
+   "id": "omens",
+   "label": "Omens",
+   "count": "8 tablets",
+   "blurb": "“If… then…” observations from Mesopotamian divination: birds, rivers, the moon and sun, dreams, births, and the entrails of sacrificed sheep.",
+   "href": "/t/c/omens.html"
+  },
+  {
+   "id": "love-and-fertility",
+   "label": "Love & Fertility",
+   "count": "6 tablets",
+   "blurb": "Rituals and recipes for restoring a man's desire (ŠÀ.ZI.GA, “rising of the heart”), and Babylonian love lyrics, several from the cult of Marduk and his consort Zarpanītu.",
+   "href": "/t/c/love-and-fertility.html"
+  },
+  {
+   "id": "music",
+   "label": "Music",
+   "count": "6 tablets +5 coming soon",
+   "blurb": "Texts about making music in Mesopotamia: laments sung by the kalû-priests to drum and harp, a catalogue of the lamenters' repertoire, and an Old Babylonian liturgy with its song sections.",
+   "href": "/t/c/music.html"
+  },
+  {
+   "id": "math",
+   "label": "Math",
+   "count": "8 tablets",
+   "blurb": "School and working mathematics from the 3rd to 1st millennium BCE: multiplication and reciprocal tables, squares, field and canal computations, and a gold-alloy problem.",
+   "href": "/t/c/math.html"
+  }
+ ],
+ "extra_search": [
+  {
+   "label": "Royal monumental inscription (MDP 11, pl. 001-011)",
+   "kind": "Tablet",
+   "href": "/t/P480691.html",
+   "count": "Susa · Old Akkadian"
+  }
+ ]
+}
