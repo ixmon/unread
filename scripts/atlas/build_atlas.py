@@ -295,8 +295,7 @@ class Atlas:
         return t
 
     def fix_nav(self, t, where):
-        new = (f'<a class="nav-link" href="/t/index.html">Research</a>\n'
-               f'<a class="nav-link active" href="{self.R}" aria-current="page">{escape(self.nav_label)}</a>')
+        new = f'<a class="nav-link active" href="{self.R}" aria-current="page">{escape(self.nav_label)}</a>'
         t, n = re.subn(r'<a class="nav-link active" href="/t/index\.html" aria-current="page">Research</a>', new, t)
         if n != 1:
             fail(f"{where}: header nav not found")
@@ -644,8 +643,12 @@ def build_collection(A: Atlas, c: dict, src: Path, out: Path):
             t = re.sub(r'<meta name="robots"[^>]*>', '<meta name="robots" content="noindex, nofollow">', t)
         t = t.replace('<p class="crumbs"><a href="/">Home</a> › ',
                       f'<p class="crumbs"><a href="/">Home</a> › <a href="{R}">{escape(A.brand)}</a> › <a href="{R}collections/">Collections</a> › ', 1)
-        t = t.replace('<a class="nav-link" href="/t/index.html">Research</a>',
-                      f'<a class="nav-link" href="/t/index.html">Research</a>\n<a class="nav-link active" href="{R}" aria-current="page">{escape(A.nav_label)}</a>', 1)
+        t, n = re.subn(r'<a class="nav-link" href="/t/index\.html">Research</a>',
+                       f'<a class="nav-link active" href="{R}" aria-current="page">{escape(A.nav_label)}</a>', t, count=1)
+        if n != 1:
+            A.unknown.append(f"collection {c['id']}/{f.name}: nav Research link not found")
+        t = t.replace(' · <a href="/t/index.html">Research</a> · ',
+                      f' · <a href="{R}">{escape(A.nav_label)}</a> · ')
         if re.search(r'href="(?!https?:|/|#|mailto:)[^"]+"', t):
             A.unknown.append(f"collection {c['id']}/{f.name}: relative link left")
         write(out, url, R, t, A)

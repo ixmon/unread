@@ -291,7 +291,7 @@ def page_shell(*, title, desc, canonical, body, ld, active="", og_type="article"
 <main class="static-main">
 {body}
 </main>
-<footer class="static-footer">{e(SITE["name"])} · <a href="{e(_asset('', ap))}">Home</a> · <a href="{e(_asset('browse.html', ap))}">Browse</a> · <a href="{e(_asset('signs.html', ap))}">Signs</a> · <a href="{e(_asset('t/index.html', ap))}">Research</a> · <a href="{e(_asset('credits.html', ap))}">Credits &amp; thanks</a></footer>
+<footer class="static-footer">{e(SITE["name"])} · <a href="{e(_asset('', ap))}">Home</a> · <a href="{e(_asset('browse.html', ap))}">Browse</a> · <a href="{e(_asset('signs.html', ap))}">Signs</a> · <a href="{e(_asset('atlas/', ap))}">Encyclopedia</a> · <a href="{e(_asset('credits.html', ap))}">Credits &amp; thanks</a></footer>
 {scripts}
 {beacon}</body>
 </html>
