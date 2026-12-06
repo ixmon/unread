@@ -17,9 +17,10 @@
       "can_republish_atf": false
     },
     "tlhdig": {
-      "name": "Thesaurus Linguarum Hethaeorum digitalis (TLHdig) Beta 0.3",
-      "license": "CC BY 4.0",
-      "can_republish_atf": true
+      "name": "Thesaurus Linguarum Hethaeorum digitalis (TLHdig) Beta 0.4",
+      "license": "CC BY 4.0 (Zenodo deposit 10.5281/zenodo.24373727, published 2026-11-19); the hethport.net/TLHdig site footer says CC BY-SA 4.0",
+      "can_republish_atf": true,
+      "can_republish_atf_note": "Allowed under either license, with attribution: Müller, Prechel, Rieken, Schwemer, TLHdig Beta Version 0.4, Zenodo, https://doi.org/10.5281/zenodo.24373727, plus the license name and a note of changes. The footer's CC BY-SA 4.0 would additionally require derived ATF to be shared under CC BY-SA 4.0 (or compatible); until the two statements are reconciled, publish republished TLHdig ATF under CC BY-SA 4.0 and keep attribution on every page. Decision: RCAA-31, 2026-12-06."
     },
     "achemenet": {
       "name": "Linguistically Annotated Achemenet Babylonian Texts (Univ. Helsinki)",
