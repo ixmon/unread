@@ -1,0 +1,1790 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://unreadatlas.com/schema/unread-artifact-0.2.schema.json",
+  "title": "Unread Atlas artifact record",
+  "description": "One physical artifact (tablet, papyrus, seal, ...) or, for sentence corpora, one sentence record, with its texts, images, context, per-field rights, provenance and references. Sources are separate records (see $defs/source) referenced by ID. The schema checks shape only; scripts/pipeline/validate_artifact.py adds the license, use, attribution and reference rules. 0.2 supersedes 0.1: scripts/pipeline/migrate_artifact.py converts 0.1 records.",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "identifiers",
+    "context",
+    "metadata_rights",
+    "texts",
+    "provenance"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "unread-artifact/0.2"
+    },
+    "id": {
+      "$ref": "#/$defs/artifactId"
+    },
+    "identifiers": {
+      "description": "External identifiers as typed entries, so the DDbDP/HGV/TM/APIS crosswalk, museum numbers and former publications keep their role.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/identifier"
+      }
+    },
+    "object": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "type": "string",
+          "minLength": 1,
+          "description": "tablet, envelope, cylinder seal, papyrus, ostracon, stamp seal, ..."
+        },
+        "material": {
+          "type": "string"
+        },
+        "dimensions_mm": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minItems": 1,
+          "maxItems": 3,
+          "description": "[height, width, thickness] where known"
+        },
+        "fragments": {
+          "description": "Constituent pieces of a join or composite when they have no artifact record of their own (museum numbers).",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "description": {
+          "type": "string"
+        }
+      }
+    },
+    "joins": {
+      "description": "Typed joins to other artifacts or to pieces known only by inventory number.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/join"
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "findspot": {
+          "$ref": "#/$defs/place"
+        },
+        "period": {
+          "type": "string"
+        },
+        "date_range": {
+          "description": "[earliest, latest] as signed years, negative = BCE.",
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "date_point": {
+          "type": "integer",
+          "description": "A single representative year (signed), if the source gives one."
+        },
+        "note": {
+          "type": "string"
+        },
+        "dates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/dateEntry"
+          }
+        },
+        "places": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/place"
+          },
+          "description": "Other places (origin, provenance claims), each with its own hierarchy."
+        }
+      }
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/image"
+      }
+    },
+    "metadata_rights": {
+      "$ref": "#/$defs/rights",
+      "description": "Rights for the catalogue metadata on this record (object, context, identifiers)."
+    },
+    "texts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/provenanceEntry"
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    },
+    "record": {
+      "description": "How this JSON record was built.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "created": {
+          "type": "string",
+          "format": "date"
+        },
+        "tool": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "record_type": {
+      "enum": [
+        "artifact",
+        "sentence"
+      ],
+      "description": "'artifact' (default) = a physical object; 'sentence' = a sentence-level record from a corpus that has no object (TLA premium sets). Sentence records may omit 'object'."
+    }
+  },
+  "$defs": {
+    "artifactId": {
+      "type": "string",
+      "pattern": "^ua:artifact:[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "textId": {
+      "type": "string",
+      "pattern": "^ua:text:[A-Za-z0-9][A-Za-z0-9._-]*$"
+    },
+    "sourceId": {
+      "type": "string",
+      "pattern": "^ua:src:[a-z0-9][a-z0-9._-]*$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "use": {
+      "enum": [
+        "train",
+        "eval",
+        "display",
+        "link"
+      ]
+    },
+    "rights": {
+      "description": "License and permitted uses for one field. 'train' means usable as model training data, 'eval' for held-out evaluation only, 'display' for showing on our site, 'link' for linking out without copying. A field with no permitted use has an empty list.",
+      "type": "object",
+      "required": [
+        "license",
+        "use"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "license": {
+          "type": "string",
+          "minLength": 1,
+          "description": "SPDX-style ID (CC0-1.0, CC-BY-SA-4.0, CC-BY-NC-4.0, ...), 'public-domain', 'CDLI-terms', or 'unknown'."
+        },
+        "use": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/use"
+          },
+          "uniqueItems": true
+        },
+        "attribution": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/sourceId",
+          "description": "Source record that licenses this field. If omitted, the validator uses the 'source' of the object that holds the rights."
+        },
+        "note": {
+          "type": "string"
+        },
+        "license_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "license_evidence": {
+          "$ref": "#/$defs/licenseEvidence"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "license"
+            ],
+            "properties": {
+              "license": {
+                "pattern": "^CC-BY"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "attribution"
+            ],
+            "properties": {
+              "attribution": {
+                "minLength": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "license",
+              "use"
+            ],
+            "properties": {
+              "license": {
+                "pattern": "^CC-BY-[0-9]\\.[0-9]$"
+              },
+              "use": {
+                "contains": {
+                  "const": "train"
+                }
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "license_evidence"
+            ]
+          }
+        }
+      ]
+    },
+    "place": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "modern_name": {
+          "type": "string"
+        },
+        "pleiades": {
+          "type": "string",
+          "pattern": "^[0-9]+$",
+          "description": "Pleiades place ID"
+        },
+        "geonames": {
+          "type": "string",
+          "pattern": "^[0-9]+$",
+          "description": "GeoNames ID"
+        },
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "lon": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        },
+        "certainty": {
+          "enum": [
+            "certain",
+            "probable",
+            "uncertain"
+          ]
+        },
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "scheme",
+              "id"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "scheme": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9._-]*$"
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "description": "Gazetteer IDs (pleiades, tm, geonames, ...)."
+        },
+        "level": {
+          "type": "string",
+          "description": "nome, region, province, site, ..."
+        },
+        "part_of": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/place"
+          },
+          "description": "Containing places, innermost first."
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "required": [
+        "view",
+        "rights"
+      ],
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "iiif"
+          ]
+        },
+        {
+          "required": [
+            "url"
+          ]
+        }
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "iiif": {
+          "type": "string",
+          "format": "uri",
+          "description": "IIIF Image API info.json or Presentation manifest URL."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Plain image or catalogue page URL when no IIIF service exists."
+        },
+        "view": {
+          "type": "string",
+          "minLength": 1,
+          "description": "obverse, reverse, top, left, right, bottom, seal-rollout, line-art, 3d, ..."
+        },
+        "credit": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "rights": {
+          "$ref": "#/$defs/rights"
+        }
+      }
+    },
+    "damageKind": {
+      "enum": [
+        "broken",
+        "damaged",
+        "uncertain",
+        "corrected",
+        "collated",
+        "erroneous",
+        "supplied",
+        "implied",
+        "unreadable",
+        "gap",
+        "expanded",
+        "added",
+        "deleted",
+        "erased",
+        "surplus",
+        "numeral",
+        "formatted",
+        "foreign"
+      ],
+      "description": "0.1 kinds plus: gap = lacuna with measured extent (quantity/unit/certainty), expanded = abbreviation expanded by the editor (replaces 'implied' for ex/expan), added/deleted/erased = scribal additions, strike-throughs and erasures (with 'place'), surplus = letters the editor marks as surplus, numeral = number with 'value', formatted = rendering such as supraline or diaeresis (see 'render'), foreign = text in another language (see 'lang')."
+    },
+    "damageSpan": {
+      "type": "object",
+      "required": [
+        "span",
+        "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "span": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "[start, end) character offsets into the line's 'translit'."
+        },
+        "kind": {
+          "$ref": "#/$defs/damageKind"
+        },
+        "text": {
+          "type": "string",
+          "description": "The covered characters, for readability."
+        },
+        "place": {
+          "enum": [
+            "above",
+            "below",
+            "margin",
+            "interlinear",
+            "inline",
+            "overstrike",
+            "other"
+          ],
+          "description": "Where an addition sits, or how a deletion is made."
+        },
+        "quantity": {
+          "type": "number",
+          "minimum": 0
+        },
+        "unit": {
+          "enum": [
+            "character",
+            "line",
+            "column",
+            "word",
+            "page",
+            "unknown"
+          ]
+        },
+        "certainty": {
+          "enum": [
+            "exact",
+            "approx",
+            "unknown"
+          ],
+          "description": "How well the extent is known."
+        },
+        "at_least": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string",
+          "description": "lost, illegible, omitted, erased, ... as given in the source."
+        },
+        "value": {
+          "type": "string",
+          "description": "For numerals: the numeric value as written in the source."
+        },
+        "render": {
+          "type": "string",
+          "description": "Rendering hint from the source (supraline, diaeresis, ...)."
+        },
+        "resp": {
+          "type": "string"
+        },
+        "lang": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$",
+          "description": "Language of a foreign span."
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "line": {
+      "type": "object",
+      "required": [
+        "id",
+        "translit"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^l[0-9]{4,}$",
+          "description": "Stable line ID within the text; translations point at it."
+        },
+        "n": {
+          "type": "string",
+          "description": "Line number as printed (1, 2', 3'', ...)."
+        },
+        "surface": {
+          "type": "string"
+        },
+        "column": {
+          "type": "string"
+        },
+        "translit": {
+          "type": "string",
+          "description": "Normalized text with editorial markup removed (damage lives in 'damage')."
+        },
+        "atf": {
+          "type": "string",
+          "description": "The line exactly as it appears in the source encoding (name is historical; holds EpiDoc/XML/MdC text for other formats)."
+        },
+        "damage": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/damageSpan"
+          }
+        },
+        "part": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]*$",
+          "description": "ID of an entry in text.parts (fragment, face, column...)."
+        },
+        "hand": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]*$",
+          "description": "ID of an entry in text.hands."
+        },
+        "cont": {
+          "type": "boolean",
+          "description": "True when the word at the end of this line continues on the next line (EpiDoc lb break=no, hyphenation)."
+        },
+        "witness": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/artifactId"
+          },
+          "minItems": 1,
+          "description": "Artifact(s) carrying this line when a composite text has pieces from several (TLHdig '{€1+2}' lines)."
+        },
+        "lang": {
+          "type": "string",
+          "pattern": "^[a-z]{3}(-[A-Za-z0-9]+)*$",
+          "description": "Language of this line when it differs from the text's language."
+        },
+        "forms": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^[a-z][a-z0-9_-]*$"
+          },
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Parallel representations of the same line: hieroglyph, mdc, cuneiform, translit-source, ... (the verbatim source line stays in 'atf')."
+        },
+        "tokens": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/token"
+          }
+        },
+        "reg": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/regEntry"
+          }
+        }
+      }
+    },
+    "annotation": {
+      "description": "Non-line material from the source encoding that sits between lines: state lines ($ beginning broken), comments (# ...), ruling, and similar.",
+      "type": "object",
+      "required": [
+        "kind",
+        "text"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "state",
+            "comment",
+            "note",
+            "other"
+          ]
+        },
+        "text": {
+          "type": "string"
+        },
+        "before": {
+          "type": "string",
+          "pattern": "^l[0-9]{4,}$",
+          "description": "ID of the line this annotation precedes; omitted when it comes after the last line."
+        },
+        "surface": {
+          "type": "string"
+        },
+        "column": {
+          "type": "string"
+        }
+      }
+    },
+    "encoding": {
+      "type": "object",
+      "required": [
+        "format",
+        "body",
+        "source",
+        "rights"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "enum": [
+            "atf",
+            "epidoc",
+            "mdc",
+            "tei",
+            "unicode",
+            "json",
+            "aoxml",
+            "tla-json",
+            "other"
+          ]
+        },
+        "body": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The original encoding, stored verbatim and unedited."
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256",
+          "description": "SHA-256 of body encoded as UTF-8. The validator re-computes it."
+        },
+        "source": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "language_code_in_source": {
+          "type": "string"
+        },
+        "rights": {
+          "$ref": "#/$defs/rights"
+        }
+      }
+    },
+    "translationLine": {
+      "description": "Alignment unit. One entry may cover several source lines (N-to-N), so multi-line pairs stay together.",
+      "type": "object",
+      "required": [
+        "refs",
+        "text"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^l[0-9]{4,}$"
+          },
+          "minItems": 1
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "translation": {
+      "type": "object",
+      "required": [
+        "id",
+        "lang",
+        "kind",
+        "source",
+        "rights",
+        "lines"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+        },
+        "lang": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"
+        },
+        "kind": {
+          "enum": [
+            "human",
+            "machine"
+          ],
+          "description": "Human and machine translations are never merged into one entry."
+        },
+        "source": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "by": {
+          "description": "Human translator(s): names, or objects when role/kind matter.",
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "array",
+              "items": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "$ref": "#/$defs/contributor"
+                  }
+                ]
+              },
+              "minItems": 1
+            }
+          ]
+        },
+        "model": {
+          "type": "string",
+          "pattern": "^[^@\\s]+@[^@\\s]+$",
+          "description": "model@version, e.g. atf-to-english@d871547f92875415dbbc7f4a37fd65e35f8ac97d"
+        },
+        "model_alias": {
+          "type": "string",
+          "description": "Local checkpoint name, e.g. atf-en-best-v2."
+        },
+        "prompt": {
+          "type": "string"
+        },
+        "generated": {
+          "$ref": "#/$defs/date"
+        },
+        "generated_basis": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "coverage": {
+          "type": "object",
+          "required": [
+            "translated",
+            "total"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "translated": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "label": {
+          "type": "string",
+          "description": "Public label text, e.g. 'Machine draft' or '(Front)'."
+        },
+        "rights": {
+          "$ref": "#/$defs/rights"
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translationLine"
+          }
+        },
+        "status": {
+          "enum": [
+            "complete",
+            "partial",
+            "pointer",
+            "draft"
+          ],
+          "description": "pointer = the record only says where the translation is ('For a translation, see record ...'); no lines."
+        },
+        "derived_from": {
+          "type": "object",
+          "additionalProperties": false,
+          "anyOf": [
+            {
+              "required": [
+                "translation"
+              ]
+            },
+            {
+              "required": [
+                "lang"
+              ]
+            },
+            {
+              "required": [
+                "note"
+              ]
+            }
+          ],
+          "properties": {
+            "translation": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9._-]*$",
+              "description": "ID of another translation of the same text (de -> en pivots)."
+            },
+            "lang": {
+              "type": "string"
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        },
+        "pivot_lang": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"
+        },
+        "pointer": {
+          "type": "string",
+          "description": "For status=pointer: the record the source points to (e.g. 'P.Col. VIII 238')."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "machine"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "model"
+            ],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "by"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "human"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "by"
+            ],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "model"
+                  ]
+                },
+                {
+                  "required": [
+                    "confidence"
+                  ]
+                },
+                {
+                  "required": [
+                    "prompt"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "text": {
+      "type": "object",
+      "required": [
+        "id",
+        "language",
+        "script",
+        "encoding",
+        "lines"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/textId"
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[a-z]{3}(-[A-Za-z0-9]+)*$",
+          "description": "ISO 639-3 (sux, akk, xeb, elx, egy, grc, ...), 'und' if unknown."
+        },
+        "script": {
+          "type": "string",
+          "pattern": "^[A-Z][a-z]{3}$",
+          "description": "ISO 15924 (Xsux, Egyp, Grek, Inds, ...)."
+        },
+        "genre": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "witnesses": {
+          "description": "Artifacts that carry this text when it spans several (joined fragments, duplicates in other museums).",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/artifactId"
+          },
+          "uniqueItems": true
+        },
+        "encoding": {
+          "$ref": "#/$defs/encoding"
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/line"
+          }
+        },
+        "lines_rights": {
+          "$ref": "#/$defs/rights",
+          "description": "Rights for the normalized lines (derived from the encoding; must name its source in rights.source)."
+        },
+        "annotations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/annotation"
+          }
+        },
+        "translations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/translation"
+          }
+        },
+        "unit": {
+          "enum": [
+            "line",
+            "sentence"
+          ],
+          "description": "'sentence' = the text is one sentence record (lines has one entry)."
+        },
+        "role": {
+          "type": "string",
+          "description": "recto, verso, main, ... when an artifact carries several texts."
+        },
+        "parts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/part"
+          }
+        },
+        "hands": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/hand"
+          }
+        },
+        "apparatus": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/apparatusEntry"
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "lines": {
+            "minItems": 1
+          }
+        },
+        "required": [
+          "lines"
+        ]
+      },
+      "then": {
+        "required": [
+          "lines_rights"
+        ]
+      }
+    },
+    "provenanceEntry": {
+      "type": "object",
+      "required": [
+        "field",
+        "source",
+        "retrieved",
+        "sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path of the field this entry covers, e.g. texts[0].encoding or context.findspot."
+        },
+        "source": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "retrieved": {
+          "$ref": "#/$defs/date"
+        },
+        "retrieved_basis": {
+          "type": "string",
+          "description": "How the date was known if it is not a logged retrieval (e.g. file modification date)."
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256",
+          "description": "SHA-256 of the retrieved snapshot file."
+        },
+        "snapshot": {
+          "type": "string",
+          "description": "Path or URL of the snapshot the hash covers."
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "reference": {
+      "type": "object",
+      "required": [
+        "type",
+        "cite"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "edition",
+            "catalogue",
+            "commentary",
+            "photo",
+            "online-record",
+            "other"
+          ]
+        },
+        "cite": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "doi": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/sourceId"
+        }
+      }
+    },
+    "source": {
+      "description": "One row of the source registry. Artifacts reference it by ID, so a license change is made in one place.",
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "type",
+        "url",
+        "license",
+        "attribution",
+        "allowed_use",
+        "status",
+        "retrieved",
+        "snapshot"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "corpus",
+            "catalogue",
+            "translation",
+            "lexicon",
+            "sign-list",
+            "image",
+            "model",
+            "bibliography",
+            "article"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "license": {
+          "type": "object",
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "text": {
+              "type": "string",
+              "description": "What the source's own license statement says, in brief."
+            },
+            "verified": {
+              "type": "boolean",
+              "description": "True only if the statement was read at the source on 'verified_on'."
+            },
+            "verified_on": {
+              "$ref": "#/$defs/date"
+            },
+            "other_statements": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "where",
+                  "text"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "where": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  }
+                }
+              },
+              "description": "Other license statements for the same material that disagree or add terms (e.g. a site footer vs. a Zenodo deposit)."
+            }
+          }
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "allowed_use": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/use"
+          },
+          "uniqueItems": true
+        },
+        "status": {
+          "enum": [
+            "approved",
+            "eval-only",
+            "display-only",
+            "link-only",
+            "unreviewed",
+            "blocked"
+          ]
+        },
+        "train_approved": {
+          "type": "boolean",
+          "description": "Needed for CC BY sources before 'train' may be used: an explicit sign-off that the attribution requirement is met."
+        },
+        "retrieved": {
+          "$ref": "#/$defs/date"
+        },
+        "snapshot": {
+          "type": "object",
+          "required": [
+            "path"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "path": {
+              "type": "string"
+            },
+            "sha256": {
+              "$ref": "#/$defs/sha256",
+              "description": "SHA-256 of the snapshot file. May be absent only when the source is a hosted model revision (record the revision hash in note)."
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cultures": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        },
+        "train_grant_scope": {
+          "enum": [
+            "record",
+            "dataset"
+          ],
+          "description": "Where the license grant must be read for 'train' to be allowed: 'record' = each data record's own header/license field must carry it; 'dataset' = the dataset-level deposit (e.g. Zenodo) is accepted."
+        },
+        "train_approved_by": {
+          "type": "string"
+        },
+        "train_approved_on": {
+          "$ref": "#/$defs/date"
+        },
+        "train_approval_note": {
+          "type": "string"
+        },
+        "attribution_must_include": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "description": "Strings every record-level attribution from this source must still contain (checked by the validator, so attribution is preserved intact)."
+        },
+        "share_alike": {
+          "type": "boolean",
+          "description": "True when a license statement for this source carries share-alike."
+        },
+        "citation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text"
+          ],
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "doi": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "authors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "identifier": {
+      "type": "object",
+      "required": [
+        "scheme",
+        "value"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "scheme": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*$",
+          "description": "cdli, tm, ddb-hybrid, ddb-filename, ddb-perseus, hgv, apis, inventory, museum, publication, tlhdig-docid, cth, tla-row, ..."
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "enum": [
+            "primary",
+            "alt",
+            "former",
+            "crosswalk"
+          ],
+          "description": "primary = the key this record is built from; crosswalk = the same text/object in another system; former = superseded publication or number."
+        },
+        "source": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "join": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "artifact"
+          ]
+        },
+        {
+          "required": [
+            "inventory"
+          ]
+        }
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "direct",
+            "indirect",
+            "candidate",
+            "unspecified"
+          ],
+          "description": "direct = '+' in Hittitological/Assyriological notation, indirect = '(+)', candidate = proposed, unspecified = a migrated 0.1 join."
+        },
+        "artifact": {
+          "$ref": "#/$defs/artifactId"
+        },
+        "inventory": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Piece known only by museum/inventory/publication number."
+        },
+        "source": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "dateEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "from"
+          ]
+        },
+        {
+          "required": [
+            "text"
+          ]
+        }
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "composition",
+            "mentioned",
+            "copy",
+            "other"
+          ]
+        },
+        "from": {
+          "type": "integer"
+        },
+        "to": {
+          "type": "integer"
+        },
+        "precision": {
+          "enum": [
+            "day",
+            "month",
+            "year",
+            "decade",
+            "century",
+            "unknown"
+          ]
+        },
+        "certainty": {
+          "enum": [
+            "certain",
+            "probable",
+            "uncertain"
+          ]
+        },
+        "iso_from": {
+          "type": "string",
+          "pattern": "^-?[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$",
+          "description": "ISO-8601 style date as given (day precision when known); 'from'/'to' are signed years."
+        },
+        "iso_to": {
+          "type": "string",
+          "pattern": "^-?[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+        },
+        "text": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        }
+      }
+    },
+    "licenseEvidence": {
+      "description": "Where the license grant for this field is written. 'record' = in the data record's own header/license field (needed for 'train' on CC BY); 'dataset' = only in the dataset-level deposit/README, accepted for 'train' only when the source's train_grant_scope is 'dataset'. The text is stored verbatim; the validator re-checks sha256 and, when 'where' starts with 'encoding', that the text occurs in the stored encoding.",
+      "type": "object",
+      "required": [
+        "scope",
+        "text",
+        "sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "scope": {
+          "enum": [
+            "record",
+            "dataset"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256",
+          "description": "SHA-256 of 'text' (UTF-8)."
+        },
+        "where": {
+          "type": "string",
+          "description": "Location: 'encoding' (inside texts[i].encoding.body), a file path + XPath-like locator, or a URL."
+        },
+        "file_sha256": {
+          "$ref": "#/$defs/sha256",
+          "description": "SHA-256 of the file the statement was read from (matches a provenance entry)."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "regEntry": {
+      "description": "Stand-off regularization or correction: the line's 'translit' keeps the document's own form; 'reg' is the editor's normalised or corrected form for the same span.",
+      "type": "object",
+      "required": [
+        "span",
+        "kind",
+        "reg"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "span": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "[start, end) character offsets into the line's 'translit'."
+        },
+        "kind": {
+          "enum": [
+            "sic",
+            "orig",
+            "alt",
+            "unclear-reading"
+          ],
+          "description": "sic = scribal error with a correction in 'reg' (sic/corr); orig = non-standard spelling with a regularization (orig/reg); alt = alternative reading."
+        },
+        "orig": {
+          "type": "string",
+          "description": "The text of the span (must equal translit[span])."
+        },
+        "reg": {
+          "type": "string"
+        },
+        "resp": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "token": {
+      "type": "object",
+      "required": [
+        "form"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "form": {
+          "type": "string",
+          "minLength": 1
+        },
+        "span": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "[start, end) character offsets into the line's 'translit'."
+        },
+        "lemma": {
+          "type": "string"
+        },
+        "pos": {
+          "type": "string"
+        },
+        "gloss": {
+          "type": "string"
+        },
+        "lang": {
+          "type": "string",
+          "pattern": "^[a-z]{3}(-[A-Za-z0-9]+)*$"
+        },
+        "class": {
+          "enum": [
+            "sumerogram",
+            "akkadogram",
+            "determinative",
+            "logogram",
+            "phonetic",
+            "numeral",
+            "name",
+            "other"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "part": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]*$"
+        },
+        "kind": {
+          "enum": [
+            "fragment",
+            "face",
+            "column",
+            "textpart",
+            "section",
+            "edge"
+          ]
+        },
+        "label": {
+          "type": "string"
+        },
+        "parent": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]*$"
+        },
+        "artifact": {
+          "$ref": "#/$defs/artifactId"
+        },
+        "hand": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]*$"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "hand": {
+      "type": "object",
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9._-]*$"
+        },
+        "label": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "apparatusEntry": {
+      "description": "Critical apparatus or editorial footnote anchored to a line (and optionally a span).",
+      "type": "object",
+      "required": [
+        "line",
+        "type"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "line": {
+          "type": "string",
+          "pattern": "^l[0-9]{4,}$"
+        },
+        "span": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "[start, end) character offsets into the line's 'translit'."
+        },
+        "type": {
+          "enum": [
+            "alternative",
+            "editorial",
+            "footnote",
+            "collation",
+            "other"
+          ]
+        },
+        "lem": {
+          "type": "string"
+        },
+        "readings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "text"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "witness": {
+                "type": "string"
+              },
+              "resp": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "text": {
+          "type": "string",
+          "description": "Free-text note (footnote body), stored as written."
+        },
+        "lang": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"
+        },
+        "resp": {
+          "type": "string"
+        }
+      }
+    },
+    "contributor": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "enum": [
+            "translator",
+            "editor",
+            "reviewer",
+            "other"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "person",
+            "project",
+            "institution"
+          ]
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "record_type"
+        ],
+        "properties": {
+          "record_type": {
+            "const": "sentence"
+          }
+        }
+      },
+      "else": {
+        "required": [
+          "object"
+        ]
+      }
+    }
+  ]
+}
