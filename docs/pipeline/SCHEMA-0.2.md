@@ -17,8 +17,8 @@ Schema: `schema/unread-artifact-0.2.schema.json` (JSON Schema 2020-12, strict). 
 | Apparatus | Entries `{line, span, type, lem, readings, text, lang, resp}`: app, note, vacat, paragraphos, symbols, hand shifts, footnotes. |
 | Translations | `status` (complete, partial, pointer...), `derived_from` (another translation of the same text), `pivot_lang`, `pointer` (stub translations without lines), contributor objects `by[] {name, role, kind}`. |
 | Encoding | `encoding.format` adds `aoxml` and `tla-json` next to the 0.1 values (`epidoc` and `atf` were already there). |
-| Rights | `rights.license_url` and `rights.license_evidence {scope, text, sha256, where, file_sha256, url}`. |
-| Sources | Registry rows add `train_grant_scope`, `train_approved_by`, `train_approved_on`, `train_approval_note`, `attribution_must_include`, `share_alike`, `citation`. |
+| Rights | `rights.license_url` and `rights.license_evidence {scope, text, sha256, where, file_sha256, url}`. `rights.license_statements[]` stores every statement that applies (id, where, text, role) — for TLHdig, both Zenodo CC BY 4.0 and the hethport.net footer CC BY-SA 4.0. `rights.release_terms` is the reading used when releasing or deriving a work (`license`, `share_alike`, `attribution_required`); for TLHdig this is the stricter of the two (CC BY-SA 4.0 plus attribution). |
+| Sources | Registry rows add `train_grant_scope`, `train_approved_by`, `train_approved_on`, `train_approval_note`, `attribution_must_include`, `share_alike`, `citation`, and `record_must_carry` (the statements and release terms every record from that source must carry). `snapshot` may also carry `manifest`, `manifest_sha256`, `file_count`, `commit`, `doi`, `version`, `published`. File-hash manifests live in `data/pipeline/manifests/`. |
 
 ## New validator rules
 
@@ -27,6 +27,8 @@ Schema: `schema/unread-artifact-0.2.schema.json` (JSON Schema 2020-12, strict). 
 - `train` on a CC BY (non-SA) field needs `license_evidence`: the grant as written in the record. The text must hash to `sha256`, name the license ("Attribution 3.0", "by/3.0"...), and when `where` starts with `encoding` it must occur verbatim in the stored encoding. Otherwise `file_sha256` must match a provenance entry of that source.
 - `scope: record` means the grant is in the data record's own header. `scope: dataset` means only the dataset-level deposit says it, and is accepted only for sources whose registry row has `train_grant_scope: dataset` (TLHdig). A source with `train_grant_scope: record` (papyri.info) keeps any field without its own license line at eval/display/link.
 - The source needs `train_approved: true` in the registry. Registry rows with `train_approved: true` need approver, date, scope, attribution and `train` in `allowed_use`.
+- When the source has `record_must_carry` (TLHdig): every rights object lists both required `license_statements` (matching id, and `where` / `text` containing the required substrings) and `release_terms` matching the source (for TLHdig: `CC-BY-SA-4.0`, `share_alike: true`, `attribution_required: true`). A registry row whose `license.other_statements` use a different id than the primary license must itself have `record_must_carry`.
+- When the source has `record_must_carry` (TLHdig): every rights object lists both required `license_statements` (matching id, and `where` / `text` containing the required substrings) and `release_terms` matching the source (for TLHdig: `CC-BY-SA-4.0`, `share_alike: true`, `attribution_required: true`). A registry row whose `license.other_statements` use a different id than the primary license must itself have `record_must_carry`.
 - CC BY-SA and public-domain fields do not need evidence (R1 already allows train); NC, ND, custom, unknown follow R1 unchanged.
 
 **R7, structure.**

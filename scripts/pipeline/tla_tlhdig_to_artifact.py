@@ -14,14 +14,16 @@ TLHdig (Beta 0.4, CC BY 4.0 on Zenodo): each file becomes a composite artifact p
 physical piece listed in AO:Manuscripts. Pieces are parts (kind fragment) with their artifact IDs, lines carry
 part/witness for '{€1+2}' lines, '+' and '(+)' become typed direct/indirect joins between the stubs, del_in/del_fin
 = broken, laes_in/laes_fin = damaged, ras = erased, clause breaks, footnotes, determinative/Sumerogram/Akkadogram
-rendering and the per-line cuneiform Unicode string are all kept. Rights: the XML has no license line, so
-license_evidence has scope 'dataset' (the Zenodo record), accepted for train only because the registry marks
-TLHdig train_grant_scope=dataset.
+rendering and the per-line cuneiform Unicode string are all kept. Rights: the XML has no license line, so license_evidence has scope 'dataset' (the Zenodo record;
+train_grant_scope=dataset is approved). Every rights object records both licence statements (Zenodo
+CC BY 4.0 and the hethport.net/TLHdig footer CC BY-SA 4.0) and release_terms = the stricter reading
+(CC BY-SA 4.0 share-alike plus attribution to TLHdig).
 """
 from __future__ import annotations
 
 import argparse
 import collections
+import copy
 import datetime as dt
 import hashlib
 import json
@@ -157,11 +159,23 @@ def tlh_artifacts(registry: dict, path: str, folder: str):
     base_use = ["eval", "display", "link"]
     use = ["train"] + base_use if srow.get("train_approved") else base_use
     ev_text = "Zenodo record 24373727 (TLHdig Beta Version 0.4, published 2026-11-19), license: cc-by-4.0"
+    website_text = "This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License"
+    attr = srow.get("attribution") or "Müller, Gerfrid; Prechel, Doris; Rieken, Elisabeth; Schwemer, Daniel. Thesaurus Linguarum Hethaeorum digitalis (TLHdig) Beta Version 0.4. Zenodo, 2026-11-19. https://doi.org/10.5281/zenodo.24373727."
+    statements = [
+        {"id": "CC-BY-4.0", "role": "deposit", "where": "https://zenodo.org/records/24373727", "url": "https://creativecommons.org/licenses/by/4.0/",
+         "text": ev_text},
+        {"id": "CC-BY-SA-4.0", "role": "website", "where": "https://hethport.net/TLHdig/ (site footer)", "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+         "text": website_text},
+    ]
+    release_terms = {"license": "CC-BY-SA-4.0", "share_alike": True, "attribution_required": True, "attribution": attr,
+                     "note": "Stricter of the two statements on this record (Zenodo CC BY 4.0 and hethport.net/TLHdig CC BY-SA 4.0). Derived work and republished transliterations are released under CC BY-SA 4.0 with attribution to TLHdig."}
     rights = {"license": "CC-BY-4.0", "use": use, "source": src, "license_url": "https://creativecommons.org/licenses/by/4.0/",
-              "attribution": srow.get("attribution") or "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer), CC BY 4.0",
+              "attribution": attr,
               "license_evidence": {"scope": "dataset", "text": ev_text, "sha256": sha_s(ev_text), "where": "https://zenodo.org/api/records/24373727", "url": "https://zenodo.org/records/24373727"},
-              "note": "The XML carries no license line; the grant is the Zenodo deposit. The hethport.net/TLHdig footer says CC BY-SA 4.0 (share-alike would then apply to derived transliterations)."}
-    meta_rights = {k: v for k, v in rights.items() if k != "license_evidence"}; meta_rights["use"] = base_use
+              "license_statements": statements,
+              "release_terms": release_terms,
+              "note": "The XML carries no license line; the training grant is the Zenodo deposit (CC BY 4.0, dataset scope, approved 2026-12-06). Both licence statements are recorded; release_terms are the stricter reading (CC BY-SA 4.0 + attribution to TLHdig)."}
+    meta_rights = copy.deepcopy({k: v for k, v in rights.items() if k != "license_evidence"}); meta_rights["use"] = list(base_use)
     snap = f"zenodo:24373727/{folder}/{os.path.basename(path)}"
     fsha = sha(raw_bytes)
     stubs = []

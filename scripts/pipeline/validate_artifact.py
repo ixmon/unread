@@ -41,6 +41,9 @@ Rules beyond the schema (see docs/pipeline/DESIGN.md, "License and use rules"):
           A source with train_grant_scope='record' therefore keeps every record without its own license line
           eval-only. The evidence text must hash to its sha256, must name the field's license, and when
           its location is 'encoding' it must occur verbatim in the stored encoding.
+        - When the source has record_must_carry (TLHdig): every rights object lists both required
+          license_statements (id, and where/text containing the required substrings) and release_terms
+          matching the source (for TLHdig: CC-BY-SA-4.0, share_alike, attribution_required).
   R7  (0.2) Structure: reg/token/apparatus spans and lines resolve, line.part/hand/witness resolve, parts form
       a tree, gap spans carry quantity unless the extent is unknown, additions carry a place only on
       added/deleted/erased spans, pointer translations have no lines, derived_from resolves, joins do not point
@@ -455,6 +458,42 @@ def rule_errors_v2(doc: dict, registry: dict[str, dict]) -> list[str]:
                     errs.append(f"R6 {path}.license_evidence: file_sha256 matches no provenance entry for {sid}")
             if src is not None and not src.get("train_approved"):
                 errs.append(f"R6 {path}: source {sid} has no train approval")
+        # Dual licence statements + release terms (TLHdig and any source with record_must_carry)
+        must = (src or {}).get("record_must_carry")
+        if must:
+            stmts = r.get("license_statements") or []
+            by_id = {}
+            for st in stmts:
+                if isinstance(st, dict) and st.get("id"):
+                    by_id.setdefault(st["id"], []).append(st)
+            for need in must.get("license_statements") or []:
+                nid = need.get("id")
+                hits = by_id.get(nid) or []
+                if not hits:
+                    errs.append(f"R6 {path}: source {sid} requires license_statements id {nid!r} (dual-licence field missing)")
+                    continue
+                where_need = (need.get("where_must_contain") or "").lower()
+                text_need = need.get("text_must_contain") or ""
+                if where_need and not any(where_need in (h.get("where") or "").lower() for h in hits):
+                    errs.append(f"R6 {path}: license_statements id {nid!r} must have where containing {need['where_must_contain']!r}")
+                if text_need and not any(text_need.lower() in (h.get("text") or "").lower() for h in hits):
+                    errs.append(f"R6 {path}: license_statements id {nid!r} must have text containing {text_need!r}")
+            need_rt = must.get("release_terms") or {}
+            rt = r.get("release_terms")
+            if not isinstance(rt, dict):
+                errs.append(f"R6 {path}: source {sid} requires release_terms (stricter of the recorded licences)")
+            else:
+                if need_rt.get("license") and rt.get("license") != need_rt["license"]:
+                    errs.append(f"R6 {path}.release_terms: license must be {need_rt['license']!r} (stricter reading), got {rt.get('license')!r}")
+                if "share_alike" in need_rt and rt.get("share_alike") is not need_rt["share_alike"]:
+                    errs.append(f"R6 {path}.release_terms: share_alike must be {need_rt['share_alike']}")
+                if "attribution_required" in need_rt and rt.get("attribution_required") is not need_rt["attribution_required"]:
+                    errs.append(f"R6 {path}.release_terms: attribution_required must be {need_rt['attribution_required']}")
+                if rt.get("attribution_required") and src:
+                    attr_rt = rt.get("attribution") or attr
+                    for need_s in src.get("attribution_must_include", []):
+                        if need_s not in (attr_rt or ""):
+                            errs.append(f"R6 {path}.release_terms: attribution must still contain {need_s!r}")
 
     # ---- R7: structure
     self_id = doc.get("id")
@@ -586,6 +625,16 @@ def registry_errors(path: Path, schema: dict) -> list[str]:
         for need in row.get("attribution_must_include", []):
             if need not in row.get("attribution", ""):
                 errs.append(f"R6 sources[{i}] {row.get('id')}: attribution does not contain attribution_must_include {need!r}")
+        other_ids = {o.get("id") for o in row.get("license", {}).get("other_statements", []) if o.get("id")}
+        if other_ids - {row.get("license", {}).get("id")} and not row.get("record_must_carry"):
+            errs.append(f"R6 sources[{i}] {row.get('id')}: conflicting license statements need record_must_carry (dual licence + release_terms on every record)")
+        must = row.get("record_must_carry")
+        if must:
+            if not (must.get("license_statements") and must.get("release_terms")):
+                errs.append(f"R6 sources[{i}] {row.get('id')}: record_must_carry needs license_statements and release_terms")
+            rt = (must.get("release_terms") or {})
+            if "share_alike" in rt and rt["share_alike"] and not row.get("share_alike"):
+                errs.append(f"R6 sources[{i}] {row.get('id')}: record_must_carry.release_terms is share-alike but source.share_alike is not true")
         if (BLOCKED_SOURCE_RE.search(row.get("id", "")) or BLOCKED_SOURCE_RE.search(row.get("name", ""))) and (
             row.get("status") != "blocked" or row.get("allowed_use")):
             errs.append(f"R2 sources[{i}] {row.get('id')}: looks like a blocked source; status must be 'blocked' with an empty allowed_use")
@@ -737,6 +786,45 @@ def v2_cases(good: dict, registry: dict[str, dict], results: list) -> None:
     rec("0.2: an artifact joining itself fails", lambda d: d.update(joins=[{"kind": "direct", "artifact": d["id"]}]), "cannot join itself")
     rec("0.2: duplicate identifiers fail", lambda d: d["identifiers"].append(dict(d["identifiers"][0])), "duplicate")
     rec("0.2: line witness not listed on the text fails", lambda d: L0(d).update(witness=["ua:artifact:ghost"]), "not listed in text.witnesses")
+
+    # Dual-licence / release_terms (record_must_carry), tested on a copy of the approved CC BY source.
+    dual = {
+        "license_statements": [
+            {"id": "CC-BY-4.0", "where_must_contain": "zenodo", "text_must_contain": "cc-by-4.0"},
+            {"id": "CC-BY-SA-4.0", "where_must_contain": "hethport.net", "text_must_contain": "Attribution-ShareAlike 4.0"},
+        ],
+        "release_terms": {"license": "CC-BY-SA-4.0", "share_alike": True, "attribution_required": True},
+    }
+    statements = [
+        {"id": "CC-BY-4.0", "where": "https://zenodo.org/records/24373727", "text": "Zenodo record, license: cc-by-4.0", "role": "deposit", "url": "https://creativecommons.org/licenses/by/4.0/"},
+        {"id": "CC-BY-SA-4.0", "where": "https://hethport.net/TLHdig/ (site footer)", "text": "This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License", "role": "website", "url": "https://creativecommons.org/licenses/by-sa/4.0/"},
+    ]
+    rel_terms = {"license": "CC-BY-SA-4.0", "share_alike": True, "attribution_required": True, "attribution": "TestBy / TLHdig", "note": "stricter of the two"}
+    reg_dual = copy.deepcopy(reg)
+    reg_dual["ua:src:test-by"]["record_must_carry"] = dual
+    reg_dual["ua:src:test-by"]["share_alike"] = True
+
+    def with_dual(d):
+        encr(d)["license_statements"] = copy.deepcopy(statements)
+        encr(d)["release_terms"] = dict(rel_terms)
+
+    def drop_stmts(d):
+        with_dual(d); encr(d).pop("license_statements", None)
+    def drop_one(d):
+        with_dual(d); encr(d)["license_statements"] = [st for st in encr(d)["license_statements"] if st["id"] != "CC-BY-SA-4.0"]
+    def bad_where(d):
+        with_dual(d); encr(d)["license_statements"][0]["where"] = "https://example.com/deposit"
+    def drop_rt(d):
+        with_dual(d); encr(d).pop("release_terms", None)
+    def weak_rt(d):
+        with_dual(d); encr(d)["release_terms"] = {"license": "CC-BY-4.0", "share_alike": False, "attribution_required": True, "attribution": "TestBy"}
+
+    rec("0.2: dual-licence source with both statements and BY-SA release_terms passes", with_dual, "", registry_=reg_dual, positive=True)
+    rec("0.2: dual-licence source missing license_statements fails", drop_stmts, "dual-licence field missing", reg_dual)
+    rec("0.2: dual-licence source missing the website BY-SA statement fails", drop_one, "CC-BY-SA-4.0", reg_dual)
+    rec("0.2: dual-licence Zenodo statement with the wrong where fails", bad_where, "where containing", reg_dual)
+    rec("0.2: dual-licence source missing release_terms fails", drop_rt, "requires release_terms", reg_dual)
+    rec("0.2: release_terms weaker than the required BY-SA reading fail", weak_rt, "stricter reading", reg_dual)
 
 
 # --------------------------------------------------------------------------- main

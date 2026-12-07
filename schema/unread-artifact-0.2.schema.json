@@ -237,6 +237,16 @@
         },
         "license_evidence": {
           "$ref": "#/$defs/licenseEvidence"
+        },
+        "license_statements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/licenseStatement"
+          },
+          "description": "Every license statement that applies to this field, stored intact (e.g. both the Zenodo CC BY 4.0 deposit and the hethport.net CC BY-SA 4.0 footer)."
+        },
+        "release_terms": {
+          "$ref": "#/$defs/releaseTerms"
         }
       },
       "allOf": [
@@ -1257,6 +1267,31 @@
             },
             "note": {
               "type": "string"
+            },
+            "manifest": {
+              "type": "string",
+              "description": "Repo-relative path to the per-file sha256 manifest for this snapshot."
+            },
+            "manifest_sha256": {
+              "$ref": "#/$defs/sha256",
+              "description": "SHA-256 of the manifest file (the bytes as stored in the repo, e.g. the gzip)."
+            },
+            "file_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "commit": {
+              "type": "string",
+              "description": "Git commit of a cloned source (e.g. papyri/idp.data)."
+            },
+            "doi": {
+              "type": "string"
+            },
+            "version": {
+              "type": "string"
+            },
+            "published": {
+              "$ref": "#/$defs/date"
             }
           }
         },
@@ -1326,6 +1361,60 @@
               "type": "array",
               "items": {
                 "type": "string"
+              }
+            }
+          }
+        },
+        "record_must_carry": {
+          "description": "Constraints the validator applies to every rights object whose source is this row (dual licence statements and release terms for TLHdig).",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "license_statements",
+            "release_terms"
+          ],
+          "properties": {
+            "license_statements": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "id"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "where_must_contain": {
+                    "type": "string"
+                  },
+                  "text_must_contain": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "release_terms": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "license",
+                "share_alike",
+                "attribution_required"
+              ],
+              "properties": {
+                "license": {
+                  "type": "string"
+                },
+                "share_alike": {
+                  "type": "boolean"
+                },
+                "attribution_required": {
+                  "type": "boolean"
+                }
               }
             }
           }
@@ -1764,6 +1853,74 @@
             "project",
             "institution"
           ]
+        }
+      }
+    },
+    "licenseStatement": {
+      "description": "One license statement as written at a named location, stored verbatim.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "where",
+        "text"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "SPDX-style ID of the statement (CC-BY-4.0, CC-BY-SA-4.0, ...)."
+        },
+        "where": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Where the statement was read (URL, file path, footer, ...)."
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The statement verbatim."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "role": {
+          "enum": [
+            "deposit",
+            "website",
+            "file-header",
+            "readme",
+            "other"
+          ]
+        }
+      }
+    },
+    "releaseTerms": {
+      "description": "Terms that apply when this field is released or used to derive a new work. When a source carries more than one license statement, this is the stricter reading (for TLHdig: CC BY-SA 4.0 share-alike plus attribution).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "license",
+        "share_alike",
+        "attribution_required"
+      ],
+      "properties": {
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "share_alike": {
+          "type": "boolean"
+        },
+        "attribution_required": {
+          "type": "boolean"
+        },
+        "attribution": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
         }
       }
     }
