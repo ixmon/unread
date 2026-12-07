@@ -49,6 +49,7 @@ Sources approved for training, with the attribution each license requires. Gener
 - Attribution string: Müller, Gerfrid; Prechel, Doris; Rieken, Elisabeth; Schwemer, Daniel. Thesaurus Linguarum Hethaeorum digitalis (TLHdig) Beta Version 0.4. Zenodo, 2026-11-19. https://doi.org/10.5281/zenodo.24373727. Transliterations reflect a century of Hittitological research; see the TLHdig Contributors section.
 - Training grant read from: the dataset deposit; approved by Hayden, relayed by The Golden Age 2026-12-06 5:59 PM ET (RCAA-31) on 2026-12-06
 - Other statement (https://hethport.net/TLHdig/ (site footer)): CC-BY-SA-4.0 "This work is licensed under a Creative Commons Attribution-ShareAlike 4.0 International License"
+- Release terms for every record: CC BY-SA 4.0 (share-alike) plus attribution to TLHdig — the stricter of the Zenodo CC BY 4.0 deposit and the website footer. File hashes: `data/pipeline/manifests/tlhdig-0.4.sha256.gz`.
 
 ## Records in the checked artifact set
 

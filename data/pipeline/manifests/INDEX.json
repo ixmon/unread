@@ -1,0 +1,46 @@
+{
+  "schema": "unread-source-manifest-index/0.1",
+  "generated": "2026-12-06",
+  "note": "Per-file sha256 manifests for sources approved in RCAA-31 / the 2026-12-06 8:33 PM ET confirmation. Each .sha256.gz is gzip of a UTF-8 text file whose body (after the first comment line) is `sha256  bytes  path` lines, one per file, paths relative to the snapshot root, sorted. Verify with: gzip -dc FILE | sha256sum  (that hash is of the decompressed listing) and sha256sum FILE (hash of the gzip, recorded as snapshot.manifest_sha256).",
+  "manifests": [
+    {
+      "source": "ua:src:tlhdig-0.4",
+      "doi": "10.5281/zenodo.24373727",
+      "url": "https://doi.org/10.5281/zenodo.24373727",
+      "version": "Beta 0.4",
+      "published": "2026-11-19",
+      "license_deposit": "CC-BY-4.0",
+      "license_website": "CC-BY-SA-4.0",
+      "zip": "tlh04.zip",
+      "zip_sha256": "3ec8ca10fde9d73106310f346b1790bf11ce538bcf855721cd75fa92b2d0f798",
+      "zip_md5_verified": "a31a1ac9808ac77432466a910ed85969",
+      "extract_root": "TLHbasisONLINE25_1_ZENODO_Beta_04",
+      "file_count": 24324,
+      "excluded": {
+        "name": ".DS_Store",
+        "count": 547,
+        "reason": "Apple folder metadata, not part of the scholarly deposit"
+      },
+      "bytes_hashed": 347726764,
+      "listing_sha256": "a9c8f41a1d8f49edec3106c46b616865f1d13164678a6b1a3702c54c3946cc7f",
+      "manifest": "data/pipeline/manifests/tlhdig-0.4.sha256.gz",
+      "manifest_sha256": "c679328c544a9fc5f1911991bc3803ea6628bb1b6fb78659dde68cd92007678f"
+    },
+    {
+      "source": [
+        "ua:src:papyri-ddbdp",
+        "ua:src:papyri-hgv-meta",
+        "ua:src:papyri-translations"
+      ],
+      "url": "https://github.com/papyri/idp.data",
+      "commit": "41eac595d60a0672f8ae70f138db0bf2621794ed",
+      "license": "CC-BY-3.0",
+      "file_count": 144008,
+      "bytes_hashed": 728368411,
+      "listing_sha256": "651c3a203cba49909a6616edd8b1678ae23d1407462394c8fc28071ac6a3622d",
+      "manifest": "data/pipeline/manifests/papyri-idp-41eac595.sha256.gz",
+      "manifest_sha256": "1309f3a9481e69e0efbdb4d09a0be4a518dfd18587607462268d5ec72d02f293",
+      "note": "Every file in the checkout except .git. Train is still allowed only when the record's own license line carries the grant (train_grant_scope=record)."
+    }
+  ]
+}

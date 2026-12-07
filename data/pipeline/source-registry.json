@@ -99,7 +99,11 @@
       "retrieved": "2026-12-06",
       "snapshot": {
         "path": "git:papyri/idp.data@41eac595d60a0672f8ae70f138db0bf2621794ed",
-        "note": "Pilot clone under /tmp (not kept in the repo). Per-file sha256 is recorded in each artifact's provenance."
+        "commit": "41eac595d60a0672f8ae70f138db0bf2621794ed",
+        "manifest": "data/pipeline/manifests/papyri-idp-41eac595.sha256.gz",
+        "manifest_sha256": "1309f3a9481e69e0efbdb4d09a0be4a518dfd18587607462268d5ec72d02f293",
+        "file_count": 144008,
+        "note": "Full checkout of papyri/idp.data at this commit (DDbDP + HGV_meta_EpiDoc + Translations + README.md + charDecl.xml + g-types). sha256 of every file is in the manifest (gzip of `sha256  bytes  path` lines). The clone itself is not kept in this repo."
       },
       "languages": [
         "grc",
@@ -146,7 +150,11 @@
       "retrieved": "2026-12-06",
       "snapshot": {
         "path": "git:papyri/idp.data@41eac595d60a0672f8ae70f138db0bf2621794ed",
-        "note": "Pilot clone under /tmp (not kept in the repo). Per-file sha256 is recorded in each artifact's provenance."
+        "commit": "41eac595d60a0672f8ae70f138db0bf2621794ed",
+        "manifest": "data/pipeline/manifests/papyri-idp-41eac595.sha256.gz",
+        "manifest_sha256": "1309f3a9481e69e0efbdb4d09a0be4a518dfd18587607462268d5ec72d02f293",
+        "file_count": 144008,
+        "note": "Full checkout of papyri/idp.data at this commit (DDbDP + HGV_meta_EpiDoc + Translations + README.md + charDecl.xml + g-types). sha256 of every file is in the manifest (gzip of `sha256  bytes  path` lines). The clone itself is not kept in this repo."
       },
       "languages": [
         "grc",
@@ -193,7 +201,11 @@
       "retrieved": "2026-12-06",
       "snapshot": {
         "path": "git:papyri/idp.data@41eac595d60a0672f8ae70f138db0bf2621794ed",
-        "note": "Pilot clone under /tmp (not kept in the repo). Per-file sha256 is recorded in each artifact's provenance."
+        "commit": "41eac595d60a0672f8ae70f138db0bf2621794ed",
+        "manifest": "data/pipeline/manifests/papyri-idp-41eac595.sha256.gz",
+        "manifest_sha256": "1309f3a9481e69e0efbdb4d09a0be4a518dfd18587607462268d5ec72d02f293",
+        "file_count": 144008,
+        "note": "Full checkout of papyri/idp.data at this commit (DDbDP + HGV_meta_EpiDoc + Translations + README.md + charDecl.xml + g-types). sha256 of every file is in the manifest (gzip of `sha256  bytes  path` lines). The clone itself is not kept in this repo."
       },
       "languages": [
         "grc",
@@ -364,9 +376,15 @@
       "train_approved": true,
       "retrieved": "2026-12-06",
       "snapshot": {
-        "path": "zenodo:24373727/TLHbasisONLINE25_1_ZENODO_Beta_04.zip",
+        "path": "zenodo:24373727/tlh04.zip",
         "sha256": "3ec8ca10fde9d73106310f346b1790bf11ce538bcf855721cd75fa92b2d0f798",
-        "note": "Zenodo md5 a31a1ac9808ac77432466a910ed85969 verified on download."
+        "doi": "10.5281/zenodo.24373727",
+        "version": "Beta 0.4",
+        "published": "2026-11-19",
+        "manifest": "data/pipeline/manifests/tlhdig-0.4.sha256.gz",
+        "manifest_sha256": "c679328c544a9fc5f1911991bc3803ea6628bb1b6fb78659dde68cd92007678f",
+        "file_count": 24324,
+        "note": "Zenodo record 24373727, TLHdig Beta Version 0.4, published 2026-11-19. sha256 of the downloaded zip (tlh04.zip) is above; md5 a31a1ac9808ac77432466a910ed85969 verified on download. The manifest lists sha256 of every file in the extracted deposit TLHbasisONLINE25_1_ZENODO_Beta_04, excluding 547 Apple .DS_Store files. The zip is not kept in this repo."
       },
       "languages": [
         "hit",
@@ -378,11 +396,11 @@
       "cultures": [
         "Hatti / Anatolia"
       ],
-      "notes": "Zenodo md5 a31a1ac9808ac77432466a910ed85969 (matches the download). Footer says BY-SA, deposit says BY: see the license finding in the report.",
+      "notes": "Zenodo md5 a31a1ac9808ac77432466a910ed85969 (matches the download). File hashes: data/pipeline/manifests/tlhdig-0.4.sha256.gz. The deposit is CC BY 4.0; the site footer is CC BY-SA 4.0. Records carry both statements and release under the stricter terms.",
       "train_grant_scope": "dataset",
-      "train_approved_by": "Hayden, relayed by The Golden Age 2026-12-06 5:59 PM ET (RCAA-31)",
+      "train_approved_by": "Hayden, relayed by The Golden Age 2026-12-06 8:33 PM ET (Musashi's recommendation; earlier RCAA-31 5:59 PM ET)",
       "train_approved_on": "2026-12-06",
-      "train_approval_note": "Approved for training under CC BY 4.0 (Zenodo 24373727, Beta 0.4). The XML files carry no license line, so the grant is the dataset-level deposit metadata, hence train_grant_scope=dataset. The hethport.net/TLHdig footer says CC BY-SA 4.0; if that applies, share-alike applies to derived transliterations. Attribution is required either way.",
+      "train_approval_note": "Finalized 2026-12-06 8:33 PM ET (relayed by The Golden Age, going with Musashi's recommendation): the Zenodo dataset licence (CC BY 4.0, DOI 10.5281/zenodo.24373727, Beta 0.4) covers every TLHdig file, so train_grant_scope=dataset is approved. Conditions: both licence statements (Zenodo CC BY 4.0 and the hethport.net/TLHdig website CC BY-SA 4.0) are recorded on each record; release terms are the stricter of the two — share-alike (CC BY-SA 4.0) plus attribution to TLHdig. Earlier approval: RCAA-31, 5:59 PM ET.",
       "attribution_must_include": [
         "TLHdig"
       ],
@@ -397,6 +415,25 @@
           "Rieken, Elisabeth",
           "Schwemer, Daniel"
         ]
+      },
+      "record_must_carry": {
+        "license_statements": [
+          {
+            "id": "CC-BY-4.0",
+            "where_must_contain": "zenodo",
+            "text_must_contain": "cc-by-4.0"
+          },
+          {
+            "id": "CC-BY-SA-4.0",
+            "where_must_contain": "hethport.net",
+            "text_must_contain": "Attribution-ShareAlike 4.0"
+          }
+        ],
+        "release_terms": {
+          "license": "CC-BY-SA-4.0",
+          "share_alike": true,
+          "attribution_required": true
+        }
       }
     },
     {
