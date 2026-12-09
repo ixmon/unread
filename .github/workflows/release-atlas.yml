@@ -1,0 +1,119 @@
+# Release the Unread Atlas (/atlas/) to the live S3 bucket when a v* tag is pushed.
+#
+#   git tag v2026.12.10 && git push origin v2026.12.10
+#
+# Builds from the committed repo only, fails on any missing link, then uploads
+# only new or changed files (never --delete, never preview/) and invalidates just those
+# paths. Manual run: Actions > Release Atlas > Run workflow. dry_run defaults to true
+# and only prints the plan (it still signs in to AWS, read-only, to compare with live).
+# A real (non-dry) run is allowed only from a v* tag.
+#
+# AWS side (created by Dozer): an OIDC role that can only s3:ListBucket/GetObject/PutObject
+# on the bucket and cloudfront:CreateInvalidation/GetInvalidation on the distribution
+# (no DeleteObject). Its trust policy must accept token.actions.githubusercontent.com with
+# aud sts.amazonaws.com and sub repo:ixmon/unread:ref:refs/tags/v* (releases) and,
+# if dry runs from a branch are wanted, repo:ixmon/unread:ref:refs/heads/*.
+name: Release Atlas
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: print the plan, upload and invalidate nothing"
+        type: boolean
+        default: true
+
+env:
+  ROLE_ARN: arn:aws:iam::000000000000:role/PLACEHOLDER-unread-atlas-release   # TODO: replace with the role Dozer creates
+  AWS_REGION: us-east-2
+  BUCKET: unread-atlas-site-474665692465
+  DIST_ID: E1KPD0GVW3J49N
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: release-atlas
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # tag ancestry check
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Decide mode
+        env:
+          EVENT: ${{ github.event_name }}
+          INPUT_DRY: ${{ inputs.dry_run }}
+          REF: ${{ github.ref }}
+        run: |
+          dry=false
+          if [ "$EVENT" = workflow_dispatch ] && [ "$INPUT_DRY" != "false" ]; then dry=true; fi
+          case "$REF" in
+            refs/tags/v*) ;;
+            *) if [ "$dry" = false ]; then echo "::error::A real release must run from a v* tag, not $REF. Use dry_run=true here."; exit 1; fi ;;
+          esac
+          echo "DRY_RUN=$dry" >> "$GITHUB_ENV"
+          echo "Mode: dry_run=$dry ref=$REF"
+
+      - name: Tag must be on main
+        if: startsWith(github.ref, 'refs/tags/')
+        run: |
+          git fetch --no-tags origin main
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main \
+            || { echo "::error::$GITHUB_REF_NAME is not on main; tag a commit that is on main"; exit 1; }
+
+      - name: Build the atlas (committed files only)
+        run: |
+          mkdir -p "$RUNNER_TEMP/atlas-build"
+          # build_atlas.py keeps OUT/media; the media lives committed at web/atlas/media
+          cp -a web/atlas/media "$RUNNER_TEMP/atlas-build/media"
+          python3 scripts/atlas/build_atlas.py --root /atlas/ --out "$RUNNER_TEMP/atlas-build" \
+            --sitemap "$RUNNER_TEMP/sitemap-built.xml"
+
+      - name: Link check (fails on any missing link)
+        run: python3 scripts/atlas/check_links.py "$RUNNER_TEMP/atlas-build" /atlas/
+
+      - name: No site-search export in this build
+        run: |
+          # The Atlas search is the hand-kept SPEDIA_IDX list in root-template.html, so there is
+          # no export and blocklist.sql has nothing to filter. If a build ever writes one, stop here.
+          found=$(find "$RUNNER_TEMP/atlas-build" -type f \( -name '*.sql' -o -name '*.sqlite*' -o -name '*search-export*' \))
+          if [ -n "$found" ]; then
+            echo "::error::A search export is in the build output; apply blocklist.sql to it before release: $found"; exit 1
+          fi
+          echo "- Site-search export: none (search is the hand-kept SPEDIA_IDX); blocklist.sql not applicable." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Check the AWS role is configured
+        run: |
+          case "$ROLE_ARN" in *PLACEHOLDER*|*000000000000*) echo "::error::Set ROLE_ARN at the top of release-atlas.yml"; exit 1;; esac
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ env.ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Compare with live, upload changes, invalidate
+        run: |
+          args=(--build "$RUNNER_TEMP/atlas-build" --sitemap "$RUNNER_TEMP/sitemap-built.xml"
+                --bucket "$BUCKET" --distribution "$DIST_ID" --plan-json "$RUNNER_TEMP/release-plan.json")
+          if [ "$DRY_RUN" = true ]; then args+=(--dry-run); fi
+          python3 scripts/atlas/release_atlas.py "${args[@]}"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-plan
+          path: ${{ runner.temp }}/release-plan.json
+          if-no-files-found: ignore

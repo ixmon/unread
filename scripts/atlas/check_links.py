@@ -54,3 +54,4 @@ if "--live" in sys.argv:
     with cf.ThreadPoolExecutor(12) as ex:
         bad = [x for x in ex.map(chk, sorted(other)) if x[1] != "200"]
     print("other site paths non-200:", bad)
+sys.exit(1 if missing or badfrag else 0)  # CI: any missing link or bad fragment fails the build
