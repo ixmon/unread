@@ -27,7 +27,13 @@ Encyclopedia section of Unread Atlas, served at `https://unreadatlas.com/atlas/`
 
     python3 scripts/atlas/build_atlas.py --root /atlas/ --out web/atlas            # live tree (keeps web/atlas/media)
     python3 scripts/atlas/build_atlas.py --root /preview/atlas/ --out /tmp/atlas-preview --noindex
+    python3 scripts/atlas/build_atlas.py --root /atlas/ --out web/atlas --only-root --featured-date YYYY-MM-DD
     python3 scripts/atlas/check_links.py web/atlas /atlas/
+
+Daily Featured rotation (rebuilds only the home page from a clean source, preview prefix by default). Run on Spark:
+
+    python3 scripts/atlas/publish_featured_home.py --preview
+    python3 scripts/atlas/publish_featured_home.py --promote-live   # live /atlas/; do not run without an explicit OK
 
 A preview build adds `noindex`. Its header keeps the static nav, pointing at the preview root.
 
@@ -40,6 +46,9 @@ Directory URLs (`/atlas/enki-ea/`) are served by the CloudFront function. The fo
 ## Content rules
 
 - Credit and link every source. Mark uncertain readings: likely, debated, long shot.
+- Whenever an article quotes or paraphrases Unread Atlas machine English, label that use every time as a machine draft, kept visually and textually separate from human translation credits. Use this wording, with the model version looked up from that tablet’s model rows in `corpus.sqlite` (the October 2026 pass is `d871547`): “Machine draft: Unread Atlas ATF-to-English model (version <ver>), not reviewed by a specialist,” linked to [the model card](https://huggingface.co/montycrypto/atf-to-english) and to the tablet’s Atlas page. Human translations keep their own credits (for example ORACC CC BY-SA). Markup:
+
+      <span class="machine-draft">Machine draft: Unread Atlas ATF-to-English model (version d871547), not reviewed by a specialist. <a href="https://huggingface.co/montycrypto/atf-to-english">Model card</a> · <a href="/t/P000000.html">P000000</a></span>
 - Quote only openly licensed text (CC BY-SA, public domain). Do not quote ETCSL, eBL, SEAL, AkkLove or Wasserman edition text.
 - Tablet text comes only from sources the publish policy allows.
 

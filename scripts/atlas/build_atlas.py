@@ -5,12 +5,12 @@
   build_atlas.py --root /atlas/ --out OUT --sitemap SITEMAP.xml (live)
 
 Writes:
-  <root>index.html                      Featured + Traditions, Eras, Types, Collections
+  <root>index.html                      Featured (date-seeded) + Traditions, Eras, Types, Collections
   <root><slug>/index.html               one page per article (canonical <root><slug>/)
   <root><type...>/  <root><tradition>/[<type...>/]  <root><era>/[<type...>/]
                                         listing pages (cards for subcategories, 20 articles per page,
                                         page-N/ for the rest); only combinations that have articles
-  <root>sources/  <root>collections/  <root>collections/<id>/ (local collections)
+  <root>sources/  <root>traditions/  <root>collections/  <root>collections/<id>/ (local collections)
   spedia.css, media-viewer.*, media.json; media/ is copied when content/assets/media exists,
   otherwise it must already be in OUT.
 Every relative link in the content is rewritten to an absolute <root> URL; an unknown one stops the build.
@@ -19,6 +19,8 @@ from __future__ import annotations
 
 import argparse
 import datetime
+from zoneinfo import ZoneInfo
+import hashlib
 import html as htmllib
 import json
 import re
@@ -30,9 +32,15 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SITE = "https://unreadatlas.com"
 PAGE_SIZE = 20
-RESERVED = {"collections", "sources", "media", "index.html", "spedia.css", "media.json",
+OG_W, OG_H = 1200, 630
+FEATURED_COUNT = 3
+FEATURED_LOOKBACK_DAYS = 7
+FEATURED_TZ = ZoneInfo("America/New_York")
+FEATURED_EPOCH = datetime.date(2026, 1, 1)
+FEATURED_SALT = "unread-atlas-featured-v1"
+RESERVED = {"collections", "sources", "traditions", "media", "index.html", "spedia.css", "media.json",
             "media-viewer.css", "media-viewer.js"}
-ASSET_FILES = ["spedia.css", "media.json", "media-viewer.css", "media-viewer.js"]
+ASSET_FILES = ["spedia.css", "media.json", "media-viewer.css", "media-viewer.js", "traditions.css", "traditions.js"]
 LEGACY_TOP = {"deities": "gods-and-demons", "compositions": "works"}
 
 NAV_TOGGLE_JS = """<script src="/js/site-nav.js" defer></script>
@@ -131,7 +139,27 @@ class Atlas:
         self.collections = cfg.get("collections", [])
         self.unknown: list[str] = []
         self.pages: list[str] = []          # canonical URLs written (for the sitemap)
+        self.media_root = next((c for c in (self.content / "assets" / "media",
+                                            HERE.parents[1] / "web" / "atlas" / "media")
+                                if c.is_dir()), HERE.parents[1] / "web" / "atlas" / "media")
+        self.default_og_url = self._default_og_url()
         self.validate()
+
+    def _default_og_url(self) -> str:
+        p = HERE.parents[1] / "web" / "og.jpg"
+        if p.is_file():
+            return f"{SITE}/og/default.jpg?v={short_hash(p.read_bytes())}"
+        return f"{SITE}/og.jpg"
+
+    def og_image_url(self, html: str) -> str:
+        # Social card for an article: first figure, else the default card.
+        mid = first_figure_media_id(html)
+        if mid:
+            src = pick_og_source(self.media_root / mid)
+            if src:
+                key = f"atlas/media/{mid}/{src.name}"
+                return f"{SITE}/og/{key}?v={short_hash(src.read_bytes())}"
+        return self.default_og_url
 
     # ---------------------------------------------------------------- data
     def _index_type(self, node, parent_path, parent):
@@ -168,6 +196,9 @@ class Atlas:
             for e in a.get("eras", []):
                 if e not in self.eras:
                     fail(f"{s}: unknown era {e}")
+            fet = a.get("found_in_era_type")
+            if fet is not None and (fet not in self.types or fet not in [n["id"] for n in self._chain(self.types[a["type"]])]):
+                fail(f"{s}: found_in_era_type {fet!r} must be the article's type or one of its parent types")
             a["eras"] = [e for e in self.era_order if e in a.get("eras", [])]
         first = {}
         for kind, ids in (("slug", seen), ("tradition", self.trads), ("era", self.eras),
@@ -241,15 +272,15 @@ class Atlas:
             return self.legacy_type_url(m.group(1)) + frag
         if path.endswith(".html") and path[:-5] in self.by_slug:
             return self.url(path[:-5]) + frag
-        if path == "sources.html":
-            return self.url("sources") + frag
+        if path in ("sources.html", "traditions.html"):
+            return self.url(path[:-5]) + frag
         if path.startswith("media/") or path in ASSET_FILES:
             return self.R + path + frag
         self.unknown.append(f"{where}: {u}")
         return u
 
     def rewrite_links(self, t: str, where: str) -> str:
-        t = re.sub(r'(\s(?:href|src))="([^"]*)"',
+        t = re.sub(r'(\s(?:href|src|data-full-jpg|data-full-webp))="([^"]*)"',
                    lambda m: f'{m.group(1)}="{self.map_url(m.group(2), where)}"', t)
 
         def srcset(m):
@@ -263,8 +294,9 @@ class Atlas:
         return re.sub(r'(\ssrcset)="([^"]*)"', srcset, t)
 
     # ---------------------------------------------------------------- chrome
-    def head_meta(self, title, desc, url, kind="website"):
+    def head_meta(self, title, desc, url, kind="website", image_url=None):
         og_title = title.replace(" · Unread Atlas", "")
+        img = image_url or self.default_og_url
         lines = [f"<title>{escape(title)}</title>",
                  f'<meta name="description" content="{escape(desc)}">',
                  f'<link rel="canonical" href="{self.abs_url(url)}">']
@@ -275,19 +307,19 @@ class Atlas:
                   f'<meta property="og:title" content="{escape(og_title)}">',
                   f'<meta property="og:description" content="{escape(desc)}">',
                   f'<meta property="og:url" content="{self.abs_url(url)}">',
-                  '<meta property="og:image" content="https://unreadatlas.com/og.jpg">',
-                  '<meta property="og:image:width" content="1200">',
-                  '<meta property="og:image:height" content="675">',
+                  f'<meta property="og:image" content="{escape(img)}">',
+                  f'<meta property="og:image:width" content="{OG_W}">',
+                  f'<meta property="og:image:height" content="{OG_H}">',
                   '<meta name="twitter:card" content="summary_large_image">',
                   '<meta name="twitter:creator" content="@roguesamurai">',
-                  '<meta name="twitter:image" content="https://unreadatlas.com/og.jpg">']
+                  f'<meta name="twitter:image" content="{escape(img)}">']
         return "\n".join(lines)
 
-    def fix_chrome(self, t: str, where: str, title: str, desc: str, url: str, kind="website") -> str:
+    def fix_chrome(self, t: str, where: str, title: str, desc: str, url: str, kind="website", image_url=None) -> str:
         """Shared changes for pages that come from the review copies (articles, sources, root)."""
         t, n = re.subn(r'<div class="preview-banner">.*?</div>\n?', "", t, flags=re.S)
         t = re.sub(r'<meta name="robots"[^>]*>\n?|<meta http-equiv="x-robots-tag"[^>]*>\n?', "", t)
-        t, n = re.subn(r"<title>.*?</title>", lambda m: self.head_meta(title, desc, url, kind), t, count=1, flags=re.S)
+        t, n = re.subn(r"<title>.*?</title>", lambda m: self.head_meta(title, desc, url, kind, image_url), t, count=1, flags=re.S)
         if n != 1:
             fail(f"{where}: no <title>")
         t = self.fix_nav(t, where)
@@ -348,6 +380,197 @@ class Atlas:
                 f'<span class="t">{escape(a.get("kind_label", ""))}</span>{blurb}</li>')
 
 
+def short_hash(data: bytes, n: int = 12) -> str:
+    return hashlib.sha256(data).hexdigest()[:n]
+
+
+def first_figure_media_id(html: str) -> str | None:
+    m = re.search(r"<figure\b[^>]*>.*?</figure>", html, flags=re.S | re.I)
+    if not m:
+        return None
+    block = m.group(0)
+    mid = re.search(r'\bdata-media-id="([a-z0-9][a-z0-9._-]*)"', block, re.I)
+    if mid:
+        return mid.group(1)
+    mid = re.search(r"media/([a-z0-9][a-z0-9._-]*)/", block)
+    return mid.group(1) if mid else None
+
+
+def pick_og_source(media_dir: Path) -> Path | None:
+    # Smallest JPEG whose width is at least 1200, else the largest available.
+    if not media_dir.is_dir():
+        return None
+    jpgs = []
+    for f in media_dir.iterdir():
+        if f.suffix.lower() in {".jpg", ".jpeg"} and f.stem.isdigit():
+            jpgs.append((int(f.stem), f))
+    if not jpgs:
+        return None
+    jpgs.sort()
+    for w, f in jpgs:
+        if w >= OG_W:
+            return f
+    return jpgs[-1][1]
+
+
+def today_et() -> datetime.date:
+    return datetime.datetime.now(FEATURED_TZ).date()
+
+
+def featured_score(day: datetime.date, slug: str) -> bytes:
+    payload = f"{FEATURED_SALT}:{day.isoformat()}:{slug}".encode()
+    return hashlib.sha256(payload).digest()
+
+
+def pick_featured_for_day(day: datetime.date, illustrated: list[str], plain: list[str],
+                          recent: set[str], n: int) -> list[str]:
+    picked: list[str] = []
+    used: set[str] = set()
+    bands = (
+        [s for s in illustrated if s not in recent],
+        [s for s in plain if s not in recent],
+        [s for s in illustrated if s in recent],
+        [s for s in plain if s in recent],
+    )
+    for band in bands:
+        for slug in sorted(band, key=lambda s: (featured_score(day, s), s)):
+            if slug in used:
+                continue
+            picked.append(slug)
+            used.add(slug)
+            if len(picked) == n:
+                return picked
+    return picked
+
+
+def select_featured(illustrated: list[str], plain: list[str], day: datetime.date,
+                    n: int = FEATURED_COUNT, lookback: int = FEATURED_LOOKBACK_DAYS,
+                    epoch: datetime.date = FEATURED_EPOCH) -> list[str]:
+    """Deterministic picks for `day`, avoiding the previous `lookback` days when possible.
+
+    Walks from `epoch` to `day` so a given date always yields the same slugs.
+    Illustrated articles are preferred. `illustrated` and `plain` must be disjoint.
+    """
+    if day < epoch:
+        return pick_featured_for_day(day, illustrated, plain, set(), n)
+    history: dict[datetime.date, list[str]] = {}
+    d = epoch
+    one = datetime.timedelta(days=1)
+    while d <= day:
+        recent: set[str] = set()
+        for i in range(1, lookback + 1):
+            prev = d - datetime.timedelta(days=i)
+            recent.update(history.get(prev, ()))
+        history[d] = pick_featured_for_day(d, illustrated, plain, recent, n)
+        d += one
+    return history[day]
+
+
+def article_cover_figure(html: str, href: str) -> str | None:
+    """Turn the article's first media figure into a featured cover, or None."""
+    m = re.search(r"<figure\b[^>]*>.*?</figure>", html, flags=re.S | re.I)
+    if not m:
+        return None
+    fig = m.group(0)
+    if not (re.search(r'\bdata-media-id="', fig) or re.search(r"media/", fig)):
+        return None
+    fig = re.sub(r"<figcaption\b[^>]*>.*?</figcaption>", "", fig, flags=re.S | re.I)
+    fig = re.sub(r"\bmedia--hero\b", "media--cover", fig)
+    if "media--cover" not in fig:
+        fig = re.sub(r'\bclass="media\b', 'class="media media--cover', fig, count=1)
+    def retarget(mm):
+        return f'{mm.group(1)}{escape(href)}">'
+    fig, n = re.subn(r'(<a class="media-link" href=")[^"]*"[^>]*>', retarget, fig, count=1)
+    if n != 1:
+        # wrap the picture (or the frame contents) in a link to the article
+        fig = re.sub(r"(<div class=\"media-frame\">)(.*?)(</div>)",
+                     lambda mm: f'{mm.group(1)}<a class="media-link" href="{href}">{mm.group(2)}</a>{mm.group(3)}',
+                     fig, count=1, flags=re.S)
+    fig = re.sub(r'\bsizes="[^"]*"', 'sizes="(max-width: 860px) 100vw, 720px"', fig)
+    fig = re.sub(r'\bloading="lazy"', 'loading="eager"', fig)
+    return fig
+
+
+def type_glyph(A: "Atlas", a: dict) -> str:
+    node = A.types.get(a.get("type", ""))
+    while node:
+        if node.get("glyph"):
+            return node["glyph"]
+        node = node.get("parent")
+    return ""
+
+
+def top_type_label(A: "Atlas", a: dict) -> str:
+    top = (a.get("tpath") or [None])[0]
+    if top and top in A.types:
+        return A.types[top]["label"]
+    return a.get("kind_label") or ""
+
+
+def featured_blurb(a: dict, html: str) -> str:
+    if a.get("blurb"):
+        return a["blurb"]
+    lede = re.search(r'<p class="lede">(.*?)</p>', html, flags=re.S)
+    return short(lede.group(1), 240) if lede else ""
+
+
+def featured_card_html(A: "Atlas", a: dict, html: str) -> str:
+    href = f'{a["slug"]}.html'
+    label = a["label"]
+    kind = top_type_label(A, a)
+    blurb = featured_blurb(a, html)
+    body = (f'<div class="body"><span class="kind">{escape(kind)} <span class="pill live">Article</span></span>'
+            f'<h3><a href="{escape(href)}">{escape(label)}</a></h3>'
+            + (f"<p>{escape(blurb)}</p>" if blurb else "")
+            + f'<a class="more" href="{escape(href)}">Read the article →</a></div>')
+    cover = article_cover_figure(html, href)
+    if cover:
+        return f'<li class="feat">{cover}{body}</li>'
+    glyph = type_glyph(A, a)
+    g = f'<div class="glyphbig" aria-hidden="true">{escape(glyph)}</div>' if glyph else '<div class="glyphbig" aria-hidden="true"></div>'
+    return f'<li class="feat"><a class="cover glyph-link" href="{escape(href)}">{g}</a>{body}</li>'
+
+
+def load_article_html(content: Path, slug: str) -> str:
+    p = content / "articles" / f"{slug}.html"
+    return p.read_text(encoding="utf-8") if p.is_file() else ""
+
+
+def classify_articles(A: "Atlas", content: Path) -> tuple[list[str], list[str], dict[str, str]]:
+    illustrated, plain, bodies = [], [], {}
+    for a in A.arts:
+        html = load_article_html(content, a["slug"])
+        bodies[a["slug"]] = html
+        if article_cover_figure(html, f'{a["slug"]}.html'):
+            illustrated.append(a["slug"])
+        else:
+            plain.append(a["slug"])
+    return illustrated, plain, bodies
+
+
+def render_featured(A: "Atlas", content: Path, day: datetime.date,
+                    n: int = FEATURED_COUNT) -> tuple[list[str], str]:
+    illustrated, plain, bodies = classify_articles(A, content)
+    slugs = select_featured(illustrated, plain, day, n=n)
+    by_slug = {a["slug"]: a for a in A.arts}
+    cards = [featured_card_html(A, by_slug[s], bodies[s]) for s in slugs]
+    return slugs, "\n".join(cards)
+
+
+def replace_featured_grid(html: str, cards_html: str) -> str:
+    new = f'<h2 class="sec">Featured</h2>\n<ul class="feat-grid">\n{cards_html}\n</ul>'
+    t, n = re.subn(
+        r'<h2 class="sec">Featured</h2>\s*<ul class="feat-grid">.*?</ul>',
+        lambda _: new,
+        html,
+        count=1,
+        flags=re.S,
+    )
+    if n != 1:
+        fail("root featured grid not found")
+    return t
+
+
 def short(s, n=158):
     s = htmllib.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s))).strip()
     if len(s) <= n:
@@ -376,37 +599,46 @@ def main():
     ap.add_argument("--config", default=str(HERE / "atlas.json"))
     ap.add_argument("--sitemap", help="write a sitemap of every page (not page-N) here")
     ap.add_argument("--date", default=datetime.date.today().isoformat())
+    ap.add_argument("--featured-date", default=today_et().isoformat(),
+                    help="YYYY-MM-DD in America/New_York; seeds Featured picks (default: today)")
+    ap.add_argument("--only-root", action="store_true",
+                    help="write only index.html; do not wipe OUT or rebuild other pages")
     a = ap.parse_args()
     root = a.root if a.root.endswith("/") else a.root + "/"
     if not root.startswith("/"):
         fail("--root must start with /")
+    try:
+        featured_date = datetime.date.fromisoformat(a.featured_date)
+    except ValueError:
+        fail(f"bad --featured-date {a.featured_date!r}")
     content, out = Path(a.content), Path(a.out)
     A = Atlas(json.loads(Path(a.config).read_text(encoding="utf-8")), root, a.noindex, content)
     R = root
 
     # ---- clean OUT (keep media/: in the repo it lives only there)
     out.mkdir(parents=True, exist_ok=True)
-    for p in out.iterdir():
-        if p.name == "media":
-            continue
-        shutil.rmtree(p) if p.is_dir() else p.unlink()
-    assets = content / "assets"
-    if (assets / "media").is_dir():
-        if (out / "media").exists():
-            shutil.rmtree(out / "media")
-        shutil.copytree(assets / "media", out / "media")
-    elif not (out / "media").is_dir():
-        fail("no media/: put it in content/assets/media or OUT/media")
-    for f in ASSET_FILES:
-        if f == "spedia.css":
-            css = (assets / f).read_text(encoding="utf-8")
-            css = re.sub(r"\.preview-banner\{[^}]*\}\n?", "", css)
-            css = css.replace("/* Sumeripedia preview components", "/* encyclopedia components").replace("/* Preview header: keep", "/* Header: keep")
-            if "atlas: listings" not in css:
-                css = css.rstrip() + "\n" + EXTRA_CSS
-            (out / f).write_text(css, encoding="utf-8")
-        else:
-            shutil.copy2(assets / f, out / f)
+    if not a.only_root:
+        for p in out.iterdir():
+            if p.name == "media":
+                continue
+            shutil.rmtree(p) if p.is_dir() else p.unlink()
+        assets = content / "assets"
+        if (assets / "media").is_dir():
+            if (out / "media").exists():
+                shutil.rmtree(out / "media")
+            shutil.copytree(assets / "media", out / "media")
+        elif not (out / "media").is_dir():
+            fail("no media/: put it in content/assets/media or OUT/media")
+        for f in ASSET_FILES:
+            if f == "spedia.css":
+                css = (assets / f).read_text(encoding="utf-8")
+                css = re.sub(r"\.preview-banner\{[^}]*\}\n?", "", css)
+                css = css.replace("/* Sumeripedia preview components", "/* encyclopedia components").replace("/* Preview header: keep", "/* Header: keep")
+                if "atlas: listings" not in css:
+                    css = css.rstrip() + "\n" + EXTRA_CSS
+                (out / f).write_text(css, encoding="utf-8")
+            else:
+                shutil.copy2(assets / f, out / f)
 
     tmpl = (content / "root-template.html").read_text(encoding="utf-8")
     footer = re.search(r'<footer class="static-footer">.*?</footer>', tmpl, re.S).group(0)
@@ -429,6 +661,7 @@ def main():
     for e in A.cfg.get("extra_search", []):
         idx.append([e["label"], e.get("kind", "Tablet"), e["href"]])
     idx.append(["Collections", "Tablet collections", A.url("collections")])
+    idx.append(["Written traditions from Sumer to Gutenberg", "Survey", A.url("traditions")])
 
     def page_shell(title, desc, url, body, kind="website"):
         h = header_src
@@ -439,133 +672,144 @@ def main():
         return (f"{h}\n<main class=\"static-main wide\">\n{A.search_hero()}<div class=\"spedia-browse\">\n{body}\n</div>\n</main>\n"
                 f"{footer}\n{A.search_script(idx)}{NAV_TOGGLE_JS}</body>\n</html>\n")
 
-    # ---- listing pages
-    filters = [None] + [("tradition", t) for t in A.trads] + [("era", e) for e in A.era_order]
-    nodes = [None] + list(A.types.values())
     written = 0
-    for f in filters:
-        for node in nodes:
-            if f is None and node is None:
-                continue  # the root page
-            arts = [x for x in A.arts if A.matches(x, f) and A.under(x, node)]
-            if not arts:
-                continue
-            base = ([f[1]] if f else []) + ([node["id"]] if node else [])
-            children = node["children"] if node else A.top_types
-            cards = []
-            for ch in children:
-                n = sum(1 for x in arts if A.under(x, ch))
-                if n:
-                    cards.append(A.card(ch["label"], A.url(*([f[1]] if f else []), ch["id"]), A.n_articles(n),
-                                        ch.get("blurb", ""), ch.get("glyph", "")))
-            fl = A.flabel(f)
-            label = node["label"] if node else fl
-            kicker = A.brand
-            if f:
-                kicker = fl + (f" · {A.eras[f[1]]['dates']}" if f[0] == "era" else "")
-            trail = [(A.brand, R)]
-            if f and node:
-                trail.append((fl, A.url(f[1])))
-            if node:
-                chain = []
-                n_ = node
-                while n_:
-                    chain.insert(0, n_)
-                    n_ = n_["parent"]
-                for c in chain[:-1]:
-                    trail.append((c["label"], A.url(*([f[1]] if f else []), c["id"])))
-            backlink = ""
-            if f and f[0] == "tradition" and node:
-                tops = [x for x in A.arts if x.get("kind") == "topic" and f[1] in x.get("cultures", [])
-                        and x["tpath"] == node["path"]]
-                if tops:
-                    backlink = "".join(f'<p class="topic-backlink"><a href="{A.url(t["slug"])}">See the cross-cultural overview: {escape(t["label"])}</a></p>' for t in tops)
-            pages = max(1, -(-len(arts) // PAGE_SIZE))
-            for pg in range(1, pages + 1):
-                url = A.url(*base) + (f"page-{pg}/" if pg > 1 else "")
-                tr = trail + ([(label, A.url(*base)), (f"Page {pg}", None)] if pg > 1 else [(label, None)])
-                chunk = arts[(pg - 1) * PAGE_SIZE: pg * PAGE_SIZE]
-                pager = ""
-                if pages > 1:
-                    prev = (f'<a href="{A.url(*base) + (f"page-{pg-1}/" if pg > 2 else "")}" rel="prev">Previous</a>'
-                            if pg > 1 else '<span class="browse-pager-off">Previous</span>')
-                    nxt = (f'<a href="{A.url(*base)}page-{pg+1}/" rel="next">Next</a>'
-                           if pg < pages else '<span class="browse-pager-off">Next</span>')
-                    pager = (f'<nav class="browse-pager" aria-label="Article list pages">{prev}'
-                             f'<span class="browse-pager-status">Page {pg} of {pages}</span>{nxt}</nav>')
-                grid = ('<ul class="type-grid" id="browse-cards">\n' + "\n".join(cards) + "\n</ul>\n") if (cards and pg == 1 and node is None or (cards and pg == 1 and node and node["children"])) else ""
-                in_what = f"{fl} {label.lower()}" if (f and node and f[0] == "era") else label
-                heading = f"{A.n_articles(len(arts))} in {label}" if not (f and node) else f"{A.n_articles(len(arts))} · {fl} › {label}"
-                body = (f'<div class="section-kicker">{escape(kicker)}</div>\n<h1 class="sec" id="browse-h">{escape(label)}</h1>\n'
-                        f"{A.crumbs(tr)}\n{backlink}{grid}"
-                        f'<section class="browse-items" aria-labelledby="browse-items-h">\n<h2 id="browse-items-h">{escape(heading)}</h2>\n'
-                        f'<ul class="browse-item-list">\n' + "\n".join(A.item(x) for x in chunk) + f"\n</ul>\n{pager}\n</section>")
-                title_bits = [label] + ([fl] if (f and node) else []) + ([f"page {pg}"] if pg > 1 else [])
-                title = " · ".join(title_bits) + f" · {A.brand} · Unread Atlas"
-                desc = (f"{label}: {A.n_articles(len(arts))} in the {A.brand}"
-                        + (f", filtered to {fl}" if f and node else "") + ", with links to the cuneiform tablets behind them.")
-                write(out, url, R, page_shell(title, desc, url, body), A, sitemap=(pg == 1))
-                written += 1
+    if not a.only_root:
+        # ---- listing pages
+        filters = [None] + [("tradition", t) for t in A.trads] + [("era", e) for e in A.era_order]
+        nodes = [None] + list(A.types.values())
+        for f in filters:
+            for node in nodes:
+                if f is None and node is None:
+                    continue  # the root page
+                arts = [x for x in A.arts if A.matches(x, f) and A.under(x, node)]
+                if not arts:
+                    continue
+                base = ([f[1]] if f else []) + ([node["id"]] if node else [])
+                children = node["children"] if node else A.top_types
+                cards = []
+                for ch in children:
+                    n = sum(1 for x in arts if A.under(x, ch))
+                    if n:
+                        cards.append(A.card(ch["label"], A.url(*([f[1]] if f else []), ch["id"]), A.n_articles(n),
+                                            ch.get("blurb", ""), ch.get("glyph", "")))
+                fl = A.flabel(f)
+                label = node["label"] if node else fl
+                kicker = A.brand
+                if f:
+                    kicker = fl + (f" · {A.eras[f[1]]['dates']}" if f[0] == "era" else "")
+                trail = [(A.brand, R)]
+                if f and node:
+                    trail.append((fl, A.url(f[1])))
+                if node:
+                    chain = []
+                    n_ = node
+                    while n_:
+                        chain.insert(0, n_)
+                        n_ = n_["parent"]
+                    for c in chain[:-1]:
+                        trail.append((c["label"], A.url(*([f[1]] if f else []), c["id"])))
+                backlink = ""
+                if f and f[0] == "tradition" and node:
+                    tops = [x for x in A.arts if x.get("kind") == "topic" and f[1] in x.get("cultures", [])
+                            and x["tpath"] == node["path"]]
+                    if tops:
+                        backlink = "".join(f'<p class="topic-backlink"><a href="{A.url(t["slug"])}">See the cross-cultural overview: {escape(t["label"])}</a></p>' for t in tops)
+                pages = max(1, -(-len(arts) // PAGE_SIZE))
+                for pg in range(1, pages + 1):
+                    url = A.url(*base) + (f"page-{pg}/" if pg > 1 else "")
+                    tr = trail + ([(label, A.url(*base)), (f"Page {pg}", None)] if pg > 1 else [(label, None)])
+                    chunk = arts[(pg - 1) * PAGE_SIZE: pg * PAGE_SIZE]
+                    pager = ""
+                    if pages > 1:
+                        prev = (f'<a href="{A.url(*base) + (f"page-{pg-1}/" if pg > 2 else "")}" rel="prev">Previous</a>'
+                                if pg > 1 else '<span class="browse-pager-off">Previous</span>')
+                        nxt = (f'<a href="{A.url(*base)}page-{pg+1}/" rel="next">Next</a>'
+                               if pg < pages else '<span class="browse-pager-off">Next</span>')
+                        pager = (f'<nav class="browse-pager" aria-label="Article list pages">{prev}'
+                                 f'<span class="browse-pager-status">Page {pg} of {pages}</span>{nxt}</nav>')
+                    grid = ('<ul class="type-grid" id="browse-cards">\n' + "\n".join(cards) + "\n</ul>\n") if (cards and pg == 1 and node is None or (cards and pg == 1 and node and node["children"])) else ""
+                    in_what = f"{fl} {label.lower()}" if (f and node and f[0] == "era") else label
+                    heading = f"{A.n_articles(len(arts))} in {label}" if not (f and node) else f"{A.n_articles(len(arts))} · {fl} › {label}"
+                    body = (f'<div class="section-kicker">{escape(kicker)}</div>\n<h1 class="sec" id="browse-h">{escape(label)}</h1>\n'
+                            f"{A.crumbs(tr)}\n{backlink}{grid}"
+                            f'<section class="browse-items" aria-labelledby="browse-items-h">\n<h2 id="browse-items-h">{escape(heading)}</h2>\n'
+                            f'<ul class="browse-item-list">\n' + "\n".join(A.item(x) for x in chunk) + f"\n</ul>\n{pager}\n</section>")
+                    title_bits = [label] + ([fl] if (f and node) else []) + ([f"page {pg}"] if pg > 1 else [])
+                    title = " · ".join(title_bits) + f" · {A.brand} · Unread Atlas"
+                    desc = (f"{label}: {A.n_articles(len(arts))} in the {A.brand}"
+                            + (f", filtered to {fl}" if f and node else "") + ", with links to the cuneiform tablets behind them.")
+                    write(out, url, R, page_shell(title, desc, url, body), A, sitemap=(pg == 1))
+                    written += 1
 
     # ---- collections
     col_cards = []
     for c in A.collections:
         href = A.url("collections", c["id"]) if c.get("local") else c["href"]
         col_cards.append(A.card(c["label"], href, c.get("count", ""), c.get("blurb", ""), "𒁾"))
-    body = (f'<div class="section-kicker">{escape(A.brand)}</div>\n<h1 class="sec" id="browse-h">Collections</h1>\n'
-            f'{A.crumbs([(A.brand, R), ("Collections", None)])}\n'
-            f'<p class="browse-intro">Curated sets of tablets, each with transliteration and translation.</p>\n'
-            f'<ul class="type-grid" id="browse-cards">\n' + "\n".join(col_cards) + "\n</ul>")
-    write(out, A.url("collections"), R, page_shell(f"Collections · {A.brand} · Unread Atlas",
-          "Curated sets of cuneiform tablets: love texts, remedies, omens, the Epic Hunt, mathematics and music.",
-          A.url("collections"), body), A)
-    for c in A.collections:
-        if c.get("local"):
-            build_collection(A, c, content / c["id"], out)
+    if not a.only_root:
+        body = (f'<div class="section-kicker">{escape(A.brand)}</div>\n<h1 class="sec" id="browse-h">Collections</h1>\n'
+                f'{A.crumbs([(A.brand, R), ("Collections", None)])}\n'
+                f'<p class="browse-intro">Curated sets of tablets, each with transliteration and translation.</p>\n'
+                f'<ul class="type-grid" id="browse-cards">\n' + "\n".join(col_cards) + "\n</ul>")
+        write(out, A.url("collections"), R, page_shell(f"Collections · {A.brand} · Unread Atlas",
+              "Curated sets of cuneiform tablets: love texts, remedies, omens, the Epic Hunt, mathematics and music.",
+              A.url("collections"), body), A)
+        for c in A.collections:
+            if c.get("local"):
+                build_collection(A, c, content / c["id"], out)
 
-    # ---- articles + sources
-    for x in A.arts + [{"slug": "sources"}]:
-        slug = x["slug"]
-        src = (content / "articles" / f"{slug}.html").read_text(encoding="utf-8")
-        url = A.url(slug)
-        t0 = re.search(r"<title>(.*?)</title>", src, re.S).group(1)
-        label = htmllib.unescape(t0.split(" · ")[0])
-        lede = re.search(r'<p class="lede">(.*?)</p>', src, re.S)
-        if slug == "sources":
-            desc = f"Image credits, quotation policy and licensing notes for the {A.brand}."
-        else:
-            desc = short(lede.group(1)) if lede else f"{label} in the {A.brand}."
-        t = A.fix_chrome(src, slug, f"{label} · {A.brand} · Unread Atlas", desc, url,
-                         "website" if slug == "sources" else "article")
-        crumbs = [f'<a href="{R}">{escape(A.brand)}</a>']
-        found = ""
-        if slug == "sources":
-            crumbs.append("<strong>Sources &amp; licensing</strong>")
-        else:
-            topic = x.get("kind") == "topic"
-            pre = [] if topic else [x["tradition"]]
-            if not topic:
-                crumbs.append(f'<a href="{A.url(x["tradition"])}">{escape(A.trads[x["tradition"]]["label"])}</a>')
-            for i in range(1, len(x["tpath"]) + 1):
-                tn = A.types["/".join(x["tpath"][:i])]
-                crumbs.append(f'<a href="{A.url(*pre, tn["id"])}">{escape(tn["label"])}</a>')
-            crumbs.append(f"<strong>{escape(x['label'])}</strong>")
-            leaf = A.types[x["type"]]
-            bits = []
-            if not topic:
-                bits.append(f'<a href="{A.url(x["tpath"][-1])}">{escape(leaf["label"])}, all traditions</a>')
-            eras = [f'<a href="{A.url(e, x["tpath"][-1])}">{escape(A.eras[e]["label"])}</a>' for e in x["eras"]]
-            found = f'<p class="found-in"><span class="lbl">Found in</span>' + " · ".join(bits + eras) + "</p>"
-            if topic and x.get("cultures"):
-                found += ('<p class="found-in"><span class="lbl">Cultures</span>'
-                          + " · ".join(f'<a href="{A.url(c)}">{escape(A.trads[c]["label"])}</a>' for c in x["cultures"]) + "</p>")
-        new_crumbs = f'<div class="crumbs">{" › ".join(crumbs)}</div>\n  {found}'
-        t, n = re.subn(r'<div class="crumbs">.*?</div>', lambda _: new_crumbs, t, count=1, flags=re.S)
-        if n != 1:
-            fail(f"{slug}: no crumbs")
-        t = A.rewrite_links(t, slug)
-        t = t.replace("Sumeripedia", A.brand)
-        write(out, url, R, t, A)
+    if not a.only_root:
+        # ---- articles + sources
+        for x in A.arts + [{"slug": "sources"}, {"slug": "traditions"}]:
+            slug = x["slug"]
+            src = (content / "articles" / f"{slug}.html").read_text(encoding="utf-8")
+            url = A.url(slug)
+            t0 = re.search(r"<title>(.*?)</title>", src, re.S).group(1)
+            label = htmllib.unescape(t0.split(" · ")[0])
+            lede = re.search(r'<p class="lede">(.*?)</p>', src, re.S)
+            if slug == "sources":
+                desc = f"Image credits, quotation policy and licensing notes for the {A.brand}."
+            elif slug == "traditions":
+                desc = ("A survey of 82 writing traditions up to about 1450, with corpus sizes, "
+                        "how much remains unedited, and Unread Atlas editorial ratings.")
+            else:
+                desc = short(lede.group(1)) if lede else f"{label} in the {A.brand}."
+            t = A.fix_chrome(src, slug, f"{label} · {A.brand} · Unread Atlas", desc, url,
+                             "website" if slug in {"sources", "traditions"} else "article",
+                             image_url=A.og_image_url(src))
+            crumbs = [f'<a href="{R}">{escape(A.brand)}</a>']
+            found = ""
+            if slug == "sources":
+                crumbs.append("<strong>Sources &amp; licensing</strong>")
+            elif slug == "traditions":
+                crumbs.append("<strong>Written traditions from Sumer to Gutenberg</strong>")
+            else:
+                topic = x.get("kind") == "topic"
+                pre = [] if topic else [x["tradition"]]
+                if not topic:
+                    crumbs.append(f'<a href="{A.url(x["tradition"])}">{escape(A.trads[x["tradition"]]["label"])}</a>')
+                for i in range(1, len(x["tpath"]) + 1):
+                    tn = A.types["/".join(x["tpath"][:i])]
+                    crumbs.append(f'<a href="{A.url(*pre, tn["id"])}">{escape(tn["label"])}</a>')
+                crumbs.append(f"<strong>{escape(x['label'])}</strong>")
+                leaf = A.types[x["type"]]
+                bits = []
+                if not topic:
+                    bits.append(f'<a href="{A.url(x["tpath"][-1])}">{escape(leaf["label"])}, all traditions</a>')
+                # found_in_era_type (optional): era links point at this ancestor type's era listing instead of the leaf's
+                era_type = x.get("found_in_era_type") or x["tpath"][-1]
+                eras = [f'<a href="{A.url(e, era_type)}">{escape(A.eras[e]["label"])}</a>' for e in x["eras"]]
+                found = f'<p class="found-in"><span class="lbl">Found in</span>' + " · ".join(bits + eras) + "</p>"
+                if topic and x.get("cultures"):
+                    found += ('<p class="found-in"><span class="lbl">Cultures</span>'
+                              + " · ".join(f'<a href="{A.url(c)}">{escape(A.trads[c]["label"])}</a>' for c in x["cultures"]) + "</p>")
+            new_crumbs = f'<div class="crumbs">{" › ".join(crumbs)}</div>\n  {found}'
+            t, n = re.subn(r'<div class="crumbs">.*?</div>', lambda _: new_crumbs, t, count=1, flags=re.S)
+            if n != 1:
+                fail(f"{slug}: no crumbs")
+            t = A.rewrite_links(t, slug)
+            t = t.replace("Sumeripedia", A.brand)
+            write(out, url, R, t, A)
 
     # ---- root
     t = A.fix_chrome(tmpl, "index", f"{A.brand} · Unread Atlas",
@@ -596,21 +840,25 @@ def main():
     if n != 1:
         fail("root search script")
     t = re.sub(r'<div class="spedia-hint">\d+ articles\.', f'<div class="spedia-hint">{len(A.arts)} articles.', t)
+    featured_slugs, featured_html = render_featured(A, content, featured_date)
+    t = replace_featured_grid(t, featured_html)
     t = A.rewrite_links(t, "index")
     t = t.replace("Sumeripedia", A.brand)
     write(out, R, R, t, A)
+    print("featured " + featured_date.isoformat() + ": " + ", ".join(featured_slugs))
 
+    check_pages = [out / "index.html"] if a.only_root else list(out.rglob("*.html"))
     if a.noindex:
         # Preview only: the live js/site-nav.js redraws data-ua-nav headers with the live items.
         # Point its encyclopedia entry at this build's root after it has run.
         js = PREVIEW_NAV_JS.replace("@@ROOT@@", json.dumps(R)).replace("@@LABEL@@", json.dumps(A.nav_label))
-        for p in out.rglob("*.html"):
+        for p in check_pages:
             s = p.read_text(encoding="utf-8")
             if "data-ua-nav" in s:
                 p.write_text(s.replace("</body>", js + "</body>", 1), encoding="utf-8")
     if A.unknown:
         fail("unmapped relative links:\n  " + "\n  ".join(A.unknown))
-    for p in out.rglob("*.html"):
+    for p in check_pages:
         s = p.read_text(encoding="utf-8")
         for bad in ("Sumeripedia", "preview-banner", "/preview/sumeripedia", "/preview/love-texts"):
             if bad in s:
@@ -622,8 +870,9 @@ def main():
         Path(a.sitemap).write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                    + "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{a.date}</lastmod></url>\n" for u in urls)
                                    + "</urlset>\n", encoding="utf-8")
+    n_html = 1 if a.only_root else sum(1 for _ in out.rglob("*.html"))
     print(f"build_atlas: root {R} · {len(A.arts)} articles · {written} listing pages · "
-          f"{sum(1 for _ in out.rglob('*.html'))} html files · noindex={a.noindex}")
+          f"{n_html} html files · noindex={a.noindex}" + (" · only-root" if a.only_root else ""))
 
 
 def build_collection(A: Atlas, c: dict, src: Path, out: Path):

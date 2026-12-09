@@ -688,6 +688,18 @@
    "type": "works/royal-inscriptions"
   },
   {
+   "slug": "gudea-dream",
+   "label": "Gudea’s dream and the building of the Eninnu",
+   "kind_label": "Composition",
+   "blurb": "On Gudea Cylinder A (c. 2125 BCE), the ruler of Lagaš dreams of a giant figure with the wings of the Anzud bird, a goddess consulting a tablet of stars, and a god drawing a temple plan; the goddess Nanše explains that the dream is Ningirsu’s command to build his temple, the Eninnu, at Girsu.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "akkad-ur-iii"
+   ],
+   "type": "works/literary",
+   "found_in_era_type": "works"
+  },
+  {
    "slug": "afterlife",
    "label": "The afterlife (Kurnugi)",
    "kind_label": "Idea",
@@ -884,6 +896,20 @@
    "tradition": "mesopotamia",
    "eras": [
     "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "things/medicinal-ingredients"
+  },
+  {
+   "slug": "cannabis",
+   "label": "Cannabis, qunnabu and azallû",
+   "kind_label": "Thing",
+   "blurb": "Two plant names in cuneiform are tied to cannabis: qunnabu, an incense ingredient first seen in the eighth century BCE, and azallû, a common medicinal herb that most specialists no longer read as hemp.",
+   "tradition": "mesopotamia",
+   "eras": [
     "middle",
     "neo-assyrian",
     "neo-babylonian",

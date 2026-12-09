@@ -78,6 +78,22 @@
   font-family:var(--font-serif);font-size:.98rem
 }
 .quote .src{display:block;margin-top:.45rem;font-family:var(--font-ui);font-size:.78rem;color:var(--text-faint)}
+
+/* Machine-draft credit: separate from human translation credits */
+.machine-draft{
+  display:block;
+  margin:.55rem 0 .35rem;
+  padding:.4rem .65rem;
+  font-family:var(--font-ui);
+  font-size:.78rem;
+  line-height:1.45;
+  color:var(--text-dim);
+  background:rgba(120,140,160,.08);
+  border-left:3px solid #7a8794;
+}
+.machine-draft a{color:var(--accent-strong)}
+.quote .machine-draft{margin-top:.55rem}
+.refs .machine-draft{margin:.2rem 0 .15rem;padding:.28rem .5rem}
 .atf{
   font-family:var(--font-mono);font-size:.86rem;color:var(--text-dim);
   background:var(--bg-panel);padding:.55rem .75rem;border-radius:6px;
