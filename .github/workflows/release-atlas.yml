@@ -2,31 +2,29 @@
 #
 #   git tag v2026.12.10 && git push origin v2026.12.10
 #
+# Dry run by tag: a v* tag whose name ends in -dryrun (e.g. v0.1.0-dryrun) signs in,
+# builds, link-checks and prints the plan, but uploads and invalidates nothing.
+# A manual run (workflow_dispatch) cannot sign in to AWS, because the role trusts
+# tag runs only, so it builds and link-checks and skips the AWS steps.
+# Every tag, dry-run tags included, must point at a commit on main.
+#
 # Builds from the committed repo only, fails on any missing link, then uploads
 # only new or changed files (never --delete, never preview/) and invalidates just those
-# paths. Manual run: Actions > Release Atlas > Run workflow. dry_run defaults to true
-# and only prints the plan (it still signs in to AWS, read-only, to compare with live).
-# A real (non-dry) run is allowed only from a v* tag.
+# paths.
 #
 # AWS side (created by Dozer): an OIDC role that can only s3:ListBucket/GetObject/PutObject
 # on the bucket and cloudfront:CreateInvalidation/GetInvalidation on the distribution
-# (no DeleteObject). Its trust policy must accept token.actions.githubusercontent.com with
-# aud sts.amazonaws.com and sub repo:ixmon/unread:ref:refs/tags/v* (releases) and,
-# if dry runs from a branch are wanted, repo:ixmon/unread:ref:refs/heads/*.
+# (no DeleteObject). Its trust policy accepts token.actions.githubusercontent.com with
+# aud sts.amazonaws.com and sub repo:ixmon@6829763/unread@1404964917:ref:refs/tags/v* only.
 name: Release Atlas
 
 on:
   push:
     tags: ["v*"]
   workflow_dispatch:
-    inputs:
-      dry_run:
-        description: "Dry run: print the plan, upload and invalidate nothing"
-        type: boolean
-        default: true
 
 env:
-  ROLE_ARN: arn:aws:iam::000000000000:role/PLACEHOLDER-unread-atlas-release   # TODO: replace with the role Dozer creates
+  ROLE_ARN: arn:aws:iam::474665692465:role/unread-atlas-github-release
   AWS_REGION: us-east-2
   BUCKET: unread-atlas-site-474665692465
   DIST_ID: E1KPD0GVW3J49N
@@ -55,17 +53,24 @@ jobs:
       - name: Decide mode
         env:
           EVENT: ${{ github.event_name }}
-          INPUT_DRY: ${{ inputs.dry_run }}
           REF: ${{ github.ref }}
+          REF_NAME: ${{ github.ref_name }}
         run: |
-          dry=false
-          if [ "$EVENT" = workflow_dispatch ] && [ "$INPUT_DRY" != "false" ]; then dry=true; fi
+          dry=false; aws=true
           case "$REF" in
+            refs/tags/v*-dryrun) dry=true ;;
             refs/tags/v*) ;;
-            *) if [ "$dry" = false ]; then echo "::error::A real release must run from a v* tag, not $REF. Use dry_run=true here."; exit 1; fi ;;
+            *) dry=true; aws=false
+               echo "::notice::$REF is not a tag, so the AWS role cannot be assumed; building and link-checking only." ;;
           esac
-          echo "DRY_RUN=$dry" >> "$GITHUB_ENV"
-          echo "Mode: dry_run=$dry ref=$REF"
+          if [ "$EVENT" = workflow_dispatch ] && [ "$aws" = true ]; then
+            dry=true; aws=false
+          fi
+          {
+            echo "DRY_RUN=$dry"
+            echo "USE_AWS=$aws"
+          } >> "$GITHUB_ENV"
+          echo "Mode: event=$EVENT ref=$REF dry_run=$dry use_aws=$aws"
 
       - name: Tag must be on main
         if: startsWith(github.ref, 'refs/tags/')
@@ -96,20 +101,28 @@ jobs:
           echo "- Site-search export: none (search is the hand-kept SPEDIA_IDX); blocklist.sql not applicable." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Check the AWS role is configured
+        if: env.USE_AWS == 'true'
         run: |
           case "$ROLE_ARN" in *PLACEHOLDER*|*000000000000*) echo "::error::Set ROLE_ARN at the top of release-atlas.yml"; exit 1;; esac
 
       - uses: aws-actions/configure-aws-credentials@v4
+        if: env.USE_AWS == 'true'
         with:
           role-to-assume: ${{ env.ROLE_ARN }}
           aws-region: ${{ env.AWS_REGION }}
 
       - name: Compare with live, upload changes, invalidate
+        if: env.USE_AWS == 'true'
         run: |
           args=(--build "$RUNNER_TEMP/atlas-build" --sitemap "$RUNNER_TEMP/sitemap-built.xml"
                 --bucket "$BUCKET" --distribution "$DIST_ID" --plan-json "$RUNNER_TEMP/release-plan.json")
           if [ "$DRY_RUN" = true ]; then args+=(--dry-run); fi
           python3 scripts/atlas/release_atlas.py "${args[@]}"
+
+      - name: AWS steps skipped
+        if: env.USE_AWS != 'true'
+        run: |
+          echo "- AWS steps skipped: this run is not a tag run, so the release role cannot be assumed. Build and link check only; for a dry run against live, push a v*-dryrun tag." >> "$GITHUB_STEP_SUMMARY"
 
       - uses: actions/upload-artifact@v4
         if: always()

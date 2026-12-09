@@ -60,4 +60,11 @@ Directory URLs (`/atlas/enki-ea/`) are served by the CloudFront function. The fo
 
 ## Release on a tag
 
-`.github/workflows/release-atlas.yml` runs when a `v*` tag is pushed (or by hand with `dry_run` on, the default). It builds from the committed repo (`web/atlas/media` is copied into the build dir first), fails on any missing link (`check_links.py` now exits 1), then `release_atlas.py` compares the build with the live bucket by MD5/ETag and uploads only new or changed files under `atlas/` plus `sitemap-atlas.xml`, with the live Content-Type and Cache-Control. It never deletes and never touches `preview/`. Sitemap dates: each URL keeps its live `<lastmod>` unless its page is new or changed in the release, so an unchanged site uploads nothing. Invalidations are explicit paths (`/dir/` and `/dir/index.html`), 500 per request, no wildcards. Set `ROLE_ARN` at the top of the workflow before the first run. The tag must be on `main`.
+`.github/workflows/release-atlas.yml` runs when a `v*` tag is pushed. It builds from the committed repo (`web/atlas/media` is copied into the build dir first), fails on any missing link (`check_links.py` exits 1), then `release_atlas.py` compares the build with the live bucket by MD5/ETag and uploads only new or changed files under `atlas/` plus `sitemap-atlas.xml`, with the live Content-Type and Cache-Control. It never deletes and never touches `preview/`. Sitemap dates: each URL keeps its live `<lastmod>` unless its page is new or changed in the release, so an unchanged site uploads nothing. Invalidations are explicit paths (`/dir/` and `/dir/index.html`), 500 per request, no wildcards.
+
+- **Release:** `git tag vX.Y.Z && git push origin vX.Y.Z`
+- **Dry run:** `git tag vX.Y.Z-dryrun && git push origin vX.Y.Z-dryrun`. A `v*` tag ending in `-dryrun` signs in, builds, link-checks and prints the plan, but uploads and invalidates nothing.
+- **Manual run** (Actions > Release Atlas > Run workflow): builds and link-checks only. The AWS role trusts tag runs only (`repo:ixmon@6829763/unread@1404964917:ref:refs/tags/v*`), so the AWS steps are skipped.
+- **Tag must be on main:** every tag, dry-run tags included, must point at a commit on main. The workflow file that runs comes from the tagged commit, so a tag off main could carry an edited workflow; requiring main keeps that from happening.
+
+The role is `arn:aws:iam::474665692465:role/unread-atlas-github-release` (us-east-2).
