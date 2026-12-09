@@ -111,13 +111,17 @@ jobs:
           role-to-assume: ${{ env.ROLE_ARN }}
           aws-region: ${{ env.AWS_REGION }}
 
-      - name: Compare with live, upload changes, invalidate
-        if: env.USE_AWS == 'true'
+      - name: Compare with live and upload and invalidate (release tags only)
+        if: ${{ env.USE_AWS == 'true' && !endsWith(github.ref_name, '-dryrun') }}
         run: |
-          args=(--build "$RUNNER_TEMP/atlas-build" --sitemap "$RUNNER_TEMP/sitemap-built.xml"
-                --bucket "$BUCKET" --distribution "$DIST_ID" --plan-json "$RUNNER_TEMP/release-plan.json")
-          if [ "$DRY_RUN" = true ]; then args+=(--dry-run); fi
-          python3 scripts/atlas/release_atlas.py "${args[@]}"
+          python3 scripts/atlas/release_atlas.py --build "$RUNNER_TEMP/atlas-build" --sitemap "$RUNNER_TEMP/sitemap-built.xml" \
+            --bucket "$BUCKET" --distribution "$DIST_ID" --plan-json "$RUNNER_TEMP/release-plan.json"
+
+      - name: Compare with live, plan only (v*-dryrun tags)
+        if: ${{ env.USE_AWS == 'true' && endsWith(github.ref_name, '-dryrun') }}
+        run: |
+          python3 scripts/atlas/release_atlas.py --build "$RUNNER_TEMP/atlas-build" --sitemap "$RUNNER_TEMP/sitemap-built.xml" \
+            --bucket "$BUCKET" --distribution "$DIST_ID" --plan-json "$RUNNER_TEMP/release-plan.json" --dry-run
 
       - name: AWS steps skipped
         if: env.USE_AWS != 'true'

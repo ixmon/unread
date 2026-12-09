@@ -65,6 +65,7 @@ Directory URLs (`/atlas/enki-ea/`) are served by the CloudFront function. The fo
 - **Release:** `git tag vX.Y.Z && git push origin vX.Y.Z`
 - **Dry run:** `git tag vX.Y.Z-dryrun && git push origin vX.Y.Z-dryrun`. A `v*` tag ending in `-dryrun` signs in, builds, link-checks and prints the plan, but uploads and invalidates nothing.
 - **Manual run** (Actions > Release Atlas > Run workflow): builds and link-checks only. The AWS role trusts tag runs only (`repo:ixmon@6829763/unread@1404964917:ref:refs/tags/v*`), so the AWS steps are skipped.
+- **Dry run enforced twice:** the workflow's release step (upload and invalidate) is skipped when `github.ref_name` ends in `-dryrun`, and a separate plan-only step (`--dry-run`) runs instead. `release_atlas.py` also forces `--dry-run` when `GITHUB_REF_NAME` ends in `-dryrun` and refuses any S3 put or invalidation on such a ref. Test: `python3 scripts/atlas/tests/test_release_dryrun.py`.
 - **Tag must be on main:** every tag, dry-run tags included, must point at a commit on main. The workflow file that runs comes from the tagged commit, so a tag off main could carry an edited workflow; requiring main keeps that from happening.
 
 The role is `arn:aws:iam::474665692465:role/unread-atlas-github-release` (us-east-2).

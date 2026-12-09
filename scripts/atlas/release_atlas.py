@@ -65,7 +65,24 @@ def die(msg: str) -> None:
     sys.exit(1)
 
 
+DRYRUN_SUFFIX = "-dryrun"
+# aws calls that write: S3 puts and CloudFront invalidation creation
+WRITE_CALLS = {("s3", "cp"), ("s3api", "put-object"), ("s3", "sync"), ("s3", "mv"),
+               ("cloudfront", "create-invalidation")}
+
+
+def dryrun_ref() -> str | None:
+    """The tag name if this run is on a v*-dryrun tag (GITHUB_REF_NAME, or GITHUB_REF)."""
+    name = os.environ.get("GITHUB_REF_NAME", "")
+    ref = os.environ.get("GITHUB_REF", "")
+    if ref.startswith("refs/tags/") and not name:
+        name = ref[len("refs/tags/"):]
+    return name if name.endswith(DRYRUN_SUFFIX) else None
+
+
 def aws(args: list[str], **kw) -> str:
+    if tuple(args[:2]) in WRITE_CALLS and dryrun_ref():
+        die(f"refusing 'aws {' '.join(args[:2])}': {dryrun_ref()} is a dry-run tag")
     p = subprocess.run(["aws", *args], capture_output=True, text=True, **kw)
     if p.returncode:
         die(f"aws {' '.join(args[:2])} failed: {p.stderr.strip()[:500]}")
@@ -175,6 +192,10 @@ def main() -> None:
     ap.add_argument("--summary", default=os.environ.get("GITHUB_STEP_SUMMARY"), help="Markdown summary file")
     ap.add_argument("--plan-json", help="write the plan here")
     a = ap.parse_args()
+    tag = dryrun_ref()
+    if tag and not a.dry_run:
+        print(f"{tag} is a dry-run tag: forcing --dry-run (no uploads, no invalidations)")
+        a.dry_run = True
     build, built_sitemap = Path(a.build), Path(a.sitemap)
     if not (build / "index.html").is_file() or not built_sitemap.is_file():
         die("build dir has no index.html, or the sitemap is missing")
