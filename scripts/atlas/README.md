@@ -57,3 +57,7 @@ Directory URLs (`/atlas/enki-ea/`) are served by the CloudFront function. The fo
 - Tablet text comes only from sources the publish policy allows.
 
 `one-off/` keeps the content pass made before launch, and the swap script that moved the live section from `/sumeripedia/` to `/atlas/`.
+
+## Release on a tag
+
+`.github/workflows/release-atlas.yml` runs when a `v*` tag is pushed (or by hand with `dry_run` on, the default). It builds from the committed repo (`web/atlas/media` is copied into the build dir first), fails on any missing link (`check_links.py` now exits 1), then `release_atlas.py` compares the build with the live bucket by MD5/ETag and uploads only new or changed files under `atlas/` plus `sitemap-atlas.xml`, with the live Content-Type and Cache-Control. It never deletes and never touches `preview/`. Sitemap dates: each URL keeps its live `<lastmod>` unless its page is new or changed in the release, so an unchanged site uploads nothing. Invalidations are explicit paths (`/dir/` and `/dir/index.html`), 500 per request, no wildcards. Set `ROLE_ARN` at the top of the workflow before the first run. The tag must be on `main`.
