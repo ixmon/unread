@@ -25,7 +25,7 @@ Encyclopedia section of Unread Atlas, served at `https://unreadatlas.com/atlas/`
 
 ## Build
 
-    python3 scripts/atlas/build_atlas.py --root /atlas/ --out web/atlas            # live tree (keeps web/atlas/media)
+    python3 scripts/atlas/build_atlas.py --root /atlas/ --out web/atlas --sitemap /tmp/sitemap-atlas.xml   # live tree (keeps web/atlas/media)
     python3 scripts/atlas/build_atlas.py --root /preview/atlas/ --out /tmp/atlas-preview --noindex
     python3 scripts/atlas/build_atlas.py --root /atlas/ --out web/atlas --only-root --featured-date YYYY-MM-DD
     python3 scripts/atlas/check_links.py web/atlas /atlas/
@@ -34,6 +34,10 @@ Daily Featured rotation (rebuilds only the home page from a clean source, previe
 
     python3 scripts/atlas/publish_featured_home.py --preview
     python3 scripts/atlas/publish_featured_home.py --promote-live   # live /atlas/; do not run without an explicit OK
+
+Featured: a build without `--featured-date` shows the live picks pinned in `atlas.json` (`featured.slugs`, optional `featured.blurbs` card text), so a full build reproduces the live root. `--featured-date` gives the date-seeded picks. `--promote-live` writes the promoted picks back into `featured.slugs`; commit that change. Preview runs write only under `work/featured-home/`, never `web/atlas/`.
+
+The Traditions section of the root leads with a tile for the written-traditions survey (`/atlas/traditions/`, count from `traditions/data.py`).
 
 A preview build adds `noindex`. Its header keeps the static nav, pointing at the preview root.
 

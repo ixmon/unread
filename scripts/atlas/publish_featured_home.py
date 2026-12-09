@@ -2,10 +2,11 @@
 """Rebuild only the Atlas home page from a clean source and publish it.
 
 Featured picks are date-seeded in build_atlas.py (--featured-date, default today
-in America/New_York). This script assembles a clean content/config tree that
-matches the last clean live deploy (git HEAD plus already-live article
-overlays; never cannabis or other unpublished drafts), rebuilds only
-index.html, and uploads that one file (never --delete).
+in America/New_York). This script assembles a clean content/config tree from git HEAD (which
+matches the live /atlas/ site; uncommitted drafts never leak in), rebuilds
+only index.html, and uploads that one file (never --delete). After a
+successful --promote-live it writes the promoted picks into atlas.json
+("featured" -> "slugs"), so a plain full build reproduces the live root.
 
 Must run on Spark, in ~/cursor/new-cuneiform-translations, with the
 unread-atlas AWS profile.
@@ -51,10 +52,10 @@ LIVE_URL = "https://unreadatlas.com/atlas/"
 PREVIEW_INVALIDATION = ["/preview/atlas/", "/preview/atlas/index.html"]
 LIVE_INVALIDATION = ["/atlas/", "/atlas/index.html"]
 
-# Already deployed live since the last commit; used instead of HEAD. Never
-# include unpublished drafts (cannabis and any in-progress article).
-LIVE_SOURCE_OVERLAYS = ("hand-of-a-god.html", "sources.html", "udug.html")
-NEVER_OVERLAY = {"cannabis.html"}
+# Working-tree articles that are live but not yet committed; used instead of
+# HEAD. Empty while HEAD matches live. Never list unpublished drafts here.
+LIVE_SOURCE_OVERLAYS: tuple[str, ...] = ()
+NEVER_OVERLAY: set[str] = set()
 
 
 def today_et() -> datetime.date:
@@ -104,11 +105,24 @@ def assemble_clean(dest: Path) -> tuple[Path, Path]:
     if blocked:
         print("skipped unpublished: " + ", ".join(sorted(blocked)))
     slugs = {a["slug"] for a in json.loads(config.read_text(encoding="utf-8"))["articles"]}
-    if "cannabis" in slugs:
-        fail("clean atlas.json unexpectedly lists cannabis")
-    if (arts / "cannabis.html").exists():
-        fail("cannabis.html leaked into the clean content tree")
+    missing = sorted(s for s in slugs if not (arts / f"{s}.html").is_file())
+    if missing:
+        fail("clean atlas.json lists articles with no committed body: " + ", ".join(missing))
     return config, content
+
+
+def record_live_picks(picks: list[str], dry: bool) -> None:
+    """Pin the promoted picks in the working-tree atlas.json (commit it afterwards)."""
+    cfg_path = HERE / "atlas.json"
+    cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+    feat = cfg.setdefault("featured", {})
+    feat["slugs"] = list(picks)
+    feat.pop("blurbs", None)
+    if dry:
+        print(f"DRY: would pin featured.slugs = {picks} in {cfg_path}")
+        return
+    cfg_path.write_text(json.dumps(cfg, indent=1, ensure_ascii=False), encoding="utf-8")
+    print(f"pinned featured.slugs = {picks} in {cfg_path} (commit it)")
 
 
 def build_index(out: Path, config: Path, content: Path, featured_date: datetime.date,
@@ -192,15 +206,17 @@ def invalidate(paths: list[str], dry: bool) -> str | None:
     return proc.stdout.split()[0] if proc.stdout.strip() else None
 
 
-def copy_into_repo(live_index: Path, featured_date: datetime.date) -> None:
+def copy_into_repo(live_index: Path, featured_date: datetime.date, promote: bool) -> None:
     work = REPO / "work" / "featured-home" / featured_date.isoformat()
     work.mkdir(parents=True, exist_ok=True)
     dest_work = work / "index.html"
     shutil.copy2(live_index, dest_work)
-    dest_web = REPO / "web" / "atlas" / "index.html"
-    shutil.copy2(live_index, dest_web)
     print(f"wrote {dest_work}")
-    print(f"wrote {dest_web}")
+    if promote:
+        # web/atlas/ mirrors live; only a promotion changes the live root
+        dest_web = REPO / "web" / "atlas" / "index.html"
+        shutil.copy2(live_index, dest_web)
+        print(f"wrote {dest_web}")
 
 
 def main() -> None:
@@ -230,7 +246,7 @@ def main() -> None:
         preview_picks, preview_index = build_index(preview_out, config, content, featured_date, noindex=True)
         if live_picks != preview_picks:
             fail(f"preview/live picks differ: {preview_picks} vs {live_picks}")
-        copy_into_repo(live_index, featured_date)
+        copy_into_repo(live_index, featured_date, promote=args.promote_live and not args.dry_run)
         work_preview = REPO / "work" / "featured-home" / featured_date.isoformat() / "preview-index.html"
         shutil.copy2(preview_index, work_preview)
         print(f"wrote {work_preview}")
@@ -246,6 +262,7 @@ def main() -> None:
         else:
             upload(live_index, LIVE_KEY, args.dry_run)
             invalidate(LIVE_INVALIDATION, args.dry_run)
+            record_live_picks(live_picks, args.dry_run)
             print(f"live URL: {LIVE_URL}")
         if args.dry_run:
             print("dry-run: nothing uploaded")

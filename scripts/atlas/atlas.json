@@ -947,6 +947,116 @@
     "late"
    ],
    "type": "things/numbers-and-measures"
+  },
+  {
+   "slug": "hungry-naditums",
+   "label": "Samsu-iluna and the hungry nadītums",
+   "kind_label": "Work",
+   "blurb": "A letter of Samsu-iluna of Babylon (c. 1749–1712 BCE) orders that no nadītu may enter the cloister of Šamaš at Sippar unless her family has put her support in writing, after fathers left their cloistered daughters to go hungry.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian"
+   ],
+   "type": "works/law-and-kingship"
+  },
+  {
+   "slug": "sippar-marriage-contracts",
+   "label": "Marriage contracts from Sippar",
+   "kind_label": "Work",
+   "blurb": "Old Babylonian marriage contracts from Sippar fine a husband in silver for saying “You are not my wife”, but have a wife who says “You are not my husband” bound and thrown into the water.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian"
+   ],
+   "type": "ideas/social-life"
+  },
+  {
+   "slug": "hattusili-letter-to-babylon",
+   "label": "Ḫattušili III’s letter to Kadašman-Enlil II",
+   "kind_label": "Work",
+   "blurb": "A long Akkadian letter from the Hittite king Ḫattušili III (1260s BCE) tells the young Kadašman-Enlil II of Babylon to stop hiding behind his vizier, to go hunting and to war, and to send better horses.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "middle"
+   ],
+   "type": "works/law-and-kingship"
+  },
+  {
+   "slug": "shattiwaza-treaty",
+   "label": "The Šuppiluliuma–Šattiwaza treaty",
+   "kind_label": "Work",
+   "blurb": "The Hittite king Šuppiluliuma I put the exiled Mittanian prince Šattiwaza on his murdered father’s throne and married him to a Hittite princess; the treaty’s divine witnesses include the Vedic gods Mitra, Varuṇa, Indra and the Nāsatyas.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "middle"
+   ],
+   "type": "works/law-and-kingship"
+  },
+  {
+   "slug": "lagash-riddles",
+   "label": "The Lagaš “riddles”",
+   "kind_label": "Work",
+   "blurb": "A tablet from Lagaš (c. 2400 BCE) lists entry after entry of “Its canal… its god… its fish… its snake…” without naming the subject: the earliest Sumerian riddles, or a school exercise.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic"
+   ],
+   "type": "works/literary"
+  },
+  {
+   "slug": "oil-omens",
+   "label": "Oil omens",
+   "kind_label": "Idea",
+   "blurb": "An Old Babylonian handbook in the British Museum (BM 22446) lists 72 omens read from oil dropped onto water in a cup: its direction, its rings and the side of the cup it touches foretell illness, war and birth.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian"
+   ],
+   "type": "ideas/divine-powers"
+  },
+  {
+   "slug": "shumma-alu",
+   "label": "Šumma ālu",
+   "kind_label": "Idea",
+   "blurb": "Assyrian omens from everyday life: ghosts crying out at night, red dogs in the palace, foxes in the square.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "neo-assyrian"
+   ],
+   "type": "ideas/divine-powers"
+  },
+  {
+   "slug": "shurpu-curses",
+   "label": "Šurpu curse lists",
+   "kind_label": "Idea",
+   "blurb": "Assyrian exorcists listed every hidden curse a sufferer might carry, from stolen meat to false weights, so it could be burned away.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "neo-assyrian"
+   ],
+   "type": "ideas/medicine-and-healing"
+  },
+  {
+   "slug": "mari-army-report",
+   "label": "Mari military report",
+   "kind_label": "Work",
+   "blurb": "A Mari officer tracks Ešnunna’s retreating army day by day and reports Babylon’s chiefs urging the allies to plunder.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian"
+   ],
+   "type": "works/law-and-kingship"
+  },
+  {
+   "slug": "oath-undoing-rituals",
+   "label": "Undoing oaths and witchcraft",
+   "kind_label": "Idea",
+   "blurb": "A healer’s tablet from Persian-era Babylon: the Evening, sister of Marduk, releases oaths, and amulets of hair and dust drive off fever.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "late"
+   ],
+   "type": "ideas/medicine-and-healing"
   }
  ],
  "collections": [
@@ -1007,5 +1117,18 @@
    "href": "/t/P480691.html",
    "count": "Susa · Old Akkadian"
   }
- ]
+ ],
+ "featured": {
+  "_doc": "Featured cards on the live root. A build without --featured-date shows these slugs (with optional card text in blurbs); --featured-date YYYY-MM-DD gives the date-seeded picks, as the daily preview routine does. publish_featured_home.py --promote-live writes promoted picks back here.",
+  "slugs": [
+   "apkallu",
+   "materia-medica",
+   "seven"
+  ],
+  "blurbs": {
+   "apkallu": "The apkallu are the seven sages of Mesopotamian tradition, wise figures of the time before the Flood, later shown as fish-cloaked, human-headed, or bird-headed guardians with a bucket and a cone.",
+   "materia-medica": "A table of the named plants, resins, minerals, and animal products in Mesopotamian medical recipes, with the modern identification of each name — secure, debated, unknown, or theorized.",
+   "seven": "A group of gods called the Sebettu, “the Seven,” written {d}imin-bi and kindred spellings, and often shown as a tight cluster of seven dots that later tradition identifies with the Pleiades (MUL.MUL, zappu)."
+  }
+ }
 }

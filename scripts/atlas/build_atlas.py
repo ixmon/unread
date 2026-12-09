@@ -413,6 +413,21 @@ def pick_og_source(media_dir: Path) -> Path | None:
     return jpgs[-1][1]
 
 
+def traditions_count() -> int:
+    """Number of rows in the written-traditions survey (traditions/data.py)."""
+    import importlib.util
+    import sys
+    tdir = str(HERE / "traditions")
+    sys.path.insert(0, tdir)  # data.py imports revisions.py from its own folder
+    try:
+        spec = importlib.util.spec_from_file_location("atlas_traditions_data", HERE / "traditions" / "data.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+    finally:
+        sys.path.remove(tdir)
+    return len(mod.ROWS)
+
+
 def today_et() -> datetime.date:
     return datetime.datetime.now(FEATURED_TZ).date()
 
@@ -548,13 +563,25 @@ def classify_articles(A: "Atlas", content: Path) -> tuple[list[str], list[str], 
     return illustrated, plain, bodies
 
 
-def render_featured(A: "Atlas", content: Path, day: datetime.date,
+def render_featured(A: "Atlas", content: Path, day: datetime.date | None,
                     n: int = FEATURED_COUNT) -> tuple[list[str], str]:
+    """Featured cards: date-seeded picks for `day`, or the pinned live picks
+    (atlas.json "featured" -> "slugs") when `day` is None."""
     illustrated, plain, bodies = classify_articles(A, content)
-    slugs = select_featured(illustrated, plain, day, n=n)
+    if day is None:
+        slugs = list(A.cfg.get("featured", {}).get("slugs") or [])
+        unknown = [s for s in slugs if s not in bodies]
+        if unknown:
+            fail(f"featured.slugs: unknown article(s) {unknown}")
+        if not slugs:
+            slugs = select_featured(illustrated, plain, today_et(), n=n)
+    else:
+        slugs = select_featured(illustrated, plain, day, n=n)
     by_slug = {a["slug"]: a for a in A.arts}
-    cards = [featured_card_html(A, by_slug[s], bodies[s]) for s in slugs]
-    return slugs, "\n".join(cards)
+    blurbs = (A.cfg.get("featured", {}).get("blurbs") or {}) if day is None else {}
+    cards = [featured_card_html(A, dict(by_slug[s], blurb=blurbs[s]) if s in blurbs else by_slug[s], bodies[s])
+             for s in slugs]
+    return slugs, "".join(cards)  # one line, as on the live root
 
 
 def replace_featured_grid(html: str, cards_html: str) -> str:
@@ -599,18 +626,21 @@ def main():
     ap.add_argument("--config", default=str(HERE / "atlas.json"))
     ap.add_argument("--sitemap", help="write a sitemap of every page (not page-N) here")
     ap.add_argument("--date", default=datetime.date.today().isoformat())
-    ap.add_argument("--featured-date", default=today_et().isoformat(),
-                    help="YYYY-MM-DD in America/New_York; seeds Featured picks (default: today)")
+    ap.add_argument("--featured-date", default=None,
+                    help="YYYY-MM-DD in America/New_York; seeds Featured picks "
+                         "(default: the pinned live picks in atlas.json featured.slugs, else today)")
     ap.add_argument("--only-root", action="store_true",
                     help="write only index.html; do not wipe OUT or rebuild other pages")
     a = ap.parse_args()
     root = a.root if a.root.endswith("/") else a.root + "/"
     if not root.startswith("/"):
         fail("--root must start with /")
-    try:
-        featured_date = datetime.date.fromisoformat(a.featured_date)
-    except ValueError:
-        fail(f"bad --featured-date {a.featured_date!r}")
+    featured_date = None
+    if a.featured_date is not None:
+        try:
+            featured_date = datetime.date.fromisoformat(a.featured_date)
+        except ValueError:
+            fail(f"bad --featured-date {a.featured_date!r}")
     content, out = Path(a.content), Path(a.out)
     A = Atlas(json.loads(Path(a.config).read_text(encoding="utf-8")), root, a.noindex, content)
     R = root
@@ -819,7 +849,13 @@ def main():
     if n != 1:
         fail("root h1")
     secs = []
-    secs.append(("traditions", "Traditions", [A.card(tr["label"], A.url(tid), A.n_articles(sum(1 for x in A.arts if A.matches(x, ("tradition", tid)))), tr.get("blurb", ""), tr.get("glyph", "")) for tid, tr in A.trads.items()]))
+    trad_cards = [A.card(tr["label"], A.url(tid), A.n_articles(sum(1 for x in A.arts if A.matches(x, ("tradition", tid)))), tr.get("blurb", ""), tr.get("glyph", "")) for tid, tr in A.trads.items()]
+    if (content / "articles" / "traditions.html").is_file():
+        # the survey page (traditions/data.py) leads the Traditions section
+        trad_cards.insert(0, A.card("Written traditions from Sumer to Gutenberg", A.url("traditions"),
+                                    f"{traditions_count()} traditions",
+                                    "A survey of writing traditions from the first cities of Sumer to around 1450."))
+    secs.append(("traditions", "Traditions", trad_cards))
     secs.append(("eras", "Eras", [A.card(e["label"], A.url(e["id"]), f"{A.n_articles(k)} · {e['dates']}") for e in A.cfg["eras"] if (k := sum(1 for x in A.arts if e["id"] in x["eras"]))]))
     secs.append(("types", "Types", [A.card(tp["label"], A.url(tp["id"]), A.n_articles(sum(1 for x in A.arts if A.under(x, tp))), tp.get("blurb", ""), tp.get("glyph", ""), tp.get("count_extra") or "") for tp in A.top_types]))
     secs.append(("collections", "Collections", col_cards))
@@ -845,7 +881,7 @@ def main():
     t = A.rewrite_links(t, "index")
     t = t.replace("Sumeripedia", A.brand)
     write(out, R, R, t, A)
-    print("featured " + featured_date.isoformat() + ": " + ", ".join(featured_slugs))
+    print("featured " + (featured_date.isoformat() if featured_date else "pinned") + ": " + ", ".join(featured_slugs))
 
     check_pages = [out / "index.html"] if a.only_root else list(out.rglob("*.html"))
     if a.noindex:
