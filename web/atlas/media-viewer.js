@@ -81,6 +81,7 @@
       webp: el.dataset.fullWebp,
       width: el.dataset.fullWidth,
       height: el.dataset.fullHeight,
+      thumb: imgEl,
     };
   };
 
@@ -149,6 +150,24 @@
     void current;
   };
 
+  const atlasRootFrom = (src) => {
+    if (!src) return "";
+    try {
+      const path = /^https?:/i.test(src) ? new URL(src, location.href).pathname : src;
+      const m = path.match(/^(?:\/preview)?\/atlas\//);
+      return m ? m[0] : "";
+    } catch (_) {
+      return "";
+    }
+  };
+
+  const resolveMediaUrl = (url, thumb) => {
+    if (!url || url.startsWith("/") || /^https?:/i.test(url)) return url;
+    const src = (thumb && (thumb.currentSrc || thumb.getAttribute("src") || "")) || "";
+    const root = atlasRootFrom(src) || "/atlas/";
+    return root + url.replace(/^\/+/, "");
+  };
+
   const loadLargest = (meta) => {
     busy = true;
     dialog.classList.add("is-busy");
@@ -163,8 +182,10 @@
     };
     img.onload = done;
     img.onerror = done;
-    if (meta.webp) sourceWebp.srcset = meta.webp;
-    img.src = meta.jpg;
+    const webp = resolveMediaUrl(meta.webp, meta.thumb);
+    const jpg = resolveMediaUrl(meta.jpg, meta.thumb);
+    if (webp) sourceWebp.srcset = webp;
+    img.src = jpg;
   };
 
   const render = () => {
