@@ -1112,6 +1112,17 @@
     "middle"
    ],
    "type": "ideas/social-life"
+  },
+  {
+   "slug": "berossus",
+   "label": "Berossus",
+   "kind_label": "Author",
+   "blurb": "Berossus, a Babylonian priest of Bel, wrote the Babyloniaca in Greek around 290–278 BCE for Antiochus I. The book is lost, but its ten kings before the flood and its flood hero Xisuthros survive in quotations, and George Smith’s reading of the Gilgamesh flood tablet in 1872 showed how closely they follow cuneiform sources.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "late"
+   ],
+   "type": "people/literary-figures"
   }
  ],
  "collections": [
