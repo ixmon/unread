@@ -1057,6 +1057,61 @@
     "late"
    ],
    "type": "ideas/medicine-and-healing"
+  },
+  {
+   "slug": "shumma-izbu",
+   "label": "Šumma izbu: lion-births",
+   "kind_label": "Work",
+   "blurb": "A Nineveh fragment of the Babylonian omen series of anomalous births, Šumma izbu, reads the future from lambs born with lion-like features, and ties some of them to Sargon and Naram-Sin of Akkad.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "neo-assyrian"
+   ],
+   "type": "ideas/divine-powers"
+  },
+  {
+   "slug": "kisurra-court",
+   "label": "A court at the gate of Ninurta",
+   "kind_label": "Work",
+   "blurb": "An early Old Babylonian record from Kisurra lists a panel of twelve, among them a general, a judge, a cook and a barber, who decided a case at the gate of Ninurta; the loser swore by Ninurta and King Sumu-abum.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian"
+   ],
+   "type": "works/law-and-kingship"
+  },
+  {
+   "slug": "kutalla-orchard-lawsuit",
+   "label": "The Kutalla orchard lawsuit (TS 58)",
+   "kind_label": "Work",
+   "blurb": "A lawsuit tablet from Tell Sifr records two hearings over one orchard: an adopted son’s claim under a royal decree, sworn at the gate of Ninmar, and a later challenge settled at the gate of Nanna. The model’s draft follows the story but turns the claim into destruction and the oath into a lion.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian"
+   ],
+   "type": "works/law-and-kingship"
+  },
+  {
+   "slug": "shemshara-letter",
+   "label": "Šamšī-Addu’s letter to Kuwari (Shemshara)",
+   "kind_label": "Work",
+   "blurb": "The largest letter in the Shemshara archive, from the Assyrian king Šamšī-Addu to the frontier governor Kuwari, lists a neighbour’s broken oaths and routes an envoy through the mountains before the snow. The model keeps the oaths and the road but loses several rulers’ names.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian"
+   ],
+   "type": "works/law-and-kingship"
+  },
+  {
+   "slug": "nuzi-women-lawsuit",
+   "label": "Tulpunnaya’s lawsuit at Nuzi",
+   "kind_label": "Work",
+   "blurb": "A Nuzi trial record in which three women are the parties and six men testify: Tulpunnaya claims Kisaya as an adopted daughter and daughter-in-law, and wins after her opponents shrink from the oath of the gods. The model sees a courtroom but turns Kisaya’s name into bridewealth.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "middle"
+   ],
+   "type": "ideas/social-life"
   }
  ],
  "collections": [
