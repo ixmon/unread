@@ -1,9 +1,28 @@
 package importer
 
-import "github.com/ixmon/unread/mcp/internal/policy"
+import (
+	"strings"
 
-// editionExpr is "tr.edition" when the source table has that column, else "''".
+	"github.com/ixmon/unread/mcp/internal/policy"
+)
+
+// editionExpr is "ifnull(tr.edition,'')" when the source table has that column, else "''".
 // These statements never select atf_segment or can_train.
+
+// englishCopy is the shape of the translations table for one snapshot.
+type englishCopy struct {
+	EditionExpr string
+	Pair        pairSQL
+}
+
+// pairSQL is which pair_tags columns this snapshot has.
+type pairSQL struct {
+	enabled   bool
+	status    bool
+	blocklist bool
+	etcsl     bool
+	effective bool
+}
 
 func lineInsertSQL() string {
 	return `
@@ -18,48 +37,177 @@ WHERE t.atf_allowed = 1
   AND l.source_id <> 'ebl'`
 }
 
-func humanInsertSQL(editionExpr string) string {
-	blob := "ifnull(tr.author,'') || ' ' || ifnull(tr.license,'') || ' ' || ifnull(tr.version,'') || ' ' || " + editionExpr
-	return `
-INSERT INTO english (rid, lid, line_ref, content, kind, model, model_version, label, author, license, eval_only, damage_class)
-SELECT t.rid, NULL, tr.line_ref, tr.content, 'human', '', '', '', tr.author, tr.license, 0, tr.damage_class
-FROM src.translations AS tr
-JOIN tablet AS t ON t.src = tr.source_id AND t.id = tr.text_id
-JOIN source AS s ON s.id = tr.source_id
-WHERE t.human_ok = 1
-  AND tr.author_type = 'human'
-  AND ifnull(tr.can_republish, 0) = 1
-  AND tr.source_id NOT IN ('ebl', 'hayden_pairs')
-  AND ifnull(s.can_republish_translation, 0) = 1
-  AND unread_hide_human_core(ifnull(tr.author,''), ifnull(tr.license,''), ifnull(tr.version,''), ` + editionExpr + `, ifnull(t.project,'')) = 0
-  AND NOT EXISTS (
-    SELECT 1 FROM author_rule AS r
-    WHERE r.mode = 'substr' AND instr(lower(` + blob + `), lower(r.pattern)) > 0
-  )
-  AND NOT EXISTS (
-    SELECT 1 FROM author_rule AS r
-    WHERE r.mode = 'word' AND unread_has_word(` + blob + `, r.pattern) = 1
-  )
-  AND (
-    tr.lang IS NULL OR trim(tr.lang) = ''
-    OR lower(tr.lang) IN ('en', 'eng', 'english')
-    OR lower(tr.lang) LIKE 'en-%'
-  )`
+func humanInsertSQL(c englishCopy) string {
+	return englishInsertSQL(c, false)
 }
 
-func machineInsertSQL() string {
-	return `
-INSERT INTO english (rid, lid, line_ref, content, kind, model, model_version, label, author, license, eval_only, damage_class)
-SELECT t.rid, NULL, tr.line_ref, tr.content, 'machine', ifnull(tr.author,''), ifnull(tr.version,''), ?, ifnull(tr.author,''), ifnull(tr.license,''), 0, tr.damage_class
-FROM src.translations AS tr
-JOIN tablet AS t ON t.src = tr.source_id AND t.id = tr.text_id
-WHERE t.machine_ok = 1
-  AND tr.author_type = 'model'
-  AND unread_hide_machine(tr.source_id, ifnull(tr.version,''), ifnull(tr.author,''), ifnull(tr.license,'')) = 0
+func machineInsertSQL(c englishCopy) string {
+	return englishInsertSQL(c, true)
+}
+
+func englishInsertSQL(c englishCopy, machine bool) string {
+	if c.EditionExpr == "" {
+		c.EditionExpr = "''"
+	}
+	cte := `
+WITH src_tr AS (
+  SELECT tr.id, tr.text_id, tr.source_id, tr.line_ref, tr.lang, tr.content,
+         tr.author_type, tr.author, tr.license, tr.can_republish, tr.version, tr.damage_class, ` +
+		editionSelect(c.EditionExpr) + `,
+         ` + rowProjectSQL(c.Pair) + ` AS rp
+  FROM src.translations AS tr
+),
+scored AS (
+  SELECT tr.id AS tr_id, ed.project AS project,
+    CASE
+      WHEN ed.project = tr.rp THEN 0
+      WHEN tr.rp <> '' AND ed.project LIKE tr.rp || '/%' THEN 1
+      WHEN tr.rp <> '' AND tr.rp LIKE ed.project || '/%' THEN 2
+      WHEN ed.catalogue = 1 THEN 3
+      ELSE 4
+    END AS rnk,
+    length(ed.project) AS plen
+  FROM src_tr AS tr
+  JOIN edition AS ed ON ed.src = tr.source_id AND ed.id = tr.text_id
+   AND (
+     (tr.rp <> '' AND (ed.project = tr.rp OR ed.project LIKE tr.rp || '/%' OR tr.rp LIKE ed.project || '/%'))
+     OR ed.catalogue = 1
+   )
+),
+picked AS (
+  SELECT s.tr_id, s.project
+  FROM scored AS s
+  WHERE s.rnk = (SELECT min(s2.rnk) FROM scored AS s2 WHERE s2.tr_id = s.tr_id)
+    AND s.plen = (
+      SELECT min(s3.plen) FROM scored AS s3
+      WHERE s3.tr_id = s.tr_id AND s3.rnk = s.rnk
+    )
+    AND s.project = (
+      SELECT min(s4.project) FROM scored AS s4
+      WHERE s4.tr_id = s.tr_id AND s4.rnk = s.rnk AND s4.plen = s.plen
+    )
+)`
+	kind := "human"
+	authorType := "human"
+	model := "''"
+	version := "''"
+	label := "''"
+	author := "tr.author"
+	license := "tr.license"
+	ok := "ed.human_ok = 1"
+	if machine {
+		kind = "machine"
+		authorType = "model"
+		model = "ifnull(tr.author,'')"
+		version = "ifnull(tr.version,'')"
+		label = "?"
+		author = "ifnull(tr.author,'')"
+		license = "ifnull(tr.license,'')"
+		ok = "ed.machine_ok = 1"
+	}
+	where := `
+WHERE ` + ok + `
+  AND tr.author_type = '` + authorType + `'
+  AND tr.source_id NOT IN ('ebl', 'hayden_pairs')
+  AND t.is_ebl = 0
+  AND t.etcsl_composite = 0
+  AND t.src NOT IN ('ebl', 'hayden_pairs')`
+	if !machine {
+		where += `
+  AND ifnull(tr.can_republish, 0) = 1
+  AND ifnull(s.can_republish_translation, 0) = 1
+  AND unread_hide_human_core(ifnull(tr.author,''), ifnull(tr.license,''), ifnull(tr.version,''), ` + c.EditionExpr + `, ifnull(ed.project,'')) = 0
+  AND NOT EXISTS (
+    SELECT 1 FROM author_rule AS r
+    WHERE r.mode = 'substr' AND instr(lower(` + authorBlob(c.EditionExpr) + `), lower(r.pattern)) > 0
+  )
+  AND NOT EXISTS (
+    SELECT 1 FROM author_rule AS r
+    WHERE r.mode = 'word' AND unread_has_word(` + authorBlob(c.EditionExpr) + `, r.pattern) = 1
+  )`
+	} else {
+		where += `
+  AND unread_hide_machine(tr.source_id, ifnull(tr.version,''), ifnull(tr.author,''), ifnull(tr.license,'')) = 0`
+	}
+	where += `
   AND (
     tr.lang IS NULL OR trim(tr.lang) = ''
     OR lower(tr.lang) IN ('en', 'eng', 'english')
     OR lower(tr.lang) LIKE 'en-%'
+  )` + pairDenySQL(c.Pair, !machine)
+	from := `
+FROM picked
+JOIN src_tr AS tr ON tr.id = picked.tr_id
+JOIN tablet AS t ON t.src = tr.source_id AND t.id = tr.text_id
+JOIN edition AS ed ON ed.src = t.src AND ed.id = t.id AND ed.project = picked.project
+`
+	if !machine {
+		from += `JOIN source AS s ON s.id = tr.source_id
+`
+	}
+	return cte + `
+INSERT INTO english (rid, lid, line_ref, content, kind, model, model_version, label, author, license, project, eval_only, damage_class)
+SELECT t.rid, NULL, tr.line_ref, tr.content, '` + kind + `', ` + model + `, ` + version + `, ` + label + `, ` + author + `, ` + license + `, ed.project, 0, tr.damage_class
+` + from + where
+}
+
+func editionSelect(editionExpr string) string {
+	if strings.Contains(editionExpr, "tr.edition") {
+		return "tr.edition"
+	}
+	return "'' AS edition"
+}
+
+func authorBlob(editionExpr string) string {
+	return "ifnull(tr.author,'') || ' ' || ifnull(tr.license,'') || ' ' || ifnull(tr.version,'') || ' ' || " + editionExpr
+}
+
+// rowProjectSQL is the translation's ORACC project.
+// pair_tags.edition_project wins, then a real licence_project path, then an
+// author credit of the form "ORACC project etcsri". Empty means the catalogue.
+func rowProjectSQL(p pairSQL) string {
+	parts := []string{}
+	if p.enabled {
+		parts = append(parts, `NULLIF(trim((SELECT p.edition_project FROM src.pair_tags AS p WHERE p.translation_id = tr.id AND trim(coalesce(p.edition_project,'')) <> '' LIMIT 1)), '')`)
+		parts = append(parts, `NULLIF(trim((SELECT p.licence_project FROM src.pair_tags AS p WHERE p.translation_id = tr.id AND trim(coalesce(p.licence_project,'')) <> '' AND instr(p.licence_project, ':') = 0 AND instr(p.licence_project, ' ') = 0 LIMIT 1)), '')`)
+	}
+	parts = append(parts, `CASE WHEN lower(tr.author) LIKE 'oracc project %' THEN NULLIF(trim(substr(tr.author, 15)), '') END`)
+	return "COALESCE(" + strings.Join(parts, ", ") + ", '')"
+}
+
+// pairDenySQL drops a row whose own pair_tags record fails a row rule.
+// Blocklist is human-only. ETCSL, restricted status, and NC apply to both.
+func pairDenySQL(p pairSQL, human bool) string {
+	if !p.enabled {
+		return ""
+	}
+	var conds []string
+	if human && p.blocklist {
+		conds = append(conds, "ifnull(p.blocklist,0) = 1")
+	}
+	if p.etcsl {
+		conds = append(conds, "ifnull(p.etcsl_composite,0) = 1")
+	}
+	if p.status {
+		conds = append(conds, `lower(replace(replace(trim(coalesce(p.licence_status,'')), '_', '-'), ' ', '-')) IN ('review','under-review','in-review','unverified','copyright-only','excluded','reserved')`)
+	}
+	if p.effective {
+		conds = append(conds, `unread_license_nc(coalesce(p.effective_licence,'')) = 1`)
+	}
+	if len(conds) == 0 {
+		return ""
+	}
+	return `
+  AND NOT EXISTS (
+    SELECT 1 FROM src.pair_tags AS p
+    WHERE p.translation_id = tr.id
+      AND (` + strings.Join(conds, " OR ") + `)
+      AND (
+        trim(coalesce(p.edition_project,'')) = ''
+        OR p.edition_project = ed.project
+        OR ed.project LIKE trim(p.edition_project) || '/%'
+        OR trim(p.edition_project) LIKE ed.project || '/%'
+      )
   )`
 }
 

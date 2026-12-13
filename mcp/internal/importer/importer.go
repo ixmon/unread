@@ -300,6 +300,19 @@ func importCorpus(ctx context.Context, dst, src *sql.DB, sets map[string]map[str
 	if err != nil {
 		return err
 	}
+	var pairs map[string][]tagRow
+	if feat, err := pairFeatures(src, "main"); err != nil {
+		return err
+	} else if feat.enabled {
+		pairs, err = loadPairEditions(src)
+		if err != nil {
+			return err
+		}
+	}
+	authors, err := loadAuthorProjects(src)
+	if err != nil {
+		return err
+	}
 	sources, err := loadSources(src)
 	if err != nil {
 		return err
@@ -335,6 +348,15 @@ INSERT INTO tablet(
 		return err
 	}
 	defer holdStmt.Close()
+	edStmt, err := tx.Prepare(`
+INSERT INTO edition(
+  src, id, project, catalogue, human_ok, machine_ok, blocklist, eval_only, etcsl, licence_status
+) VALUES (?,?,?,?,?,?,?,?,?,?)`)
+	if err != nil {
+		tx.Rollback()
+		return err
+	}
+	defer edStmt.Close()
 
 	n := 0
 	for rows.Next() {
@@ -355,23 +377,16 @@ INSERT INTO tablet(
 			return err
 		}
 		key := srcID + "\x00" + id
-		tag := tags[key]
-		srcInfo := sources[srcID]
-		project := firstNonEmpty(tag.licenceProject, tag.project, projectFromExtra(extra.String))
 		canonS := canon.String
-		var setNames []string
-		for _, name := range []string{policy.SetGate, policy.SetValSite, policy.SetValMix, policy.SetTestSiteFinal} {
-			if inSet(sets[name], id) || inSet(sets[name], canonS) {
-				setNames = append(setNames, name)
-			}
-		}
-		tagSets, err := parseStringList(tag.heldout)
+		plans, setNames, exclude, err := planEditions(
+			srcID, id, canonS, extra.String, tags[key], pairs[key], authors[key],
+			sources[srcID], regs[srcID], sets, etcsl, affected,
+		)
 		if err != nil {
 			tx.Rollback()
-			return fmt.Errorf("text_tags.heldout_id for %s/%s: %w", srcID, id, err)
+			return err
 		}
-		for _, name := range tagSets {
-			setNames = append(setNames, name)
+		for _, name := range setNames {
 			if id != "" {
 				if _, err := holdStmt.Exec(id, name); err != nil {
 					tx.Rollback()
@@ -385,36 +400,43 @@ INSERT INTO tablet(
 				}
 			}
 		}
-		dec := policy.DecideText(policy.TextInput{
-			SourceID:                srcID,
-			TextID:                  id,
-			CanonicalID:             canonS,
-			Project:                 project,
-			LicenceProject:          tag.licenceProject,
-			LicenceStatus:           tag.licenceStatus,
-			SourceLicense:           srcInfo.license,
-			CanRepublishATF:         srcInfo.atf,
-			CanRepublishTranslation: srcInfo.tr,
-			Blocklist:               tag.blocklist == 1,
-			EtcslComposite:          tag.etcsl == 1,
-			InEtcslList:             inSet(etcsl, id) || inSet(etcsl, canonS),
-			InAffected:              inSet(affected, id) || inSet(affected, canonS),
-			HeldoutSets:             setNames,
-			Registry:                regs[srcID],
-		})
-		if dec.Exclude {
+		if exclude {
 			continue
 		}
-		licenceStatus := tag.licenceStatus
+		var cat *editionPlan
+		for i := range plans {
+			if plans[i].catalogue {
+				cat = &plans[i]
+				break
+			}
+		}
+		if cat == nil || cat.dec.Exclude {
+			continue
+		}
+		dec := cat.dec
 		if _, err := stmt.Exec(
 			srcID, id, canon, designation, language, period, genre, prov,
-			museum, collection, objectType, lat, lon, project, licenceStatus,
+			museum, collection, objectType, lat, lon, cat.project, cat.tag.licenceStatus,
 			boolInt(dec.Blocklist), boolInt(dec.Etcsl), boolInt(dec.EvalOnly), boolInt(dec.Restricted),
 			boolInt(dec.AllowATF), boolInt(dec.AllowHuman), boolInt(dec.AllowMachine), boolInt(dec.IsEBL),
 			boolInt(dec.HeldOut), dec.HeldoutSets, dec.TextWithheld, lineCount,
 		); err != nil {
 			tx.Rollback()
 			return fmt.Errorf("insert tablet %s/%s: %w", srcID, id, err)
+		}
+		for _, pl := range plans {
+			if pl.dec.Exclude {
+				continue
+			}
+			if _, err := edStmt.Exec(
+				srcID, id, pl.project, boolInt(pl.catalogue),
+				boolInt(pl.dec.AllowHuman), boolInt(pl.dec.AllowMachine),
+				boolInt(pl.dec.Blocklist), boolInt(pl.dec.EvalOnly), boolInt(pl.dec.Etcsl),
+				pl.tag.licenceStatus,
+			); err != nil {
+				tx.Rollback()
+				return fmt.Errorf("insert edition %s/%s/%s: %w", srcID, id, pl.project, err)
+			}
 		}
 		n++
 		if n%100000 == 0 {
@@ -553,37 +575,6 @@ func copyRegistry(dst *sql.DB, regs map[string][]policy.Registry) error {
 	return nil
 }
 
-func loadTags(src *sql.DB) (map[string]tagRow, error) {
-	rows, err := src.Query(`
-SELECT source_id, text_id, project, licence_status, licence_project, heldout_id, blocklist, etcsl_composite
-FROM text_tags`)
-	if err != nil {
-		return nil, fmt.Errorf("text_tags: %w", err)
-	}
-	defer rows.Close()
-	out := map[string]tagRow{}
-	for rows.Next() {
-		var srcID, textID string
-		var project, status, licProject, heldout sql.NullString
-		var block, etcsl sql.NullInt64
-		if err := rows.Scan(&srcID, &textID, &project, &status, &licProject, &heldout, &block, &etcsl); err != nil {
-			return nil, err
-		}
-		key := srcID + "\x00" + textID
-		prev := out[key]
-		row := tagRow{
-			project:        firstNonEmpty(prev.project, project.String),
-			licenceProject: firstNonEmpty(prev.licenceProject, licProject.String),
-			licenceStatus:  stricterStatus(prev.licenceStatus, status.String),
-			heldout:        mergeHeldoutJSON(prev.heldout, heldout.String),
-			blocklist:      maxInt(prev.blocklist, int(block.Int64)),
-			etcsl:          maxInt(prev.etcsl, int(etcsl.Int64)),
-		}
-		out[key] = row
-	}
-	return out, rows.Err()
-}
-
 func maxInt(a, b int) int {
 	if a > b {
 		return a
@@ -651,12 +642,17 @@ func attachCopy(ctx context.Context, dst *sql.DB, snapshot, editionExpr string) 
 	if _, err := dst.Exec(lineInsertSQL()); err != nil {
 		return fmt.Errorf("copy lines: %w", err)
 	}
+	feat, err := pairFeatures(dst, "src")
+	if err != nil {
+		return err
+	}
+	copy := englishCopy{EditionExpr: editionExpr, Pair: feat}
 	log.Printf("copying allowed human English")
-	if _, err := dst.Exec(humanInsertSQL(editionExpr)); err != nil {
+	if _, err := dst.Exec(humanInsertSQL(copy)); err != nil {
 		return fmt.Errorf("copy human English: %w", err)
 	}
 	log.Printf("copying d871547 machine English")
-	if _, err := dst.Exec(machineInsertSQL(), machineLabelArg()); err != nil {
+	if _, err := dst.Exec(machineInsertSQL(copy), machineLabelArg()); err != nil {
 		return fmt.Errorf("copy machine English: %w", err)
 	}
 	return nil
@@ -726,29 +722,48 @@ WHERE EXISTS (
 	}
 
 	rows, err := db.Query(`
-SELECT e.kind, e.author, e.license, e.model_version, e.label, t.src, t.project,
-       t.human_ok, t.machine_ok, t.is_ebl, t.etcsl_composite, t.eval_only
-FROM english AS e JOIN tablet AS t ON t.rid = e.rid`)
+SELECT e.kind, e.author, e.license, e.model_version, e.label, e.project,
+       t.src, t.project, t.human_ok, t.machine_ok, t.is_ebl, t.etcsl_composite, t.eval_only,
+       ed.human_ok, ed.machine_ok, ed.eval_only, ed.catalogue
+FROM english AS e
+JOIN tablet AS t ON t.rid = e.rid
+LEFT JOIN edition AS ed ON ed.src = t.src AND ed.id = t.id AND ed.project = coalesce(e.project, '')`)
 	if err != nil {
 		return err
 	}
 	defer rows.Close()
 	for rows.Next() {
-		var kind, author, license, version, label, srcID, project string
+		var kind, author, license, version, label, srcID, tabletProject string
+		var rowProject sql.NullString
 		var humanOK, machineOK, isEBL, etcsl, evalOnly int
-		if err := rows.Scan(&kind, &author, &license, &version, &label, &srcID, &project, &humanOK, &machineOK, &isEBL, &etcsl, &evalOnly); err != nil {
+		var edHuman, edMachine, edEval, edCat sql.NullInt64
+		if err := rows.Scan(&kind, &author, &license, &version, &label, &rowProject, &srcID, &tabletProject, &humanOK, &machineOK, &isEBL, &etcsl, &evalOnly, &edHuman, &edMachine, &edEval, &edCat); err != nil {
 			return err
 		}
-		if isEBL == 1 || etcsl == 1 || evalOnly == 1 || srcID == "ebl" {
+		if isEBL == 1 || etcsl == 1 || srcID == "ebl" {
 			return fmt.Errorf("verifier: English on withheld tablet %s", srcID)
+		}
+		if !edHuman.Valid {
+			return fmt.Errorf("verifier: English row has no edition (src %s)", srcID)
+		}
+		project := rowProject.String
+		if project == "" {
+			project = tabletProject
+		}
+		onCatalogue := rowProject.String == "" || rowProject.String == tabletProject || edCat.Int64 == 1
+		if evalOnly == 1 && onCatalogue {
+			return fmt.Errorf("verifier: English on withheld tablet %s", srcID)
+		}
+		if edEval.Int64 == 1 {
+			return fmt.Errorf("verifier: English on a withheld edition (src %s)", srcID)
 		}
 		switch kind {
 		case "human":
-			if humanOK != 1 || policy.HideHuman(author, license, version, "", project, rules) {
+			if edHuman.Int64 != 1 || (onCatalogue && humanOK != 1) || policy.HideHuman(author, license, version, "", project, rules) {
 				return fmt.Errorf("verifier: human row failed policy (src %s author %q)", srcID, author)
 			}
 		case "machine":
-			if machineOK != 1 || policy.HideMachine(srcID, version, author, license) || label != policy.MachineLabel {
+			if edMachine.Int64 != 1 || (onCatalogue && machineOK != 1) || policy.HideMachine(srcID, version, author, license) || label != policy.MachineLabel {
 				return fmt.Errorf("verifier: machine row failed policy (src %s version %q)", srcID, version)
 			}
 		default:
@@ -807,6 +822,7 @@ func writeMeta(db *sql.DB, cfg Config, rules []policy.AuthorRule) error {
 		{"n_line", `SELECT COUNT(*) FROM line`},
 		{"n_human", `SELECT COUNT(*) FROM english WHERE kind='human'`},
 		{"n_machine", `SELECT COUNT(*) FROM english WHERE kind='machine'`},
+		{"n_tablets_gained_english", `SELECT COUNT(DISTINCT t.rid) FROM tablet AS t JOIN english AS e ON e.rid = t.rid WHERE trim(coalesce(e.project,'')) <> '' AND e.project <> coalesce(t.project,'')`},
 		{"n_article", `SELECT COUNT(*) FROM article`},
 		{"n_name", `SELECT COUNT(*) FROM name`},
 	} {

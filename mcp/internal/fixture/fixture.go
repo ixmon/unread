@@ -139,6 +139,7 @@ tr.human=1 AND ( t.project LIKE 'saao/%' OR t.project LIKE 'rinap/%'
 		"zzz-secret-eval-english", "zzz-secret-eval-atf", "zzz-secret-gate-pair", "zzz-secret-prov-id",
 		"zzz-secret-detached", "zzz-secret-history", "zzz-secret-de-human", "zzz-secret-custom-author",
 		"zzz-secret-content-file", "zzz-secret-content-file-atf", "zzz-secret-love-texts",
+		"zzz-secret-q377-literary", "zzz-secret-q377-saao", "zzz-secret-q377-etcsl",
 	}
 	c.Visible = []string{
 		"zzz-keep-atf-token", "zzz-keep-human-english", "zzz-keep-machine-english", "zzz-keep-unaligned",
@@ -152,6 +153,7 @@ tr.human=1 AND ( t.project LIKE 'saao/%' OR t.project LIKE 'rinap/%'
 		"zzz-keep-etcsri", "zzz-etcsri-atf", "zzz-keep-de-atf", "zzz-keep-empty-lang", "zzz-empty-lang-atf",
 		"zzz-keep-gate-text", "zzz-keep-valsite-text", "zzz-keep-valmix-text", "zzz-keep-taghold",
 		"zzz-para-extra", "zzz-ebl-designation-public", "zzz-fake-article-body", "zzfakedeity",
+		"zzz-q377-atf", "zzz-keep-etcsri-q377",
 	}
 
 	db := openSrc(t, c.Snapshot)
@@ -318,6 +320,16 @@ CREATE TABLE licence_registry (
   flags TEXT,
   PRIMARY KEY (source_id, project)
 );
+CREATE TABLE pair_tags (
+  translation_id INT,
+  source_id TEXT,
+  text_id TEXT,
+  edition_project TEXT,
+  licence_project TEXT,
+  licence_status TEXT,
+  blocklist INT,
+  etcsl_composite INT
+);
 CREATE TABLE translations_detached_edition_mismatch (id INTEGER PRIMARY KEY, content TEXT);
 CREATE TABLE lines_history (id INTEGER PRIMARY KEY, atf TEXT);
 `
@@ -359,6 +371,7 @@ func insertRegistry(t testing.TB, db *sql.DB) {
 		{"saao/rp", "oracc", "approved", "", 1},
 		{"rinap/x", "oracc", "approved", "", 1},
 		{"etcsri/proj", "oracc", "approved", "", 1},
+		{"epsd2/royal", "oracc", "approved", "", 1},
 		{"epsd2/literary", "oracc", "excluded", "NC-wording", 0},
 		{"ncsrc/proj", "ncsrc", "approved", "", 1},
 		{"ebl", "ebl", "excluded", "NC-wording", 0},
@@ -374,7 +387,13 @@ func insertRegistry(t testing.TB, db *sql.DB) {
 
 type tr struct {
 	kind, content, author, license, version, edition, lang, ref, segment string
+	project, pairStatus                                                  string
 	republish, train                                                     int
+}
+
+type extraTag struct {
+	project, status string
+	block, etcsl    int
 }
 
 func insertTexts(t testing.TB, db *sql.DB) {
@@ -385,6 +404,7 @@ func insertTexts(t testing.TB, db *sql.DB) {
 		lat, lon                                                                              float64
 		atf                                                                                   string
 		trs                                                                                   []tr
+		extras                                                                                []extraTag
 	}
 	human := func(content, author, license string, rep, train int) tr {
 		return tr{kind: "human", content: content, author: author, license: license, version: "cdli", lang: "en", ref: "obverse 1", republish: rep, train: train}
@@ -446,6 +466,32 @@ func insertTexts(t testing.TB, db *sql.DB) {
 		{src: "cdli", id: "ZZ-EMPTYLANG-1", project: "good/proj", status: "approved", atf: "zzz-empty-lang-atf", trs: []tr{{kind: "human", content: "zzz-keep-empty-lang", author: "Fake Scholar", license: "CC0", version: "cdli", lang: "", ref: "obverse 1", republish: 1}}},
 		{src: "cdli", id: "ZZ-CUSTOM-1", project: "good/proj", status: "approved", atf: "zzz-custom-atf", trs: []tr{human("zzz-secret-custom-author", "notes by zzbannedcredit", "CC0", 1, 0)}},
 		{src: "cdli", id: "ZZ-PARA-1", project: "good/proj", status: "approved", period: "Other Period", genre: "Other Genre", prov: "Other Place", language: "Akkadian", atf: "zzz-keep-atf-token zzz-para-extra"},
+		// One id, two ORACC projects. The catalogue is epsd2/royal and has no English.
+		// A sibling epsd2/literary tag is excluded, and saao/rp is blocklisted by project.
+		// Only etcsri/proj has human English that may be kept.
+		func() text {
+			keep := human("zzz-keep-etcsri-q377", "ORACC project etcsri", "CC BY-SA 3.0", 1, 0)
+			keep.project = "etcsri/proj"
+			keep.pairStatus = "approved"
+			blocked := human("zzz-secret-q377-saao", "Fake Scholar", "CC0", 1, 0)
+			blocked.project = "saao/rp"
+			blocked.pairStatus = "approved"
+			literary := human("zzz-secret-q377-literary", "Fake Scholar", "CC0", 1, 0)
+			literary.project = "epsd2/literary"
+			literary.pairStatus = "excluded"
+			etcslRow := human("zzz-secret-q377-etcsl", "etcsl note", "CC0", 1, 0)
+			etcslRow.project = "etcsri/proj"
+			etcslRow.pairStatus = "approved"
+			return text{
+				src: "oracc", id: "ZZ-Q377", project: "epsd2/royal", status: "approved", atf: "zzz-q377-atf",
+				extras: []extraTag{
+					{project: "saao/rp", status: "approved"},
+					{project: "epsd2/literary", status: "excluded"},
+					{project: "etcsri/proj", status: "approved"},
+				},
+				trs: []tr{blocked, literary, etcslRow, keep},
+			}
+		}(),
 	}
 	for _, tx := range texts {
 		if tx.language == "" {
@@ -463,13 +509,33 @@ VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
 			`{"project":"`+tx.project+`"}`)
 		exec(t, db, `INSERT INTO text_tags(source_id, text_id, canonical_id, project, licence_status, licence_project, heldout_id, blocklist, etcsl_composite) VALUES (?,?,?,?,?,?,?,?,?)`,
 			tx.src, tx.id, tx.id, tx.project, tx.status, tx.project, tx.heldout, tx.block, tx.etcsl)
+		for _, ex := range tx.extras {
+			exec(t, db, `INSERT INTO text_tags(source_id, text_id, canonical_id, project, licence_status, licence_project, heldout_id, blocklist, etcsl_composite) VALUES (?,?,?,?,?,?,?,?,?)`,
+				tx.src, tx.id, tx.id, ex.project, ex.status, ex.project, "[]", ex.block, ex.etcsl)
+		}
 		if tx.atf != "" {
 			exec(t, db, `INSERT INTO lines(text_id, source_id, seq, line_no, surface, lang, atf, atf_ascii) VALUES (?,?,?,?,?,?,?,?)`,
 				tx.id, tx.src, 1, "1", "obverse", "en", tx.atf, tx.atf)
 		}
 		for _, row := range tx.trs {
-			exec(t, db, `INSERT INTO translations(text_id, canonical_id, source_id, line_ref, lang, content, author_type, author, license, can_republish, version, atf_segment, can_train, edition) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
+			res, err := db.Exec(`INSERT INTO translations(text_id, canonical_id, source_id, line_ref, lang, content, author_type, author, license, can_republish, version, atf_segment, can_train, edition) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
 				tx.id, tx.id, tx.src, row.ref, row.lang, row.content, row.kind, row.author, row.license, row.republish, row.version, row.segment, row.train, row.edition)
+			if err != nil {
+				t.Fatal(err)
+			}
+			if row.project == "" {
+				continue
+			}
+			tid, err := res.LastInsertId()
+			if err != nil {
+				t.Fatal(err)
+			}
+			status := row.pairStatus
+			if status == "" {
+				status = "approved"
+			}
+			exec(t, db, `INSERT INTO pair_tags(translation_id, source_id, text_id, edition_project, licence_project, licence_status, blocklist, etcsl_composite) VALUES (?,?,?,?,?,?,?,?)`,
+				tid, tx.src, tx.id, row.project, row.project, status, 0, 0)
 		}
 	}
 }

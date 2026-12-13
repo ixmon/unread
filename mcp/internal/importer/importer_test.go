@@ -15,7 +15,9 @@ import (
 )
 
 func TestQueriesDoNotReadForbiddenColumns(t *testing.T) {
-	for _, q := range []string{lineInsertSQL(), humanInsertSQL("ifnull(tr.edition,'')"), humanInsertSQL("''"), machineInsertSQL()} {
+	plain := englishCopy{EditionExpr: "''"}
+	withEd := englishCopy{EditionExpr: "ifnull(tr.edition,'')", Pair: pairSQL{enabled: true, status: true, blocklist: true, etcsl: true, effective: true}}
+	for _, q := range []string{lineInsertSQL(), humanInsertSQL(withEd), humanInsertSQL(plain), machineInsertSQL(plain)} {
 		if strings.Contains(q, "atf_segment") || strings.Contains(q, "can_train") {
 			t.Fatalf("query reads a forbidden column:\n%s", q)
 		}
@@ -26,11 +28,14 @@ func TestQueriesDoNotReadForbiddenColumns(t *testing.T) {
 	if !strings.Contains(lineInsertSQL(), "atf_allowed = 1") || !strings.Contains(lineInsertSQL(), "source_id <> 'ebl'") {
 		t.Fatal("line copy must require atf_allowed and exclude eBL")
 	}
-	if !strings.Contains(humanInsertSQL("''"), "hayden_pairs") || !strings.Contains(humanInsertSQL("''"), "can_republish") {
+	if !strings.Contains(humanInsertSQL(plain), "hayden_pairs") || !strings.Contains(humanInsertSQL(plain), "can_republish") {
 		t.Fatal("human copy must apply source and can_republish gates")
 	}
-	if !strings.Contains(machineInsertSQL(), "unread_hide_machine") {
-		t.Fatal("machine copy must use HideMachine")
+	if !strings.Contains(humanInsertSQL(plain), "ed.human_ok = 1") || !strings.Contains(humanInsertSQL(plain), "ed.project") {
+		t.Fatal("human copy must follow each edition's project, not only the catalogue tablet")
+	}
+	if !strings.Contains(machineInsertSQL(plain), "unread_hide_machine") || !strings.Contains(machineInsertSQL(plain), "ed.machine_ok = 1") {
+		t.Fatal("machine copy must use HideMachine and the edition flag")
 	}
 }
 
@@ -113,6 +118,13 @@ func TestImportLicenseRules(t *testing.T) {
 	assertCount(t, db, 0, `SELECT COUNT(*) FROM english WHERE lower(author) LIKE '%wasserman%' OR lower(author) LIKE '%akklove%' OR lower(coalesce(content,'')) LIKE '%etcsl%'`)
 	assertCount(t, db, 1, `SELECT COUNT(*) FROM english WHERE content='zzz-keep-sealed-clerk'`)
 	assertCount(t, db, 1, `SELECT COUNT(*) FROM english WHERE content='zzz-keep-etcsri'`)
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM tablet WHERE id='ZZ-Q377' AND project='epsd2/royal' AND eval_only=0 AND atf_allowed=1 AND blocklist=0 AND etcsl_composite=0`)
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM line l JOIN tablet t ON t.rid=l.rid WHERE t.id='ZZ-Q377' AND l.atf LIKE '%zzz-q377-atf%'`)
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM english WHERE content='zzz-keep-etcsri-q377' AND project='etcsri/proj' AND author='ORACC project etcsri' AND license='CC BY-SA 3.0'`)
+	assertCount(t, db, 0, `SELECT COUNT(*) FROM english e JOIN tablet t ON t.rid=e.rid WHERE t.id='ZZ-Q377' AND coalesce(e.project,'')='epsd2/royal'`)
+	assertCount(t, db, 0, `SELECT COUNT(*) FROM english WHERE content IN ('zzz-secret-q377-literary','zzz-secret-q377-saao','zzz-secret-q377-etcsl')`)
+	assertCount(t, db, 1, `SELECT COUNT(DISTINCT t.rid) FROM tablet t JOIN english e ON e.rid=t.rid WHERE trim(coalesce(e.project,'')) <> '' AND e.project <> coalesce(t.project,'')`)
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM meta WHERE key='n_tablets_gained_english' AND value='1'`)
 	assertCount(t, db, 0, `SELECT COUNT(*) FROM heldout_ids WHERE tablet_id='zzz-secret-gate-pair' OR tablet_id='zzz-secret-prov-id' OR tablet_id='ZZ-NOT-FROM-THIS-KEY'`)
 	assertCount(t, db, 1, `SELECT COUNT(*) FROM heldout_ids WHERE tablet_id='ZZ-FINAL-1' AND set_name='test_site_final'`)
 	assertCount(t, db, 1, `SELECT COUNT(*) FROM name WHERE headword='zzfakedeity' AND pos='DN'`)

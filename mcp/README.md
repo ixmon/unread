@@ -64,6 +64,8 @@ A missing default for `-affected-ids` or `-blocklist-sql` is a warning. Any othe
 
 Known `etcsl_composite` ids in the Dec 9 snapshot, for documentation only (the importer reads the tag table, it does not hardcode these): `P262964`, `P345364`, `P345525`. Add further ETCSL-linked ids with `-etcsl-ids`.
 
+The same Q or P id can sit in more than one ORACC project. The tablet row stays the catalogue edition (`texts.extra_json.project`, otherwise that text's own project). Human and machine English from every other licensed project is kept on that tablet. Each English row stores its project, author, and license. License, blocklist, ETCSL, author-block, and held-out rules are applied to that row's project: an excluded or blocklisted sibling does not drop another project's English, and it does not inherit the catalogue project's permission. `etcsl_composite`, the etcsl id list, `affected-ids`, and `test_site_final` stay properties of the whole id. The import log line `n_tablets_gained_english` is how many tablets kept English from a project other than the catalogue project.
+
 ## Run the server
 
 Stdio is the default. Logging goes to stderr so it does not share the MCP stream.
@@ -119,8 +121,8 @@ All corpus tools are read-only. Empty text means the policy withheld it.
 
 | Tool | What it returns |
 | --- | --- |
-| `search_tablets` | Full-text search over ATF, English, and metadata. Filters: `period`, `genre`, `provenience`, `source`, `language`. `limit` default 20, max 50, plus `offset`. |
-| `get_tablet` | One tablet by id, canonical id, or museum number. ATF lines, human English when it can be displayed, machine English, source, period, genre, provenience, license, attribution, and CDLI / ORACC / eBL / site links. An ORACC link is included only for a real ORACC project (`saao/saa01`). An internal slug such as `src:cdli:human_en` is not used; a P-number is linked on CDLI. |
+| `search_tablets` | Full-text search over ATF, English, and metadata. Filters: `period`, `genre`, `provenience`, `source`, `language`. `limit` default 20, max 50, plus `offset`. Each hit includes `english_projects`, the project of each kept English row. |
+| `get_tablet` | One tablet by id, canonical id, or museum number. ATF lines, human English when it can be displayed, machine English, source, period, genre, provenience, license, attribution, and CDLI / ORACC / eBL / site links. Each English row includes its `project`. An ORACC link is included only for a real ORACC project (`saao/saa01`). An internal slug such as `src:cdli:human_en` is not used; a P-number is linked on CDLI. |
 | `find_names` | Person, god, and place lookup across the ORACC name lists and `god_links_seed.csv`, plus tablet attestations. `kind` is `person`, `god`, `place`, or `any`. |
 | `find_parallels` | Lines similar to an ATF line. SQL ranks a phrase match, then lines with every query token, by bm25. A larger pool is then reranked by character trigrams. |
 | `get_article` | One Atlas article by slug, with the full plain text and linked tablet ids. |
@@ -145,7 +147,8 @@ Display uses `can_republish`, not `can_train`. The importer applies every rule b
 | --- | --- | --- |
 | eBL (`source_id='ebl'` or `sources.can_republish_atf=0`) | Metadata and links only. No ATF, human English, or machine English. | `TestDecideText`, `TestImportLicenseRules`, `TestToolsHideLicensedText` |
 | ETCSL: `can_republish=0`, blocklist `etcsl` test, `etcsl_composite` tag, and the configurable `-etcsl-ids` list | No ATF and no English for composite and listed ids. A human row whose author, license, edition, or version contains `etcsl` is dropped; ATF stays. ETCSRI is kept, because `etcsri` does not contain `etcsl`. | `TestDecideText`, `TestHideHumanRules`, `TestImportLicenseRules`, `TestToolsHideLicensedText` |
-| `text_tags.blocklist` and `affected-ids.txt` | Human English dropped. ATF and d871547 machine English stay. | `TestImportLicenseRules`, `TestToolsHideLicensedText` |
+| `text_tags.blocklist` and `affected-ids.txt` | Human English dropped for that project. `affected-ids` drops human English for the whole id. ATF and d871547 machine English stay. | `TestImportLicenseRules`, `TestToolsHideLicensedText` |
+| Same id in more than one ORACC project | Catalogue project stays on the tablet. Each other project's English is kept or dropped on its own license, blocklist, ETCSL, and author rules. | `TestImportLicenseRules`, `TestToolsHideLicensedText` |
 | `blocklist.sql` predicate, re-applied to human rows: `saao/%`, `rinap/%`, author `Tadmor, Hayim & Yamada%`, `Novotny, Jamie & Jeffers%`, `Weiersh%Novotny%` | Human English dropped. ATF stays. | `TestHideHumanRules`, `TestImportLicenseRules` |
 | Author block: substring `Wasserman` and `AkkLove`, whole word `seal` (so "sealed" is kept), plus `-author-block` | Human English dropped. | `TestContainsWordSeal`, `TestDefaultAuthorRulesAlwaysPresent`, `TestAuthorRules`, `TestImportLicenseRules`, `TestToolsHideLicensedText` |
 | `hayden_pairs` | Human and machine English dropped. ATF stays when the source allows it. | `TestHideMachineRules`, `TestImportLicenseRules` |

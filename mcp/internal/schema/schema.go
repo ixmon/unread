@@ -67,6 +67,23 @@ CREATE TABLE tablet(
   UNIQUE (src, id)
 );
 
+-- edition is one ORACC project of a tablet. Tools must not select it.
+-- The tablet row is the catalogue project. English from other projects is
+-- stored on that tablet, and edition says whether each project may contribute.
+CREATE TABLE edition(
+  src TEXT NOT NULL,
+  id TEXT NOT NULL,
+  project TEXT NOT NULL DEFAULT '',
+  catalogue INTEGER NOT NULL DEFAULT 0,
+  human_ok INTEGER NOT NULL DEFAULT 0,
+  machine_ok INTEGER NOT NULL DEFAULT 0,
+  blocklist INTEGER NOT NULL DEFAULT 0,
+  eval_only INTEGER NOT NULL DEFAULT 0,
+  etcsl INTEGER NOT NULL DEFAULT 0,
+  licence_status TEXT,
+  PRIMARY KEY (src, id, project)
+);
+
 CREATE TABLE line(
   lid INTEGER PRIMARY KEY,
   rid INTEGER NOT NULL,
@@ -90,6 +107,7 @@ CREATE TABLE english(
   label TEXT,
   author TEXT,
   license TEXT,
+  project TEXT,
   eval_only INTEGER NOT NULL DEFAULT 0,
   damage_class TEXT
 );

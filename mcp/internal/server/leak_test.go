@@ -98,6 +98,17 @@ func TestToolsHideLicensedText(t *testing.T) {
 	if !strings.Contains(keepTablet, "https://unreadatlas.com/t/ZZ-KEEP-1") {
 		t.Fatalf("site link missing: %s", keepTablet)
 	}
+	q377 := call("get_tablet", map[string]any{"id": "ZZ-Q377"})
+	if !strings.Contains(q377, "zzz-keep-etcsri-q377") || !strings.Contains(q377, "etcsri/proj") || !strings.Contains(q377, "ORACC project etcsri") {
+		t.Fatalf("second-project English missing from get_tablet: %s", q377)
+	}
+	if !strings.Contains(q377, "zzz-q377-atf") || !strings.Contains(q377, "epsd2/royal") {
+		t.Fatalf("catalogue tablet missing from get_tablet: %s", q377)
+	}
+	q377search := call("search_tablets", map[string]any{"query": "zzz-keep-etcsri-q377", "limit": 5})
+	if !strings.Contains(q377search, "ZZ-Q377") || !strings.Contains(q377search, "etcsri/proj") {
+		t.Fatalf("search did not show the English project: %s", q377search)
+	}
 	ebl := call("get_tablet", map[string]any{"id": "ZZ-EBL-1"})
 	if !strings.Contains(ebl, "zzz-ebl-designation-public") || !strings.Contains(ebl, "https://www.ebl.lmu.de/") {
 		t.Fatalf("eBL metadata missing: %s", ebl)

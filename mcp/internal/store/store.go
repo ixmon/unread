@@ -82,27 +82,28 @@ type Links struct {
 
 // Summary is a tablet without its lines.
 type Summary struct {
-	Source        string  `json:"source"`
-	ID            string  `json:"id"`
-	CanonicalID   string  `json:"canonical_id,omitempty"`
-	Designation   string  `json:"designation,omitempty"`
-	MuseumNo      string  `json:"museum_no,omitempty"`
-	Language      string  `json:"language,omitempty"`
-	Period        string  `json:"period,omitempty"`
-	Genre         string  `json:"genre,omitempty"`
-	Provenience   string  `json:"provenience,omitempty"`
-	Project       string  `json:"project,omitempty"`
-	LicenceStatus string  `json:"licence_status,omitempty"`
-	License       string  `json:"license,omitempty"`
-	Attribution   string  `json:"attribution,omitempty"`
-	Blocklist     bool    `json:"blocklist"`
-	EvalOnly      bool    `json:"eval_only"`
-	Restricted    bool    `json:"restricted"`
-	IsEBL         bool    `json:"is_ebl"`
-	TextWithheld  string  `json:"text_withheld,omitempty"`
-	NLines        int     `json:"n_lines"`
-	Lat           float64 `json:"lat,omitempty"`
-	Lon           float64 `json:"lon,omitempty"`
+	Source          string   `json:"source"`
+	ID              string   `json:"id"`
+	CanonicalID     string   `json:"canonical_id,omitempty"`
+	Designation     string   `json:"designation,omitempty"`
+	MuseumNo        string   `json:"museum_no,omitempty"`
+	Language        string   `json:"language,omitempty"`
+	Period          string   `json:"period,omitempty"`
+	Genre           string   `json:"genre,omitempty"`
+	Provenience     string   `json:"provenience,omitempty"`
+	Project         string   `json:"project,omitempty"`
+	LicenceStatus   string   `json:"licence_status,omitempty"`
+	License         string   `json:"license,omitempty"`
+	Attribution     string   `json:"attribution,omitempty"`
+	Blocklist       bool     `json:"blocklist"`
+	EvalOnly        bool     `json:"eval_only"`
+	Restricted      bool     `json:"restricted"`
+	IsEBL           bool     `json:"is_ebl"`
+	TextWithheld    string   `json:"text_withheld,omitempty"`
+	NLines          int      `json:"n_lines"`
+	Lat             float64  `json:"lat,omitempty"`
+	Lon             float64  `json:"lon,omitempty"`
+	EnglishProjects []string `json:"english_projects,omitempty"`
 }
 
 // HumanLine is a displayable human English row.
@@ -110,6 +111,7 @@ type HumanLine struct {
 	Content string `json:"content"`
 	Author  string `json:"author,omitempty"`
 	License string `json:"license,omitempty"`
+	Project string `json:"project,omitempty"`
 	LineRef string `json:"line_ref,omitempty"`
 }
 
@@ -118,6 +120,7 @@ type MachineLine struct {
 	Content      string `json:"content"`
 	Label        string `json:"label"`
 	ModelVersion string `json:"model_version,omitempty"`
+	Project      string `json:"project,omitempty"`
 	LineRef      string `json:"line_ref,omitempty"`
 }
 
@@ -174,6 +177,7 @@ type TabletView struct {
 	NLines           int           `json:"n_lines"`
 	Lat              float64       `json:"lat,omitempty"`
 	Lon              float64       `json:"lon,omitempty"`
+	EnglishProjects  []string      `json:"english_projects,omitempty"`
 	Collection       string        `json:"collection,omitempty"`
 	ObjectType       string        `json:"object_type,omitempty"`
 	Links            Links         `json:"links"`
@@ -194,9 +198,42 @@ func (e Edition) view() TabletView {
 		License: e.License, Attribution: e.Attribution, Blocklist: e.Blocklist,
 		EvalOnly: e.EvalOnly, Restricted: e.Restricted, IsEBL: e.IsEBL, TextWithheld: e.TextWithheld,
 		NLines: e.NLines, Lat: e.Lat, Lon: e.Lon, Collection: e.Collection, ObjectType: e.ObjectType,
-		Links: e.Links, Lines: e.Lines, UnalignedHuman: e.UnalignedHuman, UnalignedMachine: e.UnalignedMachine,
+		EnglishProjects: englishProjectsOf(e),
+		Links:           e.Links, Lines: e.Lines, UnalignedHuman: e.UnalignedHuman, UnalignedMachine: e.UnalignedMachine,
 		LinesTruncated: e.LinesTruncated,
 	}
+}
+
+func englishProjectsOf(e Edition) []string {
+	seen := map[string]struct{}{}
+	var out []string
+	add := func(p string) {
+		p = strings.TrimSpace(p)
+		if p == "" {
+			return
+		}
+		if _, ok := seen[p]; ok {
+			return
+		}
+		seen[p] = struct{}{}
+		out = append(out, p)
+	}
+	for _, ln := range e.Lines {
+		for _, h := range ln.Human {
+			add(h.Project)
+		}
+		for _, m := range ln.Machine {
+			add(m.Project)
+		}
+	}
+	for _, h := range e.UnalignedHuman {
+		add(h.Project)
+	}
+	for _, m := range e.UnalignedMachine {
+		add(m.Project)
+	}
+	sort.Strings(out)
+	return out
 }
 
 // SearchQuery is a paginated corpus search.
@@ -246,15 +283,63 @@ func (s *Store) SearchTablets(ctx context.Context, q SearchQuery) (SearchResult,
 	if err != nil {
 		return out, err
 	}
-	defer rows.Close()
+	var rids []int64
 	for rows.Next() {
 		ed, err := scanEdition(rows)
 		if err != nil {
+			rows.Close()
 			return out, err
 		}
 		out.Tablets = append(out.Tablets, ed.Summary)
+		rids = append(rids, ed.rid)
 	}
-	return out, rows.Err()
+	err = rows.Err()
+	rows.Close()
+	if err != nil {
+		return out, err
+	}
+	if err := s.attachEnglishProjects(ctx, out.Tablets, rids); err != nil {
+		return out, err
+	}
+	return out, nil
+}
+
+func (s *Store) attachEnglishProjects(ctx context.Context, tablets []Summary, rids []int64) error {
+	if len(rids) == 0 {
+		return nil
+	}
+	ph := make([]string, len(rids))
+	args := make([]any, len(rids))
+	for i, id := range rids {
+		ph[i] = "?"
+		args[i] = id
+	}
+	rows, err := s.db.QueryContext(ctx, `
+SELECT rid, project FROM english
+WHERE rid IN (`+strings.Join(ph, ",")+`) AND trim(coalesce(project,'')) <> ''
+GROUP BY rid, project ORDER BY project`, args...)
+	if err != nil {
+		return err
+	}
+	defer rows.Close()
+	by := map[int64][]string{}
+	for rows.Next() {
+		var rid int64
+		var project string
+		if err := rows.Scan(&rid, &project); err != nil {
+			return err
+		}
+		by[rid] = append(by[rid], project)
+	}
+	if err := rows.Err(); err != nil {
+		return err
+	}
+	for i := range tablets {
+		if ps := by[rids[i]]; len(ps) > 0 {
+			tablets[i].EnglishProjects = ps
+		}
+	}
+	return nil
 }
 
 func tabletFilters(q SearchQuery, fts string) (string, []any) {
@@ -330,41 +415,47 @@ WHERE (t.id = ? OR t.canonical_id = ? OR t.museum_no = ?)`
 func (s *Store) fillEdition(ctx context.Context, ed *Edition) error {
 	ed.Links = CanonicalLinks(ed.Source, ed.ID, ed.CanonicalID, ed.Project, ed.IsEBL)
 	ed.Lines = []LineOut{}
-	showText := ed.atfAllowed && !ed.IsEBL && !ed.etcsl && ed.Source != "ebl" && !ed.EvalOnly && ed.TextWithheld != "etcsl"
-	if !showText {
+	// eBL, ETCSL, and a closed ATF source have no servable text. A catalogue
+	// project that is eval_only still hides its own ATF, but English from a
+	// different licensed project on the same id can be shown.
+	textClosed := ed.IsEBL || ed.etcsl || ed.Source == "ebl" || ed.TextWithheld == "etcsl" || ed.TextWithheld == "ebl" || ed.TextWithheld == "atf_closed"
+	if textClosed {
 		return nil
 	}
-	rows, err := s.db.QueryContext(ctx, `
+	byLid := map[int64]int{}
+	if ed.atfAllowed && !ed.EvalOnly {
+		rows, err := s.db.QueryContext(ctx, `
 SELECT lid, seq, line_no, surface, lang, atf, atf_ascii
 FROM line WHERE rid = ? ORDER BY seq, lid LIMIT 4001`, ed.rid)
-	if err != nil {
-		return err
-	}
-	defer rows.Close()
-	byLid := map[int64]int{}
-	for rows.Next() {
-		var lid int64
-		var seq sql.NullInt64
-		var lineNo, surface, lang, atf, ascii sql.NullString
-		if err := rows.Scan(&lid, &seq, &lineNo, &surface, &lang, &atf, &ascii); err != nil {
+		if err != nil {
 			return err
 		}
-		if len(ed.Lines) >= 4000 {
-			ed.LinesTruncated = true
-			continue
+		for rows.Next() {
+			var lid int64
+			var seq sql.NullInt64
+			var lineNo, surface, lang, atf, ascii sql.NullString
+			if err := rows.Scan(&lid, &seq, &lineNo, &surface, &lang, &atf, &ascii); err != nil {
+				rows.Close()
+				return err
+			}
+			if len(ed.Lines) >= 4000 {
+				ed.LinesTruncated = true
+				continue
+			}
+			ed.Lines = append(ed.Lines, LineOut{
+				Seq: int(seq.Int64), LineNo: lineNo.String, Surface: surface.String,
+				Lang: lang.String, ATF: atf.String, ATFASCII: ascii.String,
+			})
+			byLid[lid] = len(ed.Lines) - 1
 		}
-		ed.Lines = append(ed.Lines, LineOut{
-			Seq: int(seq.Int64), LineNo: lineNo.String, Surface: surface.String,
-			Lang: lang.String, ATF: atf.String, ATFASCII: ascii.String,
-		})
-		byLid[lid] = len(ed.Lines) - 1
+		err = rows.Err()
+		rows.Close()
+		if err != nil {
+			return err
+		}
 	}
-	if err := rows.Err(); err != nil {
-		return err
-	}
-	rows.Close()
 	erows, err := s.db.QueryContext(ctx, `
-SELECT lid, line_ref, content, kind, model_version, author, license
+SELECT lid, line_ref, content, kind, model_version, author, license, project
 FROM english WHERE rid = ?`, ed.rid)
 	if err != nil {
 		return err
@@ -372,16 +463,17 @@ FROM english WHERE rid = ?`, ed.rid)
 	defer erows.Close()
 	for erows.Next() {
 		var lid sql.NullInt64
-		var ref, content, kind, version, author, license sql.NullString
-		if err := erows.Scan(&lid, &ref, &content, &kind, &version, &author, &license); err != nil {
+		var ref, content, kind, version, author, license, project sql.NullString
+		if err := erows.Scan(&lid, &ref, &content, &kind, &version, &author, &license, &project); err != nil {
 			return err
 		}
+		rowProject := strings.TrimSpace(project.String)
 		switch kind.String {
 		case "human":
-			if !ed.humanOK || ed.Blocklist || policy.HideHuman(author.String, license.String, version.String, "", ed.Project, s.rules) {
+			if !showHuman(ed, author.String, license.String, version.String, rowProject, s.rules) {
 				continue
 			}
-			h := HumanLine{Content: content.String, Author: author.String, License: license.String, LineRef: ref.String}
+			h := HumanLine{Content: content.String, Author: author.String, License: license.String, Project: rowProject, LineRef: ref.String}
 			if lid.Valid {
 				if i, ok := byLid[lid.Int64]; ok {
 					ed.Lines[i].Human = append(ed.Lines[i].Human, h)
@@ -390,10 +482,10 @@ FROM english WHERE rid = ?`, ed.rid)
 			}
 			ed.UnalignedHuman = append(ed.UnalignedHuman, h)
 		case "machine":
-			if !ed.machineOK || policy.HideMachine(ed.Source, version.String, author.String, license.String) {
+			if !showMachine(ed, ed.Source, version.String, author.String, license.String, rowProject) {
 				continue
 			}
-			m := MachineLine{Content: content.String, Label: policy.MachineLabel, ModelVersion: version.String, LineRef: ref.String}
+			m := MachineLine{Content: content.String, Label: policy.MachineLabel, ModelVersion: version.String, Project: rowProject, LineRef: ref.String}
 			if lid.Valid {
 				if i, ok := byLid[lid.Int64]; ok {
 					ed.Lines[i].Machine = append(ed.Lines[i].Machine, m)
@@ -404,6 +496,28 @@ FROM english WHERE rid = ?`, ed.rid)
 		}
 	}
 	return erows.Err()
+}
+
+func showHuman(ed *Edition, author, license, version, rowProject string, rules []policy.AuthorRule) bool {
+	project := rowProject
+	if project == "" {
+		project = ed.Project
+	}
+	if project == ed.Project && (!ed.humanOK || ed.Blocklist || ed.EvalOnly) {
+		return false
+	}
+	return !policy.HideHuman(author, license, version, "", project, rules)
+}
+
+func showMachine(ed *Edition, source, version, author, license, rowProject string) bool {
+	project := rowProject
+	if project == "" {
+		project = ed.Project
+	}
+	if project == ed.Project && (!ed.machineOK || ed.EvalOnly) {
+		return false
+	}
+	return !policy.HideMachine(source, version, author, license)
 }
 
 // CanonicalLinks builds CDLI, ORACC, eBL, and site URLs. It does not invent
