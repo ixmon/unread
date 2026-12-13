@@ -7,7 +7,7 @@ Two binaries:
 | Binary | Role |
 | --- | --- |
 | `unread-import` | Reads the Dec 9 corpus snapshot and the side files below, and writes one `unread.sqlite` with FTS5 indexes. |
-| `unread-mcp` | Serves that database over stdio, or over streamable HTTP bound to localhost. |
+| `unread-mcp` | Serves that database over stdio, or over streamable HTTP. HTTP binds localhost unless `-allow-lan` is set. |
 
 Both are pure Go (`modernc.org/sqlite`, `CGO_ENABLED=0`) and cross-compile for `linux/amd64` and `linux/arm64` (DGX Spark). The MCP SDK is `github.com/modelcontextprotocol/go-sdk`.
 
@@ -72,11 +72,27 @@ Stdio is the default. Logging goes to stderr so it does not share the MCP stream
 ./unread-mcp -db /home/darkstar/cursor/unread-db/unread.sqlite
 ```
 
-Streamable HTTP listens on localhost only. `:8765` and `8765` become `127.0.0.1:8765`. Any other host is rejected.
+Streamable HTTP listens on localhost only unless `-allow-lan` is set. `:8765` and `8765` become `127.0.0.1:8765`. Any other host is rejected.
 
 ```sh
 ./unread-mcp -db /home/darkstar/cursor/unread-db/unread.sqlite -http 127.0.0.1:8765
 ```
+
+### Container on a LAN host
+
+`-allow-lan` allows a bind such as `0.0.0.0`. Startup logs a warning that the server is reachable beyond localhost. The database is still opened read-only, and `translate` stays off unless `-enable-translate` is set. Publish the port on one host address, and mount the database read-only:
+
+```sh
+docker run --rm \
+  -p 10.11.12.35:8766:8766 \
+  -v /home/darkstar/cursor/unread-db/unread.sqlite:/data/unread.sqlite:ro \
+  unread-mcp \
+  -db /data/unread.sqlite \
+  -http 0.0.0.0:8766 \
+  -allow-lan
+```
+
+`unread-mcp` in that command is the container image. Inside the container the process listens on `0.0.0.0:8766`. The host publishes that port only on `10.11.12.35`.
 
 `-api-keys` is a comma-separated allowlist, checked before the x402 hook. On HTTP send `X-API-Key` or `Authorization: Bearer`. An empty allowlist leaves the server open. Stdio has no HTTP headers, so the local process is allowed even when an allowlist is set; the x402 hook still runs. This version's x402 hook allows everyone. There is no payment layer.
 
@@ -144,7 +160,7 @@ Display uses `can_republish`, not `can_train`. The importer applies every rule b
 | Atlas `love-texts` pages | Not ingested. | `TestImportLicenseRules` |
 | Non-English human rows (`de`, and anything other than `en` / `eng` / `english` / `en-*`) | Dropped. An empty language is kept. | `TestImportLicenseRules` |
 | Rows inserted after import that the policy would hide (eBL line, Wasserman, etcsl, non-d871547 machine) | Hidden again at read time. | `TestToolsHideLicensedText` |
-| API-key allowlist before x402; HTTP bound to localhost | Access hook, no payment in this version. | `TestAllowlistBeforeX402`, `TestListenAddr` |
+| API-key allowlist before x402; HTTP bound to localhost unless `-allow-lan` | Access hook, no payment in this version. | `TestAllowlistBeforeX402`, `TestListenAddr`, `TestListenAddrAllowLAN` |
 | stdio MCP | `initialize`, tool list, search, eBL get, disabled translate. | `TestStdioSmoke` |
 
 Policy version stored in the database: `2026-12-13.1`.

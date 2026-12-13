@@ -4,6 +4,7 @@ import (
 	"context"
 	"errors"
 	"net/http"
+	"strings"
 	"testing"
 )
 
@@ -49,19 +50,51 @@ func TestAllowlistBeforeX402(t *testing.T) {
 }
 
 func TestListenAddr(t *testing.T) {
-	got, err := NormalizeListenAddr(":8765")
+	got, err := NormalizeListenAddr(":8765", false)
 	if err != nil || got != "127.0.0.1:8765" {
 		t.Fatalf("%s %v", got, err)
 	}
-	got, err = NormalizeListenAddr("8765")
+	got, err = NormalizeListenAddr("8765", false)
 	if err != nil || got != "127.0.0.1:8765" {
 		t.Fatalf("%s %v", got, err)
 	}
-	got, err = NormalizeListenAddr("localhost:9")
+	got, err = NormalizeListenAddr("localhost:9", false)
 	if err != nil || got != "127.0.0.1:9" {
 		t.Fatalf("%s %v", got, err)
 	}
-	if _, err := NormalizeListenAddr("0.0.0.0:8765"); err == nil {
-		t.Fatal("non-localhost bind should fail")
+	if _, err := NormalizeListenAddr("0.0.0.0:8766", false); err == nil {
+		t.Fatal("0.0.0.0 should fail without -allow-lan")
+	}
+	if _, err := NormalizeListenAddr("10.11.12.35:8766", false); err == nil {
+		t.Fatal("a LAN address should fail without -allow-lan")
+	}
+	if msg := LANBindWarning("127.0.0.1:8765"); msg != "" {
+		t.Fatalf("loopback warning %q", msg)
+	}
+}
+
+func TestListenAddrAllowLAN(t *testing.T) {
+	got, err := NormalizeListenAddr("0.0.0.0:8766", true)
+	if err != nil || got != "0.0.0.0:8766" {
+		t.Fatalf("%s %v", got, err)
+	}
+	got, err = NormalizeListenAddr("10.11.12.35:8766", true)
+	if err != nil || got != "10.11.12.35:8766" {
+		t.Fatalf("%s %v", got, err)
+	}
+	got, err = NormalizeListenAddr("[::]:8766", true)
+	if err != nil || got != "[::]:8766" {
+		t.Fatalf("%s %v", got, err)
+	}
+	got, err = NormalizeListenAddr(":8765", true)
+	if err != nil || got != "127.0.0.1:8765" {
+		t.Fatalf("bare port still loopback: %s %v", got, err)
+	}
+	msg := LANBindWarning("0.0.0.0:8766")
+	if msg == "" || !strings.Contains(msg, "reachable beyond localhost") {
+		t.Fatalf("warning %q", msg)
+	}
+	if msg := LANBindWarning("127.0.0.1:8765"); msg != "" {
+		t.Fatalf("loopback warning %q", msg)
 	}
 }

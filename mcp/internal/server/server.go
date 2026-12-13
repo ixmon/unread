@@ -135,9 +135,11 @@ func (a *App) translate(ctx context.Context, _ *mcp.CallToolRequest, in translat
 	return nil, res, err
 }
 
-// NormalizeListenAddr binds streamable HTTP to localhost.
-// "8765" and ":8765" become "127.0.0.1:8765". Other hosts are rejected.
-func NormalizeListenAddr(addr string) (string, error) {
+// NormalizeListenAddr returns the address streamable HTTP should bind.
+// "8765" and ":8765" become "127.0.0.1:8765".
+// With allowLAN false, any other host is rejected.
+// With allowLAN true, any host is accepted, including 0.0.0.0.
+func NormalizeListenAddr(addr string, allowLAN bool) (string, error) {
 	addr = strings.TrimSpace(addr)
 	if addr == "" {
 		return "", fmt.Errorf("empty HTTP address")
@@ -155,10 +157,29 @@ func NormalizeListenAddr(addr string) (string, error) {
 	case "::1":
 		host = "::1"
 	default:
-		return "", fmt.Errorf("HTTP listens on localhost only, not %s", host)
+		if !allowLAN {
+			return "", fmt.Errorf("HTTP listens on localhost only, not %s; pass -allow-lan to bind other addresses", host)
+		}
 	}
 	if port == "" {
 		return "", fmt.Errorf("HTTP address needs a port")
 	}
 	return net.JoinHostPort(host, port), nil
+}
+
+// LANBindWarning is the startup warning for a listener that is not loopback.
+// An empty string means the address stays on localhost.
+func LANBindWarning(addr string) string {
+	host, _, err := net.SplitHostPort(addr)
+	if err != nil {
+		return ""
+	}
+	switch strings.ToLower(host) {
+	case "", "localhost", "127.0.0.1", "::1":
+		return ""
+	}
+	if ip := net.ParseIP(host); ip != nil && ip.IsLoopback() {
+		return ""
+	}
+	return "warning: -allow-lan is set; unread-atlas MCP on http://" + addr + "/ is reachable beyond localhost"
 }
