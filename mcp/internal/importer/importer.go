@@ -283,6 +283,7 @@ func hasColumn(db *sql.DB, table, col string) (bool, error) {
 type tagRow struct {
 	project, licenceProject, licenceStatus, heldout string
 	blocklist, etcsl                                int
+	authorOnly                                      bool
 }
 
 func importCorpus(ctx context.Context, dst, src *sql.DB, sets map[string]map[string]struct{}, etcsl, affected map[string]struct{}) error {
@@ -350,8 +351,8 @@ INSERT INTO tablet(
 	defer holdStmt.Close()
 	edStmt, err := tx.Prepare(`
 INSERT INTO edition(
-  src, id, project, catalogue, human_ok, machine_ok, blocklist, eval_only, etcsl, licence_status
-) VALUES (?,?,?,?,?,?,?,?,?,?)`)
+  src, id, project, catalogue, human_ok, machine_ok, blocklist, eval_only, etcsl, licence_status, author_only
+) VALUES (?,?,?,?,?,?,?,?,?,?,?)`)
 	if err != nil {
 		tx.Rollback()
 		return err
@@ -432,7 +433,7 @@ INSERT INTO edition(
 				srcID, id, pl.project, boolInt(pl.catalogue),
 				boolInt(pl.dec.AllowHuman), boolInt(pl.dec.AllowMachine),
 				boolInt(pl.dec.Blocklist), boolInt(pl.dec.EvalOnly), boolInt(pl.dec.Etcsl),
-				pl.tag.licenceStatus,
+				pl.tag.licenceStatus, boolInt(pl.tag.authorOnly),
 			); err != nil {
 				tx.Rollback()
 				return fmt.Errorf("insert edition %s/%s/%s: %w", srcID, id, pl.project, err)

@@ -20,7 +20,8 @@ type editionPlan struct {
 // The catalogue project is the tablet row. Other projects do not tighten it,
 // and they do not inherit its permission. test_site_final still drops the id.
 // etcsl_composite and the etcsl id list stay text-level. Blocklist and registry
-// status stay on the project they belong to. affected-ids stays text-level.
+// status stay on the project they belong to. affected-ids blocks the catalogue
+// and pair editions. An author credit with no tag of its own is not on that list.
 func planEditions(
 	srcID, id, canon, extra string,
 	tagList, pairList []tagRow,
@@ -88,7 +89,9 @@ func planEditions(
 		}
 		// The credit is this project, not a registry child such as etcsri/proj.
 		// An exact registry row still applies in decideEditions. A child does not.
-		addEdition(editions, &order, tagRow{project: name, licenceProject: name})
+		// authorOnly: no text tag and no pair tag named this project, so the
+		// affected-ids file does not stand in for a blocklist on the credit.
+		addEdition(editions, &order, tagRow{project: name, licenceProject: name, authorOnly: true})
 	}
 
 	extraP := strings.TrimSpace(projectFromExtra(extra))
@@ -129,6 +132,10 @@ func decideEditions(
 	plans := make([]editionPlan, 0, len(order))
 	for _, p := range order {
 		tag := editions[p]
+		// A credit with no pair tag and no text tag of its own is licensed from
+		// the registry. affected-ids still blocks the catalogue and pair editions.
+		// ETCSL and test_site_final stay on the whole id.
+		rowAffected := inAffected && !tag.authorOnly
 		dec := policy.DecideText(policy.TextInput{
 			SourceID:                srcID,
 			TextID:                  id,
@@ -142,7 +149,7 @@ func decideEditions(
 			Blocklist:               tag.blocklist == 1,
 			EtcslComposite:          textEtcsl || tag.etcsl == 1,
 			InEtcslList:             inEtcslList,
-			InAffected:              inAffected,
+			InAffected:              rowAffected,
 			HeldoutSets:             setNames,
 			Registry:                regs,
 		})
@@ -172,6 +179,9 @@ func addEdition(editions map[string]tagRow, order *[]string, row tagRow) {
 		}
 		if prev.project == "" {
 			prev.project = p
+		}
+		if !row.authorOnly {
+			prev.authorOnly = false
 		}
 		editions[p] = prev
 		return

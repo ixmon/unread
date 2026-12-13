@@ -57,7 +57,7 @@ func Build(t testing.TB) *Corpus {
 
 	mustWrite(t, c.ContentFile, `{"pairs":[{"english":"zzz-secret-content-file","atf":"zzz-secret-content-file-atf","tablet":"ZZ-FINAL-1"}]}`)
 	mustWrite(t, c.EtcslIDs, "ZZ-ETCSL-LIST\n")
-	mustWrite(t, c.Affected, "# ids only\nZZ-AFFECTED-1\n")
+	mustWrite(t, c.Affected, "# ids only\nZZ-AFFECTED-1\nZZ-NOPAIR\n")
 	mustWrite(t, c.AuthorBlock, "# extra denials; built-ins still apply\nsubstr zzbannedcredit\n")
 	mustWrite(t, c.BlocklistSQL, `
 tr.human=1 AND ( t.project LIKE 'saao/%' OR t.project LIKE 'rinap/%'
@@ -140,6 +140,7 @@ tr.human=1 AND ( t.project LIKE 'saao/%' OR t.project LIKE 'rinap/%'
 		"zzz-secret-detached", "zzz-secret-history", "zzz-secret-de-human", "zzz-secret-custom-author",
 		"zzz-secret-content-file", "zzz-secret-content-file-atf", "zzz-secret-love-texts",
 		"zzz-secret-q377-literary", "zzz-secret-q377-saao", "zzz-secret-q377-etcsl",
+		"zzz-secret-nopair-cat", "zzz-secret-badreg",
 	}
 	c.Visible = []string{
 		"zzz-keep-atf-token", "zzz-keep-human-english", "zzz-keep-machine-english", "zzz-keep-unaligned",
@@ -155,6 +156,7 @@ tr.human=1 AND ( t.project LIKE 'saao/%' OR t.project LIKE 'rinap/%'
 		"zzz-para-extra", "zzz-ebl-designation-public", "zzz-fake-article-body", "zzfakedeity",
 		"zzz-q377-atf", "zzz-keep-etcsri-q377",
 		"zzz-keep-realq", "zzz-realq-atf", "zzz-keep-p396", "zzz-keep-x001", "zzz-keep-child", "zzz-keep-extra",
+		"zzz-keep-nopair", "zzz-nopair-atf", "zzz-keep-collide", "zzz-badreg-atf",
 	}
 
 	db := openSrc(t, c.Snapshot)
@@ -376,7 +378,8 @@ func insertRegistry(t testing.TB, db *sql.DB) {
 		{"saao/rp", "oracc", "approved", "", 1},
 		{"rinap/x", "oracc", "approved", "", 1},
 		{"etcsri/proj", "oracc", "approved", "", 1},
-		{"etcsri", "oracc", "approved", "", 1},
+		{"etcsri", "oracc", "approved", "CC BY-SA 3.0", 1},
+		{"badreg", "oracc", "excluded", "", 0},
 		{"onlybad/child", "oracc", "excluded", "NC-wording", 0},
 		{"epsd2/royal", "oracc", "approved", "", 1},
 		{"cams/gkab", "oracc", "approved", "", 1},
@@ -562,6 +565,7 @@ func insertSparkCases(t testing.TB, db *sql.DB) {
 	type row struct {
 		content, author, license, ref string
 		ed, html, lic, status, eff    string
+		collide                       bool
 	}
 	type spec struct {
 		id, tag, extra, hash, atf string
@@ -601,6 +605,31 @@ func insertSparkCases(t testing.TB, db *sql.DB) {
 			rows:     []row{{content: "zzz-keep-extra", author: "Fake Scholar", license: "CC0", ref: "obverse 1", lic: "cams/gkab", status: "approved"}},
 			machines: 1,
 		},
+		// No pair_tags row. The author credit is etcsri and the text tag is a
+		// different approved project. The id is on affected-ids. A range
+		// line_ref and heldout_hash are present. The catalogue human row is not.
+		{
+			id: "ZZ-NOPAIR", tag: "epsd2/royal", extra: "epsd2/royal",
+			hash:  `["eval_v2_heldout.json","eval_v3_heldout.json"]`,
+			atf:   "zzz-nopair-atf",
+			lines: [][2]string{{"A", "1"}, {"A", "2"}, {"A", "8"}},
+			rows: []row{
+				{content: "zzz-keep-nopair", author: "ORACC project etcsri", license: realLic, ref: "A i [0:8] 1–8"},
+				{content: "zzz-secret-nopair-cat", author: "Fake Scholar", license: "CC0", ref: "A 1"},
+			},
+			machines: 1,
+		},
+		// Same translation id on a pair row for a different text. That pair
+		// must not deny this author credit.
+		{
+			id: "ZZ-COLLIDE", tag: "cams/gkab", extra: "cams/gkab", atf: "zzz-keep-collide",
+			rows:     []row{{content: "zzz-keep-collide", author: "ORACC project etcsri", license: realLic, ref: "obverse 1", collide: true}},
+			machines: 1,
+		},
+		{
+			id: "ZZ-BADREG", tag: "cams/gkab", extra: "cams/gkab", atf: "zzz-badreg-atf",
+			rows: []row{{content: "zzz-secret-badreg", author: "ORACC project badreg", license: "CC BY-SA 3.0", ref: "obverse 1"}},
+		},
 	}
 	for _, s := range cases {
 		if s.lines == nil {
@@ -623,12 +652,16 @@ VALUES (?,?,?,?,?,?,?,?,?,?)`,
 			if err != nil {
 				t.Fatal(err)
 			}
-			if r.ed == "" && r.html == "" && r.lic == "" && r.status == "" {
-				continue
-			}
 			tid, err := res.LastInsertId()
 			if err != nil {
 				t.Fatal(err)
+			}
+			if r.collide {
+				exec(t, db, `INSERT INTO pair_tags(translation_id, source_id, text_id, edition_project, html_project, licence_project, licence_status, effective_licence, blocklist, etcsl_composite) VALUES (?,?,?,?,?,?,?,?,?,?)`,
+					tid, "oracc", "ZZ-NOT-THIS", "", "", "etcsri", "excluded", "", 0, 0)
+			}
+			if r.ed == "" && r.html == "" && r.lic == "" && r.status == "" {
+				continue
 			}
 			exec(t, db, `INSERT INTO pair_tags(translation_id, source_id, text_id, edition_project, html_project, licence_project, licence_status, effective_licence, blocklist, etcsl_composite) VALUES (?,?,?,?,?,?,?,?,?,?)`,
 				tid, "oracc", s.id, r.ed, r.html, r.lic, r.status, r.eff, 0, 0)

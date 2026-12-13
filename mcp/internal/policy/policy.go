@@ -17,7 +17,7 @@ import (
 
 const (
 	// PolicyVersion is stored in unread.sqlite meta and reported by corpus_stats.
-	PolicyVersion = "2026-12-13.1"
+	PolicyVersion = "2026-12-13.2"
 
 	// MachineLabel is the only label served for machine English.
 	// It is the d871547 draft, not the B2c text the live site shows.

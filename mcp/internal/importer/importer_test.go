@@ -140,8 +140,23 @@ func TestImportLicenseRules(t *testing.T) {
 	assertCount(t, db, 1, `SELECT COUNT(*) FROM english WHERE content='zzz-keep-child' AND project='onlybad'`)
 	assertCount(t, db, 1, `SELECT COUNT(*) FROM english e JOIN tablet t ON t.rid=e.rid WHERE t.id='ZZ-EXTRA' AND e.kind='human' AND e.project='cams/gkab'`)
 	assertCount(t, db, 0, `SELECT COUNT(*) FROM english e JOIN tablet t ON t.rid=e.rid WHERE t.id IN ('ZZ-P396','ZZ-X001','ZZ-EXTRA','ZZ-CHILD') AND e.kind='human' AND (e.project LIKE 'saao/%' OR e.project LIKE 'rinap/%' OR e.project LIKE 'onlybad/%')`)
-	assertCount(t, db, 4, `SELECT COUNT(DISTINCT t.rid) FROM tablet t JOIN english e ON e.rid=t.rid WHERE trim(coalesce(e.project,'')) <> '' AND e.project <> coalesce(t.project,'')`)
-	assertCount(t, db, 1, `SELECT COUNT(*) FROM meta WHERE key='n_tablets_gained_english' AND value='4'`)
+	// No pair row. Author credit etcsri, text tag epsd2/royal, affected-ids.
+	// heldout_hash and a range line_ref do not drop it. It is not stored as royal.
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM tablet WHERE id='ZZ-NOPAIR' AND project='epsd2/royal' AND blocklist=1 AND human_ok=0 AND machine_ok=1 AND atf_allowed=1 AND held_out=0`)
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM edition WHERE id='ZZ-NOPAIR' AND project='etcsri' AND human_ok=1 AND author_only=1`)
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM edition WHERE id='ZZ-NOPAIR' AND project='epsd2/royal' AND catalogue=1 AND human_ok=0`)
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM english WHERE content='zzz-keep-nopair' AND project='etcsri' AND author='ORACC project etcsri' AND license='CC BY-SA 3.0 (ORACC project etcsri)' AND lid IS NULL`)
+	assertCount(t, db, 0, `SELECT COUNT(*) FROM english e JOIN tablet t ON t.rid=e.rid WHERE t.id='ZZ-NOPAIR' AND e.kind='human' AND coalesce(e.project,'')='epsd2/royal'`)
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM english e JOIN tablet t ON t.rid=e.rid WHERE t.id='ZZ-NOPAIR' AND e.kind='machine'`)
+	assertCount(t, db, 0, `SELECT COUNT(*) FROM english WHERE content='zzz-secret-nopair-cat'`)
+	// A pair row for a different text, same translation id, must not deny etcsri.
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM english WHERE content='zzz-keep-collide' AND project='etcsri' AND author='ORACC project etcsri'`)
+	// An excluded registry project is not kept, and is not filed under the catalogue.
+	assertCount(t, db, 0, `SELECT COUNT(*) FROM english WHERE content='zzz-secret-badreg'`)
+	assertCount(t, db, 0, `SELECT COUNT(*) FROM english e JOIN tablet t ON t.rid=e.rid WHERE t.id='ZZ-BADREG' AND e.kind='human'`)
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM tablet WHERE id='ZZ-BADREG' AND atf_allowed=1 AND human_ok=1`)
+	assertCount(t, db, 6, `SELECT COUNT(DISTINCT t.rid) FROM tablet t JOIN english e ON e.rid=t.rid WHERE trim(coalesce(e.project,'')) <> '' AND e.project <> coalesce(t.project,'')`)
+	assertCount(t, db, 1, `SELECT COUNT(*) FROM meta WHERE key='n_tablets_gained_english' AND value='6'`)
 	assertCount(t, db, 0, `SELECT COUNT(*) FROM heldout_ids WHERE tablet_id='zzz-secret-gate-pair' OR tablet_id='zzz-secret-prov-id' OR tablet_id='ZZ-NOT-FROM-THIS-KEY'`)
 	assertCount(t, db, 1, `SELECT COUNT(*) FROM heldout_ids WHERE tablet_id='ZZ-FINAL-1' AND set_name='test_site_final'`)
 	assertCount(t, db, 1, `SELECT COUNT(*) FROM name WHERE headword='zzfakedeity' AND pos='DN'`)

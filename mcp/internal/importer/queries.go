@@ -84,18 +84,18 @@ scored AS (
       WHEN tr.rp <> '' AND ed.project = tr.rp THEN 0
       WHEN tr.rp <> '' AND ed.project LIKE tr.rp || '/%' THEN 1
       WHEN tr.rp <> '' AND tr.rp LIKE ed.project || '/%' THEN 2
-      WHEN tr.rp = '' AND ed.catalogue = 1 AND ` + okCol + ` = 1 THEN 3
-      WHEN tr.rp = '' AND ` + okCol + ` = 1 THEN 4
-      WHEN ed.catalogue = 1 THEN 5
-      ELSE 6
+      WHEN tr.rp = '' AND ed.catalogue = 1 THEN 3
+      ELSE 4
     END AS rnk,
     length(ed.project) AS plen
   FROM src_tr AS tr
   JOIN edition AS ed ON ed.src = tr.source_id AND ed.id = tr.text_id
+   AND ` + okCol + ` = 1
    AND (
-     (tr.rp <> '' AND (ed.project = tr.rp OR ed.project LIKE tr.rp || '/%' OR tr.rp LIKE ed.project || '/%'))
-     OR ed.catalogue = 1
-     OR (tr.rp = '' AND ` + okCol + ` = 1)
+     (tr.rp = '' AND ed.author_only = 0)
+     OR ed.project = tr.rp
+     OR ed.project LIKE tr.rp || '/%'
+     OR tr.rp LIKE ed.project || '/%'
    )
 ),
 picked AS (
@@ -168,14 +168,22 @@ func authorBlob(editionExpr string) string {
 	return "ifnull(tr.author,'') || ' ' || ifnull(tr.license,'') || ' ' || ifnull(tr.version,'') || ' ' || " + editionExpr
 }
 
+// pairOwnSQL matches a pair_tags row that belongs to this translation.
+// A pair for another text, or a pair with no text id, is not this row's pair.
+func pairOwnSQL() string {
+	return `p.translation_id = tr.id AND trim(coalesce(p.text_id,'')) <> '' AND trim(p.text_id) = trim(tr.text_id) AND trim(coalesce(p.source_id,'')) = trim(coalesce(tr.source_id,''))`
+}
+
 // rowProjectSQL is the translation's own ORACC project.
 // edition_project wins, then an author credit "ORACC project etcsri", then
 // html_project. pair_tags.licence_project is the text's licence key (often
-// text_tags.licence_project) and is not the row's project. Empty means the
-// catalogue, or another edition of this id that still allows the row.
+// text_tags.licence_project) and is not the row's project. With no pair row
+// for this text, the author credit is the project. Empty means an edition of
+// this id that still allows the row, catalogue first. A named project is not
+// stored under the catalogue.
 func rowProjectSQL(p pairSQL) string {
 	real := func(col string) string {
-		return `NULLIF(trim((SELECT p.` + col + ` FROM src.pair_tags AS p WHERE p.translation_id = tr.id AND trim(coalesce(p.` + col + `,'')) <> '' AND instr(p.` + col + `, ':') = 0 AND instr(p.` + col + `, ' ') = 0 LIMIT 1)), '')`
+		return `NULLIF(trim((SELECT p.` + col + ` FROM src.pair_tags AS p WHERE ` + pairOwnSQL() + ` AND trim(coalesce(p.` + col + `,'')) <> '' AND instr(p.` + col + `, ':') = 0 AND instr(p.` + col + `, ' ') = 0 LIMIT 1)), '')`
 	}
 	parts := []string{}
 	if p.enabled {
@@ -189,6 +197,7 @@ func rowProjectSQL(p pairSQL) string {
 }
 
 // pairDenySQL drops a row whose own pair_tags record fails a row rule.
+// The pair must name this text. A pair for a different text_id does not.
 // licence_status belongs to licence_project (else edition_project). A status
 // recorded against the text's licence project does not deny a different
 // edition. An empty project does not make that status global. Blocklist and
@@ -225,7 +234,7 @@ func pairDenySQL(p pairSQL, human bool) string {
 	return `
   AND NOT EXISTS (
     SELECT 1 FROM src.pair_tags AS p
-    WHERE p.translation_id = tr.id
+    WHERE ` + pairOwnSQL() + `
       AND (` + strings.Join(conds, " OR ") + `)
   )`
 }

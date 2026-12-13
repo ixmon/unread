@@ -112,6 +112,13 @@ func TestToolsHideLicensedText(t *testing.T) {
 	if strings.Contains(realq, "eval_v2_heldout") || strings.Contains(realq, "eval_v3_heldout") {
 		t.Fatalf("heldout hash leaked into get_tablet: %s", realq)
 	}
+	nopair := call("get_tablet", map[string]any{"id": "ZZ-NOPAIR"})
+	if !strings.Contains(nopair, "zzz-keep-nopair") || !strings.Contains(nopair, `"project":"etcsri"`) || !strings.Contains(nopair, "A i [0:8] 1–8") {
+		t.Fatalf("etcsri English with no pair tag missing from get_tablet: %s", nopair)
+	}
+	if strings.Contains(nopair, "zzz-secret-nopair-cat") || strings.Contains(nopair, "eval_v2_heldout") {
+		t.Fatalf("nopair tablet leaked catalogue English or heldout hash: %s", nopair)
+	}
 	q377search := call("search_tablets", map[string]any{"query": "zzz-keep-etcsri-q377", "limit": 5})
 	if !strings.Contains(q377search, "ZZ-Q377") || !strings.Contains(q377search, "etcsri/proj") {
 		t.Fatalf("search did not show the English project: %s", q377search)

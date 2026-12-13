@@ -70,6 +70,8 @@ CREATE TABLE tablet(
 -- edition is one ORACC project of a tablet. Tools must not select it.
 -- The tablet row is the catalogue project. English from other projects is
 -- stored on that tablet, and edition says whether each project may contribute.
+-- author_only marks a project that exists only because a translation is
+-- credited to "ORACC project …", with no text tag and no pair tag.
 CREATE TABLE edition(
   src TEXT NOT NULL,
   id TEXT NOT NULL,
@@ -81,6 +83,7 @@ CREATE TABLE edition(
   eval_only INTEGER NOT NULL DEFAULT 0,
   etcsl INTEGER NOT NULL DEFAULT 0,
   licence_status TEXT,
+  author_only INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (src, id, project)
 );
 
