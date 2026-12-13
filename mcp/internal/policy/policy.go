@@ -237,6 +237,9 @@ func HideHumanCore(author, license, version, edition, project string) bool {
 	if ProjectBlocked(project) {
 		return true
 	}
+	// An importer provenance note may say "(not ETCSL)", as the etcsri rows do
+	// ("project license CC BY-SA 3.0 (not ETCSL)"). That denies nothing.
+	version = strings.ReplaceAll(strings.ToLower(version), "(not etcsl)", "")
 	blob := strings.ToLower(strings.Join([]string{author, license, edition, version}, " "))
 	if strings.Contains(blob, "etcsl") {
 		return true

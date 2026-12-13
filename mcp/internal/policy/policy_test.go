@@ -74,6 +74,8 @@ func TestHideHumanRules(t *testing.T) {
 		{"etcsl in license", "Fake Scholar", "ETCSL reuse", "", "", "good/proj", true},
 		{"etcsl edition", "Fake Scholar", "CC0", "", "ETCSL composite", "good/proj", true},
 		{"etcsri allowed", "ETCSRI", "CC BY-SA 3.0", "", "", "etcsri/proj", false},
+		{"etcsri version says not ETCSL", "ORACC project etcsri", "CC BY-SA 3.0 (ORACC project etcsri)", "ETCSRI Oracc HTML 2026-10-09; project license CC BY-SA 3.0 (not ETCSL)", "", "etcsri", false},
+		{"etcsl in version still hidden", "Fake Scholar", "CC0", "ETCSL import (not ETCSL-free)", "", "good/proj", true},
 		{"saao project", "Fake Scholar", "CC0", "", "", "saao/saa01", true},
 		{"rinap project", "Fake Scholar", "CC0", "", "", "rinap/rinap1", true},
 		{"SAAO case", "Fake Scholar", "CC0", "", "", "SAAO/foo", true},
