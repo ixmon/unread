@@ -104,11 +104,11 @@ All corpus tools are read-only. Empty text means the policy withheld it.
 | Tool | What it returns |
 | --- | --- |
 | `search_tablets` | Full-text search over ATF, English, and metadata. Filters: `period`, `genre`, `provenience`, `source`, `language`. `limit` default 20, max 50, plus `offset`. |
-| `get_tablet` | One tablet by id, canonical id, or museum number. ATF lines, human English when it can be displayed, machine English, source, period, genre, provenience, license, attribution, and CDLI / ORACC / eBL / site links. |
+| `get_tablet` | One tablet by id, canonical id, or museum number. ATF lines, human English when it can be displayed, machine English, source, period, genre, provenience, license, attribution, and CDLI / ORACC / eBL / site links. An ORACC link is included only for a real ORACC project (`saao/saa01`). An internal slug such as `src:cdli:human_en` is not used; a P-number is linked on CDLI. |
 | `find_names` | Person, god, and place lookup across the ORACC name lists and `god_links_seed.csv`, plus tablet attestations. `kind` is `person`, `god`, `place`, or `any`. |
-| `find_parallels` | Lines similar to an ATF line. Candidates come from FTS; rank is character-trigram overlap. |
-| `get_article` | One Atlas article by slug, with plain text and linked tablet ids. |
-| `search_articles` | Full-text search over Atlas articles. |
+| `find_parallels` | Lines similar to an ATF line. SQL ranks a phrase match, then lines with every query token, by bm25. A larger pool is then reranked by character trigrams. |
+| `get_article` | One Atlas article by slug, with the full plain text and linked tablet ids. |
+| `search_articles` | Full-text search over Atlas articles. Title and slug matches rank above body matches. Each hit is a snippet of about 300 characters. |
 | `corpus_stats` | Counts, policy version, and the machine-English label. |
 | `translate` | **Off unless `-enable-translate` is set.** POSTs `{atf}` or `{lines}` to the local translate server (`api/translate_server.py`, default `http://127.0.0.1:42226/api/translate`). It does not read or write the corpus. The reply is labeled with the d871547 draft label. |
 

@@ -408,6 +408,10 @@ FROM english WHERE rid = ?`, ed.rid)
 
 // CanonicalLinks builds CDLI, ORACC, eBL, and site URLs. It does not invent
 // an eBL fragment path; eBL links go to the project home.
+//
+// An ORACC link is emitted only for a real ORACC project path (saao/saa01).
+// Internal licence slugs such as src:cdli:human_en are not ORACC projects.
+// A CDLI P-number is linked at cdli.earth whether or not an ORACC project exists.
 func CanonicalLinks(src, id, canonical, project string, isEBL bool) Links {
 	var l Links
 	key := canonical
@@ -424,12 +428,8 @@ func CanonicalLinks(src, id, canonical, project string, isEBL bool) Links {
 		}
 		l.CDLI = "https://cdli.earth/" + p
 	}
-	if src == "oracc" || project != "" {
-		if project != "" {
-			l.ORACC = "http://oracc.museum.upenn.edu/" + strings.Trim(project, "/") + "/" + url.PathEscape(id)
-		} else {
-			l.ORACC = "http://oracc.museum.upenn.edu/"
-		}
+	if path, ok := oraccProjectPath(project); ok && id != "" {
+		l.ORACC = "http://oracc.museum.upenn.edu/" + path + "/" + url.PathEscape(id)
 	}
 	if isEBL || src == "ebl" {
 		l.EBL = "https://www.ebl.lmu.de/"
@@ -437,7 +437,23 @@ func CanonicalLinks(src, id, canonical, project string, isEBL bool) Links {
 	return l
 }
 
-var pNum = regexp.MustCompile(`^P[0-9]+$`)
+// oraccProjectPath reports a project string that is safe to put in an ORACC URL.
+// Licence-registry slugs (src:cdli:human_en) and bare source names are not.
+func oraccProjectPath(project string) (string, bool) {
+	p := strings.Trim(strings.TrimSpace(project), "/")
+	if p == "" || strings.ContainsAny(p, ": \t") || strings.Contains(p, "..") {
+		return "", false
+	}
+	if !oraccProjectRE.MatchString(p) {
+		return "", false
+	}
+	return p, true
+}
+
+var (
+	pNum           = regexp.MustCompile(`^P[0-9]+$`)
+	oraccProjectRE = regexp.MustCompile(`^[A-Za-z0-9][A-Za-z0-9_.-]*/[A-Za-z0-9][A-Za-z0-9_./-]*$`)
+)
 
 type scannable interface {
 	Scan(dest ...any) error
@@ -506,43 +522,69 @@ type ParallelsResult struct {
 	Matches []Parallel `json:"matches"`
 }
 
+// parallelPool is how many FTS hits are trigram-scored. The SQL query ranks
+// them first (phrase, then every token, then bm25), so a common line is not
+// hidden behind the first rows in storage order.
+const parallelPool = 2000
+
 func (s *Store) FindParallels(ctx context.Context, atf string, limit int) (ParallelsResult, error) {
 	limit, _ = page(limit, 0, 10, 50)
 	out := ParallelsResult{Query: atf, Matches: []Parallel{}}
-	fts, err := BuildFTSQuery(atf, "OR")
-	if err != nil || fts == "" {
+	tokens, err := ftsTokens(atf)
+	if err != nil || len(tokens) == 0 {
 		return out, err
 	}
-	rows, err := s.db.QueryContext(ctx, `
-SELECT l.atf, l.line_no, l.surface, t.src, t.id, t.canonical_id
+	seen := map[int64]struct{}{}
+	var cands []Parallel
+	for _, q := range parallelQueries(tokens) {
+		if len(cands) >= parallelPool {
+			break
+		}
+		rows, err := s.db.QueryContext(ctx, `
+SELECT l.lid, l.atf, l.line_no, l.surface, t.src, t.id, t.canonical_id
 FROM fts_atf
 JOIN line AS l ON l.lid = fts_atf.rowid
 JOIN tablet AS t ON t.rid = l.rid
 WHERE fts_atf MATCH ?
   AND t.atf_allowed = 1 AND t.is_ebl = 0 AND t.eval_only = 0 AND t.etcsl_composite = 0 AND t.src <> 'ebl'
-LIMIT 300`, fts)
-	if err != nil {
-		return out, err
-	}
-	defer rows.Close()
-	qTri := trigrams(atf)
-	for rows.Next() {
-		var p Parallel
-		var lineNo, surface, canon sql.NullString
-		if err := rows.Scan(&p.ATF, &lineNo, &surface, &p.Source, &p.ID, &canon); err != nil {
+ORDER BY bm25(fts_atf)
+LIMIT ?`, q, parallelPool)
+		if err != nil {
 			return out, err
 		}
-		p.LineNo = lineNo.String
-		p.Surface = surface.String
-		p.CanonicalID = canon.String
+		for rows.Next() {
+			var p Parallel
+			var lid int64
+			var lineNo, surface, canon sql.NullString
+			if err := rows.Scan(&lid, &p.ATF, &lineNo, &surface, &p.Source, &p.ID, &canon); err != nil {
+				rows.Close()
+				return out, err
+			}
+			if _, ok := seen[lid]; ok {
+				continue
+			}
+			seen[lid] = struct{}{}
+			p.LineNo = lineNo.String
+			p.Surface = surface.String
+			p.CanonicalID = canon.String
+			cands = append(cands, p)
+			if len(cands) >= parallelPool {
+				break
+			}
+		}
+		err = rows.Err()
+		rows.Close()
+		if err != nil {
+			return out, err
+		}
+	}
+	qTri := trigrams(atf)
+	for _, p := range cands {
 		p.Score = jaccard(qTri, trigrams(p.ATF))
 		if p.Score < 0.15 {
 			continue
 		}
 		out.Matches = append(out.Matches, p)
-	}
-	if err := rows.Err(); err != nil {
-		return out, err
 	}
 	sort.Slice(out.Matches, func(i, j int) bool {
 		if out.Matches[i].Score == out.Matches[j].Score {
@@ -554,6 +596,33 @@ LIMIT 300`, fts)
 		out.Matches = out.Matches[:limit]
 	}
 	return out, nil
+}
+
+// parallelQueries returns FTS queries from strictest to loosest: a phrase,
+// then every token, then any token. Duplicate queries are omitted.
+func parallelQueries(tokens []string) []string {
+	var out []string
+	add := func(q string) {
+		if q == "" {
+			return
+		}
+		for _, prev := range out {
+			if prev == q {
+				return
+			}
+		}
+		out = append(out, q)
+	}
+	if len(tokens) >= 2 {
+		add(`"` + strings.Join(tokens, " ") + `"`)
+	}
+	quoted := make([]string, len(tokens))
+	for i, tok := range tokens {
+		quoted[i] = quoteFTSToken(tok)
+	}
+	add(strings.Join(quoted, " AND "))
+	add(strings.Join(quoted, " OR "))
+	return out
 }
 
 func trigrams(s string) map[string]struct{} {
@@ -785,6 +854,8 @@ func nameKind(pos string) string {
 }
 
 // Article is one Atlas article.
+// Body is the full text and is set by get_article.
+// Snippet is a short extract set by search_articles.
 type Article struct {
 	Slug      string   `json:"slug"`
 	Label     string   `json:"label,omitempty"`
@@ -794,6 +865,7 @@ type Article struct {
 	Eras      string   `json:"eras,omitempty"`
 	Type      string   `json:"type,omitempty"`
 	Body      string   `json:"body_text,omitempty"`
+	Snippet   string   `json:"snippet,omitempty"`
 	URL       string   `json:"url,omitempty"`
 	Tablets   []string `json:"tablets,omitempty"`
 }
@@ -836,27 +908,43 @@ func (s *Store) GetArticle(ctx context.Context, slug string) (ArticleResult, err
 func (s *Store) SearchArticles(ctx context.Context, query string, limit, offset int) (ArticleSearch, error) {
 	limit, offset = page(limit, offset, 20, 50)
 	out := ArticleSearch{Query: query, Articles: []Article{}}
+	tokens, err := ftsTokens(query)
+	if err != nil {
+		return out, err
+	}
 	fts, err := BuildFTSQuery(query, "AND")
 	if err != nil {
 		return out, err
 	}
 	var rows *sql.Rows
 	if fts == "" {
-		rows, err = s.db.QueryContext(ctx, articleSelect+` ORDER BY slug LIMIT ? OFFSET ?`, limit, offset)
-	} else {
 		rows, err = s.db.QueryContext(ctx, `
-SELECT a.slug, a.label, a.kind_label, a.blurb, a.tradition, a.eras, a.type, a.body_text, a.url
+SELECT slug, label, kind_label, blurb, tradition, eras, type, substr(coalesce(body_text, ''), 1, 300), url
+FROM article ORDER BY slug LIMIT ? OFFSET ?`, limit, offset)
+	} else {
+		// slug and label outweigh the body, and a title or slug hit sorts
+		// ahead of a body-only hit. bm25 is the tiebreak (smaller is better).
+		rank, rankArgs := titleFirstOrder(tokens)
+		q := `
+SELECT a.slug, a.label, a.kind_label, a.blurb, a.tradition, a.eras, a.type,
+       snippet(fts_article, 3, '', '', '…', 48),
+       substr(coalesce(a.body_text, ''), 1, 300),
+       a.url
 FROM fts_article
 JOIN article AS a ON a.rowid = fts_article.rowid
 WHERE fts_article MATCH ?
-LIMIT ? OFFSET ?`, fts, limit, offset)
+ORDER BY ` + rank + `, bm25(fts_article, 12.0, 16.0, 2.0, 0.2)
+LIMIT ? OFFSET ?`
+		args := append([]any{fts}, rankArgs...)
+		args = append(args, limit, offset)
+		rows, err = s.db.QueryContext(ctx, q, args...)
 	}
 	if err != nil {
 		return out, err
 	}
 	var arts []Article
 	for rows.Next() {
-		a, err := scanArticle(rows)
+		a, err := scanArticleHit(rows, fts != "")
 		if err != nil {
 			rows.Close()
 			return out, err
@@ -877,6 +965,62 @@ LIMIT ? OFFSET ?`, fts, limit, offset)
 		out.Articles = append(out.Articles, a)
 	}
 	return out, nil
+}
+
+// titleFirstOrder is 0 when every token of length >= 3 occurs in the label or slug.
+func titleFirstOrder(tokens []string) (string, []any) {
+	var parts []string
+	var args []any
+	for _, tok := range tokens {
+		if len([]rune(tok)) < 3 {
+			continue
+		}
+		pat := "%" + escapeLike(strings.ToLower(tok)) + "%"
+		parts = append(parts, "(lower(a.label) LIKE ? ESCAPE '\\' OR lower(a.slug) LIKE ? ESCAPE '\\')")
+		args = append(args, pat, pat)
+	}
+	if len(parts) == 0 {
+		return "1", nil
+	}
+	return "CASE WHEN " + strings.Join(parts, " AND ") + " THEN 0 ELSE 1 END", args
+}
+
+// scanArticleHit reads a search row. The full body is not selected.
+// withSnippet is true when the row is snippet, prefix, url; false when it is prefix, url.
+func scanArticleHit(row scannable, withSnippet bool) (Article, error) {
+	var a Article
+	var label, kind, blurb, trad, eras, typ, u sql.NullString
+	var snippet, prefix sql.NullString
+	var err error
+	if withSnippet {
+		err = row.Scan(&a.Slug, &label, &kind, &blurb, &trad, &eras, &typ, &snippet, &prefix, &u)
+	} else {
+		err = row.Scan(&a.Slug, &label, &kind, &blurb, &trad, &eras, &typ, &prefix, &u)
+	}
+	if err != nil {
+		return a, err
+	}
+	a.Label = label.String
+	a.KindLabel = kind.String
+	a.Blurb = blurb.String
+	a.Tradition = trad.String
+	a.Eras = eras.String
+	a.Type = typ.String
+	a.URL = u.String
+	text := strings.TrimSpace(snippet.String)
+	if text == "" {
+		text = prefix.String
+	}
+	a.Snippet = clipRunes(text, 300)
+	return a, nil
+}
+
+func clipRunes(s string, n int) string {
+	r := []rune(s)
+	if len(r) <= n {
+		return s
+	}
+	return string(r[:n])
 }
 
 const articleSelect = `SELECT slug, label, kind_label, blurb, tradition, eras, type, body_text, url FROM article`
@@ -999,12 +1143,11 @@ ORDER BY src`)
 	return st, rows.Err()
 }
 
-// BuildFTSQuery turns user text into a quoted FTS5 query.
-// op is "AND" or "OR". An empty query returns an empty string.
-func BuildFTSQuery(q, op string) (string, error) {
+// ftsTokens splits user text into FTS tokens. At most 32 tokens.
+func ftsTokens(q string) ([]string, error) {
 	q = strings.TrimSpace(q)
 	if len(q) > 500 {
-		return "", fmt.Errorf("query is longer than 500 characters")
+		return nil, fmt.Errorf("query is longer than 500 characters")
 	}
 	var parts []string
 	for _, f := range strings.FieldsFunc(q, func(r rune) bool {
@@ -1014,15 +1157,33 @@ func BuildFTSQuery(q, op string) (string, error) {
 		if f == "" {
 			continue
 		}
-		parts = append(parts, `"`+strings.ReplaceAll(f, `"`, `""`)+`"`)
+		parts = append(parts, f)
 		if len(parts) == 32 {
 			break
 		}
 	}
+	return parts, nil
+}
+
+func quoteFTSToken(tok string) string {
+	return `"` + strings.ReplaceAll(tok, `"`, `""`) + `"`
+}
+
+// BuildFTSQuery turns user text into a quoted FTS5 query.
+// op is "AND" or "OR". An empty query returns an empty string.
+func BuildFTSQuery(q, op string) (string, error) {
+	parts, err := ftsTokens(q)
+	if err != nil || len(parts) == 0 {
+		return "", err
+	}
+	quoted := make([]string, len(parts))
+	for i, p := range parts {
+		quoted[i] = quoteFTSToken(p)
+	}
 	if op != "OR" {
 		op = "AND"
 	}
-	return strings.Join(parts, " "+op+" "), nil
+	return strings.Join(quoted, " "+op+" "), nil
 }
 
 func page(limit, offset, def, max int) (int, int) {
