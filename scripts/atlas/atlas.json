@@ -1187,14 +1187,9 @@
  "featured": {
   "_doc": "Featured cards on the live root. A build without --featured-date shows these slugs (with optional card text in blurbs); --featured-date YYYY-MM-DD gives the date-seeded picks, as the daily preview routine does. publish_featured_home.py --promote-live writes promoted picks back here.",
   "slugs": [
+   "marduk",
    "apkallu",
-   "materia-medica",
-   "seven"
-  ],
-  "blurbs": {
-   "apkallu": "The apkallu are the seven sages of Mesopotamian tradition, wise figures of the time before the Flood, later shown as fish-cloaked, human-headed, or bird-headed guardians with a bucket and a cone.",
-   "materia-medica": "A table of the named plants, resins, minerals, and animal products in Mesopotamian medical recipes, with the modern identification of each name — secure, debated, unknown, or theorized.",
-   "seven": "A group of gods called the Sebettu, “the Seven,” written {d}imin-bi and kindred spellings, and often shown as a tight cluster of seven dots that later tradition identifies with the Pleiades (MUL.MUL, zappu)."
-  }
+   "nibiru"
+  ]
  }
 }
