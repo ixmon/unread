@@ -22,6 +22,7 @@ type pairSQL struct {
 	blocklist bool
 	etcsl     bool
 	effective bool
+	html      bool
 }
 
 func lineInsertSQL() string {
@@ -49,6 +50,26 @@ func englishInsertSQL(c englishCopy, machine bool) string {
 	if c.EditionExpr == "" {
 		c.EditionExpr = "''"
 	}
+	kind := "human"
+	authorType := "human"
+	model := "''"
+	version := "''"
+	label := "''"
+	author := "tr.author"
+	license := "tr.license"
+	okCol := "ed.human_ok"
+	ok := "ed.human_ok = 1"
+	if machine {
+		kind = "machine"
+		authorType = "model"
+		model = "ifnull(tr.author,'')"
+		version = "ifnull(tr.version,'')"
+		label = "?"
+		author = "ifnull(tr.author,'')"
+		license = "ifnull(tr.license,'')"
+		okCol = "ed.machine_ok"
+		ok = "ed.machine_ok = 1"
+	}
 	cte := `
 WITH src_tr AS (
   SELECT tr.id, tr.text_id, tr.source_id, tr.line_ref, tr.lang, tr.content,
@@ -60,11 +81,13 @@ WITH src_tr AS (
 scored AS (
   SELECT tr.id AS tr_id, ed.project AS project,
     CASE
-      WHEN ed.project = tr.rp THEN 0
+      WHEN tr.rp <> '' AND ed.project = tr.rp THEN 0
       WHEN tr.rp <> '' AND ed.project LIKE tr.rp || '/%' THEN 1
       WHEN tr.rp <> '' AND tr.rp LIKE ed.project || '/%' THEN 2
-      WHEN ed.catalogue = 1 THEN 3
-      ELSE 4
+      WHEN tr.rp = '' AND ed.catalogue = 1 AND ` + okCol + ` = 1 THEN 3
+      WHEN tr.rp = '' AND ` + okCol + ` = 1 THEN 4
+      WHEN ed.catalogue = 1 THEN 5
+      ELSE 6
     END AS rnk,
     length(ed.project) AS plen
   FROM src_tr AS tr
@@ -72,6 +95,7 @@ scored AS (
    AND (
      (tr.rp <> '' AND (ed.project = tr.rp OR ed.project LIKE tr.rp || '/%' OR tr.rp LIKE ed.project || '/%'))
      OR ed.catalogue = 1
+     OR (tr.rp = '' AND ` + okCol + ` = 1)
    )
 ),
 picked AS (
@@ -87,24 +111,6 @@ picked AS (
       WHERE s4.tr_id = s.tr_id AND s4.rnk = s.rnk AND s4.plen = s.plen
     )
 )`
-	kind := "human"
-	authorType := "human"
-	model := "''"
-	version := "''"
-	label := "''"
-	author := "tr.author"
-	license := "tr.license"
-	ok := "ed.human_ok = 1"
-	if machine {
-		kind = "machine"
-		authorType = "model"
-		model = "ifnull(tr.author,'')"
-		version = "ifnull(tr.version,'')"
-		label = "?"
-		author = "ifnull(tr.author,'')"
-		license = "ifnull(tr.license,'')"
-		ok = "ed.machine_ok = 1"
-	}
 	where := `
 WHERE ` + ok + `
   AND tr.author_type = '` + authorType + `'
@@ -162,34 +168,53 @@ func authorBlob(editionExpr string) string {
 	return "ifnull(tr.author,'') || ' ' || ifnull(tr.license,'') || ' ' || ifnull(tr.version,'') || ' ' || " + editionExpr
 }
 
-// rowProjectSQL is the translation's ORACC project.
-// pair_tags.edition_project wins, then a real licence_project path, then an
-// author credit of the form "ORACC project etcsri". Empty means the catalogue.
+// rowProjectSQL is the translation's own ORACC project.
+// edition_project wins, then an author credit "ORACC project etcsri", then
+// html_project. pair_tags.licence_project is the text's licence key (often
+// text_tags.licence_project) and is not the row's project. Empty means the
+// catalogue, or another edition of this id that still allows the row.
 func rowProjectSQL(p pairSQL) string {
+	real := func(col string) string {
+		return `NULLIF(trim((SELECT p.` + col + ` FROM src.pair_tags AS p WHERE p.translation_id = tr.id AND trim(coalesce(p.` + col + `,'')) <> '' AND instr(p.` + col + `, ':') = 0 AND instr(p.` + col + `, ' ') = 0 LIMIT 1)), '')`
+	}
 	parts := []string{}
 	if p.enabled {
-		parts = append(parts, `NULLIF(trim((SELECT p.edition_project FROM src.pair_tags AS p WHERE p.translation_id = tr.id AND trim(coalesce(p.edition_project,'')) <> '' LIMIT 1)), '')`)
-		parts = append(parts, `NULLIF(trim((SELECT p.licence_project FROM src.pair_tags AS p WHERE p.translation_id = tr.id AND trim(coalesce(p.licence_project,'')) <> '' AND instr(p.licence_project, ':') = 0 AND instr(p.licence_project, ' ') = 0 LIMIT 1)), '')`)
+		parts = append(parts, real("edition_project"))
 	}
-	parts = append(parts, `CASE WHEN lower(tr.author) LIKE 'oracc project %' THEN NULLIF(trim(substr(tr.author, 15)), '') END`)
+	parts = append(parts, `CASE WHEN lower(tr.author) LIKE 'oracc project %' AND instr(trim(substr(tr.author, 15)), ':') = 0 AND instr(trim(substr(tr.author, 15)), ' ') = 0 THEN NULLIF(trim(substr(tr.author, 15)), '') END`)
+	if p.html {
+		parts = append(parts, real("html_project"))
+	}
 	return "COALESCE(" + strings.Join(parts, ", ") + ", '')"
 }
 
 // pairDenySQL drops a row whose own pair_tags record fails a row rule.
-// Blocklist is human-only. ETCSL, restricted status, and NC apply to both.
+// licence_status belongs to licence_project (else edition_project). A status
+// recorded against the text's licence project does not deny a different
+// edition. An empty project does not make that status global. Blocklist and
+// ETCSL follow the pair's edition, or the row itself when it names no project.
+// effective_licence is the row's own licence. Blocklist is human-only.
 func pairDenySQL(p pairSQL, human bool) string {
 	if !p.enabled {
 		return ""
 	}
+	named := `CASE WHEN trim(coalesce(p.licence_project,'')) <> '' THEN trim(p.licence_project) ELSE trim(coalesce(p.edition_project,'')) END`
+	statusMatch := `(` + named + ` <> '' AND (` + named + ` = ed.project OR ed.project LIKE ` + named + ` || '/%' OR ` + named + ` LIKE ed.project || '/%'))`
+	rowOrEdition := `(
+        (trim(coalesce(p.edition_project,'')) = '' AND trim(coalesce(p.licence_project,'')) = '')
+        OR trim(p.edition_project) = ed.project
+        OR ed.project LIKE trim(p.edition_project) || '/%'
+        OR trim(p.edition_project) LIKE ed.project || '/%'
+      )`
 	var conds []string
+	if p.status {
+		conds = append(conds, `(lower(replace(replace(trim(coalesce(p.licence_status,'')), '_', '-'), ' ', '-')) IN ('review','under-review','in-review','unverified','copyright-only','excluded','reserved') AND `+statusMatch+`)`)
+	}
 	if human && p.blocklist {
-		conds = append(conds, "ifnull(p.blocklist,0) = 1")
+		conds = append(conds, `(ifnull(p.blocklist,0) = 1 AND `+rowOrEdition+`)`)
 	}
 	if p.etcsl {
-		conds = append(conds, "ifnull(p.etcsl_composite,0) = 1")
-	}
-	if p.status {
-		conds = append(conds, `lower(replace(replace(trim(coalesce(p.licence_status,'')), '_', '-'), ' ', '-')) IN ('review','under-review','in-review','unverified','copyright-only','excluded','reserved')`)
+		conds = append(conds, `(ifnull(p.etcsl_composite,0) = 1 AND `+rowOrEdition+`)`)
 	}
 	if p.effective {
 		conds = append(conds, `unread_license_nc(coalesce(p.effective_licence,'')) = 1`)
@@ -202,12 +227,6 @@ func pairDenySQL(p pairSQL, human bool) string {
     SELECT 1 FROM src.pair_tags AS p
     WHERE p.translation_id = tr.id
       AND (` + strings.Join(conds, " OR ") + `)
-      AND (
-        trim(coalesce(p.edition_project,'')) = ''
-        OR p.edition_project = ed.project
-        OR ed.project LIKE trim(p.edition_project) || '/%'
-        OR trim(p.edition_project) LIKE ed.project || '/%'
-      )
   )`
 }
 

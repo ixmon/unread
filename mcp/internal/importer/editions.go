@@ -86,12 +86,9 @@ func planEditions(
 		if name == "" || strings.ContainsAny(name, ": ") || editionMatches(editions, name) {
 			continue
 		}
-		for _, p := range registryProjectsForName(regs, name) {
-			if editionMatches(editions, p) {
-				continue
-			}
-			addEdition(editions, &order, tagRow{project: p, licenceProject: p})
-		}
+		// The credit is this project, not a registry child such as etcsri/proj.
+		// An exact registry row still applies in decideEditions. A child does not.
+		addEdition(editions, &order, tagRow{project: name, licenceProject: name})
 	}
 
 	extraP := strings.TrimSpace(projectFromExtra(extra))
@@ -212,34 +209,6 @@ func fuzzyEdition(editions map[string]tagRow, name string) string {
 	return best
 }
 
-func registryProjectsForName(regs []policy.Registry, name string) []string {
-	name = strings.TrimSpace(name)
-	if name == "" {
-		return nil
-	}
-	var exact, prefix []string
-	for _, r := range regs {
-		p := strings.TrimSpace(r.Project)
-		if p == "" || strings.ContainsAny(p, ": ") {
-			continue
-		}
-		if p == name {
-			exact = append(exact, p)
-			continue
-		}
-		if strings.HasPrefix(p, name+"/") {
-			prefix = append(prefix, p)
-		}
-	}
-	if len(exact) > 0 {
-		return exact
-	}
-	if len(prefix) == 1 {
-		return prefix
-	}
-	return nil
-}
-
 func loadTags(src *sql.DB) (map[string][]tagRow, error) {
 	rows, err := src.Query(`
 SELECT source_id, text_id, project, licence_status, licence_project, heldout_id, blocklist, etcsl_composite
@@ -321,12 +290,20 @@ WHERE trim(coalesce(edition_project,'')) <> '' OR trim(coalesce(licence_project,
 		if srcID == "" || textID == "" {
 			continue
 		}
-		p := strings.TrimSpace(edition.String)
+		edP := strings.TrimSpace(edition.String)
+		licP := strings.TrimSpace(licProject.String)
+		p := edP
 		if p == "" || strings.ContainsAny(p, ": ") {
-			p = strings.TrimSpace(licProject.String)
+			p = licP
 		}
 		if p == "" || strings.ContainsAny(p, ": ") {
 			continue
+		}
+		// licence_status describes licence_project. Do not paint it onto a
+		// different edition_project (etcsri text credited under epsd2/royal).
+		useStatus := strings.TrimSpace(status.String)
+		if edP != "" && licP != "" && edP != licP && !strings.ContainsAny(edP, ": ") && !strings.ContainsAny(licP, ": ") {
+			useStatus = ""
 		}
 		key := srcID + "\x00" + textID
 		m := grouped[key]
@@ -337,9 +314,9 @@ WHERE trim(coalesce(edition_project,'')) <> '' OR trim(coalesce(licence_project,
 		prev := m[p]
 		prev.project = p
 		if prev.licenceProject == "" {
-			prev.licenceProject = strings.TrimSpace(licProject.String)
+			prev.licenceProject = licP
 		}
-		prev.licenceStatus = stricterStatus(prev.licenceStatus, status.String)
+		prev.licenceStatus = stricterStatus(prev.licenceStatus, useStatus)
 		prev.blocklist = maxInt(prev.blocklist, int(block.Int64))
 		prev.etcsl = maxInt(prev.etcsl, int(etcsl.Int64))
 		m[p] = prev
@@ -413,6 +390,10 @@ func pairFeatures(db *sql.DB, schemaName string) (pairSQL, error) {
 		return pairSQL{}, err
 	}
 	f.effective, err = hasColumnOn(db, schemaName, "pair_tags", "effective_licence")
+	if err != nil {
+		return pairSQL{}, err
+	}
+	f.html, err = hasColumnOn(db, schemaName, "pair_tags", "html_project")
 	if err != nil {
 		return pairSQL{}, err
 	}

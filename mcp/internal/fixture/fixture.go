@@ -154,6 +154,7 @@ tr.human=1 AND ( t.project LIKE 'saao/%' OR t.project LIKE 'rinap/%'
 		"zzz-keep-gate-text", "zzz-keep-valsite-text", "zzz-keep-valmix-text", "zzz-keep-taghold",
 		"zzz-para-extra", "zzz-ebl-designation-public", "zzz-fake-article-body", "zzfakedeity",
 		"zzz-q377-atf", "zzz-keep-etcsri-q377",
+		"zzz-keep-realq", "zzz-realq-atf", "zzz-keep-p396", "zzz-keep-x001", "zzz-keep-child", "zzz-keep-extra",
 	}
 
 	db := openSrc(t, c.Snapshot)
@@ -162,6 +163,7 @@ tr.human=1 AND ( t.project LIKE 'saao/%' OR t.project LIKE 'rinap/%'
 	insertSources(t, db)
 	insertRegistry(t, db)
 	insertTexts(t, db)
+	insertSparkCases(t, db)
 	exec(t, db, `INSERT INTO translations_detached_edition_mismatch(content) VALUES ('zzz-secret-detached')`)
 	exec(t, db, `INSERT INTO lines_history(atf) VALUES ('zzz-secret-history')`)
 	return c
@@ -309,6 +311,7 @@ CREATE TABLE text_tags (
   licence_status TEXT,
   licence_project TEXT,
   heldout_id TEXT,
+  heldout_hash TEXT,
   blocklist INT,
   etcsl_composite INT
 );
@@ -325,8 +328,10 @@ CREATE TABLE pair_tags (
   source_id TEXT,
   text_id TEXT,
   edition_project TEXT,
+  html_project TEXT,
   licence_project TEXT,
   licence_status TEXT,
+  effective_licence TEXT,
   blocklist INT,
   etcsl_composite INT
 );
@@ -371,7 +376,10 @@ func insertRegistry(t testing.TB, db *sql.DB) {
 		{"saao/rp", "oracc", "approved", "", 1},
 		{"rinap/x", "oracc", "approved", "", 1},
 		{"etcsri/proj", "oracc", "approved", "", 1},
+		{"etcsri", "oracc", "approved", "", 1},
+		{"onlybad/child", "oracc", "excluded", "NC-wording", 0},
 		{"epsd2/royal", "oracc", "approved", "", 1},
+		{"cams/gkab", "oracc", "approved", "", 1},
 		{"epsd2/literary", "oracc", "excluded", "NC-wording", 0},
 		{"ncsrc/proj", "ncsrc", "approved", "", 1},
 		{"ebl", "ebl", "excluded", "NC-wording", 0},
@@ -538,4 +546,104 @@ VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
 				tid, tx.src, tx.id, row.project, row.project, status, 0, 0)
 		}
 	}
+}
+
+// insertSparkCases reproduces the Dec 9 reimport shapes.
+// ZZ-REALQ is one approved epsd2/royal tag, etcsri English, a range line_ref,
+// and a heldout_hash. The pair's licence_project is the text's, and its
+// licence_status is restrictive; that status must not eat the etcsri row.
+// ZZ-P396 and ZZ-X001 are human rows the previous build kept. Their pair
+// licence_project is a blocked project (saao, rinap) while the text tag is not.
+// ZZ-CHILD's author token has a single excluded registry child, which must
+// not become the row's project. ZZ-EXTRA's catalogue project is blocked and
+// its tag is not; rows with no project of their own stay on the tag.
+func insertSparkCases(t testing.TB, db *sql.DB) {
+	t.Helper()
+	type row struct {
+		content, author, license, ref string
+		ed, html, lic, status, eff    string
+	}
+	type spec struct {
+		id, tag, extra, hash, atf string
+		lines                     [][2]string
+		rows                      []row
+		machines                  int
+	}
+	realLic := "CC BY-SA 3.0 (ORACC project etcsri)"
+	cases := []spec{
+		{
+			id: "ZZ-REALQ", tag: "epsd2/royal", extra: "epsd2/royal",
+			hash:  `["eval_v2_heldout.json","eval_v3_heldout.json"]`,
+			atf:   "zzz-realq-atf",
+			lines: [][2]string{{"A", "1"}, {"A", "2"}, {"A", "8"}},
+			rows: []row{{
+				content: "zzz-keep-realq", author: "ORACC project etcsri", license: realLic,
+				ref: "A i [0:8] 1–8", lic: "epsd2/royal", status: "excluded", html: "etcsri", eff: realLic,
+			}},
+			machines: 1,
+		},
+		{
+			id: "ZZ-P396", tag: "cams/gkab", extra: "cams/gkab", atf: "zzz-keep-p396",
+			rows:     copies(5, row{content: "zzz-keep-p396", author: "Fake Scholar", license: "CC BY-SA 3.0", ref: "obverse 1", lic: "saao/rp", status: "approved"}),
+			machines: 1,
+		},
+		{
+			id: "ZZ-X001", tag: "cams/gkab", extra: "cams/gkab", atf: "zzz-keep-x001",
+			rows:     copies(4, row{content: "zzz-keep-x001", author: "Fake Scholar", license: "CC0", ref: "obverse 1", lic: "rinap/x", status: "approved"}),
+			machines: 1,
+		},
+		{
+			id: "ZZ-CHILD", tag: "cams/gkab", extra: "cams/gkab", atf: "zzz-keep-child",
+			rows: []row{{content: "zzz-keep-child", author: "ORACC project onlybad", license: "CC BY-SA 3.0", ref: "obverse 1"}},
+		},
+		{
+			id: "ZZ-EXTRA", tag: "cams/gkab", extra: "saao/rp", atf: "zzz-keep-extra",
+			rows:     []row{{content: "zzz-keep-extra", author: "Fake Scholar", license: "CC0", ref: "obverse 1", lic: "cams/gkab", status: "approved"}},
+			machines: 1,
+		},
+	}
+	for _, s := range cases {
+		if s.lines == nil {
+			s.lines = [][2]string{{"obverse", "1"}}
+		}
+		exec(t, db, `INSERT INTO texts(id, source_id, canonical_id, designation, language, period, genre, provenience, museum_no, collection, object_type, lat, lon, has_atf, line_count, extra_json)
+VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
+			s.id, "oracc", s.id, s.id, "Sumerian", "Fake Period", "Fake Genre", "Fake Place", "", "", "tablet", 0, 0, 1, len(s.lines),
+			`{"project":"`+s.extra+`"}`)
+		exec(t, db, `INSERT INTO text_tags(source_id, text_id, canonical_id, project, licence_status, licence_project, heldout_id, heldout_hash, blocklist, etcsl_composite)
+VALUES (?,?,?,?,?,?,?,?,?,?)`,
+			"oracc", s.id, s.id, s.tag, "approved", s.tag, "[]", s.hash, 0, 0)
+		for i, ln := range s.lines {
+			exec(t, db, `INSERT INTO lines(text_id, source_id, seq, line_no, surface, lang, atf, atf_ascii) VALUES (?,?,?,?,?,?,?,?)`,
+				s.id, "oracc", i+1, ln[1], ln[0], "sux", s.atf, s.atf)
+		}
+		for _, r := range s.rows {
+			res, err := db.Exec(`INSERT INTO translations(text_id, canonical_id, source_id, line_ref, lang, content, author_type, author, license, can_republish, version) VALUES (?,?,?,?,?,?,?,?,?,?,?)`,
+				s.id, s.id, "oracc", r.ref, "en", r.content, "human", r.author, r.license, 1, "oracc")
+			if err != nil {
+				t.Fatal(err)
+			}
+			if r.ed == "" && r.html == "" && r.lic == "" && r.status == "" {
+				continue
+			}
+			tid, err := res.LastInsertId()
+			if err != nil {
+				t.Fatal(err)
+			}
+			exec(t, db, `INSERT INTO pair_tags(translation_id, source_id, text_id, edition_project, html_project, licence_project, licence_status, effective_licence, blocklist, etcsl_composite) VALUES (?,?,?,?,?,?,?,?,?,?)`,
+				tid, "oracc", s.id, r.ed, r.html, r.lic, r.status, r.eff, 0, 0)
+		}
+		for i := 0; i < s.machines; i++ {
+			exec(t, db, `INSERT INTO translations(text_id, canonical_id, source_id, line_ref, lang, content, author_type, author, license, can_republish, version) VALUES (?,?,?,?,?,?,?,?,?,?,?)`,
+				s.id, s.id, "oracc", "A 1", "en", "zzz-machine-"+s.id, "model", "montycrypto/atf-to-english", "MIT", 1, ModelVersion)
+		}
+	}
+}
+
+func copies[T any](n int, r T) []T {
+	out := make([]T, n)
+	for i := range out {
+		out[i] = r
+	}
+	return out
 }
