@@ -1123,6 +1123,21 @@
     "late"
    ],
    "type": "people/literary-figures"
+  },
+  {
+   "slug": "nam-shub",
+   "label": "Nam-šub: the Sumerian incantation",
+   "kind_label": "Idea",
+   "blurb": "Nam-šub is a real Sumerian word for an incantation, from spells against demons to the closing words of purification rituals. One Sumerian poem gives a spell of Nudimmud that scholars have set beside the Tower of Babel.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian"
+   ],
+   "type": "ideas/medicine-and-healing"
   }
  ],
  "collections": [
