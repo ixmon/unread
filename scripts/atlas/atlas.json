@@ -1202,9 +1202,9 @@
  "featured": {
   "_doc": "Featured cards on the live root. A build without --featured-date shows these slugs (with optional card text in blurbs); --featured-date YYYY-MM-DD gives the date-seeded picks, as the daily preview routine does. publish_featured_home.py --promote-live writes promoted picks back here.",
   "slugs": [
-   "apkallu",
-   "pazuzu",
-   "shumma-izbu"
+   "afterlife",
+   "kar-307",
+   "gudea-dream"
   ]
  }
 }
