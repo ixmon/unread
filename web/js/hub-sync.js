@@ -14,6 +14,8 @@
     genre: "",
     period: "",
     language: "",
+    tradition: "",
+    recordType: "",
     site: "",
     yearFrom: null,
     yearTo: null,
@@ -62,6 +64,8 @@
     const pv = $("#filter-period")?.value || "";
     next.period = pv === "__custom__" ? "" : pv;
     next.language = $("#filter-language")?.value || "";
+    next.tradition = $("#filter-tradition")?.value || "";
+    next.recordType = $("#filter-record-type")?.value || "";
     next.site = $("#filter-site")?.value || "";
     next.minLines = Number($("#filter-min-lines")?.value) || 0;
     next.hideKnown = !!$("#filter-hide-known")?.checked;
@@ -101,6 +105,8 @@
         else setSel("filter-period", "");
       }
       setSel("filter-language", s.language);
+      setSel("filter-tradition", s.tradition);
+      setSel("filter-record-type", s.recordType);
       setSel("filter-site", s.site);
       const ml = $("#filter-min-lines");
       if (ml && String(ml.value) !== String(s.minLines)) {
@@ -142,6 +148,9 @@
     if (p.has("page")) next.page = Math.max(1, parseInt(p.get("page"), 10) || 1);
     if (p.get("lang")) next.language = p.get("lang");
     if (p.get("language")) next.language = p.get("language");
+    if (p.get("tradition")) next.tradition = p.get("tradition");
+    if (p.get("rtype")) next.recordType = p.get("rtype");
+    if (p.get("record_type")) next.recordType = p.get("record_type");
     if (p.has("min")) next.minLines = Number(p.get("min")) || 0;
     // flags: f=hk|nohk,ug,ne,no,pkg,epic,herbal,omens,math (default hideKnown=true when f omitted)
     if (p.has("f")) {
@@ -183,6 +192,8 @@
     }
     if (s.page && Number(s.page) > 1) p.set("page", String(s.page)); else p.delete("page");
     if (s.language) p.set("lang", s.language); else { p.delete("lang"); p.delete("language"); }
+    if (s.tradition) p.set("tradition", s.tradition); else p.delete("tradition");
+    if (s.recordType) p.set("rtype", s.recordType); else { p.delete("rtype"); p.delete("record_type"); }
     if (s.minLines !== 40) p.set("min", String(s.minLines)); else p.delete("min");
     const flags = [];
     if (s.hideKnown) flags.push("hk"); else flags.push("nohk");
@@ -313,7 +324,7 @@
     if (!opts.keepPage) {
       const keys = Object.keys(partial || {});
       const pageOnly = keys.length === 1 && keys[0] === "page";
-      const filterKeys = ["q", "in", "genre", "period", "site", "language", "yearFrom", "yearTo",
+      const filterKeys = ["q", "in", "genre", "period", "site", "language", "tradition", "recordType", "yearFrom", "yearTo",
         "hideKnown", "openGap", "noEnglish", "notOnline", "packaged", "epic", "herbal", "omens", "math", "minLines"];
       const filterChanged = filterKeys.some((k) => k in (partial || {}) && partial[k] !== state[k]);
       if (!pageOnly && filterChanged) next.page = 1;
@@ -359,12 +370,13 @@
   function fromMapSearch(raw) {
     const q = (raw || "").trim();
     // Tablet ID: let map open reader
-    const ID_RE = /^(?:P\d+|Q\d+|X\d+|BM\.?\s*\d+|K\.?\s*\d+|MLC\.?\s*\d+|VAT\s*\d+|AO\s*\d+|Sm\.?\s*\d+)$/i;
+    const ID_RE = (window.UnreadQueryDetect && window.UnreadQueryDetect.ID_RE) || /^(?:P\d+|Q\d+|X\d+|BM\.?\s*\d+|K\.?\s*\d+|MLC\.?\s*\d+|VAT\s*\d+|AO\s*\d+|Sm\.?\s*\d+|TM\s*\d+|ISic\d+|urn:cts:[A-Za-z0-9:._-]+|tlg\d{4}(?:\.tlg\d{3})?(?:\.[A-Za-z0-9._-]+)?)$/i;
     if (ID_RE.test(q) && typeof window.UnreadOpenId === "function" && window.UnreadOpenId(q)) {
       set({ q }, { url: true });
       return;
     }
-    set({ q }, { hist: "replace" });
+    const script = window.UnreadQueryDetect ? UnreadQueryDetect.detectScript(q) : "latin";
+    set({ q, in: script === "greek" ? "all" : (state.in || "all") }, { hist: "replace" });
   }
 
   function fromListSearch(raw, scope) {
@@ -409,7 +421,7 @@
     if (applying) return;
     const partial = {};
     const st = d.state;
-    const keys = ["q", "in", "genre", "period", "language", "site", "yearFrom", "yearTo", "page", "minLines",
+    const keys = ["q", "in", "genre", "period", "language", "tradition", "recordType", "site", "yearFrom", "yearTo", "page", "minLines",
       "hideKnown", "openGap", "noEnglish", "notOnline", "packaged",
       "epic", "herbal", "omens", "math"];
     for (const k of keys) if (k in st) partial[k] = st[k];

@@ -60,7 +60,7 @@
         place where we keep the licences straight.
       </p>
       <nav class="toc" aria-label="On this page">
-        <a href="#corpora">Text corpora</a><a href="#museums">Museums &amp; collections</a><a href="#basemap">Map</a>
+        <a href="#corpora">Text corpora</a><a href="#greek-corpora">Greek corpora (staged)</a><a href="#museums">Museums &amp; collections</a><a href="#basemap">Map</a>
         <a href="#fonts">Fonts</a><a href="#signs">Sign dictionary</a><a href="#model">Translation model</a><a href="#software">Software</a><a href="#privacy">Privacy</a><a href="#notes">Notes</a>
       </nav>
 
@@ -84,6 +84,26 @@
         <dd>Achaemenid-period Babylonian archives. <span class="lic">CC BY 4.0</span></dd>
         <dt><a href="https://etcsl.orinst.ox.ac.uk/" rel="noopener">ETCSL</a>, RINAP, SAA and the print series</dt>
         <dd>We link to these and flag their tablets as already translated. Their publications are the scholarly record; cite them for published readings.</dd>
+      </dl>
+
+      <h2 id="greek-corpora">Greek corpora (staged, not yet merged)</h2>
+      <p>These Greek sources are staged for a later corpus merge. They are credited here so the licences are ready.
+        They are <strong>not</strong> part of the live catalogue counts on this site. Records stay off the map, search and reader until that merge.</p>
+      <dl>
+        <dt><a href="https://github.com/PerseusDL/canonical-greekLit" rel="noopener">Perseus Digital Library</a>, <code>canonical-greekLit</code></dt>
+        <dd>Greek literary works in TEI. <span class="lic">CC BY-SA 4.0</span>. Share-alike: adaptations of this material must be shared under the same licence.
+          Staged / upcoming — not merged into the live corpus.</dd>
+        <dt><a href="https://github.com/OpenGreekAndLatin/First1KGreek" rel="noopener">Open Greek and Latin</a>, <code>First1KGreek</code></dt>
+        <dd>Greek works composed before 1000 CE. <span class="lic">CC BY-SA 4.0</span>. Share-alike applies.
+          Staged / upcoming — not merged into the live corpus.</dd>
+        <dt><a href="https://papyri.info/" rel="noopener">papyri.info</a> DDbDP and DCLP</dt>
+        <dd>Documentary papyri (DDbDP) and literary papyri (DCLP). <span class="lic">CC BY 3.0</span> at record scope.
+          A file without its own licence line stays eval, display or link only, and is not used for training.
+          Staged / upcoming — not merged into the live corpus.</dd>
+        <dt><a href="https://isicily.org/" rel="noopener">I.Sicily</a></dt>
+        <dd>Greek and Latin inscriptions of Sicily. Most files are <span class="lic">CC BY 4.0</span>.
+          Six files marked <span class="lic">CC BY-NC 4.0</span> are excluded from display and training (eval or link only).
+          Staged / upcoming — not merged into the live corpus.</dd>
       </dl>
 
       <h2 id="museums">Museums &amp; collections</h2>
@@ -138,6 +158,8 @@
         <dd>The Noto project, for other periods and missing signs. <a class="lic" href="fonts/OFL-NotoSansCuneiform.txt">SIL OFL 1.1</a></dd>
         <dt><em>IBM Plex Sans</em>, <em>IBM Plex Mono</em> and <em>Source Serif 4</em></dt>
         <dd>The site's text faces, by IBM and Adobe, self-hosted here. <a class="lic" href="fonts/ui/OFL-IBMPlex.txt">SIL OFL 1.1 (IBM Plex)</a> <a class="lic" href="fonts/ui/OFL-SourceSerif4.txt">SIL OFL 1.1 (Source Serif)</a></dd>
+        <dt><em>Noto Serif</em> (polytonic Greek subset)</dt>
+        <dd>Greek and Greek Extended, including combining accents, breathings and underdots, for reader display of polytonic Greek. The Noto Project Authors. <a class="lic" href="fonts/ui/OFL-NotoSerif.txt">SIL OFL 1.1</a></dd>
       </dl>
 
       <h2 id="signs">Sign dictionary</h2>
@@ -167,6 +189,8 @@
           <a href="https://huggingface.co/montycrypto/atf-to-english-onnx" rel="noopener">montycrypto/atf-to-english-onnx</a>).
           Model <span class="lic">MIT</span>. A smaller <strong>Compact v4e</strong> (T5-small) build remains available
           in the on-device translator for phones and low-memory devices.</dd>
+        <dt>Ancient Greek translation model</dt>
+        <dd>Not configured yet. The translator’s Ancient Greek mode shows that state and does not invent a model name, Hub repo or scores. Cuneiform ATF remains the default.</dd>
       </dl>
 
       <h2 id="software">Software</h2>

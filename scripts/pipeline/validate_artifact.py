@@ -230,9 +230,12 @@ def _fallback_validate(instance, schema, root, path="$") -> list[str]:
         errs += _fallback_validate(instance, s, root, path)
     if "not" in schema and not _fallback_validate(instance, schema["not"], root, path):
         errs.append(f"{path}: matches a forbidden shape")
-    if "if" in schema and not _fallback_validate(instance, schema["if"], root, path):
-        if "then" in schema:
+    if "if" in schema:
+        if_ok = not _fallback_validate(instance, schema["if"], root, path)
+        if if_ok and "then" in schema:
             errs += _fallback_validate(instance, schema["then"], root, path)
+        if not if_ok and "else" in schema:
+            errs += _fallback_validate(instance, schema["else"], root, path)
     return errs
 
 
@@ -531,6 +534,16 @@ def rule_errors_v2(doc: dict, registry: dict[str, dict]) -> list[str]:
         lines = {ln.get("id"): ln for ln in t.get("lines", [])}
         if t.get("unit") == "sentence" and len(t.get("lines", [])) != 1:
             errs.append(f"R7 {p}: a sentence text must hold exactly one line")
+        for tri, tr in enumerate(t.get("translations", [])):
+            covers = tr.get("covers")
+            if covers is None:
+                continue
+            if not isinstance(covers, list) or not covers:
+                errs.append(f"R7 {p}.translations[{tri}].covers: must be a non-empty list of artifact IDs")
+                continue
+            for cid in covers:
+                if not isinstance(cid, str) or not cid.startswith("ua:artifact:"):
+                    errs.append(f"R7 {p}.translations[{tri}].covers: {cid!r} is not an artifact ID")
         for li, ln in enumerate(t.get("lines", [])):
             lp = f"{p}.lines[{li}]"
             n = len(ln.get("translit", ""))

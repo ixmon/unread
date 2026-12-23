@@ -72,6 +72,13 @@ self.onmessage = async (e) => {
     if (m.type === "load") { cfgSeen = m.cfg; load(m.cfg); return; }
     if (m.type === "translate") {
       const pipe = await load(cfgSeen);
+      const greek = cfgSeen && cfgSeen.tradition === "greek";
+      if (greek) {
+        // Polytonic Greek is passed through unchanged: no tokfix, no Akkadian prefix.
+        const out = await pipe(m.text, GEN_B2C);
+        self.postMessage({ type: "result", text: out[0].generated_text });
+        return;
+      }
       const v4e = isV4e(cfgSeen);
       // B2c: Unicode ATF → CDLI-ASCII + &-escapes (tokfix, tags stripped).
       // v4e: prefix + tag-stripped raw text (legacy browser path).

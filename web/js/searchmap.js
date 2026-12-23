@@ -502,7 +502,7 @@
   function init() {
     if (!state.map) return setTimeout(init, 50);
     // CDLI P/Q/X ids, plus common museum sigla (K., BM., Sm., VAT, AO, MLC).
-    const ID_RE = /^(?:P\d+|Q\d+|X\d+|BM\.?\s*\d+|K\.?\s*\d+|MLC\.?\s*\d+|VAT\s*\d+|AO\s*\d+|Sm\.?\s*\d+)$/i;
+    const ID_RE = (window.UnreadQueryDetect && window.UnreadQueryDetect.ID_RE) || /^(?:P\d+|Q\d+|X\d+|BM\.?\s*\d+|K\.?\s*\d+|MLC\.?\s*\d+|VAT\s*\d+|AO\s*\d+|Sm\.?\s*\d+|TM\s*\d+|ISic\d+|urn:cts:[A-Za-z0-9:._-]+|tlg\d{4}(?:\.tlg\d{3})?(?:\.[A-Za-z0-9._-]+)?)$/i;
     $("#smap-q")?.addEventListener("input", () => {
       if (window.UnreadHub?.fromQueryTyping) window.UnreadHub.fromQueryTyping($("#smap-q").value);
     });

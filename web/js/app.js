@@ -155,6 +155,7 @@ async function loadCatalog() {
     if (kind) state.mathKind = kind;
   }
   applyFilters();
+  expandMapToCorpus(state.catalog.items);
 }
 
 function renderKindChips() {
@@ -793,7 +794,7 @@ function renderLinesGrid(body, text, keys, wantAtf) {
     const sc = surfStart.has(i) ? " lg-surf-start" : "";
     const mark = atfNotesMarker(r._notes);
     html.push(`<div class="lg-cell lg-ln${sc}" data-i="${i}" style="grid-row:${g};grid-column:1">${mark}${tag}<span class="ln-n">${escapeHtml(r.n)}</span></div>`);
-    if (atfOn) html.push(`<div class="lg-cell lg-atf${sc}" data-i="${i}" style="grid-row:${g};grid-column:${atfCol}">${escapeHtml(r.atf)}</div>`);
+    if (atfOn) html.push(`<div class="lg-cell lg-atf${sc}${isGreekText(text) ? " greek-text leiden-line" : ""}" data-i="${i}" style="grid-row:${g};grid-column:${atfCol}">${sourceLineHtml(text, r.atf)}</div>`);
     g++;
   });
   const itemHtml = (it, showLabel) =>
@@ -978,6 +979,14 @@ function populateFilterOptions() {
   ensurePeriodCustomOption();
   fillSelect("#filter-language", langs);
   fillSelect("#filter-site", sites.slice(0, 60));
+  const traditions = uniqueSorted(items.map((i) => i.tradition).filter(Boolean));
+  const recordTypes = uniqueSorted(items.map((i) => i.record_type).filter(Boolean));
+  const tradRow = $("#filter-tradition-row");
+  const typeRow = $("#filter-record-type-row");
+  if (tradRow) tradRow.hidden = !traditions.length;
+  if (typeRow) typeRow.hidden = !recordTypes.length;
+  if (traditions.length) fillSelect("#filter-tradition", traditions);
+  if (recordTypes.length) fillSelect("#filter-record-type", recordTypes);
   // Hub may have booted from URL before <option>s existed — re-apply now.
   try { window.UnreadHub?.writeToDom?.(window.UnreadHub.get()); } catch (_) {}
 }
@@ -999,6 +1008,8 @@ function applyFilters() {
   const genre = $("#filter-genre").value;
   const period = $("#filter-period").value;
   const language = $("#filter-language").value;
+  const tradition = $("#filter-tradition")?.value || "";
+  const recordType = $("#filter-record-type")?.value || "";
   const site = $("#filter-site").value;
   const minLines = Number($("#filter-min-lines").value) || 0;
   const hideOpenEnglish = $("#filter-hide-known").checked;
@@ -1052,6 +1063,8 @@ function applyFilters() {
       if (r[1] < state.timelineFrom || r[0] > state.timelineTo) return false;
     }
     if (language && item.language !== language) return false;
+    if (tradition && item.tradition !== tradition) return false;
+    if (recordType && (item.record_type || "artifact") !== recordType) return false;
     if (site && item.site !== site && item.provenience !== site) return false;
     if (item.content_lines < lineFloor) return false;
     // Hide works that already have open digital English (RINAP/ETCSL/CDLI…)
@@ -1599,6 +1612,14 @@ function renderReader() {
       if (text[k] == null || text[k] === "") text[k] = catItem[k];
     }
   }
+  if (recordDisplayBlocked(text)) {
+    empty.style.display = "none";
+    shell.style.display = "flex";
+    $("#reader-meta").innerHTML = window.UnreadGreekReader ? UnreadGreekReader.licenseBadge(text.rights || text.lines_rights || text.metadata_rights) : "";
+    const linesBody = $("#lines-body") || $("#atf-body");
+    if (linesBody) linesBody.innerHTML = `<p class="greek-unconfigured">This record is not licensed for display on this site.</p>`;
+    return;
+  }
   $("#reader-meta").innerHTML = [
     escapeHtml(text.id),
     escapeHtml(text.genre),
@@ -1748,13 +1769,20 @@ function renderMetaCol(text) {
 
       <h3>Identity</h3>
       <dl class="meta-dl">
-        ${metaRow("CDLI ID", text.id)}
+        ${metaRow(/^P\d+$/i.test(text.id) ? "CDLI ID" : "Identifier", (() => {
+          const parsed = window.UnreadGreekReader ? UnreadGreekReader.parseIdentifier(text.id) : null;
+          const scheme = parsed && parsed.scheme !== "unknown" && parsed.scheme !== "cdli" ? ` · ${parsed.scheme}` : "";
+          return `${text.id}${scheme}`;
+        })())}
         ${metaRow("Designation", text.designation)}
         ${metaRow(
           "CDLI page",
           cdliUrl ? `<a href="${escapeAttr(cdliUrl)}" target="_blank" rel="noopener">${escapeHtml(cdliUrl)}</a>` : null,
           { html: true }
         )}
+        ${text.rights || text.lines_rights || text.metadata_rights
+          ? metaRow("Licence", window.UnreadGreekReader ? UnreadGreekReader.licenseBadge(text.rights || text.lines_rights || text.metadata_rights) : (text.rights || text.lines_rights || text.metadata_rights).license, { html: !!window.UnreadGreekReader })
+          : ""}
         ${metaRow("Museum no.", text.museum_no)}
         ${metaRow("Collection", text.collection)}
       </dl>
@@ -2143,11 +2171,11 @@ function renderAtfCol(text) {
     const mark = atfNotesMarker(line._notes);
     html += `<div class="line-row${sc}" data-i="${i}" data-atf="${escapeAttr(line.atf)}">
         <span class="ln">${mark}${tag}<span class="ln-n">${escapeHtml(line.n)}</span></span>
-        <span class="atf">${escapeHtml(line.atf)}</span>
+        <span class="atf${isGreekText(text) ? " greek-text leiden-line" : ""}">${sourceLineHtml(text, line.atf)}</span>
       </div>`;
     i += 1;
   }
-  body.innerHTML = `<div class="atf-lines">${html}</div>`;
+  body.innerHTML = `<div class="atf-lines${isGreekText(text) ? " greek-text" : ""}">${html}</div>`;
   bindLineHover(body);
 }
 
@@ -2223,6 +2251,10 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape" && $("#font
 async function renderCuneiformCol(text) {
   const body = $("#cuneiform-body");
   const lines = (text.lines || []).filter((l) => l.type === "line");
+  if (isGreekText(text)) {
+    body.innerHTML = `<div class="cuneiform-lines greek-text">${lines.map((l) => `<div class="line-row"><span class="ln">${escapeHtml(l.n)}</span><span class="cunei">${sourceLineHtml(text, l.atf || l.translit || "")}</span></div>`).join("")}</div>`;
+    return;
+  }
   FontMap.ensure(state.font);
   const fontStyle = `font-family:${FontMap.stack(state.font)}`;
 
@@ -2396,11 +2428,59 @@ function initMap() {
   });
   new Credits().addTo(state.map);
 
-  // Fit Mesopotamia + Anatolia
+  // Fit Mesopotamia + Anatolia. expandMapToCorpus() widens this when later records
+  // carry find-spots in Greece, Sicily, Egypt or Asia Minor.
   state.map.fitBounds([
     [28, 34],
     [42, 52],
   ]);
+}
+
+const MAP_DEFAULT_BOUNDS = [[28, 34], [42, 52]];
+function isGreekishItem(it) {
+  if (!it) return false;
+  if (it.tradition === "greece" || it.tradition === "greek") return true;
+  const lang = String(it.language || "").toLowerCase();
+  return lang === "grc" || lang === "el" || lang.includes("greek");
+}
+function expandMapToCorpus(items) {
+  if (!state.map) return;
+  // Current cuneiform find-spots already include a few points outside the default frame.
+  // Keep today's Mesopotamia + Anatolia view unless Greek (or other staged-tradition) coords exist.
+  const greekPts = [];
+  for (const it of items || []) {
+    if (!isGreekishItem(it)) continue;
+    const lat = Number(it.lat), lon = Number(it.lon);
+    if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+    greekPts.push([lat, lon]);
+  }
+  if (!greekPts.length) {
+    state.map.fitBounds(MAP_DEFAULT_BOUNDS);
+    return;
+  }
+  let minLat = 28, maxLat = 42, minLon = 34, maxLon = 52;
+  for (const [lat, lon] of greekPts) {
+    if (lat < minLat) minLat = lat;
+    if (lat > maxLat) maxLat = lat;
+    if (lon < minLon) minLon = lon;
+    if (lon > maxLon) maxLon = lon;
+  }
+  state.map.fitBounds([[minLat, minLon], [maxLat, maxLon]], { padding: [24, 24], maxZoom: 6 });
+}
+function isGreekText(text) {
+  if (!text) return false;
+  if (isGreekishItem(text)) return true;
+  const sample = (text.lines || []).slice(0, 8).map((l) => l.atf || l.translit || l.text || "").join(" ");
+  return !!(window.UnreadQueryDetect && UnreadQueryDetect.detectScript(sample) === "greek");
+}
+function sourceLineHtml(text, raw) {
+  if (isGreekText(text) && window.UnreadGreekReader) return UnreadGreekReader.renderLeiden(raw || "");
+  return escapeHtml(raw);
+}
+function recordDisplayBlocked(text) {
+  const rights = text && (text.rights || text.lines_rights || text.metadata_rights);
+  if (!rights || !window.UnreadGreekReader) return false;
+  return UnreadGreekReader.evalOnly(rights) || !UnreadGreekReader.canDisplay(rights);
 }
 
 // Find-spots we should not pin: placeholder coordinates from upstream metadata, or no usable
@@ -3501,8 +3581,8 @@ function bindEvents() {
     if (window.UnreadHub?.fromFilters) window.UnreadHub.fromFilters();
     else applyFilters();
   };
-  ["filter-genre", "filter-period", "filter-language", "filter-site"].forEach((id) => {
-    $(`#${id}`).addEventListener("change", hubFilter);
+  ["filter-genre", "filter-period", "filter-language", "filter-site", "filter-tradition", "filter-record-type"].forEach((id) => {
+    $(`#${id}`)?.addEventListener("change", hubFilter);
   });
   $("#filter-min-lines")?.addEventListener("input", () => {
     const v = $("#min-lines-val");
@@ -3765,6 +3845,21 @@ function loadCorpusStats() {
   return _corpusStats;
 }
 
+function statsOptionalBreakdown(cs, f) {
+  const kinds = cs.breakdown || cs.by_record_type || null;
+  const trad = cs.traditions || cs.by_tradition || null;
+  if (!kinds && !trad) return "";
+  const kindLabels = { tablets: "tablets", papyri: "papyri", inscriptions: "inscriptions", literary_works: "literary works", "literary works": "literary works" };
+  const kindRows = kinds
+    ? Object.entries(kinds).map(([k, n]) => `<tr><td class="num">${f(typeof n === "number" ? n : n?.count)}</td><td>${escapeHtml(kindLabels[k] || k)}</td></tr>`).join("")
+    : "";
+  const tradRows = trad
+    ? Object.entries(trad).map(([k, n]) => `<tr><td class="num">${f(typeof n === "number" ? n : n?.count)}</td><td>${escapeHtml(k)}</td></tr>`).join("")
+    : "";
+  return `${kindRows ? `<h3>By record type</h3><table class="stats-table stats-main"><tbody>${kindRows}</tbody></table>` : ""}
+      ${tradRows ? `<h3>By tradition</h3><table class="stats-table stats-main"><tbody>${tradRows}</tbody></table>` : ""}`;
+}
+
 // ─── Stats view (?view=stats): every corpus figure from corpus_stats.json, labelled by what it counts ───
 function renderStats() {
   const body = $("#stats-body");
@@ -3793,7 +3888,8 @@ function renderStats() {
     const fc = state.featuredCounts;
     body.innerHTML = `
       <h3>The catalogue</h3>
-      <p class="stats-note">A <b>tablet</b> is one physical object, counted once even when several projects list it. Percentages are of all ${f(cs.tablets)} catalogued tablets.</p>
+      <p class="stats-note">A <b>tablet</b> is one physical object, counted once even when several projects list it. Percentages are of all ${f(cs.tablets)} catalogued tablets. Greek literary works, papyri and inscriptions are staged separately and are not included in these figures.</p>
+      ${statsOptionalBreakdown(cs, f)}
       <table class="stats-table stats-main"><tbody>
         ${row(cs.tablets, "<b>tablets catalogued</b>", "every tablet with a record in at least one source", false)}
         ${row(cs.with_text, "with a transliteration (ATF text) online")}

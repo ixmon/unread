@@ -1,0 +1,50 @@
+/* Polytonic Greek + Leiden reader readiness. Loaded beside the existing reader CSS. */
+.greek-text,
+.leiden-line,
+#atf-input.greek-input {
+  font-family: "Noto Serif", "Source Serif 4", "Palatino Linotype", Georgia, serif;
+  font-feature-settings: "kern" 1;
+}
+
+.leiden-underdot {
+  text-decoration: none;
+}
+.leiden-restored { color: var(--text); }
+.leiden-added { color: var(--accent-strong, #e09560); }
+.leiden-deleted { text-decoration: line-through; color: var(--text-dim); }
+.leiden-expanded { font-style: italic; }
+.leiden-ed { font-variant: small-caps; letter-spacing: 0.04em; color: var(--text-dim); }
+
+.lic-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  padding: 0 0.45rem;
+  border: 1px solid var(--border, #2e3540);
+  border-radius: 999px;
+  margin-left: 0.35rem;
+  white-space: nowrap;
+}
+.lic-badge.lic-nc,
+.lic-badge.lic-nd,
+.lic-badge.lic-unknown {
+  border-color: var(--warn, #c4a04a);
+  color: var(--warn, #c4a04a);
+}
+
+.model-toolbar[hidden],
+.model-line[hidden] { display: none !important; }
+.tradition-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  margin: 0.6rem 0 0.2rem;
+}
+.tradition-switch label { color: var(--text-dim); font-size: 0.9rem; }
+.greek-unconfigured {
+  border: 1px solid var(--border, #2e3540);
+  background: var(--bg-panel, #1c2027);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  color: var(--text);
+}

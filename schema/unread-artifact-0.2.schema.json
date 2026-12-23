@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://unreadatlas.com/schema/unread-artifact-0.2.schema.json",
   "title": "Unread Atlas artifact record",
-  "description": "One physical artifact (tablet, papyrus, seal, ...) or, for sentence corpora, one sentence record, with its texts, images, context, per-field rights, provenance and references. Sources are separate records (see $defs/source) referenced by ID. The schema checks shape only; scripts/pipeline/validate_artifact.py adds the license, use, attribution and reference rules. 0.2 supersedes 0.1: scripts/pipeline/migrate_artifact.py converts 0.1 records.",
+  "description": "One physical artifact (tablet, papyrus, seal, ...), a sentence record, or a literary work record, with its texts, images, context, per-field rights, provenance and references. Sources are separate records (see $defs/source) referenced by ID. The schema checks shape only; scripts/pipeline/validate_artifact.py adds the license, use, attribution and reference rules. 0.2 supersedes 0.1: scripts/pipeline/migrate_artifact.py converts 0.1 records. Greek extensions (record_type work, text.unit section, extra identifier schemes, rights.basis_year, translation.covers) are backwards-compatible additions.",
   "type": "object",
   "required": [
     "schema",
@@ -166,9 +166,10 @@
     "record_type": {
       "enum": [
         "artifact",
-        "sentence"
+        "sentence",
+        "work"
       ],
-      "description": "'artifact' (default) = a physical object; 'sentence' = a sentence-level record from a corpus that has no object (TLA premium sets). Sentence records may omit 'object'."
+      "description": "'artifact' (default) = a physical object; 'sentence' = a sentence-level record from a corpus that has no object (TLA premium sets); 'work' = a literary work that may span several artifacts. Sentence and work records may omit 'object'."
     }
   },
   "$defs": {
@@ -234,6 +235,10 @@
         "license_url": {
           "type": "string",
           "format": "uri"
+        },
+        "basis_year": {
+          "type": "integer",
+          "description": "Print-edition year used for public-domain tier checks (for example a 19th-century edition of a Greek work)."
         },
         "license_evidence": {
           "$ref": "#/$defs/licenseEvidence"
@@ -876,6 +881,15 @@
         "pointer": {
           "type": "string",
           "description": "For status=pointer: the record the source points to (e.g. 'P.Col. VIII 238')."
+        },
+        "covers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/artifactId"
+          },
+          "minItems": 1,
+          "uniqueItems": true,
+          "description": "Artifact records this translation spans when one translation covers several papyri or fragments."
         }
       },
       "allOf": [
@@ -1009,9 +1023,10 @@
         "unit": {
           "enum": [
             "line",
-            "sentence"
+            "sentence",
+            "section"
           ],
-          "description": "'sentence' = the text is one sentence record (lines has one entry)."
+          "description": "'sentence' = the text is one sentence record (lines has one entry). 'section' = literary sections (book, chapter, Stephanus page) rather than physical lines."
         },
         "role": {
           "type": "string",
@@ -1432,7 +1447,7 @@
         "scheme": {
           "type": "string",
           "pattern": "^[a-z0-9][a-z0-9._-]*$",
-          "description": "cdli, tm, ddb-hybrid, ddb-filename, ddb-perseus, hgv, apis, inventory, museum, publication, tlhdig-docid, cth, tla-row, ..."
+          "description": "cdli, tm, ddb-hybrid, ddb-filename, ddb-perseus, hgv, apis, inventory, museum, publication, tlhdig-docid, cth, tla-row, cts-urn, tlg, ldab, dclp, isicily, edr, edh, ..."
         },
         "value": {
           "type": "string",
@@ -1933,7 +1948,10 @@
         ],
         "properties": {
           "record_type": {
-            "const": "sentence"
+            "enum": [
+              "sentence",
+              "work"
+            ]
           }
         }
       },
