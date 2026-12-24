@@ -6,18 +6,18 @@ Schema: `schema/unread-artifact-0.2.schema.json` (JSON Schema 2020-12, strict). 
 
 | Area | 0.2 |
 |---|---|
-| Identifiers | `identifiers[]` of `{scheme, value, role, source, note}` replaces the 0.1 dictionary. Roles: primary, alt, crosswalk. Duplicates are an error (R7). |
+| Identifiers | `identifiers[]` of `{scheme, value, role, source, note}` replaces the 0.1 dictionary. Roles: primary, alt, crosswalk. Duplicates are an error (R7). Greek schemes include `cts-urn`, `tlg`, `ldab`, `dclp`, `isicily`, `edr`, `edh` beside `tm` and the cuneiform schemes. |
 | Joins | `joins[]` of `{kind, artifact or inventory, source, note}`. `direct` is `+`, `indirect` is `(+)`, `unspecified` is a migrated 0.1 join. A join to an artifact that is not in the set uses `inventory`. |
 | Dates | `context.dates[]` of `{kind, from, to, precision, certainty, iso_from, iso_to, text, basis}`: day-precision HGV dates and "mentioned" dates fit. |
 | Places | `place` carries `ids`, `level` and `part_of`, so Pleiades/TM hierarchies fit. |
-| Record type | `record_type: "sentence"` makes `object` optional (TLA sentence rows). |
-| Text | `unit` (line, sentence, ...), `role`, `parts[]` (tree via `parent`, optional `artifact` and `hand`), `hands[]`, `apparatus[]`. |
+| Record type | `record_type: "sentence"` makes `object` optional (TLA sentence rows). `record_type: "work"` does the same for a literary work that may span several artifacts. |
+| Text | `unit` (line, sentence, section, ...), `role`, `parts[]` (tree via `parent`, optional `artifact` and `hand`), `hands[]`, `apparatus[]`. `section` is for literary divisions (book, chapter, Stephanus page). |
 | Lines | `part`, `hand`, `cont` (line continues a word from the previous line, `lb break=no`), `witness[]`, `lang`, `forms{}` (parallel forms: cuneiform, hieroglyph, ...), `tokens[]` (form, span, lemma, pos, gloss, lang, class, note), `reg[]` (orig/reg and sic/corr pairs with span). |
 | Damage/markup spans | New kinds: `supplied`, `implied`, `unreadable`, `gap`, `expanded`, `added`, `deleted`, `erased`, `surplus`, `numeral`, `formatted`, `foreign`. New properties: `place` (added/deleted/erased only), `quantity`, `unit`, `certainty`, `at_least`, `reason`, `value`, `render`, `resp`, `lang`, `note`. |
 | Apparatus | Entries `{line, span, type, lem, readings, text, lang, resp}`: app, note, vacat, paragraphos, symbols, hand shifts, footnotes. |
-| Translations | `status` (complete, partial, pointer...), `derived_from` (another translation of the same text), `pivot_lang`, `pointer` (stub translations without lines), contributor objects `by[] {name, role, kind}`. |
+| Translations | `status` (complete, partial, pointer...), `derived_from` (another translation of the same text), `pivot_lang`, `pointer` (stub translations without lines), contributor objects `by[] {name, role, kind}`, optional `covers[]` of artifact IDs when one translation spans several papyri. |
 | Encoding | `encoding.format` adds `aoxml` and `tla-json` next to the 0.1 values (`epidoc` and `atf` were already there). |
-| Rights | `rights.license_url` and `rights.license_evidence {scope, text, sha256, where, file_sha256, url}`. `rights.license_statements[]` stores every statement that applies (id, where, text, role) — for TLHdig, both Zenodo CC BY 4.0 and the hethport.net footer CC BY-SA 4.0. `rights.release_terms` is the reading used when releasing or deriving a work (`license`, `share_alike`, `attribution_required`); for TLHdig this is the stricter of the two (CC BY-SA 4.0 plus attribution). |
+| Rights | `rights.license_url` and `rights.license_evidence {scope, text, sha256, where, file_sha256, url}`. `rights.license_statements[]` stores every statement that applies (id, where, text, role) — for TLHdig, both Zenodo CC BY 4.0 and the hethport.net footer CC BY-SA 4.0. `rights.release_terms` is the reading used when releasing or deriving a work (`license`, `share_alike`, `attribution_required`); for TLHdig this is the stricter of the two (CC BY-SA 4.0 plus attribution). Optional `rights.basis_year` is the print-edition year used for public-domain tier checks. |
 | Sources | Registry rows add `train_grant_scope`, `train_approved_by`, `train_approved_on`, `train_approval_note`, `attribution_must_include`, `share_alike`, `citation`, and `record_must_carry` (the statements and release terms every record from that source must carry). `snapshot` may also carry `manifest`, `manifest_sha256`, `file_count`, `commit`, `doi`, `version`, `published`. File-hash manifests live in `data/pipeline/manifests/`. |
 
 ## New validator rules
@@ -36,6 +36,7 @@ Schema: `schema/unread-artifact-0.2.schema.json` (JSON Schema 2020-12, strict). 
 - `part`, `hand`, `witness` resolve; part tree has no loops; hands referenced by parts exist; witnesses are listed in `text.witnesses`.
 - Gap needs `quantity` or `certainty: unknown`; `place` only on added/deleted/erased; numeral needs `value`.
 - Sentence text has exactly one line; no duplicate identifiers; no self-join.
+- `translation.covers`, when present, lists `ua:artifact:…` IDs.
 - Translation: pointer translations have `pointer` and no lines; a status other than pointer needs lines; `derived_from` names another translation of the same text.
 
 R1 to R5 are unchanged.

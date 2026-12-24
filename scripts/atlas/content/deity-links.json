@@ -1,0 +1,4 @@
+{
+  "_doc": "Optional cross-culture deity links. Each row is {from, to, relation, note}. 'from' and 'to' are article slugs. The generator injects a table on an article only when both slugs already exist as articles. Leave links empty until sourced identifications are ready; do not treat this file as a scholarly claim.",
+  "links": []
+}

@@ -27,9 +27,10 @@
         <link rel="preload" href="fonts/ui/ibm-plex-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/ui/source-serif-4-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/ui/ibm-plex-mono-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="stylesheet" href="css/ui-fonts.css" />
+    <link rel="stylesheet" href="css/ui-fonts.css" />
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/static.css" />
+    <link rel="stylesheet" href="css/greek-reader.css" />
   </head>
   <body class="static-page">
     <header class="static-header">
@@ -45,17 +46,23 @@
 </nav>
     </header>
     <main class="static-main">
-      <h1>ATF → English, in your browser</h1>
-      <p class="lede">
+      <h1 id="translator-h1">ATF → English, in your browser</h1>
+      <p class="lede" id="translator-lede">
         Paste Akkadian ATF transliteration, one line per line. Each line is translated separately
         by a small T5 model running entirely on this device (no server). Output is a
         <strong>machine translation</strong>.
       </p>
+      <div class="tradition-switch" role="radiogroup" aria-label="Translation tradition">
+        <span>Tradition</span>
+        <label><input type="radio" name="tradition" value="cuneiform" checked /> Cuneiform ATF</label>
+        <label><input type="radio" name="tradition" value="greek" /> Ancient Greek</label>
+      </div>
       <p class="model-line">Model: <code id="model-id">…</code> · <span id="model-src"></span></p>
       <div id="model-toolbar" class="model-toolbar"></div>
+      <p class="greek-unconfigured" id="greek-unconfigured" hidden>Greek translation model not configured yet.</p>
 
       <p class="prefill-src" id="prefill-src" hidden></p>
-      <label for="atf-input" class="field-label">ATF lines</label>
+      <label for="atf-input" class="field-label" id="input-label">ATF lines</label>
       <textarea id="atf-input" rows="8" spellcheck="false">a-na be-li2-ia qi2-bi2-ma
 um-ma {d}utu-ki-ib-si ARAD-ka-ma</textarea>
 
@@ -83,6 +90,7 @@ um-ma {d}utu-ki-ib-si ARAD-ka-ma</textarea>
       (B2c max 256 new tokens; v4e max 100). Transformers.js 3.x has no beam search.
       <p><a href="credits.html">Credits &amp; thanks</a></p>
     </footer>
+    <script src="js/query-detect.js"></script>
     <script type="module" src="js/translator.js"></script>
 <script src="js/site-nav.js" defer></script>
 </body>

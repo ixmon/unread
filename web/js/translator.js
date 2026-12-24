@@ -23,6 +23,7 @@ import {
   B2C_REVISION,
   V4E_REVISION,
 } from "./model-choice.js";
+import { GREEK_MODEL, GREEK_UNCONFIGURED, greekModelReady, greekModelStatus } from "./greek-model-config.js";
 
 export { DEFAULT_REMOTE_MODEL, B2C_REVISION as DEFAULT_REVISION, V4E_REVISION, MODELS };
 export const MODEL_VERSION = MODELS.b2c.versionLabel;
@@ -76,6 +77,8 @@ let pending = null;
 let translationLog = [];
 let selectApi = null;
 let choiceReady = null; // Promise resolved once modal (if any) finishes
+let tradition = params.get("tradition") === "greek" ? "greek" : "cuneiform";
+const ATF_SAMPLE = "a-na be-li2-ia qi2-bi2-ma\num-ma {d}utu-ki-ib-si ARAD-ka-ma";
 
 function buildCfg(ch) {
   const c = {
@@ -220,7 +223,153 @@ function switchModel(id) {
   $("#progress").hidden = true;
 }
 
+function applyTraditionUi() {
+  const greek = tradition === "greek";
+  const h1 = $("#translator-h1");
+  const lede = $("#translator-lede");
+  const label = $("#input-label");
+  const input = $("#atf-input");
+  const banner = $("#greek-unconfigured");
+  const toolbar = $("#model-toolbar");
+  document.querySelectorAll('input[name="tradition"]').forEach((el) => {
+    el.checked = el.value === tradition;
+  });
+  if (h1) h1.textContent = greek ? "Ancient Greek → English" : "ATF → English, in your browser";
+  if (lede) {
+    lede.innerHTML = greek
+      ? "Paste polytonic Greek, one line or section per line. The Greek translation model is not configured yet, so this mode does not invent output."
+      : "Paste Akkadian ATF transliteration, one line per line. Each line is translated separately by a small T5 model running entirely on this device (no server). Output is a <strong>machine translation</strong>.";
+  }
+  if (label) label.textContent = greek ? "Greek lines" : "ATF lines";
+  if (input) {
+    input.classList.toggle("greek-input", greek);
+    input.placeholder = greek ? "μῆνιν ἄειδε θεὰ…" : "";
+    input.spellcheck = greek;
+  }
+  if (banner) {
+    const st = greekModelStatus();
+    banner.hidden = !greek;
+    banner.textContent = st.message;
+  }
+  if (toolbar) toolbar.hidden = greek;
+  const modelLine = document.querySelector(".model-line");
+  if (modelLine) modelLine.hidden = greek;
+  if (greek) {
+    $("#btn-run").disabled = !greekModelReady();
+    setStatus(greekModelReady() ? "Greek model ready to run." : GREEK_UNCONFIGURED);
+  } else {
+    $("#btn-run").disabled = false;
+  }
+}
+
+function setTradition(next) {
+  const want = next === "greek" ? "greek" : "cuneiform";
+  if (want === tradition) {
+    applyTraditionUi();
+    return;
+  }
+  if (running) {
+    setStatus("Stop the current run before switching tradition.");
+    applyTraditionUi();
+    return;
+  }
+  tradition = want;
+  killWorker();
+  const modal = document.getElementById("model-choice-modal");
+  if (tradition === "greek" && modal) {
+    modal.remove();
+    document.body.classList.remove("model-modal-open");
+  }
+  const input = $("#atf-input");
+  const greekTyped = input && window.UnreadQueryDetect
+    ? UnreadQueryDetect.detectScript(input.value) === "greek"
+    : /[\u0370-\u03FF\u1F00-\u1FFF]/.test(input?.value || "");
+  if (input && tradition === "greek" && input.value.trim() === ATF_SAMPLE) input.value = "";
+  if (input && tradition === "cuneiform" && (!input.value.trim() || greekTyped)) input.value = ATF_SAMPLE;
+  applyTraditionUi();
+  if (tradition === "cuneiform") {
+    mountToolbar();
+    applyTraditionUi();
+    const id = currentModelId();
+    setStatus(`Model not loaded yet (${sizeHint(id)}).`);
+  }
+}
+
+async function runGreek() {
+  applyTraditionUi();
+  if (!greekModelReady()) {
+    setStatus(GREEK_UNCONFIGURED);
+    const out = $("#results");
+    if (out) {
+      out.innerHTML = `<p class="greek-unconfigured">${GREEK_UNCONFIGURED}. No translation was produced.</p>`;
+    }
+    return;
+  }
+  const raw = $("#atf-input").value;
+  const lines = raw.split("\n").map((l) => l.trim()).filter(Boolean);
+  if (!lines.length) return setStatus("Nothing to translate.");
+  running = true; stopRequested = false;
+  $("#btn-run").disabled = true; $("#btn-stop").disabled = false;
+  const out = $("#results");
+  out.innerHTML = "";
+  const rows = lines.map((l, i) => {
+    const row = document.createElement("div");
+    row.className = "result-row";
+    row.innerHTML = `<div class="res-n">${i + 1}</div><div class="res-atf greek-text">${escapeHtml(l)}</div><div class="res-en pending">…</div>`;
+    out.appendChild(row);
+    return row;
+  });
+  try {
+    if (GREEK_MODEL.kind === "onnx") {
+      const onnx = GREEK_MODEL.onnx || {};
+      ensureWorker().postMessage({
+        type: "load",
+        cfg: {
+          tradition: "greek",
+          model: onnx.model,
+          dtype: onnx.dtype || "q8",
+          revision: onnx.revision || "main",
+          remote: String(onnx.model || "").includes("/"),
+          localModelPath: new URL("models/", location.href).href,
+        },
+      });
+    }
+    for (let i = 0; i < lines.length && !stopRequested; i++) {
+      setStatus(`Translating Greek line ${i + 1} / ${lines.length}…`);
+      let text = "";
+      if (GREEK_MODEL.kind === "api") {
+        const res = await fetch(GREEK_MODEL.apiUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ text: lines[i], tradition: "greek" }),
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        text = data.translation || data.text || "";
+        if (!text) throw new Error("Greek API returned no translation");
+      } else {
+        const r = await translateOne(lines[i]);
+        if (r.type === "error") throw new Error(r.error);
+        text = r.text;
+      }
+      const cell = rows[i].querySelector(".res-en");
+      cell.classList.remove("pending");
+      cell.textContent = text;
+    }
+    setStatus(stopRequested ? "Stopped." : "Done.");
+  } catch (err) {
+    setStatus(`Greek translation failed: ${err.message || err}`);
+  }
+  running = false;
+  $("#btn-run").disabled = !greekModelReady();
+  $("#btn-stop").disabled = true;
+}
+
 async function run() {
+  if (tradition === "greek") {
+    await runGreek();
+    return;
+  }
   await ensureChoice();
   const raw = $("#atf-input").value;
   const lines = raw.split("\n").map((l) => l.trim()).filter(Boolean);
@@ -364,20 +513,35 @@ function mountToolbar() {
 
 $("#btn-run").addEventListener("click", () => { if (!running) run(); });
 $("#btn-stop").addEventListener("click", () => { stopRequested = true; });
+document.querySelectorAll('input[name="tradition"]').forEach((el) => {
+  el.addEventListener("change", () => { if (el.checked) setTradition(el.value); });
+});
 
 // Boot: resolve choice (modal if needed), mount toolbar, optional prefill/autorun.
-const prefillReady = params.get("id")
+const prefillReady = params.get("id") && tradition !== "greek"
   ? prefillFromText(params.get("id"), parseInt(params.get("from") || "0", 10) || 0)
   : Promise.resolve();
 
-choiceReady = ensureChoice().then(() => {
+applyTraditionUi();
+if (tradition === "greek") {
+  prefillReady.then(() => {
+    applyTraditionUi();
+    if (params.get("autorun") === "1") run();
+  });
+} else {
+  // Keep Cuneiform ATF as the default, but leave the first-visit model prompt until Translate
+  // so a visitor can switch to Ancient Greek without choosing an Akkadian model first.
+  applyChoice(choice.needsPrompt ? { ...choice, ...MODELS[choice.id || "b2c"], needsPrompt: true } : choice);
   mountToolbar();
-  return prefillReady;
-}).then(() => {
-  if (params.get("autorun") === "1") run();
-});
+  applyTraditionUi();
+  prefillReady.then(() => {
+    if (params.get("autorun") === "1") run();
+  });
+}
 
 // Test hooks
 window.__ensureChoice = ensureChoice;
 window.__switchModel = switchModel;
 window.__openModelModal = openModelModal;
+window.__setTradition = setTradition;
+window.__translatorTradition = () => tradition;

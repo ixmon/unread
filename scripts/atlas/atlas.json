@@ -6,7 +6,8 @@
   "articles": "slug, label, kind_label (shown in lists), blurb, tradition (one id from traditions; omit for kind=topic), eras (ids from eras, in order; empty when the subject predates them), type (path of type ids, any depth, e.g. gods-and-demons/gods), kind (optional: 'topic' = cross-cultural overview; then list cultures: tradition ids it links to).",
   "collections": "Curated tablet sets. local: true means the pages are built under <root>collections/<id>/ from content/<id>/; otherwise href points at an existing page.",
   "types": "Type tree. Every type id is a flat URL segment (<root><id>/, <root><era>/<id>/), so ids must be unique across the whole tree and may not equal a slug, tradition, era or reserved name; the build fails on a clash. old_id keeps the pre-flattening id for the legacy #type- redirects.",
-  "eras": "Ordered oldest first. 'prehistoric' covers material before writing (Ubaid and earlier); an article with an empty eras list appears in no era listing."
+  "eras": "Ordered oldest first. 'prehistoric' covers material before writing (Ubaid and earlier); an article with an empty eras list appears in no era listing. Greek era ids sit in the same oldest-first list and do not replace Mesopotamian eras.",
+  "deity_links": "Optional cross-culture deity links live in content/deity-links.json. The generator injects a table on an article only when a row names that slug and the linked slug already exists as an article. Empty links mean no extra section."
  },
  "brand": "Atlas Encyclopedia",
  "nav_label": "Encyclopedia",
@@ -16,6 +17,12 @@
    "label": "Mesopotamia",
    "glyph": "𒆠",
    "blurb": "Sumer, Akkad, Babylonia and Assyria: gods, rulers, cities, works and ideas from the cuneiform record."
+  },
+  {
+   "id": "greece",
+   "label": "Greece",
+   "glyph": "Α",
+   "blurb": "The Greek world from the Archaic period through Late Antiquity: literary works, papyri and inscriptions. Encyclopedia articles and the staged Greek corpus are not merged into this site yet."
   }
  ],
  "eras": [
@@ -45,9 +52,19 @@
    "dates": "c. 1600–1000 BCE"
   },
   {
+   "id": "archaic-greece",
+   "label": "Archaic Greece",
+   "dates": "c. 800–480 BCE"
+  },
+  {
    "id": "neo-assyrian",
    "label": "Neo-Assyrian",
    "dates": "c. 911–609 BCE"
+  },
+  {
+   "id": "classical-greece",
+   "label": "Classical Greece",
+   "dates": "c. 480–323 BCE"
   },
   {
    "id": "neo-babylonian",
@@ -55,9 +72,24 @@
    "dates": "626–539 BCE"
   },
   {
+   "id": "hellenistic-greece",
+   "label": "Hellenistic Greece",
+   "dates": "323–31 BCE"
+  },
+  {
    "id": "late",
    "label": "Late (Persian to Parthian)",
    "dates": "539 BCE – 1st century CE"
+  },
+  {
+   "id": "roman-greece",
+   "label": "Roman Greece",
+   "dates": "31 BCE – c. 330 CE"
+  },
+  {
+   "id": "late-antique-greece",
+   "label": "Late Antique Greece",
+   "dates": "c. 330–7th century CE"
   }
  ],
  "types": [
