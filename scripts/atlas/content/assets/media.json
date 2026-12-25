@@ -672,6 +672,42 @@
       "cultures": [
         "sumerian"
       ]
+    },
+    {
+      "id": "color-in-mesopotamia-illustration",
+      "file": "color-in-mesopotamia-illustration.jpg",
+      "alt": "Modern illustration of a pale wooden table spread with skeins of blue, red, cream, yellow and black wool, small bowls of white, yellow, red, green and blue pigment, rough chunks of lapis lazuli, clear crystals, reddish madder roots, polished red carnelian beads, black obsidian, a deep blue polished stone in a bowl beside a pair of tongs, a stone mortar of red pigment, and a small clay tablet with impressed marks",
+      "kind": "modern-illustration",
+      "style": "painted-historical-reconstruction",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "Modern illustration by Unread Atlas of the materials behind Mesopotamian color: dyed wool skeins, mineral pigments, madder roots, alum crystals, carnelian, obsidian, raw lapis lazuli, and a blue glass ingot with tongs. It echoes the glass-making recipes of P310383 and the dyeing of hides in P363269. Artistic liberties: The workbench arrangement is modern, and the impressions on the clay tablet are decorative, not readable cuneiform.",
+      "caption_short": "Wool, pigments, dyes, stones, and blue glass on a Mesopotamian color workbench",
+      "caption_notes": "Modern illustration by Unread Atlas of the materials behind Mesopotamian color: wool skeins in blue, red, white, yellow, and black; mineral pigments of white gypsum, yellow orpiment, green, red ochre, and blue; madder roots, alum crystals, obsidian, carnelian, and raw lapis lazuli; and a blue glass ingot with tongs. It echoes the glass-making recipes of P310383 and the dyeing of hides in P363269. Artistic liberties: The workbench arrangement is modern, and the impressions on the clay tablet are decorative, not readable cuneiform.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
+    },
+    {
+      "id": "color-magic-and-healing-illustration",
+      "file": "color-magic-and-healing-illustration.jpg",
+      "alt": "Modern reconstruction in the manner of a painted Mesopotamian stone relief. A bearded healer in a tall cap and a long blue robe kneels and ties red and white wool cords around the raised wrists of a sick man lying on a reed mat; the cords are knotted and strung with black, red, and blue beads. Behind them a mudbrick bench holds an oil lamp, bowls of red, yellow, and green pigment, a standing clay figurine with a reddish face, folded red and dark cloths, and a smoking incense bowl, and a window shows a crescent moon in a starry night sky",
+      "kind": "modern-illustration",
+      "style": "painted-stone-relief",
+      "creator": "Unread Atlas",
+      "license": "CC BY-SA 4.0",
+      "source_url": "",
+      "caption": "An exorcist ties knotted red and white wool cords, strung with black, red, and blue beads, around a patient’s wrists",
+      "caption_short": "An exorcist ties knotted red and white wool cords, strung with black, red, and blue beads, around a patient’s wrists",
+      "caption_notes": "Modern illustration in the manner of a painted stone relief. Knotted cords of red and white wool carry beads of dark stone, carnelian, and lapis, as in the amulet ritual on P452756 and the anti-witchcraft stones of Q007432. Bowls of pigment and folded red and dark cloths (Q005074) stand ready, and the clay figurine with its reddened face recalls the painted Namtar figurine of Q005070. Artistic liberties: The room, the robes, the cap, the border, and the wall motifs are imagined, and the marks on the wall are decoration, not readable cuneiform.",
+      "region": "mesopotamia",
+      "cultures": [
+        "sumerian",
+        "akkadian"
+      ]
     }
   ]
 }

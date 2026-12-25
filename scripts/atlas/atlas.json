@@ -1138,7 +1138,39 @@
     "neo-babylonian"
    ],
    "type": "ideas/medicine-and-healing"
-  }
+  },
+ {
+  "slug": "color-in-mesopotamia",
+  "label": "Color in Mesopotamia",
+  "kind_label": "Idea",
+  "blurb": "How Mesopotamian scribes named colors after stones and wool, faked lapis lazuli and carnelian in glass kilns, painted thrones with mineral stand-ins, and separated ritual color from thousands of textile ledgers.",
+  "tradition": "mesopotamia",
+  "eras": [
+   "early-dynastic",
+   "akkad-ur-iii",
+   "old-babylonian",
+   "middle",
+   "neo-assyrian",
+   "neo-babylonian",
+   "late"
+  ],
+  "type": "ideas/social-life"
+ },
+ {
+  "slug": "color-magic-and-healing",
+  "label": "Color magic and healing",
+  "kind_label": "Idea",
+  "blurb": "Red wool on a sick eye and white wool on a healthy one, knotted colored cords for witchcraft and childbirth, painted figurines, dyed kettledrum hides, and color-coded diagnostic omens across cuneiform medicine and magic.",
+  "tradition": "mesopotamia",
+  "eras": [
+   "old-babylonian",
+   "middle",
+   "neo-assyrian",
+   "neo-babylonian",
+   "late"
+  ],
+  "type": "ideas/medicine-and-healing"
+ }
  ],
  "collections": [
   {
