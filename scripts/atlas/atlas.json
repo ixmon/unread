@@ -1139,38 +1139,38 @@
    ],
    "type": "ideas/medicine-and-healing"
   },
- {
-  "slug": "color-in-mesopotamia",
-  "label": "Color in Mesopotamia",
-  "kind_label": "Idea",
-  "blurb": "How Mesopotamian scribes named colors after stones and wool, faked lapis lazuli and carnelian in glass kilns, painted thrones with mineral stand-ins, and separated ritual color from thousands of textile ledgers.",
-  "tradition": "mesopotamia",
-  "eras": [
-   "early-dynastic",
-   "akkad-ur-iii",
-   "old-babylonian",
-   "middle",
-   "neo-assyrian",
-   "neo-babylonian",
-   "late"
-  ],
-  "type": "ideas/social-life"
- },
- {
-  "slug": "color-magic-and-healing",
-  "label": "Color magic and healing",
-  "kind_label": "Idea",
-  "blurb": "Red wool on a sick eye and white wool on a healthy one, knotted colored cords for witchcraft and childbirth, painted figurines, dyed kettledrum hides, and color-coded diagnostic omens across cuneiform medicine and magic.",
-  "tradition": "mesopotamia",
-  "eras": [
-   "old-babylonian",
-   "middle",
-   "neo-assyrian",
-   "neo-babylonian",
-   "late"
-  ],
-  "type": "ideas/medicine-and-healing"
- }
+  {
+   "slug": "color-in-mesopotamia",
+   "label": "Color in Mesopotamia",
+   "kind_label": "Idea",
+   "blurb": "How Mesopotamian scribes named colors after stones and wool, faked lapis lazuli and carnelian in glass kilns, painted thrones with mineral stand-ins, and separated ritual color from thousands of textile ledgers.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "early-dynastic",
+    "akkad-ur-iii",
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "ideas/social-life"
+  },
+  {
+   "slug": "color-magic-and-healing",
+   "label": "Color magic and healing",
+   "kind_label": "Idea",
+   "blurb": "Red wool on a sick eye and white wool on a healthy one, knotted colored cords for witchcraft and childbirth, painted figurines, dyed kettledrum hides, and color-coded diagnostic omens across cuneiform medicine and magic.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "neo-babylonian",
+    "late"
+   ],
+   "type": "ideas/medicine-and-healing"
+  }
  ],
  "collections": [
   {
@@ -1234,9 +1234,9 @@
  "featured": {
   "_doc": "Featured cards on the live root. A build without --featured-date shows these slugs (with optional card text in blurbs); --featured-date YYYY-MM-DD gives the date-seeded picks, as the daily preview routine does. publish_featured_home.py --promote-live writes promoted picks back here.",
   "slugs": [
-   "anunnaki",
-   "oath-undoing-rituals",
-   "enlil"
+   "kug-bau",
+   "shemshara-letter",
+   "shumma-alu"
   ]
  }
 }
