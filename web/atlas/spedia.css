@@ -164,7 +164,7 @@
   border:1px solid var(--border);vertical-align:middle
 }
 .media--inline{margin:1rem 0;max-width:40rem}
-.article .media--inline.media--map,.article .media--inline.media--line-art{max-width:none;width:100%}
+.article .media--inline.media--map,.article .media--inline.media--line-art,.article .media--inline.media--diagram{max-width:none;width:100%}
 
 .media--hero{margin:0 0 1.1rem}
 .infobox .media figcaption{border-bottom:1px solid var(--border-soft)}

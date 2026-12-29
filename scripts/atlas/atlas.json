@@ -1170,6 +1170,20 @@
     "late"
    ],
    "type": "ideas/medicine-and-healing"
+  },
+  {
+   "slug": "berossus-flood-and-fire",
+   "label": "Berossus on flood and fire",
+   "kind_label": "Idea",
+   "blurb": "The Babylonian priest Berossus told in Greek how Xisuthros saved Babylon’s writings from the Flood. Seneca reports another teaching under his name: the world burns when the planets meet in Cancer and floods when they meet in Capricorn.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian",
+    "middle",
+    "neo-assyrian",
+    "late"
+   ],
+   "type": "ideas/myth-and-cosmology"
   }
  ],
  "collections": [

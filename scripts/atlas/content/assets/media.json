@@ -708,6 +708,24 @@
         "sumerian",
         "akkadian"
       ]
+    },
+    {
+     "id": "berossus-flood-and-fire-zodiac",
+     "file": "berossus-flood-and-fire-zodiac.jpg",
+     "alt": "Zodiac ring with twelve star-fixed signs for 14 December 3135 BCE. Mercury, Venus, Moon, Sun, Saturn and Mars are clustered in Capricorn on the right; Jupiter is opposite in Cancer on the left.",
+     "kind": "diagram",
+     "style": "atlas-schematic",
+     "creator": "Unread Atlas",
+     "license": "CC BY-SA 4.0",
+     "source_url": "",
+     "caption": "The kind of sky described in the doctrine that Seneca attributes to Berossus, here on 14 December 3135 BCE (Julian calendar). Six of the seven ancient wandering bodies lie within 16° of one another in Capricorn, the sign of the flood, while Jupiter stands opposite in Cancer, the sign of the fire. The ring uses star-fixed (sidereal) signs in Huber’s system, following the Babylonian practice of measuring the zodiac against the stars. These twelve equal signs were introduced around 400 BCE, long after the earliest written Mesopotamian flood stories.",
+     "caption_short": "The sky of 14 December 3135 BCE in star-fixed signs",
+     "caption_notes": "Positions along the ecliptic at 12:00 UT, calculated with JPL DE431. The markers in Capricorn are offset inward at different distances to keep them distinct; each lies on its exact longitude.",
+     "region": "mesopotamia",
+     "cultures": [
+      "sumerian",
+      "akkadian"
+     ]
     }
   ]
 }
