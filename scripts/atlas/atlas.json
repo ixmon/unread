@@ -1184,6 +1184,17 @@
     "late"
    ],
    "type": "ideas/myth-and-cosmology"
+  },
+  {
+   "slug": "atrahasis-bm109141",
+   "label": "New lines of Atram-ḫasīs on BM.109141",
+   "kind_label": "Work",
+   "blurb": "A late Old Babylonian fragment in the British Museum, BM.109141, identified by Andrew R. George as a copy of Atram-ḫasīs Tablet II, fills gaps in the poem: Ea’s messengers report the drought and famine to him, and the god weeps.",
+   "tradition": "mesopotamia",
+   "eras": [
+    "old-babylonian"
+   ],
+   "type": "works/literary"
   }
  ],
  "collections": [
