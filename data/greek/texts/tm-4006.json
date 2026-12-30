@@ -1,0 +1,188 @@
+{
+  "id": "tm:4006",
+  "file": "tm-4006",
+  "designation": "BGU 14 2391",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4006",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4006",
+    "ddb-hybrid": "bgu;14;2391",
+    "ddb-filename": "bgu.14.2391",
+    "ddb-perseus": "0001;14;2391",
+    "hgv": "4006",
+    "publication": "BGU 14 2391",
+    "idp_file": "DDbDP/4/4006.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2391. TM 4006: https://papyri.info/hgv/4006",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2391. TM 4006: https://papyri.info/hgv/4006",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2391. TM 4006: https://papyri.info/hgv/4006",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;14;2391",
+  "tm_url": "https://papyri.info/hgv/4006",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;14;2391",
+    "tm": "https://papyri.info/hgv/4006",
+    "trismegistos": "https://www.trismegistos.org/text/4006"
+  },
+  "greek": "…\nτοῦ παρὰ Ὥρου σιτολόγου\nεἰς τοὺς κλήρους καὶ τ……\nσων ἑκατὸν ἑξήκοντα · πυρῶν ἑκα\nτόν · ὀλυρῶν ὀκτακοσίας ·\nστον ἀπομετρήσει ἡμιόλιον\nσῖτον καθαρὸν ἀρεστὸν μέ\nτρωι τῶι ἑννεακαιεικοσιχοινίκωι\nτῶι πρὸς τὸ χαλκοῦν καὶ μετρήσει\nδικαίαι σκυτάληι δικαίαι\nὁμολογεῖ Διονύσιος Φίλωνος Μά\nγνης τῆς ἐπιγονῆς ἔχειν\nπαρὰ …κ………\n…\n…… κεχειρογραφηκέναι\nὑπὲρ Φίλωνος τοῦ πατρὸς\nἔχειν τὸ σπέρμα κατὰ τὸ\nσύμβολον τοῦτο·",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "τοῦ παρὰ Ὥρου σιτολόγου",
+      "translit": "τοῦ παρὰ Ὥρου σιτολόγου"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "εἰς τοὺς κλήρους καὶ τ……",
+      "translit": "εἰς τοὺς κλήρους καὶ τ……"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "σων ἑκατὸν ἑξήκοντα · πυρῶν ἑκα",
+      "translit": "σων ἑκατὸν ἑξήκοντα · πυρῶν ἑκα"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "τόν · ὀλυρῶν ὀκτακοσίας ·",
+      "translit": "τόν · ὀλυρῶν ὀκτακοσίας ·"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "στον ἀπομετρήσει ἡμιόλιον",
+      "translit": "στον ἀπομετρήσει ἡμιόλιον"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "σῖτον καθαρὸν ἀρεστὸν μέ",
+      "translit": "σῖτον καθαρὸν ἀρεστὸν μέ"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "τρωι τῶι ἑννεακαιεικοσιχοινίκωι",
+      "translit": "τρωι τῶι ἑννεακαιεικοσιχοινίκωι"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "τῶι πρὸς τὸ χαλκοῦν καὶ μετρήσει",
+      "translit": "τῶι πρὸς τὸ χαλκοῦν καὶ μετρήσει"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "δικαίαι σκυτάληι δικαίαι",
+      "translit": "δικαίαι σκυτάληι δικαίαι"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "ὁμολογεῖ Διονύσιος Φίλωνος Μά",
+      "translit": "ὁμολογεῖ Διονύσιος Φίλωνος Μά"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "γνης τῆς ἐπιγονῆς ἔχειν",
+      "translit": "γνης τῆς ἐπιγονῆς ἔχειν"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "παρὰ …κ………",
+      "translit": "παρὰ …κ………"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "…… κεχειρογραφηκέναι",
+      "translit": "…… κεχειρογραφηκέναι"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "ὑπὲρ Φίλωνος τοῦ πατρὸς",
+      "translit": "ὑπὲρ Φίλωνος τοῦ πατρὸς"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "ἔχειν τὸ σπέρμα κατὰ τὸ",
+      "translit": "ἔχειν τὸ σπέρμα κατὰ τὸ"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "σύμβολον τοῦτο·",
+      "translit": "σύμβολον τοῦτο·"
+    }
+  ],
+  "content_lines": 18,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... from Horos, sitologos, for the cleruchs and ... one hundred sixty ... wheat one hundred ... barley eight hundred ... he will measure one and a half artabas of pure, fine wheat by the measure of twenty-one and a half choenices, which is used for the bronze, and by the just measure with the just scytale. Dionysios, son of Philo, of the Magnesian epigone, acknowledges that he has received from ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "... from Horos, sitologos, for the cleruchs and ... one hundred sixty ... wheat one hundred ... barley eight hundred ... he will measure one and a half artabas of pure, fine wheat by the measure of twenty-one and a half choenices, which is used for the bronze, and by the just measure with the just scytale. Dionysios, son of Philo, of the Magnesian epigone, acknowledges that he has received from ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

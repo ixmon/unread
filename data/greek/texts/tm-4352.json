@@ -1,0 +1,164 @@
+{
+  "id": "tm:4352",
+  "file": "tm-4352",
+  "designation": "SB 12 10845",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4352",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4352",
+    "ddb-hybrid": "sb;12;10845",
+    "ddb-filename": "sb.12.10845",
+    "ddb-perseus": "0239;12;10845",
+    "hgv": "4352",
+    "publication": "SB 12 10845",
+    "idp_file": "DDbDP/4/4352.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;12;10845. TM 4352: https://papyri.info/hgv/4352",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;12;10845. TM 4352: https://papyri.info/hgv/4352",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;12;10845. TM 4352: https://papyri.info/hgv/4352",
+  "papyri_url": "https://papyri.info/ddbdp/sb;12;10845",
+  "tm_url": "https://papyri.info/hgv/4352",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/sb;12;10845",
+    "tm": "https://papyri.info/hgv/4352",
+    "trismegistos": "https://www.trismegistos.org/text/4352"
+  },
+  "greek": "Ζέφυρος Νεκετενίβει χαίρειν. τῆς πρὸς Ἀσκληπιάδην τὸν τοπάρχην ἐπιστο\nλῆς ὑπόκειταί σοι τὸ ἀντίγραφον. ἀναδὸς οὖν ἐπὶ τῆς διαγραφῆς τοῦ σπόρου\nτῶν σκεπαζομένων γεωργῶν τὴν γῆν τοῖς λελειτουργηκόσι τὰς παραπεπτω\nκυίας βασιλικὰς χρείας ἀκολούθως οἷς ἀπεστάλκαμεν. ἔρρωσο, ἔτους α Μεσορὴ\nἈσκληπιάδει. ἐκομισάμην τὴν παρὰ σοῦ γραφεῖσαν ἐπιστολὴν περὶ τῶν\nγεωργούντων περὶ Ἀρσινόην καὶ ἤδη προα……ουμένων ἄγειν τ…\nτ………ς πρὸς τὸν ποτισμὸν ……μη τὰ ἐμβλήματα καὶ τὰ̓́λλα …\nτὴν κώμην Λυσιμαχίδα θύρας η……αν … τοίνυν …\nἀναδὸς τῶν τοιούτων τὴν γῆν πᾶσαν τοῖς … τοὺς γεωργοὺς τῆς\nδιαγραφῆς τοῦ σπόρου καταχώρισον εἰς αὐτοὺς ἱκανῶς πρὸς τὸν ιστ… τῆι ἐπι\nστολῆι τῶν εἰς Πτολεμαίδα πεμπομένων σωμάτων ………\nκαὶ τῆς ἄλλης χορηγίας πρὸς τὴν βοήθειαν τῶν …\n… ……\nΝεκτενίβει",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Ζέφυρος Νεκετενίβει χαίρειν. τῆς πρὸς Ἀσκληπιάδην τὸν τοπάρχην ἐπιστο",
+      "translit": "Ζέφυρος Νεκετενίβει χαίρειν. τῆς πρὸς Ἀσκληπιάδην τὸν τοπάρχην ἐπιστο"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "λῆς ὑπόκειταί σοι τὸ ἀντίγραφον. ἀναδὸς οὖν ἐπὶ τῆς διαγραφῆς τοῦ σπόρου",
+      "translit": "λῆς ὑπόκειταί σοι τὸ ἀντίγραφον. ἀναδὸς οὖν ἐπὶ τῆς διαγραφῆς τοῦ σπόρου"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "τῶν σκεπαζομένων γεωργῶν τὴν γῆν τοῖς λελειτουργηκόσι τὰς παραπεπτω",
+      "translit": "τῶν σκεπαζομένων γεωργῶν τὴν γῆν τοῖς λελειτουργηκόσι τὰς παραπεπτω"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "κυίας βασιλικὰς χρείας ἀκολούθως οἷς ἀπεστάλκαμεν. ἔρρωσο, ἔτους α Μεσορὴ",
+      "translit": "κυίας βασιλικὰς χρείας ἀκολούθως οἷς ἀπεστάλκαμεν. ἔρρωσο, ἔτους α Μεσορὴ"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Ἀσκληπιάδει. ἐκομισάμην τὴν παρὰ σοῦ γραφεῖσαν ἐπιστολὴν περὶ τῶν",
+      "translit": "Ἀσκληπιάδει. ἐκομισάμην τὴν παρὰ σοῦ γραφεῖσαν ἐπιστολὴν περὶ τῶν"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "γεωργούντων περὶ Ἀρσινόην καὶ ἤδη προα……ουμένων ἄγειν τ…",
+      "translit": "γεωργούντων περὶ Ἀρσινόην καὶ ἤδη προα……ουμένων ἄγειν τ…"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "τ………ς πρὸς τὸν ποτισμὸν ……μη τὰ ἐμβλήματα καὶ τὰ̓́λλα …",
+      "translit": "τ………ς πρὸς τὸν ποτισμὸν ……μη τὰ ἐμβλήματα καὶ τὰ̓́λλα …"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "τὴν κώμην Λυσιμαχίδα θύρας η……αν … τοίνυν …",
+      "translit": "τὴν κώμην Λυσιμαχίδα θύρας η……αν … τοίνυν …"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ἀναδὸς τῶν τοιούτων τὴν γῆν πᾶσαν τοῖς … τοὺς γεωργοὺς τῆς",
+      "translit": "ἀναδὸς τῶν τοιούτων τὴν γῆν πᾶσαν τοῖς … τοὺς γεωργοὺς τῆς"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "διαγραφῆς τοῦ σπόρου καταχώρισον εἰς αὐτοὺς ἱκανῶς πρὸς τὸν ιστ… τῆι ἐπι",
+      "translit": "διαγραφῆς τοῦ σπόρου καταχώρισον εἰς αὐτοὺς ἱκανῶς πρὸς τὸν ιστ… τῆι ἐπι"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "στολῆι τῶν εἰς Πτολεμαίδα πεμπομένων σωμάτων ………",
+      "translit": "στολῆι τῶν εἰς Πτολεμαίδα πεμπομένων σωμάτων ………"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "καὶ τῆς ἄλλης χορηγίας πρὸς τὴν βοήθειαν τῶν …",
+      "translit": "καὶ τῆς ἄλλης χορηγίας πρὸς τὴν βοήθειαν τῶν …"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "… ……",
+      "translit": "… ……"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "Νεκτενίβει",
+      "translit": "Νεκτενίβει"
+    }
+  ],
+  "content_lines": 14,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Zephyrus to Nectenibis, greeting. The copy of the letter to Asclepiades the toparch is enclosed for your information. Please, therefore, on the occasion of the sowing of the land of the cultivators, give the land to those who have performed the duties of the royal tax-gatherers, in accordance with the instructions which we have sent. Farewell, year 1, Mesore, to Asclepiades. I have received the letter which you wrote about the cultivators in the Arsinoite nome and the fact that they are already being led to the irrigation works. Please, therefore, give the whole of the land of this kind to the cultivators, and register the cultivators in the list of the sowing of the land in their own names, in accordance with the letter sent to the bodies in Ptolemais and the other supplies for the assistance of the cultivators.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Zephyrus to Nectenibis, greeting. The copy of the letter to Asclepiades the toparch is enclosed for your information. Please, therefore, on the occasion of the sowing of the land of the cultivators, give the land to those who have performed the duties of the royal tax-gatherers, in accordance with the instructions which we have sent. Farewell, year 1, Mesore, to Asclepiades. I have received the letter which you wrote about the cultivators in the Arsinoite nome and the fact that they are already being led to the irrigation works. Please, therefore, give the whole of the land of this kind to the cultivators, and register the cultivators in the list of the sowing of the land in their own names, in accordance with the letter sent to the bodies in Ptolemais and the other supplies for the assistance of the cultivators.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

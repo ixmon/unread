@@ -1,0 +1,278 @@
+{
+  "id": "tm:5130",
+  "file": "tm-5130",
+  "designation": "P.Hamb. 1 57",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5130",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5130",
+    "ddb-hybrid": "p.hamb;1;57",
+    "ddb-filename": "p.hamb.1.57",
+    "ddb-perseus": "0128;1;57",
+    "hgv": "5130",
+    "publication": "P.Hamb. 1 57",
+    "idp_file": "DDbDP/5/5130.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;1;57. TM 5130: https://papyri.info/hgv/5130",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;1;57. TM 5130: https://papyri.info/hgv/5130",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;1;57. TM 5130: https://papyri.info/hgv/5130",
+  "papyri_url": "https://papyri.info/ddbdp/p.hamb;1;57",
+  "tm_url": "https://papyri.info/hgv/5130",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.hamb;1;57",
+    "tm": "https://papyri.info/hgv/5130",
+    "trismegistos": "https://www.trismegistos.org/text/5130"
+  },
+  "greek": "ἔτους κβ, Θῶυθ κζ. ὅρκος\nἈχιλλέως καὶ Ἑρμίου καὶ Ἀπολλωνίου\nκαὶ Ἡρακλείδου\nβασιλευόντων Πτολεμαίου καὶ Κλεοπάτρας τῆς ἀδελφῆς τῶν\nΠτολεμαίου καὶ Κλεοπάτρας, θεῶν Ἐπιφανῶν, ἔτους δευτέρου καὶ\nεἰκοστοῦ, ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείαι Ἀλεξάνδρου καὶ\nθεῶν Σωτήρων καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλο\nπατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεῶν Φιλομητόρων,\nἀθλοφόρου Βερενίκης Εὐεργέτιδος, κανηφόρου Ἀρσινόης Φιλαδέλφου,\nἱερείας Ἀρσινόης Φιλοπάτορος, τῶν οὐσῶν ἐν Ἀλεξανδρείαι,\nμηνὸς Δύστρου Θῶυθ ἑβδόμηι καὶ εἰκάδι, ἐν Ἡρακλέους πόλει\nτῆι ὑπὲρ Μέμφιν. ὅρκος, ὃν ὤμοσαν ὑφʼ ὃν καὶ ἐχειρογράφησαν.\nὀμνύομεν βασιλέα Πτολεμαῖον καὶ βασίλισσαν Κλεοπάτραν\nτὴν ἀδελφὴν τοὺς ἐκ βασιλέως Πτολεμαίου καὶ βασιλίσσης\nΚλεοπάτρας, θεῶν Ἐπιφανῶν, θεοὺς Φιλομήτορας καὶ θεοὺς Ἐπιφανεῖς καὶ θεοὺς Φιλο\nπάτορας καὶ θεοὺς Εὐεργέτας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς\nΣωτῆρας καὶ Σάραπιν καὶ Ἶσιν καὶ τοὺς ἄλλους θεοὺς πάντας\nκαὶ πάσας Ἀχιλλεὺς Ὥρου καὶ Ἑρμίας Πρωτάρχου καὶ\nἈπολλώνιος Κασίου καὶ Ἡρακλείδης Π…ρ…του οἱ τέσσαρες\nνησιῶται τῶν ἀπὸ τῆς Νικάδους τριημιολίας μισθοφόρου\nνησιωτῶν Κυδίαι τῶν διαδόχων καὶ στρατηγῶι, ἦ μὴν\nτὸν θηρευθησόμενον διʼ ἡμῶν καὶ διὰ τῶν παρʼ ἡμῶν\nἐργατῶν ἄγριον πᾶν ἀνοίσειν …ς, ὃ δὲ δεῖ ἀποδίδοσθαι\nτελώναις ἢ ᾧ εἰς τὴν ἰδίαν χρείαν χρασώμεθα …\n… ἀποκεφαλισ……ης ἰχθυ……\n… τῶν τελωνῶν. ἐὰν δὲ εἰς μετα\n……αι τελῶν τοῦ ἀποδώσεσθαι\n…… εὐορκοῦσι μὲν ἡμῖν εὖ εἴηι, ἐφιορκοῦσι δὲ\nτὰ ἐναντία.\n… καὶ Ἡρακλείδης\n…… νησιωτῶν\n… τῶν ἀπὸ τῆς Νικάδους\n……θεις……",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους κβ, Θῶυθ κζ. ὅρκος",
+      "translit": "ἔτους κβ, Θῶυθ κζ. ὅρκος"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "Ἀχιλλέως καὶ Ἑρμίου καὶ Ἀπολλωνίου",
+      "translit": "Ἀχιλλέως καὶ Ἑρμίου καὶ Ἀπολλωνίου"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "καὶ Ἡρακλείδου",
+      "translit": "καὶ Ἡρακλείδου"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "βασιλευόντων Πτολεμαίου καὶ Κλεοπάτρας τῆς ἀδελφῆς τῶν",
+      "translit": "βασιλευόντων Πτολεμαίου καὶ Κλεοπάτρας τῆς ἀδελφῆς τῶν"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Πτολεμαίου καὶ Κλεοπάτρας, θεῶν Ἐπιφανῶν, ἔτους δευτέρου καὶ",
+      "translit": "Πτολεμαίου καὶ Κλεοπάτρας, θεῶν Ἐπιφανῶν, ἔτους δευτέρου καὶ"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "εἰκοστοῦ, ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείαι Ἀλεξάνδρου καὶ",
+      "translit": "εἰκοστοῦ, ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείαι Ἀλεξάνδρου καὶ"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "θεῶν Σωτήρων καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλο",
+      "translit": "θεῶν Σωτήρων καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλο"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "πατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεῶν Φιλομητόρων,",
+      "translit": "πατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεῶν Φιλομητόρων,"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ἀθλοφόρου Βερενίκης Εὐεργέτιδος, κανηφόρου Ἀρσινόης Φιλαδέλφου,",
+      "translit": "ἀθλοφόρου Βερενίκης Εὐεργέτιδος, κανηφόρου Ἀρσινόης Φιλαδέλφου,"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "ἱερείας Ἀρσινόης Φιλοπάτορος, τῶν οὐσῶν ἐν Ἀλεξανδρείαι,",
+      "translit": "ἱερείας Ἀρσινόης Φιλοπάτορος, τῶν οὐσῶν ἐν Ἀλεξανδρείαι,"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "μηνὸς Δύστρου Θῶυθ ἑβδόμηι καὶ εἰκάδι, ἐν Ἡρακλέους πόλει",
+      "translit": "μηνὸς Δύστρου Θῶυθ ἑβδόμηι καὶ εἰκάδι, ἐν Ἡρακλέους πόλει"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "τῆι ὑπὲρ Μέμφιν. ὅρκος, ὃν ὤμοσαν ὑφʼ ὃν καὶ ἐχειρογράφησαν.",
+      "translit": "τῆι ὑπὲρ Μέμφιν. ὅρκος, ὃν ὤμοσαν ὑφʼ ὃν καὶ ἐχειρογράφησαν."
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "ὀμνύομεν βασιλέα Πτολεμαῖον καὶ βασίλισσαν Κλεοπάτραν",
+      "translit": "ὀμνύομεν βασιλέα Πτολεμαῖον καὶ βασίλισσαν Κλεοπάτραν"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "τὴν ἀδελφὴν τοὺς ἐκ βασιλέως Πτολεμαίου καὶ βασιλίσσης",
+      "translit": "τὴν ἀδελφὴν τοὺς ἐκ βασιλέως Πτολεμαίου καὶ βασιλίσσης"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "Κλεοπάτρας, θεῶν Ἐπιφανῶν, θεοὺς Φιλομήτορας καὶ θεοὺς Ἐπιφανεῖς καὶ θεοὺς Φιλο",
+      "translit": "Κλεοπάτρας, θεῶν Ἐπιφανῶν, θεοὺς Φιλομήτορας καὶ θεοὺς Ἐπιφανεῖς καὶ θεοὺς Φιλο"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "πάτορας καὶ θεοὺς Εὐεργέτας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς",
+      "translit": "πάτορας καὶ θεοὺς Εὐεργέτας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "Σωτῆρας καὶ Σάραπιν καὶ Ἶσιν καὶ τοὺς ἄλλους θεοὺς πάντας",
+      "translit": "Σωτῆρας καὶ Σάραπιν καὶ Ἶσιν καὶ τοὺς ἄλλους θεοὺς πάντας"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "καὶ πάσας Ἀχιλλεὺς Ὥρου καὶ Ἑρμίας Πρωτάρχου καὶ",
+      "translit": "καὶ πάσας Ἀχιλλεὺς Ὥρου καὶ Ἑρμίας Πρωτάρχου καὶ"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "Ἀπολλώνιος Κασίου καὶ Ἡρακλείδης Π…ρ…του οἱ τέσσαρες",
+      "translit": "Ἀπολλώνιος Κασίου καὶ Ἡρακλείδης Π…ρ…του οἱ τέσσαρες"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "νησιῶται τῶν ἀπὸ τῆς Νικάδους τριημιολίας μισθοφόρου",
+      "translit": "νησιῶται τῶν ἀπὸ τῆς Νικάδους τριημιολίας μισθοφόρου"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "νησιωτῶν Κυδίαι τῶν διαδόχων καὶ στρατηγῶι, ἦ μὴν",
+      "translit": "νησιωτῶν Κυδίαι τῶν διαδόχων καὶ στρατηγῶι, ἦ μὴν"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "τὸν θηρευθησόμενον διʼ ἡμῶν καὶ διὰ τῶν παρʼ ἡμῶν",
+      "translit": "τὸν θηρευθησόμενον διʼ ἡμῶν καὶ διὰ τῶν παρʼ ἡμῶν"
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "ἐργατῶν ἄγριον πᾶν ἀνοίσειν …ς, ὃ δὲ δεῖ ἀποδίδοσθαι",
+      "translit": "ἐργατῶν ἄγριον πᾶν ἀνοίσειν …ς, ὃ δὲ δεῖ ἀποδίδοσθαι"
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "τελώναις ἢ ᾧ εἰς τὴν ἰδίαν χρείαν χρασώμεθα …",
+      "translit": "τελώναις ἢ ᾧ εἰς τὴν ἰδίαν χρείαν χρασώμεθα …"
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "… ἀποκεφαλισ……ης ἰχθυ……",
+      "translit": "… ἀποκεφαλισ……ης ἰχθυ……"
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "… τῶν τελωνῶν. ἐὰν δὲ εἰς μετα",
+      "translit": "… τῶν τελωνῶν. ἐὰν δὲ εἰς μετα"
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "……αι τελῶν τοῦ ἀποδώσεσθαι",
+      "translit": "……αι τελῶν τοῦ ἀποδώσεσθαι"
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "…… εὐορκοῦσι μὲν ἡμῖν εὖ εἴηι, ἐφιορκοῦσι δὲ",
+      "translit": "…… εὐορκοῦσι μὲν ἡμῖν εὖ εἴηι, ἐφιορκοῦσι δὲ"
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "τὰ ἐναντία.",
+      "translit": "τὰ ἐναντία."
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "… καὶ Ἡρακλείδης",
+      "translit": "… καὶ Ἡρακλείδης"
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "…… νησιωτῶν",
+      "translit": "…… νησιωτῶν"
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "… τῶν ἀπὸ τῆς Νικάδους",
+      "translit": "… τῶν ἀπὸ τῆς Νικάδους"
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "……θεις……",
+      "translit": "……θεις……"
+    }
+  ],
+  "content_lines": 33,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "The 22nd year, Thoth 27. Oath of Achilleus, Hermius, Apollonius, and Heracleides, while Ptolemy and Cleopatra, the sister of Ptolemy and Cleopatra, were kings, in the 22nd year, in the temple of the present priest at Alexandria, of the gods Saviours, Brothers, Benefactors, Protectors, Epiphani, and Philometors, in the month Dystros, Thoth 27, in the city of Heracleus, in the district of Memphis. The oath sworn by the party who executed the contract.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "The 22nd year, Thoth 27. Oath of Achilleus, Hermius, Apollonius, and Heracleides, while Ptolemy and Cleopatra, the sister of Ptolemy and Cleopatra, were kings, in the 22nd year, in the temple of the present priest at Alexandria, of the gods Saviours, Brothers, Benefactors, Protectors, Epiphani, and Philometors, in the month Dystros, Thoth 27, in the city of Heracleus, in the district of Memphis. The oath sworn by the party who executed the contract.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 3,
+  "chunks_missing": 2,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

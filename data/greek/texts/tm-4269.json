@@ -1,0 +1,248 @@
+{
+  "id": "tm:4269",
+  "file": "tm-4269",
+  "designation": "SB 14 11889",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4269",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4269",
+    "ddb-hybrid": "sb;14;11889",
+    "ddb-filename": "sb.14.11889",
+    "ddb-perseus": "0239;14;11889",
+    "hgv": "4269",
+    "publication": "SB 14 11889",
+    "idp_file": "DDbDP/4/4269.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11889. TM 4269: https://papyri.info/hgv/4269",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11889. TM 4269: https://papyri.info/hgv/4269",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11889. TM 4269: https://papyri.info/hgv/4269",
+  "papyri_url": "https://papyri.info/ddbdp/sb;14;11889",
+  "tm_url": "https://papyri.info/hgv/4269",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/sb;14;11889",
+    "tm": "https://papyri.info/hgv/4269",
+    "trismegistos": "https://www.trismegistos.org/text/4269"
+  },
+  "greek": "Πρώταρχος Ἡλιοδώρωι καὶ\nἈπολλωνίωι χαίρειν.\nἐμβάλεσθε ἐπὶ τοῦ κατὰ\nΠτολεμαίδα ὅρμου ἐκ τοῦ\nπερὶ Πόλιν ἐργαστηρίου ὥστʼ εἰς\nἈλεξάνδρειαν εἰς τὸ βασιλικὸν\nἀπὸ τῶν γενημάτων\nτοῦ κα ἔτους εἰς τὰς ὑπογεγραμ\nμενας προσαγωγίδας … ἀρταβῶν\nπυροῦ φορικοῦ μέτρωι τῶι\nπρὸς τὸ χαλκοῦν τὸ ἐφʼ ἑκάστου\nπαρακείμενον πλῆθος ὃ συν\nάγεται ἀρτάβας τετρακοσίας,\nγίνονται υ· οὗ δʼ ἂν ἐμβάλησθε\nπλήθους σύμβολον ποιήσασθε\nπρὸς τοὺς ναυκλήρους ὡς\nεἴθισται καὶ ἡμῖν ὡς ἂν ἀπαρ\nτισθῆι διασαφήσατε ἐκ\nπέμψαντες καὶ τὰ δείγματα.\nἔρρωσθε. ἔτους κα Μεσορὴ δ.\nεἰς τὴν Ἀρείου ἀγωγῆς Αω ἐφʼ ἧς\nἀρτάβαι σ\nΠοτάμων σ\nἀρτάβαι σ τοῦ αὐτοῦ ἀγωγῆς Αω ἐφʼ ἧς αὐτὸς σ γίνονται υ.\n…\n…\nσιτολόγοις Ἀπολλωνίωι καὶ\nἈνουβιάδος Ἡλιοδώρωι.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Πρώταρχος Ἡλιοδώρωι καὶ",
+      "translit": "Πρώταρχος Ἡλιοδώρωι καὶ"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "Ἀπολλωνίωι χαίρειν.",
+      "translit": "Ἀπολλωνίωι χαίρειν."
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἐμβάλεσθε ἐπὶ τοῦ κατὰ",
+      "translit": "ἐμβάλεσθε ἐπὶ τοῦ κατὰ"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "Πτολεμαίδα ὅρμου ἐκ τοῦ",
+      "translit": "Πτολεμαίδα ὅρμου ἐκ τοῦ"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "περὶ Πόλιν ἐργαστηρίου ὥστʼ εἰς",
+      "translit": "περὶ Πόλιν ἐργαστηρίου ὥστʼ εἰς"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Ἀλεξάνδρειαν εἰς τὸ βασιλικὸν",
+      "translit": "Ἀλεξάνδρειαν εἰς τὸ βασιλικὸν"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "ἀπὸ τῶν γενημάτων",
+      "translit": "ἀπὸ τῶν γενημάτων"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "τοῦ κα ἔτους εἰς τὰς ὑπογεγραμ",
+      "translit": "τοῦ κα ἔτους εἰς τὰς ὑπογεγραμ"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "μενας προσαγωγίδας … ἀρταβῶν",
+      "translit": "μενας προσαγωγίδας … ἀρταβῶν"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "πυροῦ φορικοῦ μέτρωι τῶι",
+      "translit": "πυροῦ φορικοῦ μέτρωι τῶι"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "πρὸς τὸ χαλκοῦν τὸ ἐφʼ ἑκάστου",
+      "translit": "πρὸς τὸ χαλκοῦν τὸ ἐφʼ ἑκάστου"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "παρακείμενον πλῆθος ὃ συν",
+      "translit": "παρακείμενον πλῆθος ὃ συν"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "άγεται ἀρτάβας τετρακοσίας,",
+      "translit": "άγεται ἀρτάβας τετρακοσίας,"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "γίνονται υ· οὗ δʼ ἂν ἐμβάλησθε",
+      "translit": "γίνονται υ· οὗ δʼ ἂν ἐμβάλησθε"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "πλήθους σύμβολον ποιήσασθε",
+      "translit": "πλήθους σύμβολον ποιήσασθε"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "πρὸς τοὺς ναυκλήρους ὡς",
+      "translit": "πρὸς τοὺς ναυκλήρους ὡς"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "εἴθισται καὶ ἡμῖν ὡς ἂν ἀπαρ",
+      "translit": "εἴθισται καὶ ἡμῖν ὡς ἂν ἀπαρ"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "τισθῆι διασαφήσατε ἐκ",
+      "translit": "τισθῆι διασαφήσατε ἐκ"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "πέμψαντες καὶ τὰ δείγματα.",
+      "translit": "πέμψαντες καὶ τὰ δείγματα."
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "ἔρρωσθε. ἔτους κα Μεσορὴ δ.",
+      "translit": "ἔρρωσθε. ἔτους κα Μεσορὴ δ."
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "εἰς τὴν Ἀρείου ἀγωγῆς Αω ἐφʼ ἧς",
+      "translit": "εἰς τὴν Ἀρείου ἀγωγῆς Αω ἐφʼ ἧς"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "ἀρτάβαι σ",
+      "translit": "ἀρτάβαι σ"
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "Ποτάμων σ",
+      "translit": "Ποτάμων σ"
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "ἀρτάβαι σ τοῦ αὐτοῦ ἀγωγῆς Αω ἐφʼ ἧς αὐτὸς σ γίνονται υ.",
+      "translit": "ἀρτάβαι σ τοῦ αὐτοῦ ἀγωγῆς Αω ἐφʼ ἧς αὐτὸς σ γίνονται υ."
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "σιτολόγοις Ἀπολλωνίωι καὶ",
+      "translit": "σιτολόγοις Ἀπολλωνίωι καὶ"
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "Ἀνουβιάδος Ἡλιοδώρωι.",
+      "translit": "Ἀνουβιάδος Ἡλιοδώρωι."
+    }
+  ],
+  "content_lines": 28,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Protarchus to Heliodorus and Apollonius, greeting. Load at the harbour of Ptolemais from the workshop near Polis to Alexandria at the royal dockyard from the produce of the 21st year into the above mentioned wagons ... artabae of wheat, measured by the measure for the bronze, the quantity in each case being 400 artabae, total 400. When you have loaded, make a receipt to the shipowners as usual, and send us a copy, with the samples. Farewell. The 21st year, Mesore 4. For the Areius canal, 100 artabae, for the Potamon, 100 artabae, for the same canal, 100 artabae, total 300.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Protarchus to Heliodorus and Apollonius, greeting. Load at the harbour of Ptolemais from the workshop near Polis to Alexandria at the royal dockyard from the produce of the 21st year into the above mentioned wagons ... artabae of wheat, measured by the measure for the bronze, the quantity in each case being 400 artabae, total 400. When you have loaded, make a receipt to the shipowners as usual, and send us a copy, with the samples. Farewell. The 21st year, Mesore 4. For the Areius canal, 100 artabae, for the Potamon, 100 artabae, for the same canal, 100 artabae, total 300.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

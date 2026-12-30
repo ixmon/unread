@@ -1,0 +1,224 @@
+{
+  "id": "tm:4845",
+  "file": "tm-4845",
+  "designation": "BGU 8 1764",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4845",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4845",
+    "ddb-hybrid": "bgu;8;1764",
+    "ddb-filename": "bgu.8.1764",
+    "ddb-perseus": "0001;8;1764",
+    "hgv": "4845",
+    "publication": "BGU 8 1764",
+    "idp_file": "DDbDP/4/4845.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1764. TM 4845: https://papyri.info/hgv/4845",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1764. TM 4845: https://papyri.info/hgv/4845",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1764. TM 4845: https://papyri.info/hgv/4845",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;8;1764",
+  "tm_url": "https://papyri.info/hgv/4845",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;8;1764",
+    "tm": "https://papyri.info/hgv/4845",
+    "trismegistos": "https://www.trismegistos.org/text/4845"
+  },
+  "greek": "……πογραμμενα ὑποδεδέχθαι ὑπὲρ τῶν ἐν τῶι ……τωι\n… τῶι τοῦ Ὀξυρυγχίτου στρατηγῶι τὴν μεγίστην πρόνοιαν\n… ἐπʼ ὀνόματος μὴ δεδωκέναι τοῖς παρʼ ἐμοῦ φησιν, ἄλλα δὲ\n…μ…τειν, κατὰ δὲ τὸ δυνατὸν ἕκαστα γράφων ἀξιοπίστως\n… μᾶλλον ἡμᾶς, σὺ δʼ ἀντὶ μὲν τῆς βασιλείας τε …φας…\n…ως ἐπίστασαι, τίς ἢ τίνες γεγόνασιν λῃσταὶ ἡμῖν καὶ\n…τεις πρὸς τὰ πλησιάζοντα μέρη τοῦ Ἡρακλεοπολίτου, ὧν καὶ ἡ\n…………τι, εἰ μὴ ἀλλὰ πρότερον μὲν διὰ τὴν τύχην τοῦ θεοῦ καὶ κυρίου βασιλέως\nκαὶ τὴν παρὰ σοῦ πρόνοιαν, εἶτα καὶ τὴν ἡμετέραν διὰ φόβου καὶ ἀγρυπνίας ἐξυπηρέτησιν\n… διαλήψῃ μαρτύριον τὸ μὴ γράφειν τὸν Νουμήνιον …τον ἐκ τοῦ Κωίτου\n… καὶ τὸν Ὀξυρυγχίτην. τὸ δὲ τοὺς ἡσυχάζοντας ἄλλῃ συκοφαντίᾳ παρʼ\nἡμῖν διαβάλλειν ὡς ὑποδεχομένους τοὺς μὴ τὰ αὐτὰ σεβίσματα ἀσκοῦντας καταθ…\n… καὶ διαστάσεσιν ἐθνικαῖς ὄντας, ἔτι δὲ καὶ ἡμᾶς αἰτιᾶσθαι ὡς τροφὴν\nπαρασχομένους ἀνθρώποις, οἷς κόλασιν ἔδει μηχανᾶσθαι πρὸς τὸ τὸν Ἡρακλεοπολίτην εὐσταθεῖν,\nτῆς ἐσχάτης μισοπονηρίας ἐστὶν ἄξιον. τοῦ δὲ περὶ πάντων τίθεσθαί με τὸ χειρω……\n… τοὺς κακούργους παρὰ σοὶ κεκριμένος Διοσκουρίδης ὁ τοῦ Ἀρσινοΐτου στρατηγὸς δώσει τὴν\nμαρτυρίαν ὡς ἐκ τοῦ Ἀρσινοΐτου …\nσυνεχῶς ἐκ……\nτοὺς ε…ιαστους …\nλῃστὰς κακούργους δ……\nκαὶ εὐχαριστίαι, ἵνα …\nἐσπούδακα πρὸς κ…\nγελλων κ………\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "……πογραμμενα ὑποδεδέχθαι ὑπὲρ τῶν ἐν τῶι ……τωι",
+      "translit": "……πογραμμενα ὑποδεδέχθαι ὑπὲρ τῶν ἐν τῶι ……τωι"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "… τῶι τοῦ Ὀξυρυγχίτου στρατηγῶι τὴν μεγίστην πρόνοιαν",
+      "translit": "… τῶι τοῦ Ὀξυρυγχίτου στρατηγῶι τὴν μεγίστην πρόνοιαν"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "… ἐπʼ ὀνόματος μὴ δεδωκέναι τοῖς παρʼ ἐμοῦ φησιν, ἄλλα δὲ",
+      "translit": "… ἐπʼ ὀνόματος μὴ δεδωκέναι τοῖς παρʼ ἐμοῦ φησιν, ἄλλα δὲ"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "…μ…τειν, κατὰ δὲ τὸ δυνατὸν ἕκαστα γράφων ἀξιοπίστως",
+      "translit": "…μ…τειν, κατὰ δὲ τὸ δυνατὸν ἕκαστα γράφων ἀξιοπίστως"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "… μᾶλλον ἡμᾶς, σὺ δʼ ἀντὶ μὲν τῆς βασιλείας τε …φας…",
+      "translit": "… μᾶλλον ἡμᾶς, σὺ δʼ ἀντὶ μὲν τῆς βασιλείας τε …φας…"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "…ως ἐπίστασαι, τίς ἢ τίνες γεγόνασιν λῃσταὶ ἡμῖν καὶ",
+      "translit": "…ως ἐπίστασαι, τίς ἢ τίνες γεγόνασιν λῃσταὶ ἡμῖν καὶ"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "…τεις πρὸς τὰ πλησιάζοντα μέρη τοῦ Ἡρακλεοπολίτου, ὧν καὶ ἡ",
+      "translit": "…τεις πρὸς τὰ πλησιάζοντα μέρη τοῦ Ἡρακλεοπολίτου, ὧν καὶ ἡ"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "…………τι, εἰ μὴ ἀλλὰ πρότερον μὲν διὰ τὴν τύχην τοῦ θεοῦ καὶ κυρίου βασιλέως",
+      "translit": "…………τι, εἰ μὴ ἀλλὰ πρότερον μὲν διὰ τὴν τύχην τοῦ θεοῦ καὶ κυρίου βασιλέως"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "καὶ τὴν παρὰ σοῦ πρόνοιαν, εἶτα καὶ τὴν ἡμετέραν διὰ φόβου καὶ ἀγρυπνίας ἐξυπηρέτησιν",
+      "translit": "καὶ τὴν παρὰ σοῦ πρόνοιαν, εἶτα καὶ τὴν ἡμετέραν διὰ φόβου καὶ ἀγρυπνίας ἐξυπηρέτησιν"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "… διαλήψῃ μαρτύριον τὸ μὴ γράφειν τὸν Νουμήνιον …τον ἐκ τοῦ Κωίτου",
+      "translit": "… διαλήψῃ μαρτύριον τὸ μὴ γράφειν τὸν Νουμήνιον …τον ἐκ τοῦ Κωίτου"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "… καὶ τὸν Ὀξυρυγχίτην. τὸ δὲ τοὺς ἡσυχάζοντας ἄλλῃ συκοφαντίᾳ παρʼ",
+      "translit": "… καὶ τὸν Ὀξυρυγχίτην. τὸ δὲ τοὺς ἡσυχάζοντας ἄλλῃ συκοφαντίᾳ παρʼ"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "ἡμῖν διαβάλλειν ὡς ὑποδεχομένους τοὺς μὴ τὰ αὐτὰ σεβίσματα ἀσκοῦντας καταθ…",
+      "translit": "ἡμῖν διαβάλλειν ὡς ὑποδεχομένους τοὺς μὴ τὰ αὐτὰ σεβίσματα ἀσκοῦντας καταθ…"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "… καὶ διαστάσεσιν ἐθνικαῖς ὄντας, ἔτι δὲ καὶ ἡμᾶς αἰτιᾶσθαι ὡς τροφὴν",
+      "translit": "… καὶ διαστάσεσιν ἐθνικαῖς ὄντας, ἔτι δὲ καὶ ἡμᾶς αἰτιᾶσθαι ὡς τροφὴν"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "παρασχομένους ἀνθρώποις, οἷς κόλασιν ἔδει μηχανᾶσθαι πρὸς τὸ τὸν Ἡρακλεοπολίτην εὐσταθεῖν,",
+      "translit": "παρασχομένους ἀνθρώποις, οἷς κόλασιν ἔδει μηχανᾶσθαι πρὸς τὸ τὸν Ἡρακλεοπολίτην εὐσταθεῖν,"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "τῆς ἐσχάτης μισοπονηρίας ἐστὶν ἄξιον. τοῦ δὲ περὶ πάντων τίθεσθαί με τὸ χειρω……",
+      "translit": "τῆς ἐσχάτης μισοπονηρίας ἐστὶν ἄξιον. τοῦ δὲ περὶ πάντων τίθεσθαί με τὸ χειρω……"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "… τοὺς κακούργους παρὰ σοὶ κεκριμένος Διοσκουρίδης ὁ τοῦ Ἀρσινοΐτου στρατηγὸς δώσει τὴν",
+      "translit": "… τοὺς κακούργους παρὰ σοὶ κεκριμένος Διοσκουρίδης ὁ τοῦ Ἀρσινοΐτου στρατηγὸς δώσει τὴν"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "μαρτυρίαν ὡς ἐκ τοῦ Ἀρσινοΐτου …",
+      "translit": "μαρτυρίαν ὡς ἐκ τοῦ Ἀρσινοΐτου …"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "συνεχῶς ἐκ……",
+      "translit": "συνεχῶς ἐκ……"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "τοὺς ε…ιαστους …",
+      "translit": "τοὺς ε…ιαστους …"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "λῃστὰς κακούργους δ……",
+      "translit": "λῃστὰς κακούργους δ……"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "καὶ εὐχαριστίαι, ἵνα …",
+      "translit": "καὶ εὐχαριστίαι, ἵνα …"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "ἐσπούδακα πρὸς κ…",
+      "translit": "ἐσπούδακα πρὸς κ…"
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "γελλων κ………",
+      "translit": "γελλων κ………"
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 24,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... have been sent to the ... of the ... of the Oxyrhynchite strategos, the greatest care ... in my name, saying that he has not given to those from me ... but ... and, as far as possible, writing everything in a trustworthy manner ... you, on the other hand, say ... as you know, who or who have been the robbers to us and ... to the neighboring parts of the Herakleopolite nome, of which ... if not, but because of the fortune of God and the lord king and your care, then also because of our fear and lack of sleep, ... you will take a witness that Numenius ... from Koites ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "... have been sent to the ... of the ... of the Oxyrhynchite strategos, the greatest care ... in my name, saying that he has not given to those from me ... but ... and, as far as possible, writing everything in a trustworthy manner ... you, on the other hand, say ... as you know, who or who have been the robbers to us and ... to the neighboring parts of the Herakleopolite nome, of which ... if not, but because of the fortune of God and the lord king and your care, then also because of our fear and lack of sleep, ... you will take a witness that Numenius ... from Koites ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 2,
+  "chunks_missing": 1,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

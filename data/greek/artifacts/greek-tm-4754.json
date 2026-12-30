@@ -1,0 +1,235 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4754",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4754",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;7;1504",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.7.1504",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;7;1504",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4754",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 7 1504",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1504. TM 4754: https://papyri.info/hgv/4754",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4754",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους ιϛ\nΠαμμένῃ κεράμιον α,\nΠτολεμαῖος δωρεακὸς διὰ τοῦ\nἀδελφοῦ κεράμια ε,\nὁ σκορδευτὴς κεράμιον α, ἀπέχω\nΣτοτοήτει κεραμεῖ κεράμιον α,\nΠετ …\n…\nἔχει Ὁρπαὰτ κεράμιον α,\n…\nΠετοσεῖρις χειριστὴς κεράμιον α,\n…\n…… κεράμια …\nἔχει Μαρρῆς κεράμια ……\nΤεῦθ κεράμιον α.",
+        "sha256": "540c3c69578a4cdebb90e6716fa8a3a0f5ae5f970db5352e961439f56171b0f8",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1504. TM 4754: https://papyri.info/hgv/4754",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους ιϛ",
+          "atf": "ἔτους ιϛ"
+        },
+        {
+          "id": "l0002",
+          "translit": "Παμμένῃ κεράμιον α,",
+          "atf": "Παμμένῃ κεράμιον α,"
+        },
+        {
+          "id": "l0003",
+          "translit": "Πτολεμαῖος δωρεακὸς διὰ τοῦ",
+          "atf": "Πτολεμαῖος δωρεακὸς διὰ τοῦ"
+        },
+        {
+          "id": "l0004",
+          "translit": "ἀδελφοῦ κεράμια ε,",
+          "atf": "ἀδελφοῦ κεράμια ε,"
+        },
+        {
+          "id": "l0005",
+          "translit": "ὁ σκορδευτὴς κεράμιον α, ἀπέχω",
+          "atf": "ὁ σκορδευτὴς κεράμιον α, ἀπέχω"
+        },
+        {
+          "id": "l0006",
+          "translit": "Στοτοήτει κεραμεῖ κεράμιον α,",
+          "atf": "Στοτοήτει κεραμεῖ κεράμιον α,"
+        },
+        {
+          "id": "l0007",
+          "translit": "Πετ …",
+          "atf": "Πετ …"
+        },
+        {
+          "id": "l0008",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0009",
+          "translit": "ἔχει Ὁρπαὰτ κεράμιον α,",
+          "atf": "ἔχει Ὁρπαὰτ κεράμιον α,"
+        },
+        {
+          "id": "l0010",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0011",
+          "translit": "Πετοσεῖρις χειριστὴς κεράμιον α,",
+          "atf": "Πετοσεῖρις χειριστὴς κεράμιον α,"
+        },
+        {
+          "id": "l0012",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0013",
+          "translit": "…… κεράμια …",
+          "atf": "…… κεράμια …"
+        },
+        {
+          "id": "l0014",
+          "translit": "ἔχει Μαρρῆς κεράμια ……",
+          "atf": "ἔχει Μαρρῆς κεράμια ……"
+        },
+        {
+          "id": "l0015",
+          "translit": "Τεῦθ κεράμιον α.",
+          "atf": "Τεῦθ κεράμιον α."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1504. TM 4754: https://papyri.info/hgv/4754",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1504. TM 4754: https://papyri.info/hgv/4754",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015"
+              ],
+              "text": "Year 16. To Pammene, 1 keramion. Ptolemaios, son of a freedman, through his brother, 5 keramia. The scordytês, 1 keramion. I have received from Stotoetis, 1 keramion. Pet ... Horpaas, 1 keramion. Petosiris, the assistant, 1 keramion. ... keramia. Marres, keramia. Teuth, 1 keramion."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "540c3c69578a4cdebb90e6716fa8a3a0f5ae5f970db5352e961439f56171b0f8",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "63ff867377326d45989e94c5a0ebcda3b940a1bf181526526f4e987285107b82",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4754",
+      "url": "https://papyri.info/hgv/4754"
+    }
+  ]
+}

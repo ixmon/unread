@@ -1,0 +1,98 @@
+{
+  "id": "tm:4214",
+  "file": "tm-4214",
+  "designation": "SB 14 11312",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4214",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4214",
+    "ddb-hybrid": "sb;14;11312",
+    "ddb-filename": "sb.14.11312",
+    "ddb-perseus": "0239;14;11312",
+    "hgv": "4214",
+    "publication": "SB 14 11312",
+    "idp_file": "DDbDP/4/4214.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11312. TM 4214: https://papyri.info/hgv/4214",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11312. TM 4214: https://papyri.info/hgv/4214",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11312. TM 4214: https://papyri.info/hgv/4214",
+  "papyri_url": "https://papyri.info/ddbdp/sb;14;11312",
+  "tm_url": "https://papyri.info/hgv/4214",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/sb;14;11312",
+    "tm": "https://papyri.info/hgv/4214",
+    "trismegistos": "https://www.trismegistos.org/text/4214"
+  },
+  "greek": "Φανίας Πτολεμαίου Πρωτάρχῳ τραπεζίτῃ χαίρειν·\nδὸς …… χαλκοῦ τρισχιλίας χλ\nγίνονται Γχλ. ἔτους λα ……",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Φανίας Πτολεμαίου Πρωτάρχῳ τραπεζίτῃ χαίρειν·",
+      "translit": "Φανίας Πτολεμαίου Πρωτάρχῳ τραπεζίτῃ χαίρειν·"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "δὸς …… χαλκοῦ τρισχιλίας χλ",
+      "translit": "δὸς …… χαλκοῦ τρισχιλίας χλ"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "γίνονται Γχλ. ἔτους λα ……",
+      "translit": "γίνονται Γχλ. ἔτους λα ……"
+    }
+  ],
+  "content_lines": 3,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Phanias, son of Ptolemaios, to Protarchos, banker, greetings. Give … three thousand bronze drachmas, 3,000 bronze drachmas. Year 31 …",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Phanias, son of Ptolemaios, to Protarchos, banker, greetings. Give … three thousand bronze drachmas, 3,000 bronze drachmas. Year 31 …",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

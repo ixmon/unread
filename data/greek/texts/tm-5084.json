@@ -1,0 +1,188 @@
+{
+  "id": "tm:5084",
+  "file": "tm-5084",
+  "designation": "P.Erasm. 2 50",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5084",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5084",
+    "ddb-hybrid": "p.erasm;2;50",
+    "ddb-filename": "p.erasm.2.50",
+    "ddb-perseus": "0107;2;50",
+    "hgv": "5084",
+    "publication": "P.Erasm. 2 50",
+    "idp_file": "DDbDP/5/5084.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.erasm;2;50. TM 5084: https://papyri.info/hgv/5084",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.erasm;2;50. TM 5084: https://papyri.info/hgv/5084",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.erasm;2;50. TM 5084: https://papyri.info/hgv/5084",
+  "papyri_url": "https://papyri.info/ddbdp/p.erasm;2;50",
+  "tm_url": "https://papyri.info/hgv/5084",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.erasm;2;50",
+    "tm": "https://papyri.info/hgv/5084",
+    "trismegistos": "https://www.trismegistos.org/text/5084"
+  },
+  "greek": "ἔτους λβ Παχώνι ια, πυροῦ ἀρτάβας Ακϛ 𐅵\nἔτους λβ Παχώνι ια. ὁμολο\nγεῖ Κεφάλων ναύκληρος\nτῆς Εὐβούλου κερκουροσκάφης ἀγωγῆς Δ\nἐμβεβλῆσθαι ἐπὶ τοῦ κὰ\nτὴν Καινὴν ὡρμουν\nὥτʼ εἰς Ἀλεξάνδρειαν\nεἰς τὸ βασιλικὸν ἀπὸ τῶν\nγενημάτων τοῦ λβ ἔτους\nπαρὰ Θέωνος τοῦ σιτο\nλογουτος τὸ περὶ Ὀξυρυγ\nκον ἐργαστήρειον πυροῦ\nφορικοῦ ἀρτάβας χιλίας\nεἴκοσι ἕξ 𐅵, γίνονται Ακϛ 𐅵\nμέτρῳ δοχικῷ το συμβεβλη\nμένῳ πρὸς τὸ χαλκοῦν καὶ\nσκυτάλῃσκυ…αλη δικαίᾳ καὶ οὐ\nθέν σοι ἐνκαλῶ.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους λβ Παχώνι ια, πυροῦ ἀρτάβας Ακϛ 𐅵",
+      "translit": "ἔτους λβ Παχώνι ια, πυροῦ ἀρτάβας Ακϛ 𐅵"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἔτους λβ Παχώνι ια. ὁμολο",
+      "translit": "ἔτους λβ Παχώνι ια. ὁμολο"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "γεῖ Κεφάλων ναύκληρος",
+      "translit": "γεῖ Κεφάλων ναύκληρος"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "τῆς Εὐβούλου κερκουροσκάφης ἀγωγῆς Δ",
+      "translit": "τῆς Εὐβούλου κερκουροσκάφης ἀγωγῆς Δ"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ἐμβεβλῆσθαι ἐπὶ τοῦ κὰ",
+      "translit": "ἐμβεβλῆσθαι ἐπὶ τοῦ κὰ"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "τὴν Καινὴν ὡρμουν",
+      "translit": "τὴν Καινὴν ὡρμουν"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "ὥτʼ εἰς Ἀλεξάνδρειαν",
+      "translit": "ὥτʼ εἰς Ἀλεξάνδρειαν"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "εἰς τὸ βασιλικὸν ἀπὸ τῶν",
+      "translit": "εἰς τὸ βασιλικὸν ἀπὸ τῶν"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "γενημάτων τοῦ λβ ἔτους",
+      "translit": "γενημάτων τοῦ λβ ἔτους"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "παρὰ Θέωνος τοῦ σιτο",
+      "translit": "παρὰ Θέωνος τοῦ σιτο"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "λογουτος τὸ περὶ Ὀξυρυγ",
+      "translit": "λογουτος τὸ περὶ Ὀξυρυγ"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "κον ἐργαστήρειον πυροῦ",
+      "translit": "κον ἐργαστήρειον πυροῦ"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "φορικοῦ ἀρτάβας χιλίας",
+      "translit": "φορικοῦ ἀρτάβας χιλίας"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "εἴκοσι ἕξ 𐅵, γίνονται Ακϛ 𐅵",
+      "translit": "εἴκοσι ἕξ 𐅵, γίνονται Ακϛ 𐅵"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "μέτρῳ δοχικῷ το συμβεβλη",
+      "translit": "μέτρῳ δοχικῷ το συμβεβλη"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "μένῳ πρὸς τὸ χαλκοῦν καὶ",
+      "translit": "μένῳ πρὸς τὸ χαλκοῦν καὶ"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "σκυτάλῃσκυ…αλη δικαίᾳ καὶ οὐ",
+      "translit": "σκυτάλῃσκυ…αλη δικαίᾳ καὶ οὐ"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "θέν σοι ἐνκαλῶ.",
+      "translit": "θέν σοι ἐνκαλῶ."
+    }
+  ],
+  "content_lines": 18,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "The 32nd year, Pachon 11, 1661/2 artabae of wheat. The 32nd year, Pachon 11. Kephalon, shipowner of Eubulon, agrees that he has loaded on board the royal ship at the harbour of Kaisen for Alexandria from the produce of the 32nd year from Theon, sitologus, at the granary at Oxyrhynchus, 1206 1/2 artabae of wheat, total 1661 1/2 artabae, by the measure of the dochi, which has been weighed on the balance and with the scytale, in accordance with the law, and I make no complaint against you.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "The 32nd year, Pachon 11, 1661/2 artabae of wheat. The 32nd year, Pachon 11. Kephalon, shipowner of Eubulon, agrees that he has loaded on board the royal ship at the harbour of Kaisen for Alexandria from the produce of the 32nd year from Theon, sitologus, at the granary at Oxyrhynchus, 1206 1/2 artabae of wheat, total 1661 1/2 artabae, by the measure of the dochi, which has been weighed on the balance and with the scytale, in accordance with the law, and I make no complaint against you.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

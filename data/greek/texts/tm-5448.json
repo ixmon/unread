@@ -1,0 +1,110 @@
+{
+  "id": "tm:5448",
+  "file": "tm-5448",
+  "designation": "P.Tebt. 3 .2 910",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5448",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5448",
+    "ddb-hybrid": "p.tebt;3.2;910",
+    "ddb-filename": "p.tebt.3.2.910",
+    "ddb-perseus": "0206;3.2;910",
+    "hgv": "5448",
+    "publication": "P.Tebt. 3 .2 910",
+    "idp_file": "DDbDP/5/5448.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;910. TM 5448: https://papyri.info/hgv/5448",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;910. TM 5448: https://papyri.info/hgv/5448",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;910. TM 5448: https://papyri.info/hgv/5448",
+  "papyri_url": "https://papyri.info/ddbdp/p.tebt;3.2;910",
+  "tm_url": "https://papyri.info/hgv/5448",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.tebt;3.2;910",
+    "tm": "https://papyri.info/hgv/5448",
+    "trismegistos": "https://www.trismegistos.org/text/5448"
+  },
+  "greek": "…ν τῶν Πολυκράτου πεντηκόνταρχος Ἑρμοδώρῳερμοδωρου\n… Διοφάντου καὶ Ἐκσακῶνος καὶ Ἑρμάηις καλῶς ποιή\nσεις … πυροῦ ἑκάστην ἀρτάβην ἐγ δραχμῶν πεντακοσίων\n… τὴν Καλλικράτου ταρπεζαν ἢ ὡς α…αγομε…\n…σω. ἔτους ιθ Μεσορὴ κα.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…ν τῶν Πολυκράτου πεντηκόνταρχος Ἑρμοδώρῳερμοδωρου",
+      "translit": "…ν τῶν Πολυκράτου πεντηκόνταρχος Ἑρμοδώρῳερμοδωρου"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "… Διοφάντου καὶ Ἐκσακῶνος καὶ Ἑρμάηις καλῶς ποιή",
+      "translit": "… Διοφάντου καὶ Ἐκσακῶνος καὶ Ἑρμάηις καλῶς ποιή"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "σεις … πυροῦ ἑκάστην ἀρτάβην ἐγ δραχμῶν πεντακοσίων",
+      "translit": "σεις … πυροῦ ἑκάστην ἀρτάβην ἐγ δραχμῶν πεντακοσίων"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "… τὴν Καλλικράτου ταρπεζαν ἢ ὡς α…αγομε…",
+      "translit": "… τὴν Καλλικράτου ταρπεζαν ἢ ὡς α…αγομε…"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "…σω. ἔτους ιθ Μεσορὴ κα.",
+      "translit": "…σω. ἔτους ιθ Μεσορὴ κα."
+    }
+  ],
+  "content_lines": 5,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... of the fifty men of Polycrates to Hermodorus ... of Diophantus and Eksakon and Hermas ... you will do well ... wheat at the rate of five hundred drachmas per artaba ... of Kallikratos ... or ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "... of the fifty men of Polycrates to Hermodorus ... of Diophantus and Eksakon and Hermas ... you will do well ... wheat at the rate of five hundred drachmas per artaba ... of Kallikratos ... or ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

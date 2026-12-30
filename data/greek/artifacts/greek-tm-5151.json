@@ -1,0 +1,253 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5151",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5151",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.hels;1;16",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.hels.1.16",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0132;1;16",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5151",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Hels. 1 16",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hels;1;16. TM 5151: https://papyri.info/hgv/5151",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5151",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Διονυσίωι οἰκονόμωι\nπαρὰ Ἡράμμωνος τοῦ\nἩράμμωνος Πέρσου\nτῶν τριακονταρούρων κληρούχων\nτῶν οὔπω ὑφʼ ἡγεμόνα\nα…… ἀπογράφομαι\nἀπὸ καρπῶν …\nτῶν παραδείσων εἰς τὸ\nιθ ἔτος καὶ ἀπὸ καρπῶν\nτοῦ ὑπάρχοντός μοι\nφοινικῶνος ἐν τῶι\nΦιλίσκου βασιλικῶι\nκλήρωι περὶ κώμην\n…\n… ὧν τάξομαι\n…\n…… διὸ ἀξιῶ\n…",
+        "sha256": "d708a154fef4efda89b67f4dce95981055a9c673c7688e007c3ab1dc8d41b47a",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hels;1;16. TM 5151: https://papyri.info/hgv/5151",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Διονυσίωι οἰκονόμωι",
+          "atf": "Διονυσίωι οἰκονόμωι"
+        },
+        {
+          "id": "l0002",
+          "translit": "παρὰ Ἡράμμωνος τοῦ",
+          "atf": "παρὰ Ἡράμμωνος τοῦ"
+        },
+        {
+          "id": "l0003",
+          "translit": "Ἡράμμωνος Πέρσου",
+          "atf": "Ἡράμμωνος Πέρσου"
+        },
+        {
+          "id": "l0004",
+          "translit": "τῶν τριακονταρούρων κληρούχων",
+          "atf": "τῶν τριακονταρούρων κληρούχων"
+        },
+        {
+          "id": "l0005",
+          "translit": "τῶν οὔπω ὑφʼ ἡγεμόνα",
+          "atf": "τῶν οὔπω ὑφʼ ἡγεμόνα"
+        },
+        {
+          "id": "l0006",
+          "translit": "α…… ἀπογράφομαι",
+          "atf": "α…… ἀπογράφομαι"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἀπὸ καρπῶν …",
+          "atf": "ἀπὸ καρπῶν …"
+        },
+        {
+          "id": "l0008",
+          "translit": "τῶν παραδείσων εἰς τὸ",
+          "atf": "τῶν παραδείσων εἰς τὸ"
+        },
+        {
+          "id": "l0009",
+          "translit": "ιθ ἔτος καὶ ἀπὸ καρπῶν",
+          "atf": "ιθ ἔτος καὶ ἀπὸ καρπῶν"
+        },
+        {
+          "id": "l0010",
+          "translit": "τοῦ ὑπάρχοντός μοι",
+          "atf": "τοῦ ὑπάρχοντός μοι"
+        },
+        {
+          "id": "l0011",
+          "translit": "φοινικῶνος ἐν τῶι",
+          "atf": "φοινικῶνος ἐν τῶι"
+        },
+        {
+          "id": "l0012",
+          "translit": "Φιλίσκου βασιλικῶι",
+          "atf": "Φιλίσκου βασιλικῶι"
+        },
+        {
+          "id": "l0013",
+          "translit": "κλήρωι περὶ κώμην",
+          "atf": "κλήρωι περὶ κώμην"
+        },
+        {
+          "id": "l0014",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0015",
+          "translit": "… ὧν τάξομαι",
+          "atf": "… ὧν τάξομαι"
+        },
+        {
+          "id": "l0016",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0017",
+          "translit": "…… διὸ ἀξιῶ",
+          "atf": "…… διὸ ἀξιῶ"
+        },
+        {
+          "id": "l0018",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hels;1;16. TM 5151: https://papyri.info/hgv/5151",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hels;1;16. TM 5151: https://papyri.info/hgv/5151",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018"
+              ],
+              "text": "‘To Dionysius, steward, from Herammon, son of Herammon, Persian, one of the thirty aroura allotments, not yet registered by the hegemon … from the produce of the … gardens for the 19th year and from the produce of the date-palm belonging to me in the royal allotment of Philiskos near the village … which I shall arrange … Therefore I request …"
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "d708a154fef4efda89b67f4dce95981055a9c673c7688e007c3ab1dc8d41b47a",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "507ec565aa784698e3d85b5a1f6dc019170bac72a17412c0d86244b09b3028cf",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5151",
+      "url": "https://papyri.info/hgv/5151"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3961",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3961",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.stras;7;681",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.stras.7.681",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0205;7;681",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3961",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Strasb. 7 681",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.stras;7;681. TM 3961: https://papyri.info/hgv/3961",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3961",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…\nεἰς Ψε κ…σαν κ………οχε ἐν ……\nνων ἐν τῆι αὐλῆι μετὰ Μεγχέους …\nἐπιπηδήσας Μεγχῆς Στοτοήτιος …\nτιος καὶ Νεχθνῖβις Πετοσίριος ……\nὁμοίως τῶν ἐπὶ ὄνων τὰς ῥάβδους ἔχοντ …\nἐμοῦ τε καὶ Μεγχέους τοῦ καὶ ………\nπάντας οὐκ διαγ καὶ ὁπείους ἄρχοντας ε……\nἀπηγμένους ὧν τὰ ὀνόματα ……\nτοῦ τὴν ἐπίθεσιν πεποιημένου ἀδελφο …\nΠετοβάστις Πετεχῶντος καὶ Πετεχῶν Πε……\n…………ε…σ…………ν καὶ Τεσενοῦφις …",
+        "sha256": "03e4f1c39ecd6e3366b3bc02b20648519c07da4a17f4a711da9fb1c43e45872e",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.stras;7;681. TM 3961: https://papyri.info/hgv/3961",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0002",
+          "translit": "εἰς Ψε κ…σαν κ………οχε ἐν ……",
+          "atf": "εἰς Ψε κ…σαν κ………οχε ἐν ……"
+        },
+        {
+          "id": "l0003",
+          "translit": "νων ἐν τῆι αὐλῆι μετὰ Μεγχέους …",
+          "atf": "νων ἐν τῆι αὐλῆι μετὰ Μεγχέους …"
+        },
+        {
+          "id": "l0004",
+          "translit": "ἐπιπηδήσας Μεγχῆς Στοτοήτιος …",
+          "atf": "ἐπιπηδήσας Μεγχῆς Στοτοήτιος …"
+        },
+        {
+          "id": "l0005",
+          "translit": "τιος καὶ Νεχθνῖβις Πετοσίριος ……",
+          "atf": "τιος καὶ Νεχθνῖβις Πετοσίριος ……"
+        },
+        {
+          "id": "l0006",
+          "translit": "ὁμοίως τῶν ἐπὶ ὄνων τὰς ῥάβδους ἔχοντ …",
+          "atf": "ὁμοίως τῶν ἐπὶ ὄνων τὰς ῥάβδους ἔχοντ …"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἐμοῦ τε καὶ Μεγχέους τοῦ καὶ ………",
+          "atf": "ἐμοῦ τε καὶ Μεγχέους τοῦ καὶ ………"
+        },
+        {
+          "id": "l0008",
+          "translit": "πάντας οὐκ διαγ καὶ ὁπείους ἄρχοντας ε……",
+          "atf": "πάντας οὐκ διαγ καὶ ὁπείους ἄρχοντας ε……"
+        },
+        {
+          "id": "l0009",
+          "translit": "ἀπηγμένους ὧν τὰ ὀνόματα ……",
+          "atf": "ἀπηγμένους ὧν τὰ ὀνόματα ……"
+        },
+        {
+          "id": "l0010",
+          "translit": "τοῦ τὴν ἐπίθεσιν πεποιημένου ἀδελφο …",
+          "atf": "τοῦ τὴν ἐπίθεσιν πεποιημένου ἀδελφο …"
+        },
+        {
+          "id": "l0011",
+          "translit": "Πετοβάστις Πετεχῶντος καὶ Πετεχῶν Πε……",
+          "atf": "Πετοβάστις Πετεχῶντος καὶ Πετεχῶν Πε……"
+        },
+        {
+          "id": "l0012",
+          "translit": "…………ε…σ…………ν καὶ Τεσενοῦφις …",
+          "atf": "…………ε…σ…………ν καὶ Τεσενοῦφις …"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.stras;7;681. TM 3961: https://papyri.info/hgv/3961",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.stras;7;681. TM 3961: https://papyri.info/hgv/3961",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012"
+              ],
+              "text": "... to Pses ... in ... in the courtyard with Mecheus ... lying on the ground, Mecheus son of Stotoetis ... and Nechtnebisis son of Petosiris ... likewise the men with the rods on donkeys ... me and Mecheus alias ... all of us not having passed through and the overseers ... led away whose names ... the brother who committed the attack ... Petobastis son of Petechon and Petechon son of ... and Tesenouphis ..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "03e4f1c39ecd6e3366b3bc02b20648519c07da4a17f4a711da9fb1c43e45872e",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "277f67e88e6b22a0c3d541d4b55e96734a039b49c2e77dc872b9fdf5b2d19e6a",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3961",
+      "url": "https://papyri.info/hgv/3961"
+    }
+  ]
+}

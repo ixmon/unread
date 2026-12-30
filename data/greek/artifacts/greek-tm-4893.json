@@ -1,0 +1,217 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4893",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4893",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1814",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1814",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1814",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4893",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1814",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1814. TM 4893: https://papyri.info/hgv/4893",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4893",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "stamp\nΠανίσκωι συγγενεῖ καὶ στρατηγῶι καὶ\nἐπὶ τῶν προσόδων\nπαρὰ Ἀμινοκλέους τοῦ Μνησιμάχου\nΒοιωτίου τῶν κατοίκων ἱππέων.\nεἰς τὸν σπόρον τοῦ ἐνεστῶτος κα ἔτους\nἐμίσθωσα Θεοφίλωι Αἰσχυλίνου\nἀπὸ τοῦ ὑπάρχοντός μοι περὶ Τεβέτνοι\nκλήρου γῆς ἀρούρας κ ἐκφορίου τῆς\nἀρούρας ………μετα\nσι……\n…",
+        "sha256": "996bbb7745d75a3ab95737c459d84b9d420bceff701fd2bc173bbb505dbca5e1",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1814. TM 4893: https://papyri.info/hgv/4893",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "stamp",
+          "atf": "stamp"
+        },
+        {
+          "id": "l0002",
+          "translit": "Πανίσκωι συγγενεῖ καὶ στρατηγῶι καὶ",
+          "atf": "Πανίσκωι συγγενεῖ καὶ στρατηγῶι καὶ"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἐπὶ τῶν προσόδων",
+          "atf": "ἐπὶ τῶν προσόδων"
+        },
+        {
+          "id": "l0004",
+          "translit": "παρὰ Ἀμινοκλέους τοῦ Μνησιμάχου",
+          "atf": "παρὰ Ἀμινοκλέους τοῦ Μνησιμάχου"
+        },
+        {
+          "id": "l0005",
+          "translit": "Βοιωτίου τῶν κατοίκων ἱππέων.",
+          "atf": "Βοιωτίου τῶν κατοίκων ἱππέων."
+        },
+        {
+          "id": "l0006",
+          "translit": "εἰς τὸν σπόρον τοῦ ἐνεστῶτος κα ἔτους",
+          "atf": "εἰς τὸν σπόρον τοῦ ἐνεστῶτος κα ἔτους"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἐμίσθωσα Θεοφίλωι Αἰσχυλίνου",
+          "atf": "ἐμίσθωσα Θεοφίλωι Αἰσχυλίνου"
+        },
+        {
+          "id": "l0008",
+          "translit": "ἀπὸ τοῦ ὑπάρχοντός μοι περὶ Τεβέτνοι",
+          "atf": "ἀπὸ τοῦ ὑπάρχοντός μοι περὶ Τεβέτνοι"
+        },
+        {
+          "id": "l0009",
+          "translit": "κλήρου γῆς ἀρούρας κ ἐκφορίου τῆς",
+          "atf": "κλήρου γῆς ἀρούρας κ ἐκφορίου τῆς"
+        },
+        {
+          "id": "l0010",
+          "translit": "ἀρούρας ………μετα",
+          "atf": "ἀρούρας ………μετα"
+        },
+        {
+          "id": "l0011",
+          "translit": "σι……",
+          "atf": "σι……"
+        },
+        {
+          "id": "l0012",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1814. TM 4893: https://papyri.info/hgv/4893",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1814. TM 4893: https://papyri.info/hgv/4893",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012"
+              ],
+              "text": "To Paniskos, his kinsman and strategus, and in regard to the revenues, from Aminokles, son of Mnesimachus, a Boeotian katoikos, a cavalryman. For the sowing of the present 21st year I have leased to Theophilus, son of Aischylinus, from the aroura of land belonging to me near Tebetno, 20 arourae, with the rent of the aroura..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "996bbb7745d75a3ab95737c459d84b9d420bceff701fd2bc173bbb505dbca5e1",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "48f1b634c97252208299961ddfe27364882997f44b04efe28a051f38f4120cdd",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4893",
+      "url": "https://papyri.info/hgv/4893"
+    }
+  ]
+}

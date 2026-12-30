@@ -1,0 +1,163 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4214",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4214",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "sb;14;11312",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "sb.14.11312",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0239;14;11312",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4214",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "SB 14 11312",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11312. TM 4214: https://papyri.info/hgv/4214",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4214",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Φανίας Πτολεμαίου Πρωτάρχῳ τραπεζίτῃ χαίρειν·\nδὸς …… χαλκοῦ τρισχιλίας χλ\nγίνονται Γχλ. ἔτους λα ……",
+        "sha256": "6d35ab08e371ee602826dae385f6eac9d3679698908bd434af2f2e55f549557e",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11312. TM 4214: https://papyri.info/hgv/4214",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Φανίας Πτολεμαίου Πρωτάρχῳ τραπεζίτῃ χαίρειν·",
+          "atf": "Φανίας Πτολεμαίου Πρωτάρχῳ τραπεζίτῃ χαίρειν·"
+        },
+        {
+          "id": "l0002",
+          "translit": "δὸς …… χαλκοῦ τρισχιλίας χλ",
+          "atf": "δὸς …… χαλκοῦ τρισχιλίας χλ"
+        },
+        {
+          "id": "l0003",
+          "translit": "γίνονται Γχλ. ἔτους λα ……",
+          "atf": "γίνονται Γχλ. ἔτους λα ……"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11312. TM 4214: https://papyri.info/hgv/4214",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11312. TM 4214: https://papyri.info/hgv/4214",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003"
+              ],
+              "text": "Phanias, son of Ptolemaios, to Protarchos, banker, greetings. Give … three thousand bronze drachmas, 3,000 bronze drachmas. Year 31 …"
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "6d35ab08e371ee602826dae385f6eac9d3679698908bd434af2f2e55f549557e",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "11551c33fa342841a58b44203171c0be804898b575917a4d0c9ad7435f4b32f5",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4214",
+      "url": "https://papyri.info/hgv/4214"
+    }
+  ]
+}

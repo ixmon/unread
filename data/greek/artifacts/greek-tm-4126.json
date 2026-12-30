@@ -1,0 +1,265 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4126",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4126",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.sorb;3;130",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.sorb.3.130",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": ";3;130",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4126",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Sorb. 3 130",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.sorb;3;130. TM 4126: https://papyri.info/hgv/4126",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4126",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Δημήτριος Γλαύ\nκωι χαίρειν. κεκό\nμικεν ἡμῖν Θαβῆς\nἔντευξιν παρὰ\nΔιοφάνου κατὰ Μαρ\nρέους τοῦ Σέωτος\nκαὶ Σέωτος τοῦ πα\nτρὸς καὶ τοῦ οἰκοδό\nμου Μαρρέους· ὡς ἂν\nοὖν λάβηις τὴν ἐπι\nστολὴν ἀπόστει\nλον τοὺς ἀνθρώπους\nπρὸς ἡμᾶς, ὅπως\nἀποσταλῶσι πρὸς\nΔιοφάνην.\nἔρρωσο. ἔτους κε.\nΦαμενὼθ κ̅ε̅.\n……υ\nπ……ων\nΓλαύκωι",
+        "sha256": "d0471d72003f0012935601a6147bc270b25bfcd9986ce1becbc15237986abeee",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.sorb;3;130. TM 4126: https://papyri.info/hgv/4126",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Δημήτριος Γλαύ",
+          "atf": "Δημήτριος Γλαύ"
+        },
+        {
+          "id": "l0002",
+          "translit": "κωι χαίρειν. κεκό",
+          "atf": "κωι χαίρειν. κεκό"
+        },
+        {
+          "id": "l0003",
+          "translit": "μικεν ἡμῖν Θαβῆς",
+          "atf": "μικεν ἡμῖν Θαβῆς"
+        },
+        {
+          "id": "l0004",
+          "translit": "ἔντευξιν παρὰ",
+          "atf": "ἔντευξιν παρὰ"
+        },
+        {
+          "id": "l0005",
+          "translit": "Διοφάνου κατὰ Μαρ",
+          "atf": "Διοφάνου κατὰ Μαρ"
+        },
+        {
+          "id": "l0006",
+          "translit": "ρέους τοῦ Σέωτος",
+          "atf": "ρέους τοῦ Σέωτος"
+        },
+        {
+          "id": "l0007",
+          "translit": "καὶ Σέωτος τοῦ πα",
+          "atf": "καὶ Σέωτος τοῦ πα"
+        },
+        {
+          "id": "l0008",
+          "translit": "τρὸς καὶ τοῦ οἰκοδό",
+          "atf": "τρὸς καὶ τοῦ οἰκοδό"
+        },
+        {
+          "id": "l0009",
+          "translit": "μου Μαρρέους· ὡς ἂν",
+          "atf": "μου Μαρρέους· ὡς ἂν"
+        },
+        {
+          "id": "l0010",
+          "translit": "οὖν λάβηις τὴν ἐπι",
+          "atf": "οὖν λάβηις τὴν ἐπι"
+        },
+        {
+          "id": "l0011",
+          "translit": "στολὴν ἀπόστει",
+          "atf": "στολὴν ἀπόστει"
+        },
+        {
+          "id": "l0012",
+          "translit": "λον τοὺς ἀνθρώπους",
+          "atf": "λον τοὺς ἀνθρώπους"
+        },
+        {
+          "id": "l0013",
+          "translit": "πρὸς ἡμᾶς, ὅπως",
+          "atf": "πρὸς ἡμᾶς, ὅπως"
+        },
+        {
+          "id": "l0014",
+          "translit": "ἀποσταλῶσι πρὸς",
+          "atf": "ἀποσταλῶσι πρὸς"
+        },
+        {
+          "id": "l0015",
+          "translit": "Διοφάνην.",
+          "atf": "Διοφάνην."
+        },
+        {
+          "id": "l0016",
+          "translit": "ἔρρωσο. ἔτους κε.",
+          "atf": "ἔρρωσο. ἔτους κε."
+        },
+        {
+          "id": "l0017",
+          "translit": "Φαμενὼθ κ̅ε̅.",
+          "atf": "Φαμενὼθ κ̅ε̅."
+        },
+        {
+          "id": "l0018",
+          "translit": "……υ",
+          "atf": "……υ"
+        },
+        {
+          "id": "l0019",
+          "translit": "π……ων",
+          "atf": "π……ων"
+        },
+        {
+          "id": "l0020",
+          "translit": "Γλαύκωι",
+          "atf": "Γλαύκωι"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.sorb;3;130. TM 4126: https://papyri.info/hgv/4126",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.sorb;3;130. TM 4126: https://papyri.info/hgv/4126",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020"
+              ],
+              "text": "Demetrius to Glaucus, greeting. Thabes has sent us a letter from Diophanes against Marres, son of Seotes, and Seotes, his father and builder of Marres. When you receive the letter, send the men to us, that they may be sent to Diophanes. Farewell. The 25th year. Phamenoth 25."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "d0471d72003f0012935601a6147bc270b25bfcd9986ce1becbc15237986abeee",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "e18861e0ba127895b87da0f4abedaecd3ef34668cddeea59fe3c39c0611a914c",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4126",
+      "url": "https://papyri.info/hgv/4126"
+    }
+  ]
+}

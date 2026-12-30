@@ -1,0 +1,283 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4038",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4038",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;14;2442",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.14.2442",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;14;2442",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4038",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 14 2442",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2442. TM 4038: https://papyri.info/hgv/4038",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4038",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…\n…\n……\n…ρα…· Ἡρακλείδου Ὀρύντου πυρῷ γ γεωργὸς αὐτὸς β γίνονται ε χέρσου κδ 𐅵 δ,\nΠρωτογείνου ξγ 𐅵 δ η, ἐκ τοῦ ἐπιγεγραμμένου Θοτεῖ\nκαὶ τοῖς μετόχοις δ…νη αν… ἐξ ἐπιγενημάτων ὧν γεωργοῦσι\nτόπου ἱππικοῦ ἀρουρῶν ι ἀρούρας ε, χέρσου νη 𐅵 δ η, Ἡγησίνου μα 𐅵 χέρσου\nγίνονται δ… 𐅵 δ η … γεωργὸς Ἥρων καὶ οἱ μέτοχοι πυρῷ ρϙε 𐅵\nἀπὸ χέρσου ξγ δ η σκωληκοβρώτου β γίνονται ξε δ η γίνονται σξ 𐅵 δ η\nἀσπόρου ἐπιγεγραμμένου Θοτεῖ καὶ τοῖς μετόχοις ε γίνονται σξε 𐅵 δ η\nχέρσου ρκε 𐅵 δ η γίνονται α… 𐅵 δ η γίνονται δ… 𐅵 δ η ὧν σκωληκοβρώτου β\n…\n… γίνονται ……\nὧν σκωληκοβρώτου α 𐅵 δ … φακῷ πυρῷ κδ\nκριθῇ γ φακῷ γ, Δαλίσκου κδ … γεωργὸς Ἡρακ πυρῷ κ σκωληκοβρώτου β\nἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ γίνονται μγ ὧν πυρῷ λζ δ η κριθῇ γ φακῷ γ γίνονται μγ 𐅵 δ σκωληκοβρώτου γ 𐅵 δ η\nγίνονται μζ ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ ὧν σκωληκοβρώτου γ 𐅵 δ η\nἰδίου λόγου πρότερον Α……\nΝικαίου α 𐅵 γίνονται γ 𐅵 χέρσου\nγίνονται …… ιγ 𐅵\nπερὶ αὐτὸν φερομεν εἰς τ… …\nἩρακλείδου τοῦ Διονυσίου ὃ ἦν Δημητρίου\n…",
+        "sha256": "8c370b9f921cfb38dbbbae60d55952836cc7789fb5d89338512a773563e74278",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2442. TM 4038: https://papyri.info/hgv/4038",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0002",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0003",
+          "translit": "……",
+          "atf": "……"
+        },
+        {
+          "id": "l0004",
+          "translit": "…ρα…· Ἡρακλείδου Ὀρύντου πυρῷ γ γεωργὸς αὐτὸς β γίνονται ε χέρσου κδ 𐅵 δ,",
+          "atf": "…ρα…· Ἡρακλείδου Ὀρύντου πυρῷ γ γεωργὸς αὐτὸς β γίνονται ε χέρσου κδ 𐅵 δ,"
+        },
+        {
+          "id": "l0005",
+          "translit": "Πρωτογείνου ξγ 𐅵 δ η, ἐκ τοῦ ἐπιγεγραμμένου Θοτεῖ",
+          "atf": "Πρωτογείνου ξγ 𐅵 δ η, ἐκ τοῦ ἐπιγεγραμμένου Θοτεῖ"
+        },
+        {
+          "id": "l0006",
+          "translit": "καὶ τοῖς μετόχοις δ…νη αν… ἐξ ἐπιγενημάτων ὧν γεωργοῦσι",
+          "atf": "καὶ τοῖς μετόχοις δ…νη αν… ἐξ ἐπιγενημάτων ὧν γεωργοῦσι"
+        },
+        {
+          "id": "l0007",
+          "translit": "τόπου ἱππικοῦ ἀρουρῶν ι ἀρούρας ε, χέρσου νη 𐅵 δ η, Ἡγησίνου μα 𐅵 χέρσου",
+          "atf": "τόπου ἱππικοῦ ἀρουρῶν ι ἀρούρας ε, χέρσου νη 𐅵 δ η, Ἡγησίνου μα 𐅵 χέρσου"
+        },
+        {
+          "id": "l0008",
+          "translit": "γίνονται δ… 𐅵 δ η … γεωργὸς Ἥρων καὶ οἱ μέτοχοι πυρῷ ρϙε 𐅵",
+          "atf": "γίνονται δ… 𐅵 δ η … γεωργὸς Ἥρων καὶ οἱ μέτοχοι πυρῷ ρϙε 𐅵"
+        },
+        {
+          "id": "l0009",
+          "translit": "ἀπὸ χέρσου ξγ δ η σκωληκοβρώτου β γίνονται ξε δ η γίνονται σξ 𐅵 δ η",
+          "atf": "ἀπὸ χέρσου ξγ δ η σκωληκοβρώτου β γίνονται ξε δ η γίνονται σξ 𐅵 δ η"
+        },
+        {
+          "id": "l0010",
+          "translit": "ἀσπόρου ἐπιγεγραμμένου Θοτεῖ καὶ τοῖς μετόχοις ε γίνονται σξε 𐅵 δ η",
+          "atf": "ἀσπόρου ἐπιγεγραμμένου Θοτεῖ καὶ τοῖς μετόχοις ε γίνονται σξε 𐅵 δ η"
+        },
+        {
+          "id": "l0011",
+          "translit": "χέρσου ρκε 𐅵 δ η γίνονται α… 𐅵 δ η γίνονται δ… 𐅵 δ η ὧν σκωληκοβρώτου β",
+          "atf": "χέρσου ρκε 𐅵 δ η γίνονται α… 𐅵 δ η γίνονται δ… 𐅵 δ η ὧν σκωληκοβρώτου β"
+        },
+        {
+          "id": "l0012",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0013",
+          "translit": "… γίνονται ……",
+          "atf": "… γίνονται ……"
+        },
+        {
+          "id": "l0014",
+          "translit": "ὧν σκωληκοβρώτου α 𐅵 δ … φακῷ πυρῷ κδ",
+          "atf": "ὧν σκωληκοβρώτου α 𐅵 δ … φακῷ πυρῷ κδ"
+        },
+        {
+          "id": "l0015",
+          "translit": "κριθῇ γ φακῷ γ, Δαλίσκου κδ … γεωργὸς Ἡρακ πυρῷ κ σκωληκοβρώτου β",
+          "atf": "κριθῇ γ φακῷ γ, Δαλίσκου κδ … γεωργὸς Ἡρακ πυρῷ κ σκωληκοβρώτου β"
+        },
+        {
+          "id": "l0016",
+          "translit": "ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ γίνονται μγ ὧν πυρῷ λζ δ η κριθῇ γ φακῷ γ γίνονται μγ 𐅵 δ σκωληκοβρώτου γ 𐅵 δ η",
+          "atf": "ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ γίνονται μγ ὧν πυρῷ λζ δ η κριθῇ γ φακῷ γ γίνονται μγ 𐅵 δ σκωληκοβρώτου γ 𐅵 δ η"
+        },
+        {
+          "id": "l0017",
+          "translit": "γίνονται μζ ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ ὧν σκωληκοβρώτου γ 𐅵 δ η",
+          "atf": "γίνονται μζ ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ ὧν σκωληκοβρώτου γ 𐅵 δ η"
+        },
+        {
+          "id": "l0018",
+          "translit": "ἰδίου λόγου πρότερον Α……",
+          "atf": "ἰδίου λόγου πρότερον Α……"
+        },
+        {
+          "id": "l0019",
+          "translit": "Νικαίου α 𐅵 γίνονται γ 𐅵 χέρσου",
+          "atf": "Νικαίου α 𐅵 γίνονται γ 𐅵 χέρσου"
+        },
+        {
+          "id": "l0020",
+          "translit": "γίνονται …… ιγ 𐅵",
+          "atf": "γίνονται …… ιγ 𐅵"
+        },
+        {
+          "id": "l0021",
+          "translit": "περὶ αὐτὸν φερομεν εἰς τ… …",
+          "atf": "περὶ αὐτὸν φερομεν εἰς τ… …"
+        },
+        {
+          "id": "l0022",
+          "translit": "Ἡρακλείδου τοῦ Διονυσίου ὃ ἦν Δημητρίου",
+          "atf": "Ἡρακλείδου τοῦ Διονυσίου ὃ ἦν Δημητρίου"
+        },
+        {
+          "id": "l0023",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2442. TM 4038: https://papyri.info/hgv/4038",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "partial",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2442. TM 4038: https://papyri.info/hgv/4038",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023"
+              ],
+              "text": "From the asporos from the arakos: 22 1/2 1/8 1/32, total 43. Of which: 27 1/4 1/8 by wheat, 6 1/4 1/8 by barley, 3 1/4 1/8 by beans, total 43 1/2 1/4 1/8. From the asporos from the arakos: 22 1/2 1/8 1/4, of which: 3 1/2 1/4 1/8 by beans. From his own account: previously: 1 of Nikaios, total 1 1/2. By land: total 13 1/2. We are bringing to [NN] about him. From Herakleides, son of Dionysios, who was son of Demetrios."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "8c370b9f921cfb38dbbbae60d55952836cc7789fb5d89338512a773563e74278",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "2f4d48a75da3cff632e1f374030f09d0301294ca60f43c712074f5531b6d2ce2",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4038",
+      "url": "https://papyri.info/hgv/4038"
+    }
+  ]
+}

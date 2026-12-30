@@ -1,0 +1,722 @@
+[
+  {
+    "id": "tm:3279",
+    "file": "tm-3279",
+    "designation": "P.Enteux. 1"
+  },
+  {
+    "id": "tm:3280",
+    "file": "tm-3280",
+    "designation": "P.Enteux. 2"
+  },
+  {
+    "id": "tm:3289",
+    "file": "tm-3289",
+    "designation": "P.Enteux. 12"
+  },
+  {
+    "id": "tm:3297",
+    "file": "tm-3297",
+    "designation": "P.Enteux. 22"
+  },
+  {
+    "id": "tm:3305",
+    "file": "tm-3305",
+    "designation": "P.Enteux. 30"
+  },
+  {
+    "id": "tm:3330",
+    "file": "tm-3330",
+    "designation": "P.Enteux. 55"
+  },
+  {
+    "id": "tm:3333",
+    "file": "tm-3333",
+    "designation": "P.Enteux. 58"
+  },
+  {
+    "id": "tm:3339",
+    "file": "tm-3339",
+    "designation": "P.Enteux. 64"
+  },
+  {
+    "id": "tm:3345",
+    "file": "tm-3345",
+    "designation": "P.Enteux. 70"
+  },
+  {
+    "id": "tm:3348",
+    "file": "tm-3348",
+    "designation": "P.Enteux. 73"
+  },
+  {
+    "id": "tm:3350",
+    "file": "tm-3350",
+    "designation": "P.Enteux. 75"
+  },
+  {
+    "id": "tm:3352",
+    "file": "tm-3352",
+    "designation": "P.Enteux. 77"
+  },
+  {
+    "id": "tm:3368",
+    "file": "tm-3368",
+    "designation": "P.Enteux. 104"
+  },
+  {
+    "id": "tm:3397",
+    "file": "tm-3397",
+    "designation": "UPZ 1 6"
+  },
+  {
+    "id": "tm:3414",
+    "file": "tm-3414",
+    "designation": "UPZ 1 23"
+  },
+  {
+    "id": "tm:3431",
+    "file": "tm-3431",
+    "designation": "UPZ 1 40"
+  },
+  {
+    "id": "tm:3487",
+    "file": "tm-3487",
+    "designation": "UPZ 1 96"
+  },
+  {
+    "id": "tm:3502",
+    "file": "tm-3502",
+    "designation": "UPZ 1 110 Z. 1 - 192"
+  },
+  {
+    "id": "tm:3506",
+    "file": "tm-3506",
+    "designation": "UPZ 1 114 I"
+  },
+  {
+    "id": "tm:3510",
+    "file": "tm-3510",
+    "designation": "UPZ 1 118"
+  },
+  {
+    "id": "tm:3524",
+    "file": "tm-3524",
+    "designation": "P.Brookl. 88"
+  },
+  {
+    "id": "tm:3561",
+    "file": "tm-3561",
+    "designation": "P.Tor. Choach. 11"
+  },
+  {
+    "id": "tm:3563",
+    "file": "tm-3563",
+    "designation": "P.Tor. Choach. 12"
+  },
+  {
+    "id": "tm:3569",
+    "file": "tm-3569",
+    "designation": "UPZ 2 168"
+  },
+  {
+    "id": "tm:3579",
+    "file": "tm-3579",
+    "designation": "TM 3579"
+  },
+  {
+    "id": "tm:3622",
+    "file": "tm-3622",
+    "designation": "UPZ 2 220"
+  },
+  {
+    "id": "tm:3631",
+    "file": "tm-3631",
+    "designation": "UPZ 2 229"
+  },
+  {
+    "id": "tm:3637",
+    "file": "tm-3637",
+    "designation": "UPZ 2 166 B"
+  },
+  {
+    "id": "tm:3660",
+    "file": "tm-3660",
+    "designation": "P.Tebt. 1 24"
+  },
+  {
+    "id": "tm:3699",
+    "file": "tm-3699",
+    "designation": "P.Tebt. 1 63"
+  },
+  {
+    "id": "tm:3700",
+    "file": "tm-3700",
+    "designation": "P.Tebt. 1 64 a"
+  },
+  {
+    "id": "tm:3708",
+    "file": "tm-3708",
+    "designation": "P.Tebt. 1 72"
+  },
+  {
+    "id": "tm:3709",
+    "file": "tm-3709",
+    "designation": "P.Tebt. 1 73"
+  },
+  {
+    "id": "tm:3718",
+    "file": "tm-3718",
+    "designation": "P.Tebt. 1 82"
+  },
+  {
+    "id": "tm:3722",
+    "file": "tm-3722",
+    "designation": "P.Tebt. 1 86 R"
+  },
+  {
+    "id": "tm:3723",
+    "file": "tm-3723",
+    "designation": "P.Tebt. 1 87"
+  },
+  {
+    "id": "tm:3725",
+    "file": "tm-3725",
+    "designation": "P.Tebt. 1 89"
+  },
+  {
+    "id": "tm:3735",
+    "file": "tm-3735",
+    "designation": "P.Tebt. 1 99"
+  },
+  {
+    "id": "tm:3748",
+    "file": "tm-3748",
+    "designation": "P.Tebt. 5 1151"
+  },
+  {
+    "id": "tm:3751",
+    "file": "tm-3751",
+    "designation": "P.Tebt. 1 115"
+  },
+  {
+    "id": "tm:3770",
+    "file": "tm-3770",
+    "designation": "P.Tebt. 1 134"
+  },
+  {
+    "id": "tm:3780",
+    "file": "tm-3780",
+    "designation": "P.Tebt. 4 1115"
+  },
+  {
+    "id": "tm:3799",
+    "file": "tm-3799",
+    "designation": "P.Tebt. 1 164"
+  },
+  {
+    "id": "tm:3805",
+    "file": "tm-3805",
+    "designation": "P.Tebt. 4 1144"
+  },
+  {
+    "id": "tm:3840",
+    "file": "tm-3840",
+    "designation": "P.Tebt. 1 207"
+  },
+  {
+    "id": "tm:3848",
+    "file": "tm-3848",
+    "designation": "P.Tebt. 4 1119"
+  },
+  {
+    "id": "tm:3877",
+    "file": "tm-3877",
+    "designation": "P.Tebt. 4 1147"
+  },
+  {
+    "id": "tm:3895",
+    "file": "tm-3895",
+    "designation": "P.Tebt. 4 1103"
+  },
+  {
+    "id": "tm:3913",
+    "file": "tm-3913",
+    "designation": "P.Tebt. 4 1140"
+  },
+  {
+    "id": "tm:3961",
+    "file": "tm-3961",
+    "designation": "P.Strasb. 7 681"
+  },
+  {
+    "id": "tm:3967",
+    "file": "tm-3967",
+    "designation": "P.Strasb. 8 742"
+  },
+  {
+    "id": "tm:4000",
+    "file": "tm-4000",
+    "designation": "BGU 14 2383"
+  },
+  {
+    "id": "tm:4005",
+    "file": "tm-4005",
+    "designation": "BGU 14 2389"
+  },
+  {
+    "id": "tm:4006",
+    "file": "tm-4006",
+    "designation": "BGU 14 2391"
+  },
+  {
+    "id": "tm:4029",
+    "file": "tm-4029",
+    "designation": "BGU 14 2433"
+  },
+  {
+    "id": "tm:4034",
+    "file": "tm-4034",
+    "designation": "BGU 14 2438"
+  },
+  {
+    "id": "tm:4037",
+    "file": "tm-4037",
+    "designation": "BGU 14 2441"
+  },
+  {
+    "id": "tm:4038",
+    "file": "tm-4038",
+    "designation": "BGU 14 2442"
+  },
+  {
+    "id": "tm:4041",
+    "file": "tm-4041",
+    "designation": "BGU 14 2445"
+  },
+  {
+    "id": "tm:4045",
+    "file": "tm-4045",
+    "designation": "BGU 14 2449"
+  },
+  {
+    "id": "tm:4064",
+    "file": "tm-4064",
+    "designation": "BGU 14 2412"
+  },
+  {
+    "id": "tm:4072",
+    "file": "tm-4072",
+    "designation": "SB 16 12275"
+  },
+  {
+    "id": "tm:4082",
+    "file": "tm-4082",
+    "designation": "SB 16 12336"
+  },
+  {
+    "id": "tm:4111",
+    "file": "tm-4111",
+    "designation": "SB 16 12375"
+  },
+  {
+    "id": "tm:4126",
+    "file": "tm-4126",
+    "designation": "P.Sorb. 3 130"
+  },
+  {
+    "id": "tm:4128",
+    "file": "tm-4128",
+    "designation": "SB 16 12502"
+  },
+  {
+    "id": "tm:4129",
+    "file": "tm-4129",
+    "designation": "SB 16 12503"
+  },
+  {
+    "id": "tm:4175",
+    "file": "tm-4175",
+    "designation": "SB 16 12818"
+  },
+  {
+    "id": "tm:4214",
+    "file": "tm-4214",
+    "designation": "SB 14 11312"
+  },
+  {
+    "id": "tm:4218",
+    "file": "tm-4218",
+    "designation": "SB 14 11316"
+  },
+  {
+    "id": "tm:4226",
+    "file": "tm-4226",
+    "designation": "SB 14 11324"
+  },
+  {
+    "id": "tm:4251",
+    "file": "tm-4251",
+    "designation": "SB 14 11596"
+  },
+  {
+    "id": "tm:4269",
+    "file": "tm-4269",
+    "designation": "SB 14 11889"
+  },
+  {
+    "id": "tm:4298",
+    "file": "tm-4298",
+    "designation": "SB 14 12055"
+  },
+  {
+    "id": "tm:4322",
+    "file": "tm-4322",
+    "designation": "P.Hamb. 2 168"
+  },
+  {
+    "id": "tm:4330",
+    "file": "tm-4330",
+    "designation": "P.Hamb. 2 176"
+  },
+  {
+    "id": "tm:4352",
+    "file": "tm-4352",
+    "designation": "SB 12 10845"
+  },
+  {
+    "id": "tm:4367",
+    "file": "tm-4367",
+    "designation": "P.Count 6 R"
+  },
+  {
+    "id": "tm:4388",
+    "file": "tm-4388",
+    "designation": "SB 12 11057"
+  },
+  {
+    "id": "tm:4391",
+    "file": "tm-4391",
+    "designation": "SB 12 11060"
+  },
+  {
+    "id": "tm:4396",
+    "file": "tm-4396",
+    "designation": "P.Petr. 3 87 (a) + (b)"
+  },
+  {
+    "id": "tm:4523",
+    "file": "tm-4523",
+    "designation": "BGU 3 1002"
+  },
+  {
+    "id": "tm:4528",
+    "file": "tm-4528",
+    "designation": "BGU 6 1216"
+  },
+  {
+    "id": "tm:4545",
+    "file": "tm-4545",
+    "designation": "BGU 6 1258 A"
+  },
+  {
+    "id": "tm:4547",
+    "file": "tm-4547",
+    "designation": "BGU 6 1263"
+  },
+  {
+    "id": "tm:4556",
+    "file": "tm-4556",
+    "designation": "BGU 6 1292"
+  },
+  {
+    "id": "tm:4566",
+    "file": "tm-4566",
+    "designation": "BGU 6 1309"
+  },
+  {
+    "id": "tm:4574",
+    "file": "tm-4574",
+    "designation": "BGU 6 1317"
+  },
+  {
+    "id": "tm:4647",
+    "file": "tm-4647",
+    "designation": "BGU 6 1340"
+  },
+  {
+    "id": "tm:4648",
+    "file": "tm-4648",
+    "designation": "BGU 6 1341"
+  },
+  {
+    "id": "tm:4664",
+    "file": "tm-4664",
+    "designation": "BGU 6 1364"
+  },
+  {
+    "id": "tm:4670",
+    "file": "tm-4670",
+    "designation": "BGU 6 1370"
+  },
+  {
+    "id": "tm:4676",
+    "file": "tm-4676",
+    "designation": "BGU 6 1377"
+  },
+  {
+    "id": "tm:4686",
+    "file": "tm-4686",
+    "designation": "BGU 6 1387"
+  },
+  {
+    "id": "tm:4688",
+    "file": "tm-4688",
+    "designation": "BGU 6 1389"
+  },
+  {
+    "id": "tm:4699",
+    "file": "tm-4699",
+    "designation": "BGU 6 1400"
+  },
+  {
+    "id": "tm:4702",
+    "file": "tm-4702",
+    "designation": "BGU 6 1403"
+  },
+  {
+    "id": "tm:4719",
+    "file": "tm-4719",
+    "designation": "BGU 6 1422"
+  },
+  {
+    "id": "tm:4724",
+    "file": "tm-4724",
+    "designation": "BGU 6 1430"
+  },
+  {
+    "id": "tm:4744",
+    "file": "tm-4744",
+    "designation": "BGU 6 1462"
+  },
+  {
+    "id": "tm:4754",
+    "file": "tm-4754",
+    "designation": "BGU 7 1504"
+  },
+  {
+    "id": "tm:4781",
+    "file": "tm-4781",
+    "designation": "BGU 7 1531"
+  },
+  {
+    "id": "tm:4817",
+    "file": "tm-4817",
+    "designation": "BGU 8 1735"
+  },
+  {
+    "id": "tm:4820",
+    "file": "tm-4820",
+    "designation": "BGU 8 1738"
+  },
+  {
+    "id": "tm:4822",
+    "file": "tm-4822",
+    "designation": "BGU 8 1740"
+  },
+  {
+    "id": "tm:4842",
+    "file": "tm-4842",
+    "designation": "BGU 8 1761"
+  },
+  {
+    "id": "tm:4843",
+    "file": "tm-4843",
+    "designation": "BGU 8 1762"
+  },
+  {
+    "id": "tm:4845",
+    "file": "tm-4845",
+    "designation": "BGU 8 1764"
+  },
+  {
+    "id": "tm:4857",
+    "file": "tm-4857",
+    "designation": "BGU 8 1776"
+  },
+  {
+    "id": "tm:4863",
+    "file": "tm-4863",
+    "designation": "BGU 8 1782"
+  },
+  {
+    "id": "tm:4873",
+    "file": "tm-4873",
+    "designation": "BGU 8 1792"
+  },
+  {
+    "id": "tm:4893",
+    "file": "tm-4893",
+    "designation": "BGU 8 1814"
+  },
+  {
+    "id": "tm:4914",
+    "file": "tm-4914",
+    "designation": "BGU 8 1835"
+  },
+  {
+    "id": "tm:4917",
+    "file": "tm-4917",
+    "designation": "BGU 8 1838"
+  },
+  {
+    "id": "tm:4947",
+    "file": "tm-4947",
+    "designation": "BGU 8 1868"
+  },
+  {
+    "id": "tm:4949",
+    "file": "tm-4949",
+    "designation": "BGU 8 1870"
+  },
+  {
+    "id": "tm:4985",
+    "file": "tm-4985",
+    "designation": "BGU 10 1927"
+  },
+  {
+    "id": "tm:4991",
+    "file": "tm-4991",
+    "designation": "BGU 10 1934"
+  },
+  {
+    "id": "tm:5000",
+    "file": "tm-5000",
+    "designation": "BGU 10 1957"
+  },
+  {
+    "id": "tm:5007",
+    "file": "tm-5007",
+    "designation": "BGU 10 1977"
+  },
+  {
+    "id": "tm:5046",
+    "file": "tm-5046",
+    "designation": "P.Dura 34"
+  },
+  {
+    "id": "tm:5078",
+    "file": "tm-5078",
+    "designation": "P.Erasm. 2 43"
+  },
+  {
+    "id": "tm:5084",
+    "file": "tm-5084",
+    "designation": "P.Erasm. 2 50"
+  },
+  {
+    "id": "tm:5099",
+    "file": "tm-5099",
+    "designation": "P.Frankf. 5"
+  },
+  {
+    "id": "tm:5110",
+    "file": "tm-5110",
+    "designation": "P.Freib. 3 21"
+  },
+  {
+    "id": "tm:5130",
+    "file": "tm-5130",
+    "designation": "P.Hamb. 1 57"
+  },
+  {
+    "id": "tm:5151",
+    "file": "tm-5151",
+    "designation": "P.Hels. 1 16"
+  },
+  {
+    "id": "tm:5201",
+    "file": "tm-5201",
+    "designation": "P.Hib. 2 242"
+  },
+  {
+    "id": "tm:5220",
+    "file": "tm-5220",
+    "designation": "P.Hib. 2 264"
+  },
+  {
+    "id": "tm:5229",
+    "file": "tm-5229",
+    "designation": "P.Iand. 8 146"
+  },
+  {
+    "id": "tm:5238",
+    "file": "tm-5238",
+    "designation": "P.Merton 1 5"
+  },
+  {
+    "id": "tm:5258",
+    "file": "tm-5258",
+    "designation": "P.Oxy. 14 1644"
+  },
+  {
+    "id": "tm:5271",
+    "file": "tm-5271",
+    "designation": "P.Rein. 2 120"
+  },
+  {
+    "id": "tm:5275",
+    "file": "tm-5275",
+    "designation": "P.Rein. 2 124"
+  },
+  {
+    "id": "tm:5303",
+    "file": "tm-5303",
+    "designation": "P.Ryl. 4 587"
+  },
+  {
+    "id": "tm:5340",
+    "file": "tm-5340",
+    "designation": "P.Tebt. 3 .1 737"
+  },
+  {
+    "id": "tm:5362",
+    "file": "tm-5362",
+    "designation": "P.Tebt. 3 .1 769"
+  },
+  {
+    "id": "tm:5420",
+    "file": "tm-5420",
+    "designation": "P.Tebt. 3 .2 851"
+  },
+  {
+    "id": "tm:5427",
+    "file": "tm-5427",
+    "designation": "P.Tebt. 3 .2 860"
+  },
+  {
+    "id": "tm:5441",
+    "file": "tm-5441",
+    "designation": "P.Tebt. 3 .2 888"
+  },
+  {
+    "id": "tm:5442",
+    "file": "tm-5442",
+    "designation": "P.Tebt. 3 .2 890"
+  },
+  {
+    "id": "tm:5448",
+    "file": "tm-5448",
+    "designation": "P.Tebt. 3 .2 910"
+  },
+  {
+    "id": "tm:5492",
+    "file": "tm-5492",
+    "designation": "P.Tebt. 3 .2 995"
+  },
+  {
+    "id": "tm:5501",
+    "file": "tm-5501",
+    "designation": "P.Tebt. 3 .2 1011"
+  }
+]

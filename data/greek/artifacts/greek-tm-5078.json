@@ -1,0 +1,325 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5078",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5078",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.erasm;2;43",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.erasm.2.43",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0107;2;43",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5078",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Erasm. 2 43",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.erasm;2;43. TM 5078: https://papyri.info/hgv/5078",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5078",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους λ Παῦνι κ,\nπυρῶν ἀρτάβας υ.\nἔτους τριακοστοῦ Παῦνι κ\nὁμολωγῖ Ἰμούθης\nναύκληρος τοῦ τῆς\nβασιλίσης κοναυθίου\nἐνβεβλῆσθαιενβεβιησθαι ἐπὶ τοῦ\nκατὰ τὴν Καινὴν\nὅρμου ὥστε εἰς Ἀλεξάνδρειαν εἰς τὸ\nβασιλικὼν παρὰ\nΔιονυσίου τοῦ\nσιτολογουτος τὸ περὶ\nὈξύρυχα ἐργαστήριον\nπυροῦ φορικοῦ ἀπὸ τῶν\nγενημάτων τοῦ\nαὐτοῦ ἐτου ἀρτάβαις\nτετρακοσιαιςτετρακοσι…\nμέτρῳ δοχικῷ τῶι\nσυνβεβλημένῳ πρὸς\nτὸ χαλκου καὶ σκυ\nτάλῃ δικαίαι καὶ οὐ\nθέν σοι ἐνκαλῶ.\nτὸ δὲ πλον παρεσται\nὑπὸ Σαραπίωνος.\nἔγραψεν Ἀμμώνιος\nὑπὲρ Ἰμούθου διὰ τὸ\nφάσκιν αὐτὸν μὴ εἰδέ\nναι γράματα.\nκοναύθιον\nἀρτάβαι υ.",
+        "sha256": "d638d3695e98d325f60e048f31b9c2028d74843fb8c1329555f7dcfa2a81ad22",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.erasm;2;43. TM 5078: https://papyri.info/hgv/5078",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους λ Παῦνι κ,",
+          "atf": "ἔτους λ Παῦνι κ,"
+        },
+        {
+          "id": "l0002",
+          "translit": "πυρῶν ἀρτάβας υ.",
+          "atf": "πυρῶν ἀρτάβας υ."
+        },
+        {
+          "id": "l0003",
+          "translit": "ἔτους τριακοστοῦ Παῦνι κ",
+          "atf": "ἔτους τριακοστοῦ Παῦνι κ"
+        },
+        {
+          "id": "l0004",
+          "translit": "ὁμολωγῖ Ἰμούθης",
+          "atf": "ὁμολωγῖ Ἰμούθης"
+        },
+        {
+          "id": "l0005",
+          "translit": "ναύκληρος τοῦ τῆς",
+          "atf": "ναύκληρος τοῦ τῆς"
+        },
+        {
+          "id": "l0006",
+          "translit": "βασιλίσης κοναυθίου",
+          "atf": "βασιλίσης κοναυθίου"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἐνβεβλῆσθαιενβεβιησθαι ἐπὶ τοῦ",
+          "atf": "ἐνβεβλῆσθαιενβεβιησθαι ἐπὶ τοῦ"
+        },
+        {
+          "id": "l0008",
+          "translit": "κατὰ τὴν Καινὴν",
+          "atf": "κατὰ τὴν Καινὴν"
+        },
+        {
+          "id": "l0009",
+          "translit": "ὅρμου ὥστε εἰς Ἀλεξάνδρειαν εἰς τὸ",
+          "atf": "ὅρμου ὥστε εἰς Ἀλεξάνδρειαν εἰς τὸ"
+        },
+        {
+          "id": "l0010",
+          "translit": "βασιλικὼν παρὰ",
+          "atf": "βασιλικὼν παρὰ"
+        },
+        {
+          "id": "l0011",
+          "translit": "Διονυσίου τοῦ",
+          "atf": "Διονυσίου τοῦ"
+        },
+        {
+          "id": "l0012",
+          "translit": "σιτολογουτος τὸ περὶ",
+          "atf": "σιτολογουτος τὸ περὶ"
+        },
+        {
+          "id": "l0013",
+          "translit": "Ὀξύρυχα ἐργαστήριον",
+          "atf": "Ὀξύρυχα ἐργαστήριον"
+        },
+        {
+          "id": "l0014",
+          "translit": "πυροῦ φορικοῦ ἀπὸ τῶν",
+          "atf": "πυροῦ φορικοῦ ἀπὸ τῶν"
+        },
+        {
+          "id": "l0015",
+          "translit": "γενημάτων τοῦ",
+          "atf": "γενημάτων τοῦ"
+        },
+        {
+          "id": "l0016",
+          "translit": "αὐτοῦ ἐτου ἀρτάβαις",
+          "atf": "αὐτοῦ ἐτου ἀρτάβαις"
+        },
+        {
+          "id": "l0017",
+          "translit": "τετρακοσιαιςτετρακοσι…",
+          "atf": "τετρακοσιαιςτετρακοσι…"
+        },
+        {
+          "id": "l0018",
+          "translit": "μέτρῳ δοχικῷ τῶι",
+          "atf": "μέτρῳ δοχικῷ τῶι"
+        },
+        {
+          "id": "l0019",
+          "translit": "συνβεβλημένῳ πρὸς",
+          "atf": "συνβεβλημένῳ πρὸς"
+        },
+        {
+          "id": "l0020",
+          "translit": "τὸ χαλκου καὶ σκυ",
+          "atf": "τὸ χαλκου καὶ σκυ"
+        },
+        {
+          "id": "l0021",
+          "translit": "τάλῃ δικαίαι καὶ οὐ",
+          "atf": "τάλῃ δικαίαι καὶ οὐ"
+        },
+        {
+          "id": "l0022",
+          "translit": "θέν σοι ἐνκαλῶ.",
+          "atf": "θέν σοι ἐνκαλῶ."
+        },
+        {
+          "id": "l0023",
+          "translit": "τὸ δὲ πλον παρεσται",
+          "atf": "τὸ δὲ πλον παρεσται"
+        },
+        {
+          "id": "l0024",
+          "translit": "ὑπὸ Σαραπίωνος.",
+          "atf": "ὑπὸ Σαραπίωνος."
+        },
+        {
+          "id": "l0025",
+          "translit": "ἔγραψεν Ἀμμώνιος",
+          "atf": "ἔγραψεν Ἀμμώνιος"
+        },
+        {
+          "id": "l0026",
+          "translit": "ὑπὲρ Ἰμούθου διὰ τὸ",
+          "atf": "ὑπὲρ Ἰμούθου διὰ τὸ"
+        },
+        {
+          "id": "l0027",
+          "translit": "φάσκιν αὐτὸν μὴ εἰδέ",
+          "atf": "φάσκιν αὐτὸν μὴ εἰδέ"
+        },
+        {
+          "id": "l0028",
+          "translit": "ναι γράματα.",
+          "atf": "ναι γράματα."
+        },
+        {
+          "id": "l0029",
+          "translit": "κοναύθιον",
+          "atf": "κοναύθιον"
+        },
+        {
+          "id": "l0030",
+          "translit": "ἀρτάβαι υ.",
+          "atf": "ἀρτάβαι υ."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.erasm;2;43. TM 5078: https://papyri.info/hgv/5078",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.erasm;2;43. TM 5078: https://papyri.info/hgv/5078",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023",
+                "l0024",
+                "l0025",
+                "l0026",
+                "l0027",
+                "l0028",
+                "l0029",
+                "l0030"
+              ],
+              "text": "Year 30, Payni 20, 440 art. of wheat. I, Imouthes, shipowner of the royal granary at the harbour of Kaisen, acknowledge that I have loaded on board at the royal granary at the harbour of Kaisen, for Alexandria, at the office of Dionysius, sitologus, at the mill at Oxyrhynchus, 440 art. of wheat from the produce of the same year, by the measure of the vessel, the bronze measure and the scytale being the standard, and I make no claim against you. The passage of the vessel is to be made by Sarapion. Ammonius wrote on behalf of Imouthes because he said that he did not know letters."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "d638d3695e98d325f60e048f31b9c2028d74843fb8c1329555f7dcfa2a81ad22",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "aa0d0039ccbd2a48458a4d839b6f3b8eff1b8e37b466e326f03904c9ea1da028",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5078",
+      "url": "https://papyri.info/hgv/5078"
+    }
+  ]
+}

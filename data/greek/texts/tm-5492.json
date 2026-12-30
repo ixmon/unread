@@ -1,0 +1,116 @@
+{
+  "id": "tm:5492",
+  "file": "tm-5492",
+  "designation": "P.Tebt. 3 .2 995",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5492",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5492",
+    "ddb-hybrid": "p.tebt;3.2;995",
+    "ddb-filename": "p.tebt.3.2.995",
+    "ddb-perseus": "0206;3.2;995",
+    "hgv": "5492",
+    "publication": "P.Tebt. 3 .2 995",
+    "idp_file": "DDbDP/5/5492.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;995. TM 5492: https://papyri.info/hgv/5492",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;995. TM 5492: https://papyri.info/hgv/5492",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;995. TM 5492: https://papyri.info/hgv/5492",
+  "papyri_url": "https://papyri.info/ddbdp/p.tebt;3.2;995",
+  "tm_url": "https://papyri.info/hgv/5492",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.tebt;3.2;995",
+    "tm": "https://papyri.info/hgv/5492",
+    "trismegistos": "https://www.trismegistos.org/text/5492"
+  },
+  "greek": "Διονύσιος ὁ πρὸς\nτῆι τετάρτηι σιτοποιῶν\nἈφρῆτι χαίρειν. ἀπέ\nχω παρὰ σοῦ τὴν συν\nταξειν τοῦ Φαῶφι.\nἔτους δ Φαῶφι …",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Διονύσιος ὁ πρὸς",
+      "translit": "Διονύσιος ὁ πρὸς"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "τῆι τετάρτηι σιτοποιῶν",
+      "translit": "τῆι τετάρτηι σιτοποιῶν"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "Ἀφρῆτι χαίρειν. ἀπέ",
+      "translit": "Ἀφρῆτι χαίρειν. ἀπέ"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "χω παρὰ σοῦ τὴν συν",
+      "translit": "χω παρὰ σοῦ τὴν συν"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ταξειν τοῦ Φαῶφι.",
+      "translit": "ταξειν τοῦ Φαῶφι."
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "ἔτους δ Φαῶφι …",
+      "translit": "ἔτους δ Φαῶφι …"
+    }
+  ],
+  "content_lines": 6,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Dionysios, the sitopoion of the fourth, to Aphres, greetings. I have received from you the tax for Phaophi. Year 4 Phaophi …",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Dionysios, the sitopoion of the fourth, to Aphres, greetings. I have received from you the tax for Phaophi. Year 4 Phaophi …",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

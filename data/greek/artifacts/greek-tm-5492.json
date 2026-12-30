@@ -1,0 +1,181 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5492",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5492",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.tebt;3.2;995",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.tebt.3.2.995",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0206;3.2;995",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5492",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Tebt. 3 .2 995",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;995. TM 5492: https://papyri.info/hgv/5492",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5492",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Διονύσιος ὁ πρὸς\nτῆι τετάρτηι σιτοποιῶν\nἈφρῆτι χαίρειν. ἀπέ\nχω παρὰ σοῦ τὴν συν\nταξειν τοῦ Φαῶφι.\nἔτους δ Φαῶφι …",
+        "sha256": "a17cc7c50846382693b77c84cb304e5d8856fe2ec79f7bf0df72291a7cddd40d",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;995. TM 5492: https://papyri.info/hgv/5492",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Διονύσιος ὁ πρὸς",
+          "atf": "Διονύσιος ὁ πρὸς"
+        },
+        {
+          "id": "l0002",
+          "translit": "τῆι τετάρτηι σιτοποιῶν",
+          "atf": "τῆι τετάρτηι σιτοποιῶν"
+        },
+        {
+          "id": "l0003",
+          "translit": "Ἀφρῆτι χαίρειν. ἀπέ",
+          "atf": "Ἀφρῆτι χαίρειν. ἀπέ"
+        },
+        {
+          "id": "l0004",
+          "translit": "χω παρὰ σοῦ τὴν συν",
+          "atf": "χω παρὰ σοῦ τὴν συν"
+        },
+        {
+          "id": "l0005",
+          "translit": "ταξειν τοῦ Φαῶφι.",
+          "atf": "ταξειν τοῦ Φαῶφι."
+        },
+        {
+          "id": "l0006",
+          "translit": "ἔτους δ Φαῶφι …",
+          "atf": "ἔτους δ Φαῶφι …"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;995. TM 5492: https://papyri.info/hgv/5492",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;995. TM 5492: https://papyri.info/hgv/5492",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "Dionysios, the sitopoion of the fourth, to Aphres, greetings. I have received from you the tax for Phaophi. Year 4 Phaophi …"
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "a17cc7c50846382693b77c84cb304e5d8856fe2ec79f7bf0df72291a7cddd40d",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "7226a3f562ac09ebd53f22dcc109aa04a60e7b991ea5786bdc597c77ccb2ce4d",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5492",
+      "url": "https://papyri.info/hgv/5492"
+    }
+  ]
+}

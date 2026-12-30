@@ -1,0 +1,181 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4719",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4719",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1422",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1422",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1422",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4719",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1422",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1422. TM 4719: https://papyri.info/hgv/4719",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4719",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους κθ Ἐπεὶφ παρα\nδέχεται τιμὴν ἐλαίων\nφορτικῶν ἄνω τόπου Πατκῶ\nτος τουτου κη ἔτους\nδραχμὰς ἓξ 𐅵 γίνονται ϛ 𐅵.\nἉρνοῦφις.",
+        "sha256": "db0e0b049d2c8b55fcaa71b20f131f9015154a4a4c00902ac322eb76e76eae7e",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1422. TM 4719: https://papyri.info/hgv/4719",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους κθ Ἐπεὶφ παρα",
+          "atf": "ἔτους κθ Ἐπεὶφ παρα"
+        },
+        {
+          "id": "l0002",
+          "translit": "δέχεται τιμὴν ἐλαίων",
+          "atf": "δέχεται τιμὴν ἐλαίων"
+        },
+        {
+          "id": "l0003",
+          "translit": "φορτικῶν ἄνω τόπου Πατκῶ",
+          "atf": "φορτικῶν ἄνω τόπου Πατκῶ"
+        },
+        {
+          "id": "l0004",
+          "translit": "τος τουτου κη ἔτους",
+          "atf": "τος τουτου κη ἔτους"
+        },
+        {
+          "id": "l0005",
+          "translit": "δραχμὰς ἓξ 𐅵 γίνονται ϛ 𐅵.",
+          "atf": "δραχμὰς ἓξ 𐅵 γίνονται ϛ 𐅵."
+        },
+        {
+          "id": "l0006",
+          "translit": "Ἁρνοῦφις.",
+          "atf": "Ἁρνοῦφις."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1422. TM 4719: https://papyri.info/hgv/4719",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1422. TM 4719: https://papyri.info/hgv/4719",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "Year 29, Epeiph, receives for the price of oil freight charges for the upper top of the area of Patk[os] for this 28th year six and a half drachmas, that is, 6 1/2 drachmas. Har[nou]phis."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "db0e0b049d2c8b55fcaa71b20f131f9015154a4a4c00902ac322eb76e76eae7e",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "3af677605864fb2af8bc861fb20a0c84e9e9e703abeba5ee70d530d1766c2abc",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4719",
+      "url": "https://papyri.info/hgv/4719"
+    }
+  ]
+}

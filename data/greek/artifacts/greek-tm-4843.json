@@ -1,0 +1,223 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4843",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4843",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1762",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1762",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1762",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4843",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1762",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1762. TM 4843: https://papyri.info/hgv/4843",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4843",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…\nεἰς ε…παρος παρα……\nποιησαμένου ἀνέλυσαν. τῆι δʼ ἐχομένηι πλείονες μᾶλλον …\nκατήντησαν ἐπὶ τὴν τοῦ ν……γει…… πύλην καὶ ἐπεβοῶντο τὰς\nβασιλίσσας καὶ δυνάμεις. τοῦ δὲ στρατηγοῦ σὺν Χαιρέαι τῶι εἰσαγωγεῖ καὶ\nτοῖς παρεπιδημοῦσιν ἀπʼ Ἀλεξανδρείας καταντήσαντες πάλιν ἔμαθον\nἕτερα πλεῖστα ἀδικήματα ὑπὸ τῶν περὶ τὸν Ἑρμαΐσκον εἰς ἕνα καὶ\nἕκαστον συντελούμενα. ἐνείσταντο δὲ μηδενὸς ἀντιλήμψεσθαι μήτε τῶν\nἰδιωτικῶν μήτε τῶν βασιλικῶν, εἰ μὴ τοῦ στρατηγοῦ προσανενεγκόντος\nἐπὶ τὰς βασιλίσσας καὶ τὸν διοικητὴν ἀνειρχθῶσι ἀπὸ τοῦ νομοῦ οἱ περὶ τὸν\nἙρμαΐσκον. καὶ τοῦ στρατηγοῦ καὶ τῶν ἄλλων ἐπὶ πλεῖον παρακαλεσάντων\nκαὶ ἀναδεξαμένων τὰ ὑποδεδειγμένα προσανοίσειν, οὕτως ἀνέλυσαν. διʼ ὃ\nἀναφέρομεν.",
+        "sha256": "e1f59804e1746a557a37746695a5b5358f4569ff9a13ef1d46e804d5fba55ceb",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1762. TM 4843: https://papyri.info/hgv/4843",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0002",
+          "translit": "εἰς ε…παρος παρα……",
+          "atf": "εἰς ε…παρος παρα……"
+        },
+        {
+          "id": "l0003",
+          "translit": "ποιησαμένου ἀνέλυσαν. τῆι δʼ ἐχομένηι πλείονες μᾶλλον …",
+          "atf": "ποιησαμένου ἀνέλυσαν. τῆι δʼ ἐχομένηι πλείονες μᾶλλον …"
+        },
+        {
+          "id": "l0004",
+          "translit": "κατήντησαν ἐπὶ τὴν τοῦ ν……γει…… πύλην καὶ ἐπεβοῶντο τὰς",
+          "atf": "κατήντησαν ἐπὶ τὴν τοῦ ν……γει…… πύλην καὶ ἐπεβοῶντο τὰς"
+        },
+        {
+          "id": "l0005",
+          "translit": "βασιλίσσας καὶ δυνάμεις. τοῦ δὲ στρατηγοῦ σὺν Χαιρέαι τῶι εἰσαγωγεῖ καὶ",
+          "atf": "βασιλίσσας καὶ δυνάμεις. τοῦ δὲ στρατηγοῦ σὺν Χαιρέαι τῶι εἰσαγωγεῖ καὶ"
+        },
+        {
+          "id": "l0006",
+          "translit": "τοῖς παρεπιδημοῦσιν ἀπʼ Ἀλεξανδρείας καταντήσαντες πάλιν ἔμαθον",
+          "atf": "τοῖς παρεπιδημοῦσιν ἀπʼ Ἀλεξανδρείας καταντήσαντες πάλιν ἔμαθον"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἕτερα πλεῖστα ἀδικήματα ὑπὸ τῶν περὶ τὸν Ἑρμαΐσκον εἰς ἕνα καὶ",
+          "atf": "ἕτερα πλεῖστα ἀδικήματα ὑπὸ τῶν περὶ τὸν Ἑρμαΐσκον εἰς ἕνα καὶ"
+        },
+        {
+          "id": "l0008",
+          "translit": "ἕκαστον συντελούμενα. ἐνείσταντο δὲ μηδενὸς ἀντιλήμψεσθαι μήτε τῶν",
+          "atf": "ἕκαστον συντελούμενα. ἐνείσταντο δὲ μηδενὸς ἀντιλήμψεσθαι μήτε τῶν"
+        },
+        {
+          "id": "l0009",
+          "translit": "ἰδιωτικῶν μήτε τῶν βασιλικῶν, εἰ μὴ τοῦ στρατηγοῦ προσανενεγκόντος",
+          "atf": "ἰδιωτικῶν μήτε τῶν βασιλικῶν, εἰ μὴ τοῦ στρατηγοῦ προσανενεγκόντος"
+        },
+        {
+          "id": "l0010",
+          "translit": "ἐπὶ τὰς βασιλίσσας καὶ τὸν διοικητὴν ἀνειρχθῶσι ἀπὸ τοῦ νομοῦ οἱ περὶ τὸν",
+          "atf": "ἐπὶ τὰς βασιλίσσας καὶ τὸν διοικητὴν ἀνειρχθῶσι ἀπὸ τοῦ νομοῦ οἱ περὶ τὸν"
+        },
+        {
+          "id": "l0011",
+          "translit": "Ἑρμαΐσκον. καὶ τοῦ στρατηγοῦ καὶ τῶν ἄλλων ἐπὶ πλεῖον παρακαλεσάντων",
+          "atf": "Ἑρμαΐσκον. καὶ τοῦ στρατηγοῦ καὶ τῶν ἄλλων ἐπὶ πλεῖον παρακαλεσάντων"
+        },
+        {
+          "id": "l0012",
+          "translit": "καὶ ἀναδεξαμένων τὰ ὑποδεδειγμένα προσανοίσειν, οὕτως ἀνέλυσαν. διʼ ὃ",
+          "atf": "καὶ ἀναδεξαμένων τὰ ὑποδεδειγμένα προσανοίσειν, οὕτως ἀνέλυσαν. διʼ ὃ"
+        },
+        {
+          "id": "l0013",
+          "translit": "ἀναφέρομεν.",
+          "atf": "ἀναφέρομεν."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1762. TM 4843: https://papyri.info/hgv/4843",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1762. TM 4843: https://papyri.info/hgv/4843",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013"
+              ],
+              "text": "... having made a motion, they dissolved. But the present time they have done more ... and have gone to the gate of the ... and have shouted out the royal women and the forces. But the strategus with Chaireas the introducer and those who were with him from Alexandria, having gone down again, learned that there had been many other wrongdoings by the party of Hermaïskos, which were being done in one and each case. And they were unable to get any redress, either of private or of royal rights, unless the strategus should bring the royal women and the dioiketes to trial, and the party of Hermaïskos should be brought from the nome. And the strategus and the others having invited and accepted the motion, they dissolved. Wherefore we refer to you."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "e1f59804e1746a557a37746695a5b5358f4569ff9a13ef1d46e804d5fba55ceb",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "656dc8a7cf22abeae88f55d167e4373411e9729c54a13feb0fa768ca2c9805f8",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4843",
+      "url": "https://papyri.info/hgv/4843"
+    }
+  ]
+}

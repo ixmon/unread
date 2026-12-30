@@ -1,0 +1,163 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4129",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4129",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "sb;16;12503",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "sb.16.12503",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0239;16;12503",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4129",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "SB 16 12503",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12503. TM 4129: https://papyri.info/hgv/4129",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4129",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…\nΜητρ ἁλικῆς δραχμῆς 𐅵\n…",
+        "sha256": "5fb0b20e8164ad3057904255d474c53da662ea6453b232d723d84a0ea8284212",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12503. TM 4129: https://papyri.info/hgv/4129",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0002",
+          "translit": "Μητρ ἁλικῆς δραχμῆς 𐅵",
+          "atf": "Μητρ ἁλικῆς δραχμῆς 𐅵"
+        },
+        {
+          "id": "l0003",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12503. TM 4129: https://papyri.info/hgv/4129",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12503. TM 4129: https://papyri.info/hgv/4129",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003"
+              ],
+              "text": "[...] mother, of a halic (?) of 1/2 drachma [...]"
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "5fb0b20e8164ad3057904255d474c53da662ea6453b232d723d84a0ea8284212",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "3b16a4c8df291e8d868b5e798017cfd4697efebc852c4198c0117ccad0e9a21d",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4129",
+      "url": "https://papyri.info/hgv/4129"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "tm:5007",
+  "file": "tm-5007",
+  "designation": "BGU 10 1977",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5007",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5007",
+    "ddb-hybrid": "bgu;10;1977",
+    "ddb-filename": "bgu.10.1977",
+    "ddb-perseus": "0001;10;1977",
+    "hgv": "5007",
+    "publication": "BGU 10 1977",
+    "idp_file": "DDbDP/5/5007.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1977. TM 5007: https://papyri.info/hgv/5007",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1977. TM 5007: https://papyri.info/hgv/5007",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1977. TM 5007: https://papyri.info/hgv/5007",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;10;1977",
+  "tm_url": "https://papyri.info/hgv/5007",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;10;1977",
+    "tm": "https://papyri.info/hgv/5007",
+    "trismegistos": "https://www.trismegistos.org/text/5007"
+  },
+  "greek": "καὶ ἡ πρᾶξις ἔστω τῷ δεῖνι\nπαρὰ Εὐκλέους πράσσοντι κατὰ τὸ διάγραμμα. ἡ δὲ συγγραφὴ ἥδε\nκυρία ἔστω οὗ ἂν ἐπιφέρηται. μάρτυρες.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "καὶ ἡ πρᾶξις ἔστω τῷ δεῖνι",
+      "translit": "καὶ ἡ πρᾶξις ἔστω τῷ δεῖνι"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "παρὰ Εὐκλέους πράσσοντι κατὰ τὸ διάγραμμα. ἡ δὲ συγγραφὴ ἥδε",
+      "translit": "παρὰ Εὐκλέους πράσσοντι κατὰ τὸ διάγραμμα. ἡ δὲ συγγραφὴ ἥδε"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "κυρία ἔστω οὗ ἂν ἐπιφέρηται. μάρτυρες.",
+      "translit": "κυρία ἔστω οὗ ἂν ἐπιφέρηται. μάρτυρες."
+    }
+  ],
+  "content_lines": 3,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "And the execution shall be made by the one who is needed from Eukleides, acting according to the plan. This contract shall be valid wherever it is presented. Witnesses.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "And the execution shall be made by the one who is needed from Eukleides, acting according to the plan. This contract shall be valid wherever it is presented. Witnesses.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

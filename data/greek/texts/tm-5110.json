@@ -1,0 +1,164 @@
+{
+  "id": "tm:5110",
+  "file": "tm-5110",
+  "designation": "P.Freib. 3 21",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5110",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5110",
+    "ddb-hybrid": "p.freib;3;21",
+    "ddb-filename": "p.freib.3.21",
+    "ddb-perseus": "0115;3;21",
+    "hgv": "5110",
+    "publication": "P.Freib. 3 21",
+    "idp_file": "DDbDP/5/5110.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.freib;3;21. TM 5110: https://papyri.info/hgv/5110",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.freib;3;21. TM 5110: https://papyri.info/hgv/5110",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.freib;3;21. TM 5110: https://papyri.info/hgv/5110",
+  "papyri_url": "https://papyri.info/ddbdp/p.freib;3;21",
+  "tm_url": "https://papyri.info/hgv/5110",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.freib;3;21",
+    "tm": "https://papyri.info/hgv/5110",
+    "trismegistos": "https://www.trismegistos.org/text/5110"
+  },
+  "greek": "ιη\nβασιλευόντων Κλεοπάτρας τῆς μητρὸς θεᾶς Ἐπιφανοῦς καὶ Πτολεμαίου τοῦ Πτολεμαίου θεοῦ Ἐπιφανοῦς ἔτους τρίτου, ἐφʼ ἱερέως Φίλωνος τοῦ Κάστορος Ἀλεξάνδρου καὶ θεῶν Σωτήρων καὶ θεῶν\nἈδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως Πτολεμαίου Φιλομήτορος, ἀθλοφόρου Βερενίκης Εὐεργέτιδος Σιμαρίστης τῆς Εὐφράνορος,\nκανηφόρου Ἀρσινόης Φιλαδέλφου Ἑλένης τῆς Φιλοξένου, ἱερείας Ἀρσινόης Φιλοπάτορος Εἰρήνης τῆς Πτολεμαίου μηνὸς Περιτίου ὀκτωκαιδεκάτηι Μεσορὴ ὀκτωκαιδεκάτηι, ἐν Φιλαδελ\nφείαι τοῦ Ἀρσινοίτου νομοῦ. ἐμίσθωσεν ὁ δεῖνα τοῦ δεῖνος … τριακοντάρουρος Πτολεμαίωι Μακεδόνι τῶν Γαλέστου τρια\nκονταρούρωι ἀπὸ τοῦ ἑαυτοῦ …κονταρουρικοῦ κλήρου τοῦ ὄντος … υ ἀπὸ ἀπηλιώτου καὶ βορρᾶ … ἀρούρας\nδέκα πέντε εἰς ἔτη τρία ἀπὸ τοῦ κατὰ τὸ τέταρτον ἔτος σπόρου, σπόρους τρεῖς , ἐκφορίου τὴν ἄρουραν ἑκάστην πυρῶν ἀρταβῶν ἓξ ἄσπερμον καὶ ἀκίνδυνον παντὸς κινδύνου\nκαὶ ἀνυπόλογον πάσης φθορᾶς πλὴν τῆς ἐμβρόχου καὶ ἀβρόχου, ἥτις ἂν γένηται ἐν τῆι γῆι ταύτηι. τῆς δὲ ἀβρόχου γῆς γενομένης μὴ ἀποτινέτω Πτολεμαῖος τὸ ἔλλειμμα … ἐξέστω μὲν\nΠτολεμαίωι διελθόντος τοῦ κατὰ τὴν μίσθωσιν χρόνου … ἐκφορίων, τὰ δὲ προ…\n… τὸ ἐπὶ ποτισμὸν ὕδωρ παρέχ … βρεχείσης τῆς γῆς …\n…α… καθʼ ἕκαστον ἔτος … πυρὸν καὶ ἐ…\n… πλὴν ἐλαικῶν φορτίων ἔτος … ἀποτεισάτω …\n… ὑπολογησα …\n… ὀφθαλμοφανοῦς",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ιη",
+      "translit": "ιη"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "βασιλευόντων Κλεοπάτρας τῆς μητρὸς θεᾶς Ἐπιφανοῦς καὶ Πτολεμαίου τοῦ Πτολεμαίου θεοῦ Ἐπιφανοῦς ἔτους τρίτου, ἐφʼ ἱερέως Φίλωνος τοῦ Κάστορος Ἀλεξάνδρου καὶ θεῶν Σωτήρων καὶ θεῶν",
+      "translit": "βασιλευόντων Κλεοπάτρας τῆς μητρὸς θεᾶς Ἐπιφανοῦς καὶ Πτολεμαίου τοῦ Πτολεμαίου θεοῦ Ἐπιφανοῦς ἔτους τρίτου, ἐφʼ ἱερέως Φίλωνος τοῦ Κάστορος Ἀλεξάνδρου καὶ θεῶν Σωτήρων καὶ θεῶν"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως Πτολεμαίου Φιλομήτορος, ἀθλοφόρου Βερενίκης Εὐεργέτιδος Σιμαρίστης τῆς Εὐφράνορος,",
+      "translit": "Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως Πτολεμαίου Φιλομήτορος, ἀθλοφόρου Βερενίκης Εὐεργέτιδος Σιμαρίστης τῆς Εὐφράνορος,"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "κανηφόρου Ἀρσινόης Φιλαδέλφου Ἑλένης τῆς Φιλοξένου, ἱερείας Ἀρσινόης Φιλοπάτορος Εἰρήνης τῆς Πτολεμαίου μηνὸς Περιτίου ὀκτωκαιδεκάτηι Μεσορὴ ὀκτωκαιδεκάτηι, ἐν Φιλαδελ",
+      "translit": "κανηφόρου Ἀρσινόης Φιλαδέλφου Ἑλένης τῆς Φιλοξένου, ἱερείας Ἀρσινόης Φιλοπάτορος Εἰρήνης τῆς Πτολεμαίου μηνὸς Περιτίου ὀκτωκαιδεκάτηι Μεσορὴ ὀκτωκαιδεκάτηι, ἐν Φιλαδελ"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "φείαι τοῦ Ἀρσινοίτου νομοῦ. ἐμίσθωσεν ὁ δεῖνα τοῦ δεῖνος … τριακοντάρουρος Πτολεμαίωι Μακεδόνι τῶν Γαλέστου τρια",
+      "translit": "φείαι τοῦ Ἀρσινοίτου νομοῦ. ἐμίσθωσεν ὁ δεῖνα τοῦ δεῖνος … τριακοντάρουρος Πτολεμαίωι Μακεδόνι τῶν Γαλέστου τρια"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "κονταρούρωι ἀπὸ τοῦ ἑαυτοῦ …κονταρουρικοῦ κλήρου τοῦ ὄντος … υ ἀπὸ ἀπηλιώτου καὶ βορρᾶ … ἀρούρας",
+      "translit": "κονταρούρωι ἀπὸ τοῦ ἑαυτοῦ …κονταρουρικοῦ κλήρου τοῦ ὄντος … υ ἀπὸ ἀπηλιώτου καὶ βορρᾶ … ἀρούρας"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "δέκα πέντε εἰς ἔτη τρία ἀπὸ τοῦ κατὰ τὸ τέταρτον ἔτος σπόρου, σπόρους τρεῖς , ἐκφορίου τὴν ἄρουραν ἑκάστην πυρῶν ἀρταβῶν ἓξ ἄσπερμον καὶ ἀκίνδυνον παντὸς κινδύνου",
+      "translit": "δέκα πέντε εἰς ἔτη τρία ἀπὸ τοῦ κατὰ τὸ τέταρτον ἔτος σπόρου, σπόρους τρεῖς , ἐκφορίου τὴν ἄρουραν ἑκάστην πυρῶν ἀρταβῶν ἓξ ἄσπερμον καὶ ἀκίνδυνον παντὸς κινδύνου"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "καὶ ἀνυπόλογον πάσης φθορᾶς πλὴν τῆς ἐμβρόχου καὶ ἀβρόχου, ἥτις ἂν γένηται ἐν τῆι γῆι ταύτηι. τῆς δὲ ἀβρόχου γῆς γενομένης μὴ ἀποτινέτω Πτολεμαῖος τὸ ἔλλειμμα … ἐξέστω μὲν",
+      "translit": "καὶ ἀνυπόλογον πάσης φθορᾶς πλὴν τῆς ἐμβρόχου καὶ ἀβρόχου, ἥτις ἂν γένηται ἐν τῆι γῆι ταύτηι. τῆς δὲ ἀβρόχου γῆς γενομένης μὴ ἀποτινέτω Πτολεμαῖος τὸ ἔλλειμμα … ἐξέστω μὲν"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "Πτολεμαίωι διελθόντος τοῦ κατὰ τὴν μίσθωσιν χρόνου … ἐκφορίων, τὰ δὲ προ…",
+      "translit": "Πτολεμαίωι διελθόντος τοῦ κατὰ τὴν μίσθωσιν χρόνου … ἐκφορίων, τὰ δὲ προ…"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "… τὸ ἐπὶ ποτισμὸν ὕδωρ παρέχ … βρεχείσης τῆς γῆς …",
+      "translit": "… τὸ ἐπὶ ποτισμὸν ὕδωρ παρέχ … βρεχείσης τῆς γῆς …"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "…α… καθʼ ἕκαστον ἔτος … πυρὸν καὶ ἐ…",
+      "translit": "…α… καθʼ ἕκαστον ἔτος … πυρὸν καὶ ἐ…"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "… πλὴν ἐλαικῶν φορτίων ἔτος … ἀποτεισάτω …",
+      "translit": "… πλὴν ἐλαικῶν φορτίων ἔτος … ἀποτεισάτω …"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "… ὑπολογησα …",
+      "translit": "… ὑπολογησα …"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "… ὀφθαλμοφανοῦς",
+      "translit": "… ὀφθαλμοφανοῦς"
+    }
+  ],
+  "content_lines": 14,
+  "machine_chunks": [
+    {
+      "chunk_idx": 1,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To the censitor from his own ... aroura of the censitor's lot, which is ... 4000 arouras, from the east and north ... fifteen arouras for three years from the sowing of the fourth year, three sowing, at the rent the aroura at the rate of six artabae of wheat per annum, free from all risk and liability to deduction for any loss except for the unwatered and unharvested land which may occur in this land. If the unharvested land occurs, Ptolemaeus shall not be liable for the deficiency. Let the rent be paid to Ptolemaeus during the period of the lease ... and let the water for irrigation be supplied ... when the land is irrigated ... each year ... wheat and ... except for the oil-bearing trees ... let the rent be paid ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "To the censitor from his own ... aroura of the censitor's lot, which is ... 4000 arouras, from the east and north ... fifteen arouras for three years from the sowing of the fourth year, three sowing, at the rent the aroura at the rate of six artabae of wheat per annum, free from all risk and liability to deduction for any loss except for the unwatered and unharvested land which may occur in this land. If the unharvested land occurs, Ptolemaeus shall not be liable for the deficiency. Let the rent be paid to Ptolemaeus during the period of the lease ... and let the water for irrigation be supplied ... when the land is irrigated ... each year ... wheat and ... except for the oil-bearing trees ... let the rent be paid ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 3,
+  "chunks_missing": 2,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

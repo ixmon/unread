@@ -1,0 +1,152 @@
+{
+  "id": "tm:4893",
+  "file": "tm-4893",
+  "designation": "BGU 8 1814",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4893",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4893",
+    "ddb-hybrid": "bgu;8;1814",
+    "ddb-filename": "bgu.8.1814",
+    "ddb-perseus": "0001;8;1814",
+    "hgv": "4893",
+    "publication": "BGU 8 1814",
+    "idp_file": "DDbDP/4/4893.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1814. TM 4893: https://papyri.info/hgv/4893",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1814. TM 4893: https://papyri.info/hgv/4893",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1814. TM 4893: https://papyri.info/hgv/4893",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;8;1814",
+  "tm_url": "https://papyri.info/hgv/4893",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;8;1814",
+    "tm": "https://papyri.info/hgv/4893",
+    "trismegistos": "https://www.trismegistos.org/text/4893"
+  },
+  "greek": "stamp\nΠανίσκωι συγγενεῖ καὶ στρατηγῶι καὶ\nἐπὶ τῶν προσόδων\nπαρὰ Ἀμινοκλέους τοῦ Μνησιμάχου\nΒοιωτίου τῶν κατοίκων ἱππέων.\nεἰς τὸν σπόρον τοῦ ἐνεστῶτος κα ἔτους\nἐμίσθωσα Θεοφίλωι Αἰσχυλίνου\nἀπὸ τοῦ ὑπάρχοντός μοι περὶ Τεβέτνοι\nκλήρου γῆς ἀρούρας κ ἐκφορίου τῆς\nἀρούρας ………μετα\nσι……\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "stamp",
+      "translit": "stamp"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "Πανίσκωι συγγενεῖ καὶ στρατηγῶι καὶ",
+      "translit": "Πανίσκωι συγγενεῖ καὶ στρατηγῶι καὶ"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἐπὶ τῶν προσόδων",
+      "translit": "ἐπὶ τῶν προσόδων"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "παρὰ Ἀμινοκλέους τοῦ Μνησιμάχου",
+      "translit": "παρὰ Ἀμινοκλέους τοῦ Μνησιμάχου"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Βοιωτίου τῶν κατοίκων ἱππέων.",
+      "translit": "Βοιωτίου τῶν κατοίκων ἱππέων."
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "εἰς τὸν σπόρον τοῦ ἐνεστῶτος κα ἔτους",
+      "translit": "εἰς τὸν σπόρον τοῦ ἐνεστῶτος κα ἔτους"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "ἐμίσθωσα Θεοφίλωι Αἰσχυλίνου",
+      "translit": "ἐμίσθωσα Θεοφίλωι Αἰσχυλίνου"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ἀπὸ τοῦ ὑπάρχοντός μοι περὶ Τεβέτνοι",
+      "translit": "ἀπὸ τοῦ ὑπάρχοντός μοι περὶ Τεβέτνοι"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "κλήρου γῆς ἀρούρας κ ἐκφορίου τῆς",
+      "translit": "κλήρου γῆς ἀρούρας κ ἐκφορίου τῆς"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "ἀρούρας ………μετα",
+      "translit": "ἀρούρας ………μετα"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "σι……",
+      "translit": "σι……"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 12,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Paniskos, his kinsman and strategus, and in regard to the revenues, from Aminokles, son of Mnesimachus, a Boeotian katoikos, a cavalryman. For the sowing of the present 21st year I have leased to Theophilus, son of Aischylinus, from the aroura of land belonging to me near Tebetno, 20 arourae, with the rent of the aroura...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "To Paniskos, his kinsman and strategus, and in regard to the revenues, from Aminokles, son of Mnesimachus, a Boeotian katoikos, a cavalryman. For the sowing of the present 21st year I have leased to Theophilus, son of Aischylinus, from the aroura of land belonging to me near Tebetno, 20 arourae, with the rent of the aroura...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

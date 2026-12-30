@@ -1,0 +1,314 @@
+{
+  "id": "tm:5340",
+  "file": "tm-5340",
+  "designation": "P.Tebt. 3 .1 737",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5340",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5340",
+    "ddb-hybrid": "p.tebt;3.1;737",
+    "ddb-filename": "p.tebt.3.1.737",
+    "ddb-perseus": "0206;3.1;737",
+    "hgv": "5340",
+    "publication": "P.Tebt. 3 .1 737",
+    "idp_file": "DDbDP/5/5340.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.1;737. TM 5340: https://papyri.info/hgv/5340",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.1;737. TM 5340: https://papyri.info/hgv/5340",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.1;737. TM 5340: https://papyri.info/hgv/5340",
+  "papyri_url": "https://papyri.info/ddbdp/p.tebt;3.1;737",
+  "tm_url": "https://papyri.info/hgv/5340",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.tebt;3.1;737",
+    "tm": "https://papyri.info/hgv/5340",
+    "trismegistos": "https://www.trismegistos.org/text/5340"
+  },
+  "greek": "Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεοῦ Εὐπάτορος καὶ θεῶνθεου\nΦιλομητόρων καὶ θεῶν Εὐεργετῶν Ἀρχιβίωι χαίρειν.\n… Πετεσῆφ καὶ Τηιήτει θεοῖς\nμεγίστοις … καὶ Ἀφροδίτην\n… τὸν ἅπαντα χρόνον\n… οὐδενὸς οὐδεμίαν ἔχοντος\nαἰτίαν … ἀλλὰ τὰς τελουμένας\nθυσίας καὶ σπονδὰς καὶ τἆλλα τὰ νομιζόμενα χορηγή\nσαντες ……αι ἀξιοῦμέν σε\n…ς διακείμενος\nσυντάξαι γράψαι … ἐπιμελητῆι καὶ\n… συγχωρῆσαι ἡμῖν ἀπὸ τῆς πρὸς\nὄλυραν καὶ χαλκὸν ……ν εἰς ἔτη κ\n…… ἐφʼ ὧι κατερ\nγαζόμενοι … τὴν γῆν ἀπὸ χέρσου καὶ τοῦ\nἄλλου ὑπολόγου … εἰς ἄλλα δὲ\nκ ἔτη …\n…\nπαρὰ τῶν γραμματέων. ἐν…\nεὑρίσκομεν τῶν ἱερέων τῶν προκειμένων\nἀδράστων θεῶν μεγίστων προφερομένων\nἐν τῶι λγ ἔτει μισθωθῆναι αὑτοῖς ἀπὸ τῆς\nἀφορολογήτου χέρσου ἀρούρας πεντακοσίας\nἐφʼ ὧι ἐπὶ μὲν ἔτη ε τελέσουσι τῆς ἀρούρας\nὀλύρας ἀρτάβης δ, εἰς δὲ τὸν λοιπὸν χρόνον …\nκ…αι πρὸς ταῦτʼ ἀνενεχθ… ὑπομνήματα τὰ\nκαὶ παρεπιγραφέντα συνχωρηθῆναι τὴν γῆν\nἐφʼ ὧι ἀφορὶ ἕξουσιν ἐπʼ ἔτη δέκα μετὰ δὲ\nταῦτα τελέσουσι τῆς ἀρούρας πυροῦ ἀρτάβας …\nἐπʼ ἄλλα δὲ ἔτη ι τῆς ἀρούρας πυροῦ ἀρτάβας …\nτοιούτων ὄντων δʼ ἄλλων ἱερέων …\nσυνχωρηθῆναι αὑτοῖς ἀπὸ τῆς ἀφορολογήτου\nχέρσου καὶ τοῦ ἄλλου ὑπολόγου κα…… πρὸς\nὄλυραν καὶ χαλκὸν μισθουμένων …\nτὰς φ ἀρούρας ἐπʼ ἔτη κ ἐφʼ ὧι κατεργαζόμενοι\nτ……ς τὴν γῆν ἀπὸ χέρσου καὶ τοῦ ἄλλου\nὑπολόγου ἕξουσι ἐπὶ μὲν ἔτη ι …\n……ετα…\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεοῦ Εὐπάτορος καὶ θεῶνθεου",
+      "translit": "Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεοῦ Εὐπάτορος καὶ θεῶνθεου"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "Φιλομητόρων καὶ θεῶν Εὐεργετῶν Ἀρχιβίωι χαίρειν.",
+      "translit": "Φιλομητόρων καὶ θεῶν Εὐεργετῶν Ἀρχιβίωι χαίρειν."
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "… Πετεσῆφ καὶ Τηιήτει θεοῖς",
+      "translit": "… Πετεσῆφ καὶ Τηιήτει θεοῖς"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "μεγίστοις … καὶ Ἀφροδίτην",
+      "translit": "μεγίστοις … καὶ Ἀφροδίτην"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "… τὸν ἅπαντα χρόνον",
+      "translit": "… τὸν ἅπαντα χρόνον"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "… οὐδενὸς οὐδεμίαν ἔχοντος",
+      "translit": "… οὐδενὸς οὐδεμίαν ἔχοντος"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "αἰτίαν … ἀλλὰ τὰς τελουμένας",
+      "translit": "αἰτίαν … ἀλλὰ τὰς τελουμένας"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "θυσίας καὶ σπονδὰς καὶ τἆλλα τὰ νομιζόμενα χορηγή",
+      "translit": "θυσίας καὶ σπονδὰς καὶ τἆλλα τὰ νομιζόμενα χορηγή"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "σαντες ……αι ἀξιοῦμέν σε",
+      "translit": "σαντες ……αι ἀξιοῦμέν σε"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "…ς διακείμενος",
+      "translit": "…ς διακείμενος"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "συντάξαι γράψαι … ἐπιμελητῆι καὶ",
+      "translit": "συντάξαι γράψαι … ἐπιμελητῆι καὶ"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "… συγχωρῆσαι ἡμῖν ἀπὸ τῆς πρὸς",
+      "translit": "… συγχωρῆσαι ἡμῖν ἀπὸ τῆς πρὸς"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "ὄλυραν καὶ χαλκὸν ……ν εἰς ἔτη κ",
+      "translit": "ὄλυραν καὶ χαλκὸν ……ν εἰς ἔτη κ"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "…… ἐφʼ ὧι κατερ",
+      "translit": "…… ἐφʼ ὧι κατερ"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "γαζόμενοι … τὴν γῆν ἀπὸ χέρσου καὶ τοῦ",
+      "translit": "γαζόμενοι … τὴν γῆν ἀπὸ χέρσου καὶ τοῦ"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "ἄλλου ὑπολόγου … εἰς ἄλλα δὲ",
+      "translit": "ἄλλου ὑπολόγου … εἰς ἄλλα δὲ"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "κ ἔτη …",
+      "translit": "κ ἔτη …"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "παρὰ τῶν γραμματέων. ἐν…",
+      "translit": "παρὰ τῶν γραμματέων. ἐν…"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "εὑρίσκομεν τῶν ἱερέων τῶν προκειμένων",
+      "translit": "εὑρίσκομεν τῶν ἱερέων τῶν προκειμένων"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "ἀδράστων θεῶν μεγίστων προφερομένων",
+      "translit": "ἀδράστων θεῶν μεγίστων προφερομένων"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "ἐν τῶι λγ ἔτει μισθωθῆναι αὑτοῖς ἀπὸ τῆς",
+      "translit": "ἐν τῶι λγ ἔτει μισθωθῆναι αὑτοῖς ἀπὸ τῆς"
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "ἀφορολογήτου χέρσου ἀρούρας πεντακοσίας",
+      "translit": "ἀφορολογήτου χέρσου ἀρούρας πεντακοσίας"
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "ἐφʼ ὧι ἐπὶ μὲν ἔτη ε τελέσουσι τῆς ἀρούρας",
+      "translit": "ἐφʼ ὧι ἐπὶ μὲν ἔτη ε τελέσουσι τῆς ἀρούρας"
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "ὀλύρας ἀρτάβης δ, εἰς δὲ τὸν λοιπὸν χρόνον …",
+      "translit": "ὀλύρας ἀρτάβης δ, εἰς δὲ τὸν λοιπὸν χρόνον …"
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "κ…αι πρὸς ταῦτʼ ἀνενεχθ… ὑπομνήματα τὰ",
+      "translit": "κ…αι πρὸς ταῦτʼ ἀνενεχθ… ὑπομνήματα τὰ"
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "καὶ παρεπιγραφέντα συνχωρηθῆναι τὴν γῆν",
+      "translit": "καὶ παρεπιγραφέντα συνχωρηθῆναι τὴν γῆν"
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "ἐφʼ ὧι ἀφορὶ ἕξουσιν ἐπʼ ἔτη δέκα μετὰ δὲ",
+      "translit": "ἐφʼ ὧι ἀφορὶ ἕξουσιν ἐπʼ ἔτη δέκα μετὰ δὲ"
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "ταῦτα τελέσουσι τῆς ἀρούρας πυροῦ ἀρτάβας …",
+      "translit": "ταῦτα τελέσουσι τῆς ἀρούρας πυροῦ ἀρτάβας …"
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "ἐπʼ ἄλλα δὲ ἔτη ι τῆς ἀρούρας πυροῦ ἀρτάβας …",
+      "translit": "ἐπʼ ἄλλα δὲ ἔτη ι τῆς ἀρούρας πυροῦ ἀρτάβας …"
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "τοιούτων ὄντων δʼ ἄλλων ἱερέων …",
+      "translit": "τοιούτων ὄντων δʼ ἄλλων ἱερέων …"
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "συνχωρηθῆναι αὑτοῖς ἀπὸ τῆς ἀφορολογήτου",
+      "translit": "συνχωρηθῆναι αὑτοῖς ἀπὸ τῆς ἀφορολογήτου"
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "χέρσου καὶ τοῦ ἄλλου ὑπολόγου κα…… πρὸς",
+      "translit": "χέρσου καὶ τοῦ ἄλλου ὑπολόγου κα…… πρὸς"
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "ὄλυραν καὶ χαλκὸν μισθουμένων …",
+      "translit": "ὄλυραν καὶ χαλκὸν μισθουμένων …"
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "τὰς φ ἀρούρας ἐπʼ ἔτη κ ἐφʼ ὧι κατεργαζόμενοι",
+      "translit": "τὰς φ ἀρούρας ἐπʼ ἔτη κ ἐφʼ ὧι κατεργαζόμενοι"
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "τ……ς τὴν γῆν ἀπὸ χέρσου καὶ τοῦ ἄλλου",
+      "translit": "τ……ς τὴν γῆν ἀπὸ χέρσου καὶ τοῦ ἄλλου"
+    },
+    {
+      "type": "line",
+      "n": "37",
+      "atf": "ὑπολόγου ἕξουσι ἐπὶ μὲν ἔτη ι …",
+      "translit": "ὑπολόγου ἕξουσι ἐπὶ μὲν ἔτη ι …"
+    },
+    {
+      "type": "line",
+      "n": "38",
+      "atf": "……ετα…",
+      "translit": "……ετα…"
+    },
+    {
+      "type": "line",
+      "n": "39",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 39,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Archibius, son of Peteseph, and Teites, most great gods, and Aphrodite, ... for all time ... having no cause ... but having performed the sacrifices and libations and other customary rites ... we request you, ... in charge ... to write ... and to grant us from the ... for 20 years ... in consideration of which we will cultivate the land from the dry land and the other ... for 20 years ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "To Archibius, son of Peteseph, and Teites, most great gods, and Aphrodite, ... for all time ... having no cause ... but having performed the sacrifices and libations and other customary rites ... we request you, ... in charge ... to write ... and to grant us from the ... for 20 years ... in consideration of which we will cultivate the land from the dry land and the other ... for 20 years ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 3,
+  "chunks_missing": 2,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

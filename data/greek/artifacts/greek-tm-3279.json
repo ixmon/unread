@@ -1,0 +1,313 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3279",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3279",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;1",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.1",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;1",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3279",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 1",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;1. TM 3279: https://papyri.info/hgv/3279",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3279",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι χαίρειν Πάτρων. ἀδι\nκοῦμαι ὑπὸ Νικοστράτου, ὃς ἐδευτέρευσεν\nἈντισθένει ………ν τὴν Λίμνην\nἐν τῆι Λ ……ι ἐπὶ τῶν βυβλίων ἐγένετο ἦν.\nἐμοῦ δὲ ἐξειληφότος παρὰ Ἀντισθένους κώμας\nΣτοτο…ουν καὶ Φερμοῦθιν, ἐπιβλη\nθεισῶν δὲ … βασιλικῶν …ριων συναπο…\nτὰ ἔρια λαβεῖν παρὰ τῶν ποιμένων,\nοὐκ ἔφασαν ἔχειν ἀλλʼ ἢ εἰς συρίας …, ἃ λαβὼν ἐγὼ\nκαὶ κατασκευάσας ἀπέδωκα Νικοστράτωι·\nὧν νῦν τὴν τιμὴν εἰσπράσσομαι ἐγ δευτέρας. δέομαι οὖν σου,\nβασιλεῦ, εἴ σοι δοκεῖ, τὴν ἔντευξίν μου ἀποσταλῆναι μου τὴν ἔντευξιν\nπρὸς τὸν στρατηγὸν τὸν ἐν ἢ τὸν οἰκονόμον τὸν ἐν\nτῆι Λίμνηι ὄντα καὶ, ἐὰν ἐνδείξωμαι Νικόστρατον\nκεκομισμένον παρʼ ἐμοῦημων τὰς συρίας\nὧν τὰ ἔρια ἔλαβον παρὰ τῶν ποιμένων ἐμὲ μὲν ἀπολυθῆναι\nἐπαναγκασθῆναι Νικόστρατον τὸ δίκαι\nόμ μοι ὑποσχεῖν\nἐκεῖνον δὲ εἰσπρακθῆναι· ὑποδέδυκεν γὰρ ὑπὸ τὸν\nν… τοὺς ὑποδύει γὰρ ὑπὸ τοὺς οἰκονόμους τοὺς παραγινομενένους εἰς τὴν\nΛίμνην, διὸ οὐ δύναμαι\nπαρʼ αὐτοῦ τὸ δίκαιον λαβεῖν.\nἔτους κζ· ἐνεβλήθη\nΛώιου.\nεὐτύχει.\nἔρρωσο· ἔτους κζ, Γορπιαίου θ.\nἐντεύξεις\nκαὶ ἀντίγραφα αὐτῶν ἐντεύξεων",
+        "sha256": "07362f7c7f19fd20fef3414a65a6abe0e788ccbc54fb66de1de89ab7f53e8b9f",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;1. TM 3279: https://papyri.info/hgv/3279",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Πάτρων. ἀδι",
+          "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Πάτρων. ἀδι"
+        },
+        {
+          "id": "l0002",
+          "translit": "κοῦμαι ὑπὸ Νικοστράτου, ὃς ἐδευτέρευσεν",
+          "atf": "κοῦμαι ὑπὸ Νικοστράτου, ὃς ἐδευτέρευσεν"
+        },
+        {
+          "id": "l0003",
+          "translit": "Ἀντισθένει ………ν τὴν Λίμνην",
+          "atf": "Ἀντισθένει ………ν τὴν Λίμνην"
+        },
+        {
+          "id": "l0004",
+          "translit": "ἐν τῆι Λ ……ι ἐπὶ τῶν βυβλίων ἐγένετο ἦν.",
+          "atf": "ἐν τῆι Λ ……ι ἐπὶ τῶν βυβλίων ἐγένετο ἦν."
+        },
+        {
+          "id": "l0005",
+          "translit": "ἐμοῦ δὲ ἐξειληφότος παρὰ Ἀντισθένους κώμας",
+          "atf": "ἐμοῦ δὲ ἐξειληφότος παρὰ Ἀντισθένους κώμας"
+        },
+        {
+          "id": "l0006",
+          "translit": "Στοτο…ουν καὶ Φερμοῦθιν, ἐπιβλη",
+          "atf": "Στοτο…ουν καὶ Φερμοῦθιν, ἐπιβλη"
+        },
+        {
+          "id": "l0007",
+          "translit": "θεισῶν δὲ … βασιλικῶν …ριων συναπο…",
+          "atf": "θεισῶν δὲ … βασιλικῶν …ριων συναπο…"
+        },
+        {
+          "id": "l0008",
+          "translit": "τὰ ἔρια λαβεῖν παρὰ τῶν ποιμένων,",
+          "atf": "τὰ ἔρια λαβεῖν παρὰ τῶν ποιμένων,"
+        },
+        {
+          "id": "l0009",
+          "translit": "οὐκ ἔφασαν ἔχειν ἀλλʼ ἢ εἰς συρίας …, ἃ λαβὼν ἐγὼ",
+          "atf": "οὐκ ἔφασαν ἔχειν ἀλλʼ ἢ εἰς συρίας …, ἃ λαβὼν ἐγὼ"
+        },
+        {
+          "id": "l0010",
+          "translit": "καὶ κατασκευάσας ἀπέδωκα Νικοστράτωι·",
+          "atf": "καὶ κατασκευάσας ἀπέδωκα Νικοστράτωι·"
+        },
+        {
+          "id": "l0011",
+          "translit": "ὧν νῦν τὴν τιμὴν εἰσπράσσομαι ἐγ δευτέρας. δέομαι οὖν σου,",
+          "atf": "ὧν νῦν τὴν τιμὴν εἰσπράσσομαι ἐγ δευτέρας. δέομαι οὖν σου,"
+        },
+        {
+          "id": "l0012",
+          "translit": "βασιλεῦ, εἴ σοι δοκεῖ, τὴν ἔντευξίν μου ἀποσταλῆναι μου τὴν ἔντευξιν",
+          "atf": "βασιλεῦ, εἴ σοι δοκεῖ, τὴν ἔντευξίν μου ἀποσταλῆναι μου τὴν ἔντευξιν"
+        },
+        {
+          "id": "l0013",
+          "translit": "πρὸς τὸν στρατηγὸν τὸν ἐν ἢ τὸν οἰκονόμον τὸν ἐν",
+          "atf": "πρὸς τὸν στρατηγὸν τὸν ἐν ἢ τὸν οἰκονόμον τὸν ἐν"
+        },
+        {
+          "id": "l0014",
+          "translit": "τῆι Λίμνηι ὄντα καὶ, ἐὰν ἐνδείξωμαι Νικόστρατον",
+          "atf": "τῆι Λίμνηι ὄντα καὶ, ἐὰν ἐνδείξωμαι Νικόστρατον"
+        },
+        {
+          "id": "l0015",
+          "translit": "κεκομισμένον παρʼ ἐμοῦημων τὰς συρίας",
+          "atf": "κεκομισμένον παρʼ ἐμοῦημων τὰς συρίας"
+        },
+        {
+          "id": "l0016",
+          "translit": "ὧν τὰ ἔρια ἔλαβον παρὰ τῶν ποιμένων ἐμὲ μὲν ἀπολυθῆναι",
+          "atf": "ὧν τὰ ἔρια ἔλαβον παρὰ τῶν ποιμένων ἐμὲ μὲν ἀπολυθῆναι"
+        },
+        {
+          "id": "l0017",
+          "translit": "ἐπαναγκασθῆναι Νικόστρατον τὸ δίκαι",
+          "atf": "ἐπαναγκασθῆναι Νικόστρατον τὸ δίκαι"
+        },
+        {
+          "id": "l0018",
+          "translit": "όμ μοι ὑποσχεῖν",
+          "atf": "όμ μοι ὑποσχεῖν"
+        },
+        {
+          "id": "l0019",
+          "translit": "ἐκεῖνον δὲ εἰσπρακθῆναι· ὑποδέδυκεν γὰρ ὑπὸ τὸν",
+          "atf": "ἐκεῖνον δὲ εἰσπρακθῆναι· ὑποδέδυκεν γὰρ ὑπὸ τὸν"
+        },
+        {
+          "id": "l0020",
+          "translit": "ν… τοὺς ὑποδύει γὰρ ὑπὸ τοὺς οἰκονόμους τοὺς παραγινομενένους εἰς τὴν",
+          "atf": "ν… τοὺς ὑποδύει γὰρ ὑπὸ τοὺς οἰκονόμους τοὺς παραγινομενένους εἰς τὴν"
+        },
+        {
+          "id": "l0021",
+          "translit": "Λίμνην, διὸ οὐ δύναμαι",
+          "atf": "Λίμνην, διὸ οὐ δύναμαι"
+        },
+        {
+          "id": "l0022",
+          "translit": "παρʼ αὐτοῦ τὸ δίκαιον λαβεῖν.",
+          "atf": "παρʼ αὐτοῦ τὸ δίκαιον λαβεῖν."
+        },
+        {
+          "id": "l0023",
+          "translit": "ἔτους κζ· ἐνεβλήθη",
+          "atf": "ἔτους κζ· ἐνεβλήθη"
+        },
+        {
+          "id": "l0024",
+          "translit": "Λώιου.",
+          "atf": "Λώιου."
+        },
+        {
+          "id": "l0025",
+          "translit": "εὐτύχει.",
+          "atf": "εὐτύχει."
+        },
+        {
+          "id": "l0026",
+          "translit": "ἔρρωσο· ἔτους κζ, Γορπιαίου θ.",
+          "atf": "ἔρρωσο· ἔτους κζ, Γορπιαίου θ."
+        },
+        {
+          "id": "l0027",
+          "translit": "ἐντεύξεις",
+          "atf": "ἐντεύξεις"
+        },
+        {
+          "id": "l0028",
+          "translit": "καὶ ἀντίγραφα αὐτῶν ἐντεύξεων",
+          "atf": "καὶ ἀντίγραφα αὐτῶν ἐντεύξεων"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;1. TM 3279: https://papyri.info/hgv/3279",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "partial",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;1. TM 3279: https://papyri.info/hgv/3279",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023",
+                "l0024",
+                "l0025",
+                "l0026",
+                "l0027",
+                "l0028"
+              ],
+              "text": "To King Ptolemaios, greetings, Patron. I am being wronged by Nikosthras, who has been second to Antisthenes in the past\nMachine output was cut at a repetition."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "07362f7c7f19fd20fef3414a65a6abe0e788ccbc54fb66de1de89ab7f53e8b9f",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "31482e95cfcc4c8f34d492f1d29a0026f18d0602d819b5885021001c6b6d5ea4",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3279",
+      "url": "https://papyri.info/hgv/3279"
+    }
+  ]
+}

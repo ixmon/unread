@@ -1,0 +1,140 @@
+{
+  "id": "tm:3967",
+  "file": "tm-3967",
+  "designation": "P.Strasb. 8 742",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3967",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3967",
+    "ddb-hybrid": "p.stras;8;742",
+    "ddb-filename": "p.stras.8.742",
+    "ddb-perseus": "0205;8;742",
+    "hgv": "3967",
+    "publication": "P.Strasb. 8 742",
+    "idp_file": "DDbDP/3/3967.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.stras;8;742. TM 3967: https://papyri.info/hgv/3967",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.stras;8;742. TM 3967: https://papyri.info/hgv/3967",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.stras;8;742. TM 3967: https://papyri.info/hgv/3967",
+  "papyri_url": "https://papyri.info/ddbdp/p.stras;8;742",
+  "tm_url": "https://papyri.info/hgv/3967",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.stras;8;742",
+    "tm": "https://papyri.info/hgv/3967",
+    "trismegistos": "https://www.trismegistos.org/text/3967"
+  },
+  "greek": "………ου Σωτῆρος ………ρ……\nἔτους … ἐφʼ ἱερέων καὶ ἱερειῶν καὶ κανηφόρου τῶν ὄντων καὶ οὐσῶν …\n… ἐν Πτολεμαίδι τῆς Θηβαίδος …ο… ἐν τῆι Πανὸς πόλει …\n… ἑκόντες συνεγράψαντο. ὁμολογεῖ Ψεν…\n… άρχου τῶν κατοικούντων ἐπὶ τ…\n……ιου Τινᾶτι Πετε…ς οὐραγοῦ Πανοπολ …\nμετὰ κυρίου Πετοβάστιος τοῦ Ἀρενδώτου ἀδελφοῦ τῆς …\n……μένης τῆς συγγραφῆς ταύτης …\n… τιμὴν γλεύκους οἴνου … …\n……ε………",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "………ου Σωτῆρος ………ρ……",
+      "translit": "………ου Σωτῆρος ………ρ……"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἔτους … ἐφʼ ἱερέων καὶ ἱερειῶν καὶ κανηφόρου τῶν ὄντων καὶ οὐσῶν …",
+      "translit": "ἔτους … ἐφʼ ἱερέων καὶ ἱερειῶν καὶ κανηφόρου τῶν ὄντων καὶ οὐσῶν …"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "… ἐν Πτολεμαίδι τῆς Θηβαίδος …ο… ἐν τῆι Πανὸς πόλει …",
+      "translit": "… ἐν Πτολεμαίδι τῆς Θηβαίδος …ο… ἐν τῆι Πανὸς πόλει …"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "… ἑκόντες συνεγράψαντο. ὁμολογεῖ Ψεν…",
+      "translit": "… ἑκόντες συνεγράψαντο. ὁμολογεῖ Ψεν…"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "… άρχου τῶν κατοικούντων ἐπὶ τ…",
+      "translit": "… άρχου τῶν κατοικούντων ἐπὶ τ…"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "……ιου Τινᾶτι Πετε…ς οὐραγοῦ Πανοπολ …",
+      "translit": "……ιου Τινᾶτι Πετε…ς οὐραγοῦ Πανοπολ …"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "μετὰ κυρίου Πετοβάστιος τοῦ Ἀρενδώτου ἀδελφοῦ τῆς …",
+      "translit": "μετὰ κυρίου Πετοβάστιος τοῦ Ἀρενδώτου ἀδελφοῦ τῆς …"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "……μένης τῆς συγγραφῆς ταύτης …",
+      "translit": "……μένης τῆς συγγραφῆς ταύτης …"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "… τιμὴν γλεύκους οἴνου … …",
+      "translit": "… τιμὴν γλεύκους οἴνου … …"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "……ε………",
+      "translit": "……ε………"
+    }
+  ],
+  "content_lines": 10,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... son of Soter ... year ... concerning the priests and priestesses and the canephori of the present and future ... in Ptolemais of the Thebaid ... in the city of Panopolis ... having consented, have jointly written. Psen ... acknowledges to ... the archon of the inhabitants of ... ... to Tinax daughter of Petes son of ... of the village of Panopolis ... with his guardian Petobastis son of Arendotus, brother of ... the validity of this contract ... the price of ... sweet wine ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "... son of Soter ... year ... concerning the priests and priestesses and the canephori of the present and future ... in Ptolemais of the Thebaid ... in the city of Panopolis ... having consented, have jointly written. Psen ... acknowledges to ... the archon of the inhabitants of ... ... to Tinax daughter of Petes son of ... of the village of Panopolis ... with his guardian Petobastis son of Arendotus, brother of ... the validity of this contract ... the price of ... sweet wine ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

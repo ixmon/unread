@@ -1,0 +1,164 @@
+{
+  "id": "tm:4917",
+  "file": "tm-4917",
+  "designation": "BGU 8 1838",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4917",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4917",
+    "ddb-hybrid": "bgu;8;1838",
+    "ddb-filename": "bgu.8.1838",
+    "ddb-perseus": "0001;8;1838",
+    "hgv": "4917",
+    "publication": "BGU 8 1838",
+    "idp_file": "DDbDP/4/4917.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1838. TM 4917: https://papyri.info/hgv/4917",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1838. TM 4917: https://papyri.info/hgv/4917",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1838. TM 4917: https://papyri.info/hgv/4917",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;8;1838",
+  "tm_url": "https://papyri.info/hgv/4917",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;8;1838",
+    "tm": "https://papyri.info/hgv/4917",
+    "trismegistos": "https://www.trismegistos.org/text/4917"
+  },
+  "greek": "τῶι θεοτάτωι καὶ κυρίωι\nστρατηγῶι\nπαρὰ Σεμθέως τοῦ Πετοσίριος\nτῶν ἐκ κώμης Τέκμι.\nτυγχάνωι ἐκπεπληρωκὼς\nἩρακλείδην Ἀριστίππου\nτῶν ἐκ τῆς αὐτῆς …\nπάντα τὰ ἐκφόρια τοῦ ἐνεσ\nτῶτος β ἔτους, ὑπὲρ ὧν\nγεωργῶι περὶ τὴν αὐτὴν\nἀρουρῶν ιθ, καὶ ὑπερδεδα\nπανηκότος πλήωι τῶν\nἐκφορίων μου ……\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "τῶι θεοτάτωι καὶ κυρίωι",
+      "translit": "τῶι θεοτάτωι καὶ κυρίωι"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "στρατηγῶι",
+      "translit": "στρατηγῶι"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "παρὰ Σεμθέως τοῦ Πετοσίριος",
+      "translit": "παρὰ Σεμθέως τοῦ Πετοσίριος"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "τῶν ἐκ κώμης Τέκμι.",
+      "translit": "τῶν ἐκ κώμης Τέκμι."
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "τυγχάνωι ἐκπεπληρωκὼς",
+      "translit": "τυγχάνωι ἐκπεπληρωκὼς"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Ἡρακλείδην Ἀριστίππου",
+      "translit": "Ἡρακλείδην Ἀριστίππου"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "τῶν ἐκ τῆς αὐτῆς …",
+      "translit": "τῶν ἐκ τῆς αὐτῆς …"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "πάντα τὰ ἐκφόρια τοῦ ἐνεσ",
+      "translit": "πάντα τὰ ἐκφόρια τοῦ ἐνεσ"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "τῶτος β ἔτους, ὑπὲρ ὧν",
+      "translit": "τῶτος β ἔτους, ὑπὲρ ὧν"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "γεωργῶι περὶ τὴν αὐτὴν",
+      "translit": "γεωργῶι περὶ τὴν αὐτὴν"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "ἀρουρῶν ιθ, καὶ ὑπερδεδα",
+      "translit": "ἀρουρῶν ιθ, καὶ ὑπερδεδα"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "πανηκότος πλήωι τῶν",
+      "translit": "πανηκότος πλήωι τῶν"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "ἐκφορίων μου ……",
+      "translit": "ἐκφορίων μου ……"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 14,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To the most godly and lordly strategos from Semtheus, son of Petosiris, of the village of Tekmou. I, Herakleides, son of Aristippus, of the same village, have paid in full the rent of the present 2nd year, for which I am cultivating about 19 arouras, and for which I have paid in full the rent of my land.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "To the most godly and lordly strategos from Semtheus, son of Petosiris, of the village of Tekmou. I, Herakleides, son of Aristippus, of the same village, have paid in full the rent of the present 2nd year, for which I am cultivating about 19 arouras, and for which I have paid in full the rent of my land.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

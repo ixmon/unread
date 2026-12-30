@@ -1,0 +1,110 @@
+{
+  "id": "tm:3569",
+  "file": "tm-3569",
+  "designation": "UPZ 2 168",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3569",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3569",
+    "ddb-hybrid": "upz;2;168",
+    "ddb-filename": "upz.2.168",
+    "ddb-perseus": "0245;2;168",
+    "hgv": "3569",
+    "publication": "UPZ 2 168",
+    "idp_file": "DDbDP/3/3569.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;168. TM 3569: https://papyri.info/hgv/3569",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;168. TM 3569: https://papyri.info/hgv/3569",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;168. TM 3569: https://papyri.info/hgv/3569",
+  "papyri_url": "https://papyri.info/ddbdp/upz;2;168",
+  "tm_url": "https://papyri.info/hgv/3569",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/upz;2;168",
+    "tm": "https://papyri.info/hgv/3569",
+    "trismegistos": "https://www.trismegistos.org/text/3569"
+  },
+  "greek": "Ἡρακλείδης ὁ παρʼ Ἀμμωνίου τοῦ πρὸς τῆι ἀναγραφῆι κεχρημάτικα ἔτους μθ Χοίαχ ιϛ.\nἔτους μθ Χοίαχ ιθ τέτακται ἐπὶ τὴν ἐν Διὸς πόλει τῆι Μεγάληι τράπεζαν, ἐφʼ ἧς Εἰρηναῖος, εἰς τὴν δεκάτην τοῦ ἐγκυκλίου κατὰ τὴν παρὰ Προίτου καὶ Ἁρυώθου διαγραφήν, ὑφʼ ἣν ὑπογράφει Ἀπολλώνιος ὁ ἀντιγραφεὺς, Ὧρος Ὥρου τέλος διαιρέσεως ἀπὸ οἰκίας περιειλημμένης\nκαὶ τῶν ἐν ταύτηι οἴκων ὠικοδομημένων καὶ δεδοκωμένων καὶ τεθυρωμένων ἐκ τοῦ ἀπὸ νότου καὶ βορρᾶ μέρους καὶ προστάδος καὶ αὐλῆς ἐκ τοῦ ἀπὸ λιβὸς μέρους καὶ τῶν συνκυρόντων πάντων τὸ ζ μέρος κατὰ τὴν ἐν τῆι διαιρέσει διαστολὴν ἐν τῶι\nἀπὸ νότου μέρει Διὸς πόλεως τῆς Μεγάλης ἀπὸ λιβὸς τοῦ Ἡρακλείους δρόμου, ἧς ἔθεντο αὐτῶι Χονοπρῆς Ἁρσιήσιος, Ἀμενώθης Τεεφίβιος, Ψενχῶσις Τεεφίβιος, Μεντομῆς Ἑριέως, Πανᾶς Πεχύτου, Νεχούθης ὁ μέγας Ἁσῶτος, χαλκοῦ ταλάντου α\nτέλος οὗ ἀλλαγὴ ἑξακοσίας γίνονται χ. Εἰρηναῖος τραπεζίτης.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Ἡρακλείδης ὁ παρʼ Ἀμμωνίου τοῦ πρὸς τῆι ἀναγραφῆι κεχρημάτικα ἔτους μθ Χοίαχ ιϛ.",
+      "translit": "Ἡρακλείδης ὁ παρʼ Ἀμμωνίου τοῦ πρὸς τῆι ἀναγραφῆι κεχρημάτικα ἔτους μθ Χοίαχ ιϛ."
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἔτους μθ Χοίαχ ιθ τέτακται ἐπὶ τὴν ἐν Διὸς πόλει τῆι Μεγάληι τράπεζαν, ἐφʼ ἧς Εἰρηναῖος, εἰς τὴν δεκάτην τοῦ ἐγκυκλίου κατὰ τὴν παρὰ Προίτου καὶ Ἁρυώθου διαγραφήν, ὑφʼ ἣν ὑπογράφει Ἀπολλώνιος ὁ ἀντιγραφεὺς, Ὧρος Ὥρου τέλος διαιρέσεως ἀπὸ οἰκίας περιειλημμένης",
+      "translit": "ἔτους μθ Χοίαχ ιθ τέτακται ἐπὶ τὴν ἐν Διὸς πόλει τῆι Μεγάληι τράπεζαν, ἐφʼ ἧς Εἰρηναῖος, εἰς τὴν δεκάτην τοῦ ἐγκυκλίου κατὰ τὴν παρὰ Προίτου καὶ Ἁρυώθου διαγραφήν, ὑφʼ ἣν ὑπογράφει Ἀπολλώνιος ὁ ἀντιγραφεὺς, Ὧρος Ὥρου τέλος διαιρέσεως ἀπὸ οἰκίας περιειλημμένης"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "καὶ τῶν ἐν ταύτηι οἴκων ὠικοδομημένων καὶ δεδοκωμένων καὶ τεθυρωμένων ἐκ τοῦ ἀπὸ νότου καὶ βορρᾶ μέρους καὶ προστάδος καὶ αὐλῆς ἐκ τοῦ ἀπὸ λιβὸς μέρους καὶ τῶν συνκυρόντων πάντων τὸ ζ μέρος κατὰ τὴν ἐν τῆι διαιρέσει διαστολὴν ἐν τῶι",
+      "translit": "καὶ τῶν ἐν ταύτηι οἴκων ὠικοδομημένων καὶ δεδοκωμένων καὶ τεθυρωμένων ἐκ τοῦ ἀπὸ νότου καὶ βορρᾶ μέρους καὶ προστάδος καὶ αὐλῆς ἐκ τοῦ ἀπὸ λιβὸς μέρους καὶ τῶν συνκυρόντων πάντων τὸ ζ μέρος κατὰ τὴν ἐν τῆι διαιρέσει διαστολὴν ἐν τῶι"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἀπὸ νότου μέρει Διὸς πόλεως τῆς Μεγάλης ἀπὸ λιβὸς τοῦ Ἡρακλείους δρόμου, ἧς ἔθεντο αὐτῶι Χονοπρῆς Ἁρσιήσιος, Ἀμενώθης Τεεφίβιος, Ψενχῶσις Τεεφίβιος, Μεντομῆς Ἑριέως, Πανᾶς Πεχύτου, Νεχούθης ὁ μέγας Ἁσῶτος, χαλκοῦ ταλάντου α",
+      "translit": "ἀπὸ νότου μέρει Διὸς πόλεως τῆς Μεγάλης ἀπὸ λιβὸς τοῦ Ἡρακλείους δρόμου, ἧς ἔθεντο αὐτῶι Χονοπρῆς Ἁρσιήσιος, Ἀμενώθης Τεεφίβιος, Ψενχῶσις Τεεφίβιος, Μεντομῆς Ἑριέως, Πανᾶς Πεχύτου, Νεχούθης ὁ μέγας Ἁσῶτος, χαλκοῦ ταλάντου α"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "τέλος οὗ ἀλλαγὴ ἑξακοσίας γίνονται χ. Εἰρηναῖος τραπεζίτης.",
+      "translit": "τέλος οὗ ἀλλαγὴ ἑξακοσίας γίνονται χ. Εἰρηναῖος τραπεζίτης."
+    }
+  ],
+  "content_lines": 5,
+  "machine_chunks": [
+    {
+      "chunk_idx": 1,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "From the southern quarter of Diospolis Magna, from the west of the Heraclian racecourse, which they assigned to him, Chonopres, son of Harseis, A[m]enothes, son of Teephibis, Psenchosis, son of Teephibis, Mentom[es], son of Herieus, Panas, son of Pechytus, Nechothes, son of Hasos, one talent of bronze, 600 drachmae in total. Eirenaios, banker.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "From the southern quarter of Diospolis Magna, from the west of the Heraclian racecourse, which they assigned to him, Chonopres, son of Harseis, A[m]enothes, son of Teephibis, Psenchosis, son of Teephibis, Mentom[es], son of Herieus, Panas, son of Pechytus, Nechothes, son of Hasos, one talent of bronze, 600 drachmae in total. Eirenaios, banker.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 2,
+  "chunks_missing": 1,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

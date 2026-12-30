@@ -147,6 +147,14 @@ def main() -> None:
         fail(f"{len(report['mt_texts'])} texts with machine English > policy cap {me_pol['max_texts']}")
     (dd / "texts" / "manifest.json").write_text(json.dumps(shipped, ensure_ascii=False, separators=(",", ":")))
 
+    greek = DATA / "greek"
+    if greek.is_dir() and (greek / "catalog.json").is_file():
+        copy_tree(greek, dd / "greek")
+        gcat = json.loads((greek / "catalog.json").read_text())
+        for it in gcat.get("items", []):
+            if any(k in it for k in ("english", "lines", "atf", "greek")):
+                fail(f"greek catalog item {it['id']} carries text; catalog must stay metadata-only")
+
     # curated pages: ATF only where allowed; count machine English shown there
     cur = json.loads((WEB / "data-curated" / "curated.json").read_text())
     report["curated"] = []

@@ -1,0 +1,98 @@
+{
+  "id": "tm:4082",
+  "file": "tm-4082",
+  "designation": "SB 16 12336",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4082",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4082",
+    "ddb-hybrid": "sb;16;12336",
+    "ddb-filename": "sb.16.12336",
+    "ddb-perseus": "0239;16;12336",
+    "hgv": "4082",
+    "publication": "SB 16 12336",
+    "idp_file": "DDbDP/4/4082.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12336. TM 4082: https://papyri.info/hgv/4082",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12336. TM 4082: https://papyri.info/hgv/4082",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12336. TM 4082: https://papyri.info/hgv/4082",
+  "papyri_url": "https://papyri.info/ddbdp/sb;16;12336",
+  "tm_url": "https://papyri.info/hgv/4082",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/sb;16;12336",
+    "tm": "https://papyri.info/hgv/4082",
+    "trismegistos": "https://www.trismegistos.org/text/4082"
+  },
+  "greek": "Ἁρθώτης Ὥρου\nγίνονται τξβ\nμητρὸς Θαμούνιος",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Ἁρθώτης Ὥρου",
+      "translit": "Ἁρθώτης Ὥρου"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "γίνονται τξβ",
+      "translit": "γίνονται τξβ"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "μητρὸς Θαμούνιος",
+      "translit": "μητρὸς Θαμούνιος"
+    }
+  ],
+  "content_lines": 3,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Harthotes, son of Horos, total: 762. His mother is Thamounis.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Harthotes, son of Horos, total: 762. His mother is Thamounis.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

@@ -1,0 +1,110 @@
+{
+  "id": "tm:4391",
+  "file": "tm-4391",
+  "designation": "SB 12 11060",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4391",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4391",
+    "ddb-hybrid": "sb;12;11060",
+    "ddb-filename": "sb.12.11060",
+    "ddb-perseus": "0239;12;11060",
+    "hgv": "4391",
+    "publication": "SB 12 11060",
+    "idp_file": "DDbDP/4/4391.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;12;11060. TM 4391: https://papyri.info/hgv/4391",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;12;11060. TM 4391: https://papyri.info/hgv/4391",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;12;11060. TM 4391: https://papyri.info/hgv/4391",
+  "papyri_url": "https://papyri.info/ddbdp/sb;12;11060",
+  "tm_url": "https://papyri.info/hgv/4391",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/sb;12;11060",
+    "tm": "https://papyri.info/hgv/4391",
+    "trismegistos": "https://www.trismegistos.org/text/4391"
+  },
+  "greek": "…………… ἐὰν μή τι βασιλικὸν κώλυμα γέ\nνηται. ἡ δὲ συγγραφὴ ἥδε κυρία ἔστω οὗ ἂν ἐπιφέρηται.\nμάρτυρες· Φ… Πέρ\nσης ?, Θεόχρηστος …\nοἱ ἓξ τῶν Ζωίλου ἰδιῶται",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…………… ἐὰν μή τι βασιλικὸν κώλυμα γέ",
+      "translit": "…………… ἐὰν μή τι βασιλικὸν κώλυμα γέ"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "νηται. ἡ δὲ συγγραφὴ ἥδε κυρία ἔστω οὗ ἂν ἐπιφέρηται.",
+      "translit": "νηται. ἡ δὲ συγγραφὴ ἥδε κυρία ἔστω οὗ ἂν ἐπιφέρηται."
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "μάρτυρες· Φ… Πέρ",
+      "translit": "μάρτυρες· Φ… Πέρ"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "σης ?, Θεόχρηστος …",
+      "translit": "σης ?, Θεόχρηστος …"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "οἱ ἓξ τῶν Ζωίλου ἰδιῶται",
+      "translit": "οἱ ἓξ τῶν Ζωίλου ἰδιῶται"
+    }
+  ],
+  "content_lines": 5,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... if no royal objection arises. This contract shall be valid wherever it is presented. Witnesses: Ph... son of Perses, Theochrestos ... the six private individuals of Zoilos.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "... if no royal objection arises. This contract shall be valid wherever it is presented. Witnesses: Ph... son of Perses, Theochrestos ... the six private individuals of Zoilos.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

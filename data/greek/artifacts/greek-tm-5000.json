@@ -1,0 +1,277 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5000",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5000",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;10;1957",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.10.1957",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;10;1957",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5000",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 10 1957",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1957. TM 5000: https://papyri.info/hgv/5000",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5000",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Βασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπιφανῶν ἔτους\nπέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ Ἀλεξάνδρου καὶ θεῶν Ἀδελφῶν\nκαὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως\nΠτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου Βερενίκης Εὐεργέτιδος κανηφόρου\nἈρσινόης Φιλαδέλφου ἱερείας Ἀρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ\nμηνὸς Ἀρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ Ἀρσινοίτου νομοῦ. ἐμίσ\nθωσεν Δημήτριος Νικάνορος φυλακίτης δεκάρουρος Φυλακιτικῆς νήσου\nΒασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπι\nφανῶν ἔτους πέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ\nἈλεξάνδρου καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων\nκαὶ θεῶν Ἐπιφανῶν καὶ Βασιλέως Πτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου\nΒερενίκης Εὐεργέτιδος κανηφόρου Ἀρσινόης Φιλαδέλφου ἱερείας\nἈρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ μηνὸς\nἈρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ\nἈρσινοίτου νομοῦ. ἐμίσθωσεν Δημήτριος Νικάνορος φυλακίτης\nδεκάρουρος Φυλακιτικῆς νήσου\nπερὶ τὸ Πτεροφόρου ἐποίκιον …\nΠτολεμαίῳ Ἀριστοκλέους …\n… χαλκοῦ νομίσματος\n…\nΔημητρίου Νικολάου …\nΠτολεμαίου …ριλάου …",
+        "sha256": "8fa99328d9851371263474df83637d2f453dd326858cfdbc8d93eedc8dc28837",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1957. TM 5000: https://papyri.info/hgv/5000",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Βασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπιφανῶν ἔτους",
+          "atf": "Βασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπιφανῶν ἔτους"
+        },
+        {
+          "id": "l0002",
+          "translit": "πέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ Ἀλεξάνδρου καὶ θεῶν Ἀδελφῶν",
+          "atf": "πέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ Ἀλεξάνδρου καὶ θεῶν Ἀδελφῶν"
+        },
+        {
+          "id": "l0003",
+          "translit": "καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως",
+          "atf": "καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως"
+        },
+        {
+          "id": "l0004",
+          "translit": "Πτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου Βερενίκης Εὐεργέτιδος κανηφόρου",
+          "atf": "Πτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου Βερενίκης Εὐεργέτιδος κανηφόρου"
+        },
+        {
+          "id": "l0005",
+          "translit": "Ἀρσινόης Φιλαδέλφου ἱερείας Ἀρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ",
+          "atf": "Ἀρσινόης Φιλαδέλφου ἱερείας Ἀρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ"
+        },
+        {
+          "id": "l0006",
+          "translit": "μηνὸς Ἀρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ Ἀρσινοίτου νομοῦ. ἐμίσ",
+          "atf": "μηνὸς Ἀρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ Ἀρσινοίτου νομοῦ. ἐμίσ"
+        },
+        {
+          "id": "l0007",
+          "translit": "θωσεν Δημήτριος Νικάνορος φυλακίτης δεκάρουρος Φυλακιτικῆς νήσου",
+          "atf": "θωσεν Δημήτριος Νικάνορος φυλακίτης δεκάρουρος Φυλακιτικῆς νήσου"
+        },
+        {
+          "id": "l0008",
+          "translit": "Βασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπι",
+          "atf": "Βασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπι"
+        },
+        {
+          "id": "l0009",
+          "translit": "φανῶν ἔτους πέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ",
+          "atf": "φανῶν ἔτους πέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ"
+        },
+        {
+          "id": "l0010",
+          "translit": "Ἀλεξάνδρου καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων",
+          "atf": "Ἀλεξάνδρου καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων"
+        },
+        {
+          "id": "l0011",
+          "translit": "καὶ θεῶν Ἐπιφανῶν καὶ Βασιλέως Πτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου",
+          "atf": "καὶ θεῶν Ἐπιφανῶν καὶ Βασιλέως Πτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου"
+        },
+        {
+          "id": "l0012",
+          "translit": "Βερενίκης Εὐεργέτιδος κανηφόρου Ἀρσινόης Φιλαδέλφου ἱερείας",
+          "atf": "Βερενίκης Εὐεργέτιδος κανηφόρου Ἀρσινόης Φιλαδέλφου ἱερείας"
+        },
+        {
+          "id": "l0013",
+          "translit": "Ἀρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ μηνὸς",
+          "atf": "Ἀρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ μηνὸς"
+        },
+        {
+          "id": "l0014",
+          "translit": "Ἀρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ",
+          "atf": "Ἀρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ"
+        },
+        {
+          "id": "l0015",
+          "translit": "Ἀρσινοίτου νομοῦ. ἐμίσθωσεν Δημήτριος Νικάνορος φυλακίτης",
+          "atf": "Ἀρσινοίτου νομοῦ. ἐμίσθωσεν Δημήτριος Νικάνορος φυλακίτης"
+        },
+        {
+          "id": "l0016",
+          "translit": "δεκάρουρος Φυλακιτικῆς νήσου",
+          "atf": "δεκάρουρος Φυλακιτικῆς νήσου"
+        },
+        {
+          "id": "l0017",
+          "translit": "περὶ τὸ Πτεροφόρου ἐποίκιον …",
+          "atf": "περὶ τὸ Πτεροφόρου ἐποίκιον …"
+        },
+        {
+          "id": "l0018",
+          "translit": "Πτολεμαίῳ Ἀριστοκλέους …",
+          "atf": "Πτολεμαίῳ Ἀριστοκλέους …"
+        },
+        {
+          "id": "l0019",
+          "translit": "… χαλκοῦ νομίσματος",
+          "atf": "… χαλκοῦ νομίσματος"
+        },
+        {
+          "id": "l0020",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0021",
+          "translit": "Δημητρίου Νικολάου …",
+          "atf": "Δημητρίου Νικολάου …"
+        },
+        {
+          "id": "l0022",
+          "translit": "Πτολεμαίου …ριλάου …",
+          "atf": "Πτολεμαίου …ριλάου …"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1957. TM 5000: https://papyri.info/hgv/5000",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "partial",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1957. TM 5000: https://papyri.info/hgv/5000",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022"
+              ],
+              "text": "In the fifth year of the reign of Ptolemy son of Ptolemy and Cleopatra, the gods Epiphani, in the month Artemisios, on the seventh day Hathyr, in the Arsinoite nome. Demetrios son of Nikanor, guard of the decurion of the guard of the island of Phylakitikos, leased to me,"
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "8fa99328d9851371263474df83637d2f453dd326858cfdbc8d93eedc8dc28837",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "1012f2e1db9261b3786fbb7699e2a82b4e0e7aefb75ca8e3c0a3b29b878714d6",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5000",
+      "url": "https://papyri.info/hgv/5000"
+    }
+  ]
+}

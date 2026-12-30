@@ -1,0 +1,248 @@
+{
+  "id": "tm:3510",
+  "file": "tm-3510",
+  "designation": "UPZ 1 118",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3510",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3510",
+    "ddb-hybrid": "upz;1;118",
+    "ddb-filename": "upz.1.118",
+    "ddb-perseus": "0245;1;118",
+    "hgv": "3510",
+    "publication": "UPZ 1 118",
+    "idp_file": "DDbDP/3/3510.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;118. TM 3510: https://papyri.info/hgv/3510",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;118. TM 3510: https://papyri.info/hgv/3510",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;118. TM 3510: https://papyri.info/hgv/3510",
+  "papyri_url": "https://papyri.info/ddbdp/upz;1;118",
+  "tm_url": "https://papyri.info/hgv/3510",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/upz;1;118",
+    "tm": "https://papyri.info/hgv/3510",
+    "trismegistos": "https://www.trismegistos.org/text/3510"
+  },
+  "greek": "τῶι ἐν Μέμφει ξενικῶν πράκτορι. τῆς γεγενημένης ὑπογραφῆς ὑπόκειται\nτὸ ἀντίγραφον. ἐπιτελεσθήτω οὖν καθὼς συνκέκριται.\nἔτους λδ Τῦβι ιε.\nἔτους λδ Τῦβι ε ἐν Μέμφει τοῦ Μεμφίτου χρηματισταὶ τῶν τὰς βασιλικὰς Ἀλέξανδρος\nἈλεξάνδρου Φιλομητόρειος, ηρακλείδης Ἡρακλείδου Θεσμοφόριος, Σωγένης Σωγένους\nΚοινεὺς οἱ τὰ βασιλικὰ καὶ προσοδικὰ καὶ ἰδιωτικὰ κρίνοντες.\nκαταστάντος Χονούφιος τοῦ Πετήσιος, τοῦ δὲ προσκεκλημένου Ψινταέους οὐχου… ὑπακούσαντος\nδιὰ πλειόνων ὁ Χονοῦφιςχονουφιος δεδώκει ἐντεύξεως ἐσήμανεν δεδανεικέναι τῶι εὐθυνο\nμένωι κατὰ συγγραφὴν τροφῖτιν τὴν ἀναγραφεῖσαν διὰ τοῦ γραφίου ἀργυρίου δραχμὰς φ ἐπὶ τῆι ἐξονομαζο\nμένηι Θαυῆτι τῆι καὶ Ἀσκληπιάδι εἰς τὸ χορηγεῖν ταύτηι καθʼ ἔτος ὀλυρῶν ἀρτάβας ξ καὶ ἀργυρίου δραχμὰς οβ\nσυνευδοκησάσης τῆς τε τοῦ Ψινταέους γυναικὸς Θαυῆτος καὶ τοῦ ἀμφοτέρων υἱοῦ Ζμανρέους,\nπροσδιασταλέντος τὰ ὑπάρχοντα αὐτῶν ὑποκεῖσθαι πρὸς τὸ δίκαιον τῆς συγγραφῆς , διά τε τοῦτο καὶ\nἠξιώκει ἐκτεῖσαι αὐτὸν τὰς προκειμένας ἀργυρίου δραχμὰς φ καὶ ἐτῶν δ τὰς συναγομένας ὀλυρῶν ἀρτάβας σμ\nὡς τῆς ἀρτάβης ἀργυρίου δραχμὰς β τὰς δὲ πάσας ἀργυρίου δραχμὰς Ασξη, βλαβέων δὲ καὶ δαπανημάτων χαλκοῦ τάλαντα ε, καὶ ἐὰν\nμὴ ἀπαντήσῃ ἐπὶ τὸ κριτήριον, ἐπισταλῆναι τῶι τῶν ξενικῶν πράκτορι συντελεῖν αὐτῶι\nτὴν πρᾶξιν τῶν προκειμένων κεφαλαίων. τὰ μὲν τῆς ἐνκλήσεως εἰς ἐπίγνωσιν ἦκτο\nτῶι Ψινταεῖ ἕνεκα τοῦ κεκομίσθαι τὸ ἀντίγραφον τῆς ἐντεύξεως ἐνωπίωι διὰ τοῦ\nἀπὸ τοῦ κριτηρίου ὑπηρέτου. τῶν δὲ κατʼ αὐτοὺς προτεθέντων καὶ ἄλλοτε μὲν καὶ τῆι β\nτοῦ προκειμένου μηνὸς καὶ μηδʼ οὕτως ὑπακούσαντος τοῦ Ψινταέους, προσεκέκλητο\nκαὶ διὰ πρ…………ρε…εν… παραγίνεσθαι αὐτὸν ἐπὶ τὸ κριτήριον τῆι\nἐνεστώσηι ἢ συνχωρηθησεσαι τῶι Χονούφει τὸ ἀξίωμα. κατακολουθήσαντες τοῖς\nπροδιειλεγμένοις καὶ καλῶς ἔχειν ἡγούμενοι τὴν ἁρμόζουσαν τοῖς ἐνεστηκόσι ἐπακο\nλουθῆσαι οἰκονομίαν, συνεκρίναμεν ἐπικεχωρῆσθαι τῶι ἐντετευχότι τὸ ἀξίωμα καὶ\nγραφῆναι τῶι σημαινομένωι πράκτορι συντελεῖν αὐτῶι τὴν πρᾶξιν τῶν κατε…μένων κεφαλαίων\nκαὶ ὧν ὑπερβάλλει.\nἈρτεμίδωρος. διʼ εἰσαγωγέως Ἀρτεμιδώρου ………\nἀνέγνωσται.\nτῶι ἐν Μέμφει ξενικῶν πράκτορι.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "τῶι ἐν Μέμφει ξενικῶν πράκτορι. τῆς γεγενημένης ὑπογραφῆς ὑπόκειται",
+      "translit": "τῶι ἐν Μέμφει ξενικῶν πράκτορι. τῆς γεγενημένης ὑπογραφῆς ὑπόκειται"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "τὸ ἀντίγραφον. ἐπιτελεσθήτω οὖν καθὼς συνκέκριται.",
+      "translit": "τὸ ἀντίγραφον. ἐπιτελεσθήτω οὖν καθὼς συνκέκριται."
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἔτους λδ Τῦβι ιε.",
+      "translit": "ἔτους λδ Τῦβι ιε."
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἔτους λδ Τῦβι ε ἐν Μέμφει τοῦ Μεμφίτου χρηματισταὶ τῶν τὰς βασιλικὰς Ἀλέξανδρος",
+      "translit": "ἔτους λδ Τῦβι ε ἐν Μέμφει τοῦ Μεμφίτου χρηματισταὶ τῶν τὰς βασιλικὰς Ἀλέξανδρος"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Ἀλεξάνδρου Φιλομητόρειος, ηρακλείδης Ἡρακλείδου Θεσμοφόριος, Σωγένης Σωγένους",
+      "translit": "Ἀλεξάνδρου Φιλομητόρειος, ηρακλείδης Ἡρακλείδου Θεσμοφόριος, Σωγένης Σωγένους"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Κοινεὺς οἱ τὰ βασιλικὰ καὶ προσοδικὰ καὶ ἰδιωτικὰ κρίνοντες.",
+      "translit": "Κοινεὺς οἱ τὰ βασιλικὰ καὶ προσοδικὰ καὶ ἰδιωτικὰ κρίνοντες."
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "καταστάντος Χονούφιος τοῦ Πετήσιος, τοῦ δὲ προσκεκλημένου Ψινταέους οὐχου… ὑπακούσαντος",
+      "translit": "καταστάντος Χονούφιος τοῦ Πετήσιος, τοῦ δὲ προσκεκλημένου Ψινταέους οὐχου… ὑπακούσαντος"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "διὰ πλειόνων ὁ Χονοῦφιςχονουφιος δεδώκει ἐντεύξεως ἐσήμανεν δεδανεικέναι τῶι εὐθυνο",
+      "translit": "διὰ πλειόνων ὁ Χονοῦφιςχονουφιος δεδώκει ἐντεύξεως ἐσήμανεν δεδανεικέναι τῶι εὐθυνο"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "μένωι κατὰ συγγραφὴν τροφῖτιν τὴν ἀναγραφεῖσαν διὰ τοῦ γραφίου ἀργυρίου δραχμὰς φ ἐπὶ τῆι ἐξονομαζο",
+      "translit": "μένωι κατὰ συγγραφὴν τροφῖτιν τὴν ἀναγραφεῖσαν διὰ τοῦ γραφίου ἀργυρίου δραχμὰς φ ἐπὶ τῆι ἐξονομαζο"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "μένηι Θαυῆτι τῆι καὶ Ἀσκληπιάδι εἰς τὸ χορηγεῖν ταύτηι καθʼ ἔτος ὀλυρῶν ἀρτάβας ξ καὶ ἀργυρίου δραχμὰς οβ",
+      "translit": "μένηι Θαυῆτι τῆι καὶ Ἀσκληπιάδι εἰς τὸ χορηγεῖν ταύτηι καθʼ ἔτος ὀλυρῶν ἀρτάβας ξ καὶ ἀργυρίου δραχμὰς οβ"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "συνευδοκησάσης τῆς τε τοῦ Ψινταέους γυναικὸς Θαυῆτος καὶ τοῦ ἀμφοτέρων υἱοῦ Ζμανρέους,",
+      "translit": "συνευδοκησάσης τῆς τε τοῦ Ψινταέους γυναικὸς Θαυῆτος καὶ τοῦ ἀμφοτέρων υἱοῦ Ζμανρέους,"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "προσδιασταλέντος τὰ ὑπάρχοντα αὐτῶν ὑποκεῖσθαι πρὸς τὸ δίκαιον τῆς συγγραφῆς , διά τε τοῦτο καὶ",
+      "translit": "προσδιασταλέντος τὰ ὑπάρχοντα αὐτῶν ὑποκεῖσθαι πρὸς τὸ δίκαιον τῆς συγγραφῆς , διά τε τοῦτο καὶ"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "ἠξιώκει ἐκτεῖσαι αὐτὸν τὰς προκειμένας ἀργυρίου δραχμὰς φ καὶ ἐτῶν δ τὰς συναγομένας ὀλυρῶν ἀρτάβας σμ",
+      "translit": "ἠξιώκει ἐκτεῖσαι αὐτὸν τὰς προκειμένας ἀργυρίου δραχμὰς φ καὶ ἐτῶν δ τὰς συναγομένας ὀλυρῶν ἀρτάβας σμ"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "ὡς τῆς ἀρτάβης ἀργυρίου δραχμὰς β τὰς δὲ πάσας ἀργυρίου δραχμὰς Ασξη, βλαβέων δὲ καὶ δαπανημάτων χαλκοῦ τάλαντα ε, καὶ ἐὰν",
+      "translit": "ὡς τῆς ἀρτάβης ἀργυρίου δραχμὰς β τὰς δὲ πάσας ἀργυρίου δραχμὰς Ασξη, βλαβέων δὲ καὶ δαπανημάτων χαλκοῦ τάλαντα ε, καὶ ἐὰν"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "μὴ ἀπαντήσῃ ἐπὶ τὸ κριτήριον, ἐπισταλῆναι τῶι τῶν ξενικῶν πράκτορι συντελεῖν αὐτῶι",
+      "translit": "μὴ ἀπαντήσῃ ἐπὶ τὸ κριτήριον, ἐπισταλῆναι τῶι τῶν ξενικῶν πράκτορι συντελεῖν αὐτῶι"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "τὴν πρᾶξιν τῶν προκειμένων κεφαλαίων. τὰ μὲν τῆς ἐνκλήσεως εἰς ἐπίγνωσιν ἦκτο",
+      "translit": "τὴν πρᾶξιν τῶν προκειμένων κεφαλαίων. τὰ μὲν τῆς ἐνκλήσεως εἰς ἐπίγνωσιν ἦκτο"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "τῶι Ψινταεῖ ἕνεκα τοῦ κεκομίσθαι τὸ ἀντίγραφον τῆς ἐντεύξεως ἐνωπίωι διὰ τοῦ",
+      "translit": "τῶι Ψινταεῖ ἕνεκα τοῦ κεκομίσθαι τὸ ἀντίγραφον τῆς ἐντεύξεως ἐνωπίωι διὰ τοῦ"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "ἀπὸ τοῦ κριτηρίου ὑπηρέτου. τῶν δὲ κατʼ αὐτοὺς προτεθέντων καὶ ἄλλοτε μὲν καὶ τῆι β",
+      "translit": "ἀπὸ τοῦ κριτηρίου ὑπηρέτου. τῶν δὲ κατʼ αὐτοὺς προτεθέντων καὶ ἄλλοτε μὲν καὶ τῆι β"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "τοῦ προκειμένου μηνὸς καὶ μηδʼ οὕτως ὑπακούσαντος τοῦ Ψινταέους, προσεκέκλητο",
+      "translit": "τοῦ προκειμένου μηνὸς καὶ μηδʼ οὕτως ὑπακούσαντος τοῦ Ψινταέους, προσεκέκλητο"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "καὶ διὰ πρ…………ρε…εν… παραγίνεσθαι αὐτὸν ἐπὶ τὸ κριτήριον τῆι",
+      "translit": "καὶ διὰ πρ…………ρε…εν… παραγίνεσθαι αὐτὸν ἐπὶ τὸ κριτήριον τῆι"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "ἐνεστώσηι ἢ συνχωρηθησεσαι τῶι Χονούφει τὸ ἀξίωμα. κατακολουθήσαντες τοῖς",
+      "translit": "ἐνεστώσηι ἢ συνχωρηθησεσαι τῶι Χονούφει τὸ ἀξίωμα. κατακολουθήσαντες τοῖς"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "προδιειλεγμένοις καὶ καλῶς ἔχειν ἡγούμενοι τὴν ἁρμόζουσαν τοῖς ἐνεστηκόσι ἐπακο",
+      "translit": "προδιειλεγμένοις καὶ καλῶς ἔχειν ἡγούμενοι τὴν ἁρμόζουσαν τοῖς ἐνεστηκόσι ἐπακο"
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "λουθῆσαι οἰκονομίαν, συνεκρίναμεν ἐπικεχωρῆσθαι τῶι ἐντετευχότι τὸ ἀξίωμα καὶ",
+      "translit": "λουθῆσαι οἰκονομίαν, συνεκρίναμεν ἐπικεχωρῆσθαι τῶι ἐντετευχότι τὸ ἀξίωμα καὶ"
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "γραφῆναι τῶι σημαινομένωι πράκτορι συντελεῖν αὐτῶι τὴν πρᾶξιν τῶν κατε…μένων κεφαλαίων",
+      "translit": "γραφῆναι τῶι σημαινομένωι πράκτορι συντελεῖν αὐτῶι τὴν πρᾶξιν τῶν κατε…μένων κεφαλαίων"
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "καὶ ὧν ὑπερβάλλει.",
+      "translit": "καὶ ὧν ὑπερβάλλει."
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "Ἀρτεμίδωρος. διʼ εἰσαγωγέως Ἀρτεμιδώρου ………",
+      "translit": "Ἀρτεμίδωρος. διʼ εἰσαγωγέως Ἀρτεμιδώρου ………"
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "ἀνέγνωσται.",
+      "translit": "ἀνέγνωσται."
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "τῶι ἐν Μέμφει ξενικῶν πράκτορι.",
+      "translit": "τῶι ἐν Μέμφει ξενικῶν πράκτορι."
+    }
+  ],
+  "content_lines": 28,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 4,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To the collector of foreign taxes at Memphis. The copy of the written contract is attached. Let it, therefore, be executed as aforesaid. Date. The agents of the royal revenue of the Memphite nome, Alexander, son of Alexander, Philometorius, Heraclides, son of Heraclides, Thesmophorius, Sogenes, son of Sogenes, Coineus, who are the judges of the royal, revenue, and private causes, having received a petition from Chonophis, son of Petesius, and from the person summoned, Psintaeus, who did not appear, Chonophis has given a receipt and has declared that he has lent to the person liable to account, according to a written contract, the sum of 200 silver drachmae, as aforesaid,",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "To the collector of foreign taxes at Memphis. The copy of the written contract is attached. Let it, therefore, be executed as aforesaid. Date. The agents of the royal revenue of the Memphite nome, Alexander, son of Alexander, Philometorius, Heraclides, son of Heraclides, Thesmophorius, Sogenes, son of Sogenes, Coineus, who are the judges of the royal, revenue, and private causes, having received a petition from Chonophis, son of Petesius, and from the person summoned, Psintaeus, who did not appear, Chonophis has given a receipt and has declared that he has lent to the person liable to account, according to a written contract, the sum of 200 silver drachmae, as aforesaid,",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 4,
+  "chunks_missing": 3,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

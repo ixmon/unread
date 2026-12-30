@@ -1,0 +1,235 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3348",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3348",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;73",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.73",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;73",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3348",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 73",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;73. TM 3348: https://papyri.info/hgv/3348",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3348",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι χαίρειν Σπερχίδης με…\nΠετοσούχου. μεμισθωμένουυπομεμισθωμενου γάρ μου π…\nπροειρημένην κώμην, ἣν κατέσπειρα σικύωι …\nἐκφόρια καὶ σύμβολον ἀποχῆς ἔχοντος ε……\nεἰς τὸ σικυήρατον μετʼ ἄλλων τινῶν ε…\nαὐτοῦ οὐθένα λόγον ποιησάμενοι δης…\nἐμοῦ δὲ βο…… τά τε σοῦ … βασιλεῦ κα…\nοὕτως ἀφῆκέν με ἐν τῆι κώμηι. ταῦτα δὲ ἔπραξεν …\nδέομαι οὖν σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατηγῶι γράψαι …\nτεταγμένωι ἐν τῆι Θεμίστου μερίδι ἀποστεῖλαι …\nγενέσθαι μοι τὸ δίκαιον καθότι ἂν Διοφάνης συγκρίνηι …\nΔιοσκουρίδει. μάλιστα μὲν διάλυσον αὐτούς· εἰ δὲ μή, πρὸς ἡμᾶς ἀπόστειλον ὅπως ἐπισκεψώμεθα.\nἔτους κε, Λώιου κϛ, Χοίαχ ιγ.\nΣπερχίδης πρὸς Πετεσοῦχον\nπερὶ Α δραχμῶν ὕβρεως.",
+        "sha256": "086bd564cee43650059f7d44109423bc12292105e859462ea0c8cb8da2bb5a0f",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;73. TM 3348: https://papyri.info/hgv/3348",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Σπερχίδης με…",
+          "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Σπερχίδης με…"
+        },
+        {
+          "id": "l0002",
+          "translit": "Πετοσούχου. μεμισθωμένουυπομεμισθωμενου γάρ μου π…",
+          "atf": "Πετοσούχου. μεμισθωμένουυπομεμισθωμενου γάρ μου π…"
+        },
+        {
+          "id": "l0003",
+          "translit": "προειρημένην κώμην, ἣν κατέσπειρα σικύωι …",
+          "atf": "προειρημένην κώμην, ἣν κατέσπειρα σικύωι …"
+        },
+        {
+          "id": "l0004",
+          "translit": "ἐκφόρια καὶ σύμβολον ἀποχῆς ἔχοντος ε……",
+          "atf": "ἐκφόρια καὶ σύμβολον ἀποχῆς ἔχοντος ε……"
+        },
+        {
+          "id": "l0005",
+          "translit": "εἰς τὸ σικυήρατον μετʼ ἄλλων τινῶν ε…",
+          "atf": "εἰς τὸ σικυήρατον μετʼ ἄλλων τινῶν ε…"
+        },
+        {
+          "id": "l0006",
+          "translit": "αὐτοῦ οὐθένα λόγον ποιησάμενοι δης…",
+          "atf": "αὐτοῦ οὐθένα λόγον ποιησάμενοι δης…"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἐμοῦ δὲ βο…… τά τε σοῦ … βασιλεῦ κα…",
+          "atf": "ἐμοῦ δὲ βο…… τά τε σοῦ … βασιλεῦ κα…"
+        },
+        {
+          "id": "l0008",
+          "translit": "οὕτως ἀφῆκέν με ἐν τῆι κώμηι. ταῦτα δὲ ἔπραξεν …",
+          "atf": "οὕτως ἀφῆκέν με ἐν τῆι κώμηι. ταῦτα δὲ ἔπραξεν …"
+        },
+        {
+          "id": "l0009",
+          "translit": "δέομαι οὖν σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατηγῶι γράψαι …",
+          "atf": "δέομαι οὖν σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατηγῶι γράψαι …"
+        },
+        {
+          "id": "l0010",
+          "translit": "τεταγμένωι ἐν τῆι Θεμίστου μερίδι ἀποστεῖλαι …",
+          "atf": "τεταγμένωι ἐν τῆι Θεμίστου μερίδι ἀποστεῖλαι …"
+        },
+        {
+          "id": "l0011",
+          "translit": "γενέσθαι μοι τὸ δίκαιον καθότι ἂν Διοφάνης συγκρίνηι …",
+          "atf": "γενέσθαι μοι τὸ δίκαιον καθότι ἂν Διοφάνης συγκρίνηι …"
+        },
+        {
+          "id": "l0012",
+          "translit": "Διοσκουρίδει. μάλιστα μὲν διάλυσον αὐτούς· εἰ δὲ μή, πρὸς ἡμᾶς ἀπόστειλον ὅπως ἐπισκεψώμεθα.",
+          "atf": "Διοσκουρίδει. μάλιστα μὲν διάλυσον αὐτούς· εἰ δὲ μή, πρὸς ἡμᾶς ἀπόστειλον ὅπως ἐπισκεψώμεθα."
+        },
+        {
+          "id": "l0013",
+          "translit": "ἔτους κε, Λώιου κϛ, Χοίαχ ιγ.",
+          "atf": "ἔτους κε, Λώιου κϛ, Χοίαχ ιγ."
+        },
+        {
+          "id": "l0014",
+          "translit": "Σπερχίδης πρὸς Πετεσοῦχον",
+          "atf": "Σπερχίδης πρὸς Πετεσοῦχον"
+        },
+        {
+          "id": "l0015",
+          "translit": "περὶ Α δραχμῶν ὕβρεως.",
+          "atf": "περὶ Α δραχμῶν ὕβρεως."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;73. TM 3348: https://papyri.info/hgv/3348",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;73. TM 3348: https://papyri.info/hgv/3348",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015"
+              ],
+              "text": "To Ptolemy, king, greeting. Sperchides, son of Petesouchus, has leased to me the aforesaid village, which I sowed with sicus ... and has received rent and a receipt for the sicus from ... with other persons ... and has made no account of me ... and you, O king ... so that I have been released in the village. He has done this ... I therefore beg you, O king, to order Diophanes, the strategus, to write ... and to send ... so that justice may be done to me, as Diophanes may decide ... to Dioscuris. Above all, please to settle the matter; if not, please to send to us so that we may make an investigation. The 25th year, Louis 26, Choiak 13. Sperchides against Petesouchus concerning 1000 drachmae for outrage."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "086bd564cee43650059f7d44109423bc12292105e859462ea0c8cb8da2bb5a0f",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "b711f6ab116a207a3421ffe1e54e2d5644abe707fd3a3fb5c2b543ae44fc7fe1",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3348",
+      "url": "https://papyri.info/hgv/3348"
+    }
+  ]
+}

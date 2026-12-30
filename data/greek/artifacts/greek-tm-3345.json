@@ -1,0 +1,271 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3345",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3345",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;70",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.70",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;70",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3345",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 70",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;70. TM 3345: https://papyri.info/hgv/3345",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3345",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι χαίρειν Πτολεμαῖος, Μακεδὼν τ…… ἀδικοῦμαι\nὑπὸ Ὥρου ἰσιονόμου καὶ Θοτορταίου καὶ Παθει… καὶ Παλουτ…… κατοικούντων ……ν…… Ἀρσι\nνοίτου νομοῦ. τηρήσαντές με τῆι γ τοῦ …εμι…\nὅρκον ευ…ας……οτει…\nνεμομ…ην συνδιώξαντες α…εχο……\nπικοῖς δι…… ἐνευροκόπησαν ταῦτα …των…\nπαραπορευομένοις τισὶν εἰς τὰ Ὀξόρυγχα ἔδωκαν …κόψαι τη……μνι…ν…\nἐν τῶι πεδίωι· ὕστερον δὲ αὐτὴν εὕρομεν ὑπὸ τῶν κυνῶν καὶ τῶν κοράκων διαβεβρωμένην,\nἣν καὶ τοῖς φυλακίταις καὶ ἄλλοις πλέοσιν ἐπεδείξαμεν. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δοκεῖ,\nπροστάξαι Διοφάνει τῶι στρατηγῶι γράψαι Μοσχίωνι τῶι ἐν Ὀξορύγχοις ἐπιστάτηι ἀποστεῖ\nλαι τοὺς ἐγκεκλημένους ὑπό μου πρὸς αὐτόν, ἵνα ἐπισκέψηται περὶ τούτων καί, ἐὰν ἦι\nτὰ διὰ τῆς ἐντεύξεως ἀληθῆ, πραχθῆναι αὐτοὺς παραχρῆμα καὶ ἀποδοῦναί μοι\nτὴν προδεδηλωμένην τιμὴν. τούτου γὰρ γενομένου, βασιλεῦ, ἐπὶ σὲ καταφυγών,\nτὸν κοινὸν εὐεργέτην καὶ βοηθόν, τεύξομαι τῆς παρὰ σου βοηθείας.\nεὐτύχει.\nΜοσχίωνι. μάλιστα διάλυσον αὐτούς· εἰ δὲ μή, ἀπόστειλον ὅπως ἐπὶ τοῦ κοινοδικίου διακριθῶσιν.\nἔτους α, Γορπιαίου κη, Τῦβι ιβ.\nἔτους α, Γορπιαίου κη, Τῦβι ιβ.\nΠτολεμαῖος πρὸς ωρον ἰσιο\nνόμον καὶ τοὺς … περὶ\nἱερείων.",
+        "sha256": "e2684d1c85d06c96ed2cdb1e893c53cc0241db0e9937a7f33c4d5371bb422f29",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;70. TM 3345: https://papyri.info/hgv/3345",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Πτολεμαῖος, Μακεδὼν τ…… ἀδικοῦμαι",
+          "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Πτολεμαῖος, Μακεδὼν τ…… ἀδικοῦμαι"
+        },
+        {
+          "id": "l0002",
+          "translit": "ὑπὸ Ὥρου ἰσιονόμου καὶ Θοτορταίου καὶ Παθει… καὶ Παλουτ…… κατοικούντων ……ν…… Ἀρσι",
+          "atf": "ὑπὸ Ὥρου ἰσιονόμου καὶ Θοτορταίου καὶ Παθει… καὶ Παλουτ…… κατοικούντων ……ν…… Ἀρσι"
+        },
+        {
+          "id": "l0003",
+          "translit": "νοίτου νομοῦ. τηρήσαντές με τῆι γ τοῦ …εμι…",
+          "atf": "νοίτου νομοῦ. τηρήσαντές με τῆι γ τοῦ …εμι…"
+        },
+        {
+          "id": "l0004",
+          "translit": "ὅρκον ευ…ας……οτει…",
+          "atf": "ὅρκον ευ…ας……οτει…"
+        },
+        {
+          "id": "l0005",
+          "translit": "νεμομ…ην συνδιώξαντες α…εχο……",
+          "atf": "νεμομ…ην συνδιώξαντες α…εχο……"
+        },
+        {
+          "id": "l0006",
+          "translit": "πικοῖς δι…… ἐνευροκόπησαν ταῦτα …των…",
+          "atf": "πικοῖς δι…… ἐνευροκόπησαν ταῦτα …των…"
+        },
+        {
+          "id": "l0007",
+          "translit": "παραπορευομένοις τισὶν εἰς τὰ Ὀξόρυγχα ἔδωκαν …κόψαι τη……μνι…ν…",
+          "atf": "παραπορευομένοις τισὶν εἰς τὰ Ὀξόρυγχα ἔδωκαν …κόψαι τη……μνι…ν…"
+        },
+        {
+          "id": "l0008",
+          "translit": "ἐν τῶι πεδίωι· ὕστερον δὲ αὐτὴν εὕρομεν ὑπὸ τῶν κυνῶν καὶ τῶν κοράκων διαβεβρωμένην,",
+          "atf": "ἐν τῶι πεδίωι· ὕστερον δὲ αὐτὴν εὕρομεν ὑπὸ τῶν κυνῶν καὶ τῶν κοράκων διαβεβρωμένην,"
+        },
+        {
+          "id": "l0009",
+          "translit": "ἣν καὶ τοῖς φυλακίταις καὶ ἄλλοις πλέοσιν ἐπεδείξαμεν. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δοκεῖ,",
+          "atf": "ἣν καὶ τοῖς φυλακίταις καὶ ἄλλοις πλέοσιν ἐπεδείξαμεν. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δοκεῖ,"
+        },
+        {
+          "id": "l0010",
+          "translit": "προστάξαι Διοφάνει τῶι στρατηγῶι γράψαι Μοσχίωνι τῶι ἐν Ὀξορύγχοις ἐπιστάτηι ἀποστεῖ",
+          "atf": "προστάξαι Διοφάνει τῶι στρατηγῶι γράψαι Μοσχίωνι τῶι ἐν Ὀξορύγχοις ἐπιστάτηι ἀποστεῖ"
+        },
+        {
+          "id": "l0011",
+          "translit": "λαι τοὺς ἐγκεκλημένους ὑπό μου πρὸς αὐτόν, ἵνα ἐπισκέψηται περὶ τούτων καί, ἐὰν ἦι",
+          "atf": "λαι τοὺς ἐγκεκλημένους ὑπό μου πρὸς αὐτόν, ἵνα ἐπισκέψηται περὶ τούτων καί, ἐὰν ἦι"
+        },
+        {
+          "id": "l0012",
+          "translit": "τὰ διὰ τῆς ἐντεύξεως ἀληθῆ, πραχθῆναι αὐτοὺς παραχρῆμα καὶ ἀποδοῦναί μοι",
+          "atf": "τὰ διὰ τῆς ἐντεύξεως ἀληθῆ, πραχθῆναι αὐτοὺς παραχρῆμα καὶ ἀποδοῦναί μοι"
+        },
+        {
+          "id": "l0013",
+          "translit": "τὴν προδεδηλωμένην τιμὴν. τούτου γὰρ γενομένου, βασιλεῦ, ἐπὶ σὲ καταφυγών,",
+          "atf": "τὴν προδεδηλωμένην τιμὴν. τούτου γὰρ γενομένου, βασιλεῦ, ἐπὶ σὲ καταφυγών,"
+        },
+        {
+          "id": "l0014",
+          "translit": "τὸν κοινὸν εὐεργέτην καὶ βοηθόν, τεύξομαι τῆς παρὰ σου βοηθείας.",
+          "atf": "τὸν κοινὸν εὐεργέτην καὶ βοηθόν, τεύξομαι τῆς παρὰ σου βοηθείας."
+        },
+        {
+          "id": "l0015",
+          "translit": "εὐτύχει.",
+          "atf": "εὐτύχει."
+        },
+        {
+          "id": "l0016",
+          "translit": "Μοσχίωνι. μάλιστα διάλυσον αὐτούς· εἰ δὲ μή, ἀπόστειλον ὅπως ἐπὶ τοῦ κοινοδικίου διακριθῶσιν.",
+          "atf": "Μοσχίωνι. μάλιστα διάλυσον αὐτούς· εἰ δὲ μή, ἀπόστειλον ὅπως ἐπὶ τοῦ κοινοδικίου διακριθῶσιν."
+        },
+        {
+          "id": "l0017",
+          "translit": "ἔτους α, Γορπιαίου κη, Τῦβι ιβ.",
+          "atf": "ἔτους α, Γορπιαίου κη, Τῦβι ιβ."
+        },
+        {
+          "id": "l0018",
+          "translit": "ἔτους α, Γορπιαίου κη, Τῦβι ιβ.",
+          "atf": "ἔτους α, Γορπιαίου κη, Τῦβι ιβ."
+        },
+        {
+          "id": "l0019",
+          "translit": "Πτολεμαῖος πρὸς ωρον ἰσιο",
+          "atf": "Πτολεμαῖος πρὸς ωρον ἰσιο"
+        },
+        {
+          "id": "l0020",
+          "translit": "νόμον καὶ τοὺς … περὶ",
+          "atf": "νόμον καὶ τοὺς … περὶ"
+        },
+        {
+          "id": "l0021",
+          "translit": "ἱερείων.",
+          "atf": "ἱερείων."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;70. TM 3345: https://papyri.info/hgv/3345",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "partial",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;70. TM 3345: https://papyri.info/hgv/3345",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021"
+              ],
+              "text": "To Moschion. Resolve the matter as far as possible; if not, send them to the common tribunal. Date."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "e2684d1c85d06c96ed2cdb1e893c53cc0241db0e9937a7f33c4d5371bb422f29",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "a58818f180c4cd8ffa718de75b1674a53c05e830496184fc4019d77730e72936",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3345",
+      "url": "https://papyri.info/hgv/3345"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4006",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4006",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;14;2391",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.14.2391",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;14;2391",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4006",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 14 2391",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2391. TM 4006: https://papyri.info/hgv/4006",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4006",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…\nτοῦ παρὰ Ὥρου σιτολόγου\nεἰς τοὺς κλήρους καὶ τ……\nσων ἑκατὸν ἑξήκοντα · πυρῶν ἑκα\nτόν · ὀλυρῶν ὀκτακοσίας ·\nστον ἀπομετρήσει ἡμιόλιον\nσῖτον καθαρὸν ἀρεστὸν μέ\nτρωι τῶι ἑννεακαιεικοσιχοινίκωι\nτῶι πρὸς τὸ χαλκοῦν καὶ μετρήσει\nδικαίαι σκυτάληι δικαίαι\nὁμολογεῖ Διονύσιος Φίλωνος Μά\nγνης τῆς ἐπιγονῆς ἔχειν\nπαρὰ …κ………\n…\n…… κεχειρογραφηκέναι\nὑπὲρ Φίλωνος τοῦ πατρὸς\nἔχειν τὸ σπέρμα κατὰ τὸ\nσύμβολον τοῦτο·",
+        "sha256": "22d7cf669d0e7a6cb288b4a624b55369f88bf80fe1e4598e9a916e386d3484cf",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2391. TM 4006: https://papyri.info/hgv/4006",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0002",
+          "translit": "τοῦ παρὰ Ὥρου σιτολόγου",
+          "atf": "τοῦ παρὰ Ὥρου σιτολόγου"
+        },
+        {
+          "id": "l0003",
+          "translit": "εἰς τοὺς κλήρους καὶ τ……",
+          "atf": "εἰς τοὺς κλήρους καὶ τ……"
+        },
+        {
+          "id": "l0004",
+          "translit": "σων ἑκατὸν ἑξήκοντα · πυρῶν ἑκα",
+          "atf": "σων ἑκατὸν ἑξήκοντα · πυρῶν ἑκα"
+        },
+        {
+          "id": "l0005",
+          "translit": "τόν · ὀλυρῶν ὀκτακοσίας ·",
+          "atf": "τόν · ὀλυρῶν ὀκτακοσίας ·"
+        },
+        {
+          "id": "l0006",
+          "translit": "στον ἀπομετρήσει ἡμιόλιον",
+          "atf": "στον ἀπομετρήσει ἡμιόλιον"
+        },
+        {
+          "id": "l0007",
+          "translit": "σῖτον καθαρὸν ἀρεστὸν μέ",
+          "atf": "σῖτον καθαρὸν ἀρεστὸν μέ"
+        },
+        {
+          "id": "l0008",
+          "translit": "τρωι τῶι ἑννεακαιεικοσιχοινίκωι",
+          "atf": "τρωι τῶι ἑννεακαιεικοσιχοινίκωι"
+        },
+        {
+          "id": "l0009",
+          "translit": "τῶι πρὸς τὸ χαλκοῦν καὶ μετρήσει",
+          "atf": "τῶι πρὸς τὸ χαλκοῦν καὶ μετρήσει"
+        },
+        {
+          "id": "l0010",
+          "translit": "δικαίαι σκυτάληι δικαίαι",
+          "atf": "δικαίαι σκυτάληι δικαίαι"
+        },
+        {
+          "id": "l0011",
+          "translit": "ὁμολογεῖ Διονύσιος Φίλωνος Μά",
+          "atf": "ὁμολογεῖ Διονύσιος Φίλωνος Μά"
+        },
+        {
+          "id": "l0012",
+          "translit": "γνης τῆς ἐπιγονῆς ἔχειν",
+          "atf": "γνης τῆς ἐπιγονῆς ἔχειν"
+        },
+        {
+          "id": "l0013",
+          "translit": "παρὰ …κ………",
+          "atf": "παρὰ …κ………"
+        },
+        {
+          "id": "l0014",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0015",
+          "translit": "…… κεχειρογραφηκέναι",
+          "atf": "…… κεχειρογραφηκέναι"
+        },
+        {
+          "id": "l0016",
+          "translit": "ὑπὲρ Φίλωνος τοῦ πατρὸς",
+          "atf": "ὑπὲρ Φίλωνος τοῦ πατρὸς"
+        },
+        {
+          "id": "l0017",
+          "translit": "ἔχειν τὸ σπέρμα κατὰ τὸ",
+          "atf": "ἔχειν τὸ σπέρμα κατὰ τὸ"
+        },
+        {
+          "id": "l0018",
+          "translit": "σύμβολον τοῦτο·",
+          "atf": "σύμβολον τοῦτο·"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2391. TM 4006: https://papyri.info/hgv/4006",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2391. TM 4006: https://papyri.info/hgv/4006",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018"
+              ],
+              "text": "... from Horos, sitologos, for the cleruchs and ... one hundred sixty ... wheat one hundred ... barley eight hundred ... he will measure one and a half artabas of pure, fine wheat by the measure of twenty-one and a half choenices, which is used for the bronze, and by the just measure with the just scytale. Dionysios, son of Philo, of the Magnesian epigone, acknowledges that he has received from ..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "22d7cf669d0e7a6cb288b4a624b55369f88bf80fe1e4598e9a916e386d3484cf",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "10a5a35e1ac51184b82691912ff63776dda733ed353282fcc5116af2e40d85c3",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4006",
+      "url": "https://papyri.info/hgv/4006"
+    }
+  ]
+}

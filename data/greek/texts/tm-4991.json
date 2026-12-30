@@ -1,0 +1,110 @@
+{
+  "id": "tm:4991",
+  "file": "tm-4991",
+  "designation": "BGU 10 1934",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4991",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4991",
+    "ddb-hybrid": "bgu;10;1934",
+    "ddb-filename": "bgu.10.1934",
+    "ddb-perseus": "0001;10;1934",
+    "hgv": "4991",
+    "publication": "BGU 10 1934",
+    "idp_file": "DDbDP/4/4991.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1934. TM 4991: https://papyri.info/hgv/4991",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1934. TM 4991: https://papyri.info/hgv/4991",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1934. TM 4991: https://papyri.info/hgv/4991",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;10;1934",
+  "tm_url": "https://papyri.info/hgv/4991",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;10;1934",
+    "tm": "https://papyri.info/hgv/4991",
+    "trismegistos": "https://www.trismegistos.org/text/4991"
+  },
+  "greek": "ὑπῆρχεν τοῦ ιϛ ἔτους …\nἀφʼ ὧν τετελευτήκασι …\nκαὶ ἀνακεχωρήκασι …\n… …\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ὑπῆρχεν τοῦ ιϛ ἔτους …",
+      "translit": "ὑπῆρχεν τοῦ ιϛ ἔτους …"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἀφʼ ὧν τετελευτήκασι …",
+      "translit": "ἀφʼ ὧν τετελευτήκασι …"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "καὶ ἀνακεχωρήκασι …",
+      "translit": "καὶ ἀνακεχωρήκασι …"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "… …",
+      "translit": "… …"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 5,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "[...] of the 16th year [...] from whom (?) they have died [...] and have returned [...]",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "[...] of the 16th year [...] from whom (?) they have died [...] and have returned [...]",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

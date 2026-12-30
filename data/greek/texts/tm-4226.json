@@ -1,0 +1,110 @@
+{
+  "id": "tm:4226",
+  "file": "tm-4226",
+  "designation": "SB 14 11324",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4226",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4226",
+    "ddb-hybrid": "sb;14;11324",
+    "ddb-filename": "sb.14.11324",
+    "ddb-perseus": "0239;14;11324",
+    "hgv": "4226",
+    "publication": "SB 14 11324",
+    "idp_file": "DDbDP/4/4226.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11324. TM 4226: https://papyri.info/hgv/4226",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11324. TM 4226: https://papyri.info/hgv/4226",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11324. TM 4226: https://papyri.info/hgv/4226",
+  "papyri_url": "https://papyri.info/ddbdp/sb;14;11324",
+  "tm_url": "https://papyri.info/hgv/4226",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/sb;14;11324",
+    "tm": "https://papyri.info/hgv/4226",
+    "trismegistos": "https://www.trismegistos.org/text/4226"
+  },
+  "greek": "Ἡρακλείδης Ἠπιοδώρου\n… Πρωτάρχῳ Ἡρακλείδου τραπεζίτῃ\nχαίρειν· χρημάτισον ……ι\nχαλκοῦ δραχμὰς τρισχιλίας ἑξακοσίας\nγίνονται δραχμαὶ Γχ. ἔτους … …",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Ἡρακλείδης Ἠπιοδώρου",
+      "translit": "Ἡρακλείδης Ἠπιοδώρου"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "… Πρωτάρχῳ Ἡρακλείδου τραπεζίτῃ",
+      "translit": "… Πρωτάρχῳ Ἡρακλείδου τραπεζίτῃ"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "χαίρειν· χρημάτισον ……ι",
+      "translit": "χαίρειν· χρημάτισον ……ι"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "χαλκοῦ δραχμὰς τρισχιλίας ἑξακοσίας",
+      "translit": "χαλκοῦ δραχμὰς τρισχιλίας ἑξακοσίας"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "γίνονται δραχμαὶ Γχ. ἔτους … …",
+      "translit": "γίνονται δραχμαὶ Γχ. ἔτους … …"
+    }
+  ],
+  "content_lines": 5,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Herakleides, son of Epi[odoros] to Protarchos, son of Herakleides, banker, greetings. Charge [---] in bronze 3600 drachmas, that is, 3600 drachmas. Year [---].",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Herakleides, son of Epi[odoros] to Protarchos, son of Herakleides, banker, greetings. Charge [---] in bronze 3600 drachmas, that is, 3600 drachmas. Year [---].",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

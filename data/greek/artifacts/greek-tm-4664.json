@@ -1,0 +1,181 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4664",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4664",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1364",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1364",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1364",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4664",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1364",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1364. TM 4664: https://papyri.info/hgv/4664",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4664",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους … ιε τέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῆι\nμεγάλῃ τράπεζαν νιτρικῆς πλύνου με ἔτους\nἩρακλείδης τάλαντα δέκα πέντε\nγίνεται τάλαντα ιε.\nἈπολλώνιος τραπεζίτης\nτάλαντα ιη Γυ.",
+        "sha256": "538aeadd05365b01cf845bc41cd1a79f7216d0b33d538d8cfd690f9304945c81",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1364. TM 4664: https://papyri.info/hgv/4664",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους … ιε τέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῆι",
+          "atf": "ἔτους … ιε τέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῆι"
+        },
+        {
+          "id": "l0002",
+          "translit": "μεγάλῃ τράπεζαν νιτρικῆς πλύνου με ἔτους",
+          "atf": "μεγάλῃ τράπεζαν νιτρικῆς πλύνου με ἔτους"
+        },
+        {
+          "id": "l0003",
+          "translit": "Ἡρακλείδης τάλαντα δέκα πέντε",
+          "atf": "Ἡρακλείδης τάλαντα δέκα πέντε"
+        },
+        {
+          "id": "l0004",
+          "translit": "γίνεται τάλαντα ιε.",
+          "atf": "γίνεται τάλαντα ιε."
+        },
+        {
+          "id": "l0005",
+          "translit": "Ἀπολλώνιος τραπεζίτης",
+          "atf": "Ἀπολλώνιος τραπεζίτης"
+        },
+        {
+          "id": "l0006",
+          "translit": "τάλαντα ιη Γυ.",
+          "atf": "τάλαντα ιη Γυ."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1364. TM 4664: https://papyri.info/hgv/4664",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1364. TM 4664: https://papyri.info/hgv/4664",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "Year [x] 15, has paid for the bank in the great city of Apollonopolis for the 45th year, Herakleides, fifteen talents, that is, 15 talents. Apollo[nios], banker, 18 talents, 4500 dr."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "538aeadd05365b01cf845bc41cd1a79f7216d0b33d538d8cfd690f9304945c81",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "37d41323ff03b5f3d4ff46a21038c4bd2662413c1a98525d0b189015b25644dd",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4664",
+      "url": "https://papyri.info/hgv/4664"
+    }
+  ]
+}

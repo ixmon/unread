@@ -1,0 +1,193 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4670",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4670",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1370",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1370",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1370",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4670",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1370",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1370. TM 4670: https://papyri.info/hgv/4670",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4670",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ιζ\nἔτους γ Φαμενὼθ τέτακται ἐπὶ τὴν\nἐν Ἀπόλλωνος πόλει τῆι μεγάληι τράπεζαν\nνιτρικῆς τοῦ αὐτοῦ ἔτους\nΠοῆρις Ἁρθώτου Βωκ\nγίνονται Βωκ.\nΧαρμογένης τραπεζίτης.\n…",
+        "sha256": "bf3d67ffaa6f90468b06fd52df51a1583579ba2d19102f2fb847e01f3a702d71",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1370. TM 4670: https://papyri.info/hgv/4670",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ιζ",
+          "atf": "ιζ"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἔτους γ Φαμενὼθ τέτακται ἐπὶ τὴν",
+          "atf": "ἔτους γ Φαμενὼθ τέτακται ἐπὶ τὴν"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἐν Ἀπόλλωνος πόλει τῆι μεγάληι τράπεζαν",
+          "atf": "ἐν Ἀπόλλωνος πόλει τῆι μεγάληι τράπεζαν"
+        },
+        {
+          "id": "l0004",
+          "translit": "νιτρικῆς τοῦ αὐτοῦ ἔτους",
+          "atf": "νιτρικῆς τοῦ αὐτοῦ ἔτους"
+        },
+        {
+          "id": "l0005",
+          "translit": "Ποῆρις Ἁρθώτου Βωκ",
+          "atf": "Ποῆρις Ἁρθώτου Βωκ"
+        },
+        {
+          "id": "l0006",
+          "translit": "γίνονται Βωκ.",
+          "atf": "γίνονται Βωκ."
+        },
+        {
+          "id": "l0007",
+          "translit": "Χαρμογένης τραπεζίτης.",
+          "atf": "Χαρμογένης τραπεζίτης."
+        },
+        {
+          "id": "l0008",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1370. TM 4670: https://papyri.info/hgv/4670",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1370. TM 4670: https://papyri.info/hgv/4670",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008"
+              ],
+              "text": "Year 3, Phamenoth, has paid to the bank in the Great City of Apollonopolis for the same year, Poeris, son of Harthotes, 2000 (dr.). Total: 2000 (dr.). Char[mogenes], banker."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "bf3d67ffaa6f90468b06fd52df51a1583579ba2d19102f2fb847e01f3a702d71",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "50c872c09906cce96cbe65c3b35cebbaf2d657e062c0312e976801f1d6b73748",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4670",
+      "url": "https://papyri.info/hgv/4670"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "id": "tm:4041",
+  "file": "tm-4041",
+  "designation": "BGU 14 2445",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4041",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4041",
+    "ddb-hybrid": "bgu;14;2445",
+    "ddb-filename": "bgu.14.2445",
+    "ddb-perseus": "0001;14;2445",
+    "hgv": "4041",
+    "publication": "BGU 14 2445",
+    "idp_file": "DDbDP/4/4041.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2445. TM 4041: https://papyri.info/hgv/4041",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2445. TM 4041: https://papyri.info/hgv/4041",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2445. TM 4041: https://papyri.info/hgv/4041",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;14;2445",
+  "tm_url": "https://papyri.info/hgv/4041",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;14;2445",
+    "tm": "https://papyri.info/hgv/4041",
+    "trismegistos": "https://www.trismegistos.org/text/4041"
+  },
+  "greek": "…\n…\nἑπταρούρων ἀρχαίων· Στοτοήτιος τοῦ Σενθέως ἐκ τοῦ Παγκράτου ϛ 𐅵 δ\nγεωργὸς …ιθης ἀπὸ κριθῆς ἴσον\nκαὶ τῶν ὑπὸ Διονυσίῳ ἡγεμόνι ἀρχαίων φυλακιτῶν·\n…… τοῦ Πετοσίριος ἐκ τοῦ Λαομήδους γ…\n………εωντος ἐκ τοῦ Παγκράτου δ γεωργὸς Μανρῆς πυρῷ δ\n…………ἐκ τοῦ …… ζ α… … ἀπὸ κριθῆς\n… γίνονται … γίνονται ε…\n… καὶ Ἰσχυρίωνος ἐκ τοῦ\n… ζ γεωργὸς Μανρῆς πυρῷ ζ\n……ρ… ἐκ τοῦ Παγκράτου ζ γεωργὸς αὐτὸς πυρῷ ζ\nἉρφεκοίπιος τοῦ Αλωπιος ἐκ τοῦ αὐτοῦ ζ γεωργὸς Μανρῆς ἀπὸ κριθῆς πυρῷ ζ\n… τοῦ Πα…… ζ γεωργὸς Μανρῆς ἀπὸ κριθῆς πυρῷ ζ\n… παρημένου ἐκ τοῦ αὐτοῦ ζ γεωργὸς αὐτὸς πυρῷ ζ\n… ἐκ τοῦ Διδ μϛ ὧν ἐσπαρμένων πυρῷ λθ χόρτῳ ζ γίνονται μϛ\n…ου ἐκ τοῦ Μενοίτου καὶ Ἀριστοδήμου\nγεωργὸς …ς πυρῷ β 𐅵 χέρσου ἴσον γίνονται ε\n…ρου ἐκ τοῦ Συμμάχου ι χέρσου\n… ἀπὸ Πρωτογένους Βερενίκης τῆς Πτολεμαίου\n…μένου ὃν ……μένου ἐκ τοῦ Ἀνικήτου κ\n… ἐκ τοῦ Δι…… πυρῷ ια γίνονται πυρῷ ιε … ε γίνονται κ\n… Στράτωνος ἣν Ἡράκλειαν Ἡρακλείδου\n…… Σελεύκου ι γίνονται ιε χέρσου\nγίνονται … λε\nδιὰ Λόχου· Θέωνος τοῦ Εὐβίου ὃν διὰ τῆς κατακληρουχίας Ισιγδ\nτῆς Θέωνος ἐκ τοῦ Ἀντιπάτρου ε γεωργὸς Σισφηους ἀπὸ κριθῆς πυρῷ ε\nγίνονται … μ\nκαὶ τῶν ἐν ἀποδερ… κληρούχων φυλακιτῶν τοῦ πρὸς ἡμιόλιον ἐκφορρίου·\nἉρπαήσιος τοῦ Πετοσίριος ἐκ τοῦ Δωριέως ε γεωργὸς αὐτὸς πυρῷ ε\n…\nΣενθέως τοῦ Ἀμεννέως ἐκ τοῦ Εὐμήλου ε γεωργὸς αὐτὸς πυρῷ β 𐅵\nφακῶι α 𐅵 … ἀσπόρου α γίνονται ε, Νέωνος γεωργὸς αὐτὸς πυρῷ ε γίνονται ι ὧν πυρῷ ζ 𐅵 φακῷ α 𐅵 ἀσπόρου α\nγίνονται φυλακιτῶν …… ἐσπαρμένης σπορίμου ἧς μέρος …\nἕτεροι· Στράτωνος τοῦ Πτολεμαίου ἐκ τοῦ Παγκράτου ι χέρσου\nΚοινοῦ τοῦ Μελανθίου ἐκ τοῦ Λεωνίδου β Τιμοκράτου ε 𐅵\nΠρωτογένους β 𐅵 χέρσου γίνονται ι χέρσου\nἈπολλωνίου τοῦ Ῥοδοκλέους ἐκ τοῦ Τιμοκράτου δ χέρσου\nΣώννομος α χέρσου γίνονται ε χέρσου\nΚιλλέους τοῦ Κιλλέους ἐκ τοῦ Ἀνικήτου β 𐅵 Παρμε β χέρσου\nΠρωτογένους ε 𐅵 γεωργὸς …… ἀπὸ κριθῆς πυρῷ ε 𐅵\nΠτολεμαίου τοῦ Πλειστάρχου ὃν ὁ καταγραφεὶς Ἀμμώνιος ἐκ τοῦ\nΠαρμένοντος\nγίνονται δ… ὧν πυρῷ ε 𐅵",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἑπταρούρων ἀρχαίων· Στοτοήτιος τοῦ Σενθέως ἐκ τοῦ Παγκράτου ϛ 𐅵 δ",
+      "translit": "ἑπταρούρων ἀρχαίων· Στοτοήτιος τοῦ Σενθέως ἐκ τοῦ Παγκράτου ϛ 𐅵 δ"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "γεωργὸς …ιθης ἀπὸ κριθῆς ἴσον",
+      "translit": "γεωργὸς …ιθης ἀπὸ κριθῆς ἴσον"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "καὶ τῶν ὑπὸ Διονυσίῳ ἡγεμόνι ἀρχαίων φυλακιτῶν·",
+      "translit": "καὶ τῶν ὑπὸ Διονυσίῳ ἡγεμόνι ἀρχαίων φυλακιτῶν·"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "…… τοῦ Πετοσίριος ἐκ τοῦ Λαομήδους γ…",
+      "translit": "…… τοῦ Πετοσίριος ἐκ τοῦ Λαομήδους γ…"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "………εωντος ἐκ τοῦ Παγκράτου δ γεωργὸς Μανρῆς πυρῷ δ",
+      "translit": "………εωντος ἐκ τοῦ Παγκράτου δ γεωργὸς Μανρῆς πυρῷ δ"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "…………ἐκ τοῦ …… ζ α… … ἀπὸ κριθῆς",
+      "translit": "…………ἐκ τοῦ …… ζ α… … ἀπὸ κριθῆς"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "… γίνονται … γίνονται ε…",
+      "translit": "… γίνονται … γίνονται ε…"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "… καὶ Ἰσχυρίωνος ἐκ τοῦ",
+      "translit": "… καὶ Ἰσχυρίωνος ἐκ τοῦ"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "… ζ γεωργὸς Μανρῆς πυρῷ ζ",
+      "translit": "… ζ γεωργὸς Μανρῆς πυρῷ ζ"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "……ρ… ἐκ τοῦ Παγκράτου ζ γεωργὸς αὐτὸς πυρῷ ζ",
+      "translit": "……ρ… ἐκ τοῦ Παγκράτου ζ γεωργὸς αὐτὸς πυρῷ ζ"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "Ἁρφεκοίπιος τοῦ Αλωπιος ἐκ τοῦ αὐτοῦ ζ γεωργὸς Μανρῆς ἀπὸ κριθῆς πυρῷ ζ",
+      "translit": "Ἁρφεκοίπιος τοῦ Αλωπιος ἐκ τοῦ αὐτοῦ ζ γεωργὸς Μανρῆς ἀπὸ κριθῆς πυρῷ ζ"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "… τοῦ Πα…… ζ γεωργὸς Μανρῆς ἀπὸ κριθῆς πυρῷ ζ",
+      "translit": "… τοῦ Πα…… ζ γεωργὸς Μανρῆς ἀπὸ κριθῆς πυρῷ ζ"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "… παρημένου ἐκ τοῦ αὐτοῦ ζ γεωργὸς αὐτὸς πυρῷ ζ",
+      "translit": "… παρημένου ἐκ τοῦ αὐτοῦ ζ γεωργὸς αὐτὸς πυρῷ ζ"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "… ἐκ τοῦ Διδ μϛ ὧν ἐσπαρμένων πυρῷ λθ χόρτῳ ζ γίνονται μϛ",
+      "translit": "… ἐκ τοῦ Διδ μϛ ὧν ἐσπαρμένων πυρῷ λθ χόρτῳ ζ γίνονται μϛ"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "…ου ἐκ τοῦ Μενοίτου καὶ Ἀριστοδήμου",
+      "translit": "…ου ἐκ τοῦ Μενοίτου καὶ Ἀριστοδήμου"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "γεωργὸς …ς πυρῷ β 𐅵 χέρσου ἴσον γίνονται ε",
+      "translit": "γεωργὸς …ς πυρῷ β 𐅵 χέρσου ἴσον γίνονται ε"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "…ρου ἐκ τοῦ Συμμάχου ι χέρσου",
+      "translit": "…ρου ἐκ τοῦ Συμμάχου ι χέρσου"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "… ἀπὸ Πρωτογένους Βερενίκης τῆς Πτολεμαίου",
+      "translit": "… ἀπὸ Πρωτογένους Βερενίκης τῆς Πτολεμαίου"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "…μένου ὃν ……μένου ἐκ τοῦ Ἀνικήτου κ",
+      "translit": "…μένου ὃν ……μένου ἐκ τοῦ Ἀνικήτου κ"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "… ἐκ τοῦ Δι…… πυρῷ ια γίνονται πυρῷ ιε … ε γίνονται κ",
+      "translit": "… ἐκ τοῦ Δι…… πυρῷ ια γίνονται πυρῷ ιε … ε γίνονται κ"
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "… Στράτωνος ἣν Ἡράκλειαν Ἡρακλείδου",
+      "translit": "… Στράτωνος ἣν Ἡράκλειαν Ἡρακλείδου"
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "…… Σελεύκου ι γίνονται ιε χέρσου",
+      "translit": "…… Σελεύκου ι γίνονται ιε χέρσου"
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "γίνονται … λε",
+      "translit": "γίνονται … λε"
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "διὰ Λόχου· Θέωνος τοῦ Εὐβίου ὃν διὰ τῆς κατακληρουχίας Ισιγδ",
+      "translit": "διὰ Λόχου· Θέωνος τοῦ Εὐβίου ὃν διὰ τῆς κατακληρουχίας Ισιγδ"
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "τῆς Θέωνος ἐκ τοῦ Ἀντιπάτρου ε γεωργὸς Σισφηους ἀπὸ κριθῆς πυρῷ ε",
+      "translit": "τῆς Θέωνος ἐκ τοῦ Ἀντιπάτρου ε γεωργὸς Σισφηους ἀπὸ κριθῆς πυρῷ ε"
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "γίνονται … μ",
+      "translit": "γίνονται … μ"
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "καὶ τῶν ἐν ἀποδερ… κληρούχων φυλακιτῶν τοῦ πρὸς ἡμιόλιον ἐκφορρίου·",
+      "translit": "καὶ τῶν ἐν ἀποδερ… κληρούχων φυλακιτῶν τοῦ πρὸς ἡμιόλιον ἐκφορρίου·"
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "Ἁρπαήσιος τοῦ Πετοσίριος ἐκ τοῦ Δωριέως ε γεωργὸς αὐτὸς πυρῷ ε",
+      "translit": "Ἁρπαήσιος τοῦ Πετοσίριος ἐκ τοῦ Δωριέως ε γεωργὸς αὐτὸς πυρῷ ε"
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "Σενθέως τοῦ Ἀμεννέως ἐκ τοῦ Εὐμήλου ε γεωργὸς αὐτὸς πυρῷ β 𐅵",
+      "translit": "Σενθέως τοῦ Ἀμεννέως ἐκ τοῦ Εὐμήλου ε γεωργὸς αὐτὸς πυρῷ β 𐅵"
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "φακῶι α 𐅵 … ἀσπόρου α γίνονται ε, Νέωνος γεωργὸς αὐτὸς πυρῷ ε γίνονται ι ὧν πυρῷ ζ 𐅵 φακῷ α 𐅵 ἀσπόρου α",
+      "translit": "φακῶι α 𐅵 … ἀσπόρου α γίνονται ε, Νέωνος γεωργὸς αὐτὸς πυρῷ ε γίνονται ι ὧν πυρῷ ζ 𐅵 φακῷ α 𐅵 ἀσπόρου α"
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "γίνονται φυλακιτῶν …… ἐσπαρμένης σπορίμου ἧς μέρος …",
+      "translit": "γίνονται φυλακιτῶν …… ἐσπαρμένης σπορίμου ἧς μέρος …"
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "ἕτεροι· Στράτωνος τοῦ Πτολεμαίου ἐκ τοῦ Παγκράτου ι χέρσου",
+      "translit": "ἕτεροι· Στράτωνος τοῦ Πτολεμαίου ἐκ τοῦ Παγκράτου ι χέρσου"
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "Κοινοῦ τοῦ Μελανθίου ἐκ τοῦ Λεωνίδου β Τιμοκράτου ε 𐅵",
+      "translit": "Κοινοῦ τοῦ Μελανθίου ἐκ τοῦ Λεωνίδου β Τιμοκράτου ε 𐅵"
+    },
+    {
+      "type": "line",
+      "n": "37",
+      "atf": "Πρωτογένους β 𐅵 χέρσου γίνονται ι χέρσου",
+      "translit": "Πρωτογένους β 𐅵 χέρσου γίνονται ι χέρσου"
+    },
+    {
+      "type": "line",
+      "n": "38",
+      "atf": "Ἀπολλωνίου τοῦ Ῥοδοκλέους ἐκ τοῦ Τιμοκράτου δ χέρσου",
+      "translit": "Ἀπολλωνίου τοῦ Ῥοδοκλέους ἐκ τοῦ Τιμοκράτου δ χέρσου"
+    },
+    {
+      "type": "line",
+      "n": "39",
+      "atf": "Σώννομος α χέρσου γίνονται ε χέρσου",
+      "translit": "Σώννομος α χέρσου γίνονται ε χέρσου"
+    },
+    {
+      "type": "line",
+      "n": "40",
+      "atf": "Κιλλέους τοῦ Κιλλέους ἐκ τοῦ Ἀνικήτου β 𐅵 Παρμε β χέρσου",
+      "translit": "Κιλλέους τοῦ Κιλλέους ἐκ τοῦ Ἀνικήτου β 𐅵 Παρμε β χέρσου"
+    },
+    {
+      "type": "line",
+      "n": "41",
+      "atf": "Πρωτογένους ε 𐅵 γεωργὸς …… ἀπὸ κριθῆς πυρῷ ε 𐅵",
+      "translit": "Πρωτογένους ε 𐅵 γεωργὸς …… ἀπὸ κριθῆς πυρῷ ε 𐅵"
+    },
+    {
+      "type": "line",
+      "n": "42",
+      "atf": "Πτολεμαίου τοῦ Πλειστάρχου ὃν ὁ καταγραφεὶς Ἀμμώνιος ἐκ τοῦ",
+      "translit": "Πτολεμαίου τοῦ Πλειστάρχου ὃν ὁ καταγραφεὶς Ἀμμώνιος ἐκ τοῦ"
+    },
+    {
+      "type": "line",
+      "n": "43",
+      "atf": "Παρμένοντος",
+      "translit": "Παρμένοντος"
+    },
+    {
+      "type": "line",
+      "n": "44",
+      "atf": "γίνονται δ… ὧν πυρῷ ε 𐅵",
+      "translit": "γίνονται δ… ὧν πυρῷ ε 𐅵"
+    }
+  ],
+  "content_lines": 44,
+  "machine_chunks": [
+    {
+      "chunk_idx": 1,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "‘farmer … at 2 1/2 artabas of wheat, 5 artabas of barley … from Symmachus 10 artabas of barley … from Protogenes, daughter of Berenice, daughter of Ptolemaeus …, son of …, from Anicetus 20 artabas … from D … at 11 artabas of wheat, total 15 artabas … from Straton, daughter of Heraclias, daughter of Heraclides …, son of Seleucus 10 artabas, total 15 artabas of barley … through Lochus. Theon, son of Eubius, through the allotment of Isigd, daughter of Theon, from Antipater 5 artabas, farmer of Sisphes, from barley 5 artabas of wheat, total … and the phylakitai of the cleruchoi in the quarter of the half-olium, for the rent of the land. Harpaesis, son of Petosiris, from Dorieus 5 artabas, farmer himself, at 5 artabas of wheat … Senthis, son of Amenneus, from Eumelus 5 artabas, farmer himself, at 2 1/2 artabas of wheat …",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "‘farmer … at 2 1/2 artabas of wheat, 5 artabas of barley … from Symmachus 10 artabas of barley … from Protogenes, daughter of Berenice, daughter of Ptolemaeus …, son of …, from Anicetus 20 artabas … from D … at 11 artabas of wheat, total 15 artabas … from Straton, daughter of Heraclias, daughter of Heraclides …, son of Seleucus 10 artabas, total 15 artabas of barley … through Lochus. Theon, son of Eubius, through the allotment of Isigd, daughter of Theon, from Antipater 5 artabas, farmer of Sisphes, from barley 5 artabas of wheat, total … and the phylakitai of the cleruchoi in the quarter of the half-olium, for the rent of the land. Harpaesis, son of Petosiris, from Dorieus 5 artabas, farmer himself, at 5 artabas of wheat … Senthis, son of Amenneus, from Eumelus 5 artabas, farmer himself, at 2 1/2 artabas of wheat …",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 3,
+  "chunks_missing": 2,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

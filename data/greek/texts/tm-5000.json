@@ -1,0 +1,212 @@
+{
+  "id": "tm:5000",
+  "file": "tm-5000",
+  "designation": "BGU 10 1957",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5000",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5000",
+    "ddb-hybrid": "bgu;10;1957",
+    "ddb-filename": "bgu.10.1957",
+    "ddb-perseus": "0001;10;1957",
+    "hgv": "5000",
+    "publication": "BGU 10 1957",
+    "idp_file": "DDbDP/5/5000.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1957. TM 5000: https://papyri.info/hgv/5000",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1957. TM 5000: https://papyri.info/hgv/5000",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1957. TM 5000: https://papyri.info/hgv/5000",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;10;1957",
+  "tm_url": "https://papyri.info/hgv/5000",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;10;1957",
+    "tm": "https://papyri.info/hgv/5000",
+    "trismegistos": "https://www.trismegistos.org/text/5000"
+  },
+  "greek": "Βασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπιφανῶν ἔτους\nπέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ Ἀλεξάνδρου καὶ θεῶν Ἀδελφῶν\nκαὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως\nΠτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου Βερενίκης Εὐεργέτιδος κανηφόρου\nἈρσινόης Φιλαδέλφου ἱερείας Ἀρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ\nμηνὸς Ἀρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ Ἀρσινοίτου νομοῦ. ἐμίσ\nθωσεν Δημήτριος Νικάνορος φυλακίτης δεκάρουρος Φυλακιτικῆς νήσου\nΒασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπι\nφανῶν ἔτους πέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ\nἈλεξάνδρου καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων\nκαὶ θεῶν Ἐπιφανῶν καὶ Βασιλέως Πτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου\nΒερενίκης Εὐεργέτιδος κανηφόρου Ἀρσινόης Φιλαδέλφου ἱερείας\nἈρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ μηνὸς\nἈρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ\nἈρσινοίτου νομοῦ. ἐμίσθωσεν Δημήτριος Νικάνορος φυλακίτης\nδεκάρουρος Φυλακιτικῆς νήσου\nπερὶ τὸ Πτεροφόρου ἐποίκιον …\nΠτολεμαίῳ Ἀριστοκλέους …\n… χαλκοῦ νομίσματος\n…\nΔημητρίου Νικολάου …\nΠτολεμαίου …ριλάου …",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Βασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπιφανῶν ἔτους",
+      "translit": "Βασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπιφανῶν ἔτους"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "πέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ Ἀλεξάνδρου καὶ θεῶν Ἀδελφῶν",
+      "translit": "πέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ Ἀλεξάνδρου καὶ θεῶν Ἀδελφῶν"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως",
+      "translit": "καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "Πτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου Βερενίκης Εὐεργέτιδος κανηφόρου",
+      "translit": "Πτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου Βερενίκης Εὐεργέτιδος κανηφόρου"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Ἀρσινόης Φιλαδέλφου ἱερείας Ἀρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ",
+      "translit": "Ἀρσινόης Φιλαδέλφου ἱερείας Ἀρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "μηνὸς Ἀρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ Ἀρσινοίτου νομοῦ. ἐμίσ",
+      "translit": "μηνὸς Ἀρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ Ἀρσινοίτου νομοῦ. ἐμίσ"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "θωσεν Δημήτριος Νικάνορος φυλακίτης δεκάρουρος Φυλακιτικῆς νήσου",
+      "translit": "θωσεν Δημήτριος Νικάνορος φυλακίτης δεκάρουρος Φυλακιτικῆς νήσου"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "Βασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπι",
+      "translit": "Βασιλεύοντος Πτολεμαίου τοῦ Πτολεμαίου καὶ Κλεοπάτρας θεῶν Ἐπι"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "φανῶν ἔτους πέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ",
+      "translit": "φανῶν ἔτους πέμπτου ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείᾳ"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "Ἀλεξάνδρου καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων",
+      "translit": "Ἀλεξάνδρου καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "καὶ θεῶν Ἐπιφανῶν καὶ Βασιλέως Πτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου",
+      "translit": "καὶ θεῶν Ἐπιφανῶν καὶ Βασιλέως Πτολεμαίου τοῦ Φιλομήτορος ἀθλοφόρου"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "Βερενίκης Εὐεργέτιδος κανηφόρου Ἀρσινόης Φιλαδέλφου ἱερείας",
+      "translit": "Βερενίκης Εὐεργέτιδος κανηφόρου Ἀρσινόης Φιλαδέλφου ἱερείας"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "Ἀρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ μηνὸς",
+      "translit": "Ἀρσινόης Φιλοπάτορος τῶν οὐσῶν ἐν Ἀλεξανδρείᾳ μηνὸς"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "Ἀρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ",
+      "translit": "Ἀρτεμισίου ἑβδόμῃ Ἁθὺρ ἑβδόμῃ ἐν … τοῦ"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "Ἀρσινοίτου νομοῦ. ἐμίσθωσεν Δημήτριος Νικάνορος φυλακίτης",
+      "translit": "Ἀρσινοίτου νομοῦ. ἐμίσθωσεν Δημήτριος Νικάνορος φυλακίτης"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "δεκάρουρος Φυλακιτικῆς νήσου",
+      "translit": "δεκάρουρος Φυλακιτικῆς νήσου"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "περὶ τὸ Πτεροφόρου ἐποίκιον …",
+      "translit": "περὶ τὸ Πτεροφόρου ἐποίκιον …"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "Πτολεμαίῳ Ἀριστοκλέους …",
+      "translit": "Πτολεμαίῳ Ἀριστοκλέους …"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "… χαλκοῦ νομίσματος",
+      "translit": "… χαλκοῦ νομίσματος"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "Δημητρίου Νικολάου …",
+      "translit": "Δημητρίου Νικολάου …"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "Πτολεμαίου …ριλάου …",
+      "translit": "Πτολεμαίου …ριλάου …"
+    }
+  ],
+  "content_lines": 22,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "In the fifth year of the reign of Ptolemy son of Ptolemy and Cleopatra, the gods Epiphani, in the month Artemisios, on the seventh day Hathyr, in the Arsinoite nome. Demetrios son of Nikanor, guard of the decurion of the guard of the island of Phylakitikos, leased to me,",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "In the fifth year of the reign of Ptolemy son of Ptolemy and Cleopatra, the gods Epiphani, in the month Artemisios, on the seventh day Hathyr, in the Arsinoite nome. Demetrios son of Nikanor, guard of the decurion of the guard of the island of Phylakitikos, leased to me,",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 2,
+  "chunks_missing": 1,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

@@ -1,0 +1,110 @@
+{
+  "id": "tm:4218",
+  "file": "tm-4218",
+  "designation": "SB 14 11316",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4218",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4218",
+    "ddb-hybrid": "sb;14;11316",
+    "ddb-filename": "sb.14.11316",
+    "ddb-perseus": "0239;14;11316",
+    "hgv": "4218",
+    "publication": "SB 14 11316",
+    "idp_file": "DDbDP/4/4218.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11316. TM 4218: https://papyri.info/hgv/4218",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11316. TM 4218: https://papyri.info/hgv/4218",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11316. TM 4218: https://papyri.info/hgv/4218",
+  "papyri_url": "https://papyri.info/ddbdp/sb;14;11316",
+  "tm_url": "https://papyri.info/hgv/4218",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/sb;14;11316",
+    "tm": "https://papyri.info/hgv/4218",
+    "trismegistos": "https://www.trismegistos.org/text/4218"
+  },
+  "greek": "Ἵππαλος …… δ…\nχαίρειν· χρημάτισον … Ἀρ\nιστοτέλους χαλκοῦ δραχμὰς\nἑκατὸν εἴκοσι γίνονται χαλκοῦ δραχμαὶ ρκ.\nἔτους λβ Χοίακ ιθ.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Ἵππαλος …… δ…",
+      "translit": "Ἵππαλος …… δ…"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "χαίρειν· χρημάτισον … Ἀρ",
+      "translit": "χαίρειν· χρημάτισον … Ἀρ"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ιστοτέλους χαλκοῦ δραχμὰς",
+      "translit": "ιστοτέλους χαλκοῦ δραχμὰς"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἑκατὸν εἴκοσι γίνονται χαλκοῦ δραχμαὶ ρκ.",
+      "translit": "ἑκατὸν εἴκοσι γίνονται χαλκοῦ δραχμαὶ ρκ."
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ἔτους λβ Χοίακ ιθ.",
+      "translit": "ἔτους λβ Χοίακ ιθ."
+    }
+  ],
+  "content_lines": 5,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Hippalus … greetings. Charge … son of Aristot[les] one hundred twenty bronze drachmas, = 120 bronze drachmas. Year 32, Choiak 19.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Hippalus … greetings. Charge … son of Aristot[les] one hundred twenty bronze drachmas, = 120 bronze drachmas. Year 32, Choiak 19.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

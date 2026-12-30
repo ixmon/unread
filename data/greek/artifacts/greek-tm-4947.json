@@ -1,0 +1,199 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4947",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4947",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1868",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1868",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1868",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4947",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1868",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1868. TM 4947: https://papyri.info/hgv/4947",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4947",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…\nα……\nἐπ…\nἔχεις τρα……\nαὐτοὺς ἐπὶ σὲ καὶ περ……\nκατοικισθέντων ……\nἔχωσιν ὀσπρίων ἐκ…\nτὴν ἀπὸ τούτων τιμὴν ει…\nἑτέρων καταστολήν …",
+        "sha256": "f825053804d799506160c3d5a6c6ca78462135c3d1a09e23778620678a73cbe2",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1868. TM 4947: https://papyri.info/hgv/4947",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0002",
+          "translit": "α……",
+          "atf": "α……"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἐπ…",
+          "atf": "ἐπ…"
+        },
+        {
+          "id": "l0004",
+          "translit": "ἔχεις τρα……",
+          "atf": "ἔχεις τρα……"
+        },
+        {
+          "id": "l0005",
+          "translit": "αὐτοὺς ἐπὶ σὲ καὶ περ……",
+          "atf": "αὐτοὺς ἐπὶ σὲ καὶ περ……"
+        },
+        {
+          "id": "l0006",
+          "translit": "κατοικισθέντων ……",
+          "atf": "κατοικισθέντων ……"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἔχωσιν ὀσπρίων ἐκ…",
+          "atf": "ἔχωσιν ὀσπρίων ἐκ…"
+        },
+        {
+          "id": "l0008",
+          "translit": "τὴν ἀπὸ τούτων τιμὴν ει…",
+          "atf": "τὴν ἀπὸ τούτων τιμὴν ει…"
+        },
+        {
+          "id": "l0009",
+          "translit": "ἑτέρων καταστολήν …",
+          "atf": "ἑτέρων καταστολήν …"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1868. TM 4947: https://papyri.info/hgv/4947",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1868. TM 4947: https://papyri.info/hgv/4947",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009"
+              ],
+              "text": "... you have ... them against you and ... settled ... they have ... osprion ... the price from them ... another ..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "f825053804d799506160c3d5a6c6ca78462135c3d1a09e23778620678a73cbe2",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "e1b7b57f0d87dc65c36af03bbeb4b22bcf182069d2e833eb9f62723bd3594201",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4947",
+      "url": "https://papyri.info/hgv/4947"
+    }
+  ]
+}

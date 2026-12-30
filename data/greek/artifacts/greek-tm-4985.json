@@ -1,0 +1,169 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4985",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4985",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;10;1927",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.10.1927",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;10;1927",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4985",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 10 1927",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1927. TM 4985: https://papyri.info/hgv/4985",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4985",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ὥστε εἶναι δραχμαὶ οβ.\nσὺ οὖν καλῶς ἂν ποιήσαις\nπράξας αὐτούς.\nἔτος γ……",
+        "sha256": "a985ba6cfc5ca4298fcb0e6b5b8824192a2f7c4313124050249910c6b0915c57",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1927. TM 4985: https://papyri.info/hgv/4985",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ὥστε εἶναι δραχμαὶ οβ.",
+          "atf": "ὥστε εἶναι δραχμαὶ οβ."
+        },
+        {
+          "id": "l0002",
+          "translit": "σὺ οὖν καλῶς ἂν ποιήσαις",
+          "atf": "σὺ οὖν καλῶς ἂν ποιήσαις"
+        },
+        {
+          "id": "l0003",
+          "translit": "πράξας αὐτούς.",
+          "atf": "πράξας αὐτούς."
+        },
+        {
+          "id": "l0004",
+          "translit": "ἔτος γ……",
+          "atf": "ἔτος γ……"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1927. TM 4985: https://papyri.info/hgv/4985",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1927. TM 4985: https://papyri.info/hgv/4985",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004"
+              ],
+              "text": "Therefore you would do well to collect them. Year 3[.]."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "a985ba6cfc5ca4298fcb0e6b5b8824192a2f7c4313124050249910c6b0915c57",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "82149f2e225c10ccd9bc818ce31baf5559a7df5fca92dd862ec0ae7a8fbb4ae1",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4985",
+      "url": "https://papyri.info/hgv/4985"
+    }
+  ]
+}

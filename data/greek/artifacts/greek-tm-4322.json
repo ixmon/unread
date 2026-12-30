@@ -1,0 +1,331 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4322",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4322",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.hamb;2;168",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.hamb.2.168",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0128;2;168",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4322",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Hamb. 2 168",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;2;168. TM 4322: https://papyri.info/hgv/4322",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4322",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "… διαιτηταῖς ἐπιτρέπουσιν ἢ ἄνευ ἐπιδεκάτου\nἢ ἐπιπεντεκαιδεκάτου κρίνονται ἐπὶ κριτηρίου,\nπαραδιδότωσαν τῶι παρὰ τοῦ νομοφύλακος καθεστη\nκότι τὰ ἐγκλήματα καθʼ ἃ μέλλουσιν κρίνεσθαι ………· καὶ\nοἱ μὲν στρατιῶται ἀπογραφέσθωσαν τά τε ὀνόματα\nαὐτῶν καὶ τὰς πατρίδας καὶ ἐξ ὧν ἂν ταγμάτων ὦσιν\nκαὶ ἃς ἂν ἔχωσιν ἐπιφοράς· οἱ δὲ πολῖται τούς τε πατέρας\nκαὶ τοὺς δήμους, ἂν δὲ καὶ ἐν τῶι στρατιωτικῶι ὦσιν\nκαὶ τὰ τάγματα καὶ τὰς ἐπιφοράς· οἱ δʼ ἄλλοι τοὺς\nπατέρας καὶ τὰς πατρίδας καὶ ἐν ὧι ἂγ γένει ὦσιν· ὡσ\nαύτως δὲ ἐπιγραφέτωσαν καὶ τοὺς διαιτητὰς ἢ καὶ κριτάς·\nκαὶ ὁ παρὰ τοῦ νομοφύλακος πραγματευόμενος εἰκονο\nγραφέτω ἐν ἐγκλήματι δικαστὰς τοὺς ἐπιγραφομένους\n… τῶν ἐγκλημάτων καὶ πρὸς τἀντίγραφα\nτῶν ἀποδεδομένων κλήσεων προσγραφέτωσαν εἰκονο\nγραφίας· καταβαλλέτωσαν δὴ ἐγκαλοῦντες γραφῖον δραχμὴν α\n…ς· οἱ δὲ κατὰ τὴν χώραν κρινόμενοι το\n…… μέλλωσιν οἱ αἱρεθέντες διαιτηταὶ\n… ὑπηρέτης ὁ παρὰ τοῦ πράκτορος ὀνομααζ\nέτω ………ετω δὲ καὶ τοὺς ἀνιζ…\n…τω……\n… δικαστὰς ἐκ…\n…τους……\n… κατηγορηκ…\n… αὐτοὺς ἐκ…\n… ἐγγύους κα…\n…χενοις ἕως ἂν αἱρ…\n… κριτηρίωι τῶν ἐκκλ…\n…μενοις κατασχέτω…\n…ας τῶν ἐπω…………\n…οις δικ…",
+        "sha256": "dbaf86213ce053b228a402efe05f3af237b99b7ea3d80669c0f901fa3ea4e92f",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;2;168. TM 4322: https://papyri.info/hgv/4322",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "… διαιτηταῖς ἐπιτρέπουσιν ἢ ἄνευ ἐπιδεκάτου",
+          "atf": "… διαιτηταῖς ἐπιτρέπουσιν ἢ ἄνευ ἐπιδεκάτου"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἢ ἐπιπεντεκαιδεκάτου κρίνονται ἐπὶ κριτηρίου,",
+          "atf": "ἢ ἐπιπεντεκαιδεκάτου κρίνονται ἐπὶ κριτηρίου,"
+        },
+        {
+          "id": "l0003",
+          "translit": "παραδιδότωσαν τῶι παρὰ τοῦ νομοφύλακος καθεστη",
+          "atf": "παραδιδότωσαν τῶι παρὰ τοῦ νομοφύλακος καθεστη"
+        },
+        {
+          "id": "l0004",
+          "translit": "κότι τὰ ἐγκλήματα καθʼ ἃ μέλλουσιν κρίνεσθαι ………· καὶ",
+          "atf": "κότι τὰ ἐγκλήματα καθʼ ἃ μέλλουσιν κρίνεσθαι ………· καὶ"
+        },
+        {
+          "id": "l0005",
+          "translit": "οἱ μὲν στρατιῶται ἀπογραφέσθωσαν τά τε ὀνόματα",
+          "atf": "οἱ μὲν στρατιῶται ἀπογραφέσθωσαν τά τε ὀνόματα"
+        },
+        {
+          "id": "l0006",
+          "translit": "αὐτῶν καὶ τὰς πατρίδας καὶ ἐξ ὧν ἂν ταγμάτων ὦσιν",
+          "atf": "αὐτῶν καὶ τὰς πατρίδας καὶ ἐξ ὧν ἂν ταγμάτων ὦσιν"
+        },
+        {
+          "id": "l0007",
+          "translit": "καὶ ἃς ἂν ἔχωσιν ἐπιφοράς· οἱ δὲ πολῖται τούς τε πατέρας",
+          "atf": "καὶ ἃς ἂν ἔχωσιν ἐπιφοράς· οἱ δὲ πολῖται τούς τε πατέρας"
+        },
+        {
+          "id": "l0008",
+          "translit": "καὶ τοὺς δήμους, ἂν δὲ καὶ ἐν τῶι στρατιωτικῶι ὦσιν",
+          "atf": "καὶ τοὺς δήμους, ἂν δὲ καὶ ἐν τῶι στρατιωτικῶι ὦσιν"
+        },
+        {
+          "id": "l0009",
+          "translit": "καὶ τὰ τάγματα καὶ τὰς ἐπιφοράς· οἱ δʼ ἄλλοι τοὺς",
+          "atf": "καὶ τὰ τάγματα καὶ τὰς ἐπιφοράς· οἱ δʼ ἄλλοι τοὺς"
+        },
+        {
+          "id": "l0010",
+          "translit": "πατέρας καὶ τὰς πατρίδας καὶ ἐν ὧι ἂγ γένει ὦσιν· ὡσ",
+          "atf": "πατέρας καὶ τὰς πατρίδας καὶ ἐν ὧι ἂγ γένει ὦσιν· ὡσ"
+        },
+        {
+          "id": "l0011",
+          "translit": "αύτως δὲ ἐπιγραφέτωσαν καὶ τοὺς διαιτητὰς ἢ καὶ κριτάς·",
+          "atf": "αύτως δὲ ἐπιγραφέτωσαν καὶ τοὺς διαιτητὰς ἢ καὶ κριτάς·"
+        },
+        {
+          "id": "l0012",
+          "translit": "καὶ ὁ παρὰ τοῦ νομοφύλακος πραγματευόμενος εἰκονο",
+          "atf": "καὶ ὁ παρὰ τοῦ νομοφύλακος πραγματευόμενος εἰκονο"
+        },
+        {
+          "id": "l0013",
+          "translit": "γραφέτω ἐν ἐγκλήματι δικαστὰς τοὺς ἐπιγραφομένους",
+          "atf": "γραφέτω ἐν ἐγκλήματι δικαστὰς τοὺς ἐπιγραφομένους"
+        },
+        {
+          "id": "l0014",
+          "translit": "… τῶν ἐγκλημάτων καὶ πρὸς τἀντίγραφα",
+          "atf": "… τῶν ἐγκλημάτων καὶ πρὸς τἀντίγραφα"
+        },
+        {
+          "id": "l0015",
+          "translit": "τῶν ἀποδεδομένων κλήσεων προσγραφέτωσαν εἰκονο",
+          "atf": "τῶν ἀποδεδομένων κλήσεων προσγραφέτωσαν εἰκονο"
+        },
+        {
+          "id": "l0016",
+          "translit": "γραφίας· καταβαλλέτωσαν δὴ ἐγκαλοῦντες γραφῖον δραχμὴν α",
+          "atf": "γραφίας· καταβαλλέτωσαν δὴ ἐγκαλοῦντες γραφῖον δραχμὴν α"
+        },
+        {
+          "id": "l0017",
+          "translit": "…ς· οἱ δὲ κατὰ τὴν χώραν κρινόμενοι το",
+          "atf": "…ς· οἱ δὲ κατὰ τὴν χώραν κρινόμενοι το"
+        },
+        {
+          "id": "l0018",
+          "translit": "…… μέλλωσιν οἱ αἱρεθέντες διαιτηταὶ",
+          "atf": "…… μέλλωσιν οἱ αἱρεθέντες διαιτηταὶ"
+        },
+        {
+          "id": "l0019",
+          "translit": "… ὑπηρέτης ὁ παρὰ τοῦ πράκτορος ὀνομααζ",
+          "atf": "… ὑπηρέτης ὁ παρὰ τοῦ πράκτορος ὀνομααζ"
+        },
+        {
+          "id": "l0020",
+          "translit": "έτω ………ετω δὲ καὶ τοὺς ἀνιζ…",
+          "atf": "έτω ………ετω δὲ καὶ τοὺς ἀνιζ…"
+        },
+        {
+          "id": "l0021",
+          "translit": "…τω……",
+          "atf": "…τω……"
+        },
+        {
+          "id": "l0022",
+          "translit": "… δικαστὰς ἐκ…",
+          "atf": "… δικαστὰς ἐκ…"
+        },
+        {
+          "id": "l0023",
+          "translit": "…τους……",
+          "atf": "…τους……"
+        },
+        {
+          "id": "l0024",
+          "translit": "… κατηγορηκ…",
+          "atf": "… κατηγορηκ…"
+        },
+        {
+          "id": "l0025",
+          "translit": "… αὐτοὺς ἐκ…",
+          "atf": "… αὐτοὺς ἐκ…"
+        },
+        {
+          "id": "l0026",
+          "translit": "… ἐγγύους κα…",
+          "atf": "… ἐγγύους κα…"
+        },
+        {
+          "id": "l0027",
+          "translit": "…χενοις ἕως ἂν αἱρ…",
+          "atf": "…χενοις ἕως ἂν αἱρ…"
+        },
+        {
+          "id": "l0028",
+          "translit": "… κριτηρίωι τῶν ἐκκλ…",
+          "atf": "… κριτηρίωι τῶν ἐκκλ…"
+        },
+        {
+          "id": "l0029",
+          "translit": "…μενοις κατασχέτω…",
+          "atf": "…μενοις κατασχέτω…"
+        },
+        {
+          "id": "l0030",
+          "translit": "…ας τῶν ἐπω…………",
+          "atf": "…ας τῶν ἐπω…………"
+        },
+        {
+          "id": "l0031",
+          "translit": "…οις δικ…",
+          "atf": "…οις δικ…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;2;168. TM 4322: https://papyri.info/hgv/4322",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "partial",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;2;168. TM 4322: https://papyri.info/hgv/4322",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023",
+                "l0024",
+                "l0025",
+                "l0026",
+                "l0027",
+                "l0028",
+                "l0029",
+                "l0030",
+                "l0031"
+              ],
+              "text": "Let the judges mentioned below be appointed to hear the cases and to the copies of the summons issued, let them add the fee for the iconography. Let them lay down the accusation and charge 1 drachma. Those who are judged in the country will be chosen as arbitrators. Let the assistant of the collector, whose name is …, be chosen. Let the arbitrators be appointed … Let the accused … Let the sureties … until the arbitrators … Let\nMachine output was cut at a repetition."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "dbaf86213ce053b228a402efe05f3af237b99b7ea3d80669c0f901fa3ea4e92f",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "9d9760300debde8f382b070deea0cb3c815fb5cd5cdd1b8964953ea2cb5021c4",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4322",
+      "url": "https://papyri.info/hgv/4322"
+    }
+  ]
+}

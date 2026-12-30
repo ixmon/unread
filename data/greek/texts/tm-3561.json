@@ -1,0 +1,398 @@
+{
+  "id": "tm:3561",
+  "file": "tm-3561",
+  "designation": "P.Tor. Choach. 11",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3561",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3561",
+    "ddb-hybrid": "p.tor.choach;;11",
+    "ddb-filename": "p.tor.choach.11",
+    "ddb-perseus": "0212;;11",
+    "hgv": "3561",
+    "publication": "P.Tor. Choach. 11",
+    "idp_file": "DDbDP/3/3561.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tor.choach;;11. TM 3561: https://papyri.info/hgv/3561",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tor.choach;;11. TM 3561: https://papyri.info/hgv/3561",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tor.choach;;11. TM 3561: https://papyri.info/hgv/3561",
+  "papyri_url": "https://papyri.info/ddbdp/p.tor.choach;;11",
+  "tm_url": "https://papyri.info/hgv/3561",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.tor.choach;;11",
+    "tm": "https://papyri.info/hgv/3561",
+    "trismegistos": "https://www.trismegistos.org/text/3561"
+  },
+  "greek": "Ἡρακλείδει τῶν ἀρχισωματοφυλάκωναρχισωματοφυλκκων\nκαὶ ἱππάρχηι ἐπʼ ἀνδρῶν καὶ ἐπισταει τοῦ Περὶ Θήβας\nπαρʼ Ἑρμίου τοῦ Πτολεμαίου τῶν ἐξ Ὄμβων\nἡγεμόνων. ἠδικημένος οὐ μετρίως\nκαὶ κινδυνεύων τῶν ἰδίων στερηθῆναι\nὑπὸ Ὥρου τοῦ Ὥρου καὶ Χοννονπρέους\nτοῦ Ἁρσιήσιος, Ψενχώνσιος τοῦ Τεεφίβιος\nΠανᾶτος τοῦ Πεχύτιος χοαχυτῶν\nκαὶ τῶν σὺν αὐτοῖς, ὑπαρχόντων γάρ μοι\nἐν Διὸς πόλει προγονικῶν οἰκιῶν,\nὧν καὶ τῶν προγόνων μου κεκυριευ\nκότων, ἐφʼ ὅσον περιῆσαν χρόνον,\nοἱ ἐνκαλούμενοι τὴν κατοικίαν\nἔχοντες ἐν τοῖς Μεμνονείοις\nἔτι ἀπʼ ἀρχῆς διὰ τὸ μὴ συνχωρεῖσθαι\nαὐτοῖς ἐν τῆι Διὸς πόλει οἰκεῖν,\nἐν δὲ τῆι τῶν καιρῶν περιστάσει\nκαταγνόντες ἐπὶ τῶι ἄλλου τὴν\nκατοικίαν ἔχειν με ἐπελθόντες…ελθοντες\nἐπὶ μίαν μου τῶν προγεγραμ\nμένων οἰκίαν, ἥ ἐστιν ἐκ τοῦ\nπρὸς νότον καὶ λίβα τῆς Διὸς\nπόλεως, ἀπὸ βορρᾶ τοῦ δρόμου\nτῆς μεγίστης θεᾶς Ἥρας τοῦ ἄγον\nτος ἐπὶ ποταμόν, ἧς τοῖχοι ἦσαν\nὀικοδομημένοι, οἰκοδομήσαντες τὰ\nκαθειρημένα αὐτῆς ἐνοικοῦσιν ἀντιποιούμενοι\nἀδίκως. ὑπὲρ ὧν μεταλαβὼν ἐν τῶι μϛ ἔτει\nπαραγενομένου μου εἰς τὴν Διὸς πόλιν ἐπέδωκα\nὑπόμνημα κατʼ ἀτῶν Ἑρμίαι τῶι στρατηγῶι καὶ παραγγε\nλέντος αὐτοῖς ἔρχεσθαι εἰς τὸ κριτήριον συν\nιστοροῦντεςσυν…στορουντες ἑαυτοῖς οὐθὲν βέβαιον ἔχουσι\nἐξέκλιναν. ὁμοίως καὶ ἐν τῶι μθ ἔτει τοῦ\nἙρμίου ἐπιβαλόντος εἰς τὴν Διὸς πόλιν καὶ περὶ\nτα αὐτῶν ἐντυχόντος μου καὶ ἐκτοπισάντων\nαὐτῶν, συνέταξεν Ἑρμογένει τῶι τῶι\nτότε ἀρχιφυλακίτηι παραδοῦναί μοι τὴν οἰκίαν\nπαραδοῦναί μοι τὴν οἰκίαν. χωρισθέντος\nδέ μου εἰς τὸν Ὀμβίτην πάλιν ἐπελθόντες\nἐπὶ τήνδε τὴν οἰκίαν ἐνοικοῦσιν. διὸ ἀξιῶ, ἐὰν\nφαίνηται, συντάξαι καταστῆσαι τοὺς ἐνκα\nλουμένους εἰς κρίσιν, ἵνʼ ἐὰν παραδεικνύω\n…\nταῦθʼ οὕτως ἔχοντα, συναναγ\nκασθῶσιν ἐκ τῆς οἰκίας ἐγχωρεῖν\nπερι … ποιησω γαρ\n… γραμμεν\n…\nκαὶ νεκροὺς ἀπηρεισμένων\nἐν τῆι δηλουμένηι οἰκίαι διαλαβεῖν\nπερὶ αὐτ…· τούτου δὲ γενομένου\nἔσομαι τετευχὼς τοῦ δικαίου.\nεὐτύχει.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Ἡρακλείδει τῶν ἀρχισωματοφυλάκωναρχισωματοφυλκκων",
+      "translit": "Ἡρακλείδει τῶν ἀρχισωματοφυλάκωναρχισωματοφυλκκων"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "καὶ ἱππάρχηι ἐπʼ ἀνδρῶν καὶ ἐπισταει τοῦ Περὶ Θήβας",
+      "translit": "καὶ ἱππάρχηι ἐπʼ ἀνδρῶν καὶ ἐπισταει τοῦ Περὶ Θήβας"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "παρʼ Ἑρμίου τοῦ Πτολεμαίου τῶν ἐξ Ὄμβων",
+      "translit": "παρʼ Ἑρμίου τοῦ Πτολεμαίου τῶν ἐξ Ὄμβων"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἡγεμόνων. ἠδικημένος οὐ μετρίως",
+      "translit": "ἡγεμόνων. ἠδικημένος οὐ μετρίως"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "καὶ κινδυνεύων τῶν ἰδίων στερηθῆναι",
+      "translit": "καὶ κινδυνεύων τῶν ἰδίων στερηθῆναι"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "ὑπὸ Ὥρου τοῦ Ὥρου καὶ Χοννονπρέους",
+      "translit": "ὑπὸ Ὥρου τοῦ Ὥρου καὶ Χοννονπρέους"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "τοῦ Ἁρσιήσιος, Ψενχώνσιος τοῦ Τεεφίβιος",
+      "translit": "τοῦ Ἁρσιήσιος, Ψενχώνσιος τοῦ Τεεφίβιος"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "Πανᾶτος τοῦ Πεχύτιος χοαχυτῶν",
+      "translit": "Πανᾶτος τοῦ Πεχύτιος χοαχυτῶν"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "καὶ τῶν σὺν αὐτοῖς, ὑπαρχόντων γάρ μοι",
+      "translit": "καὶ τῶν σὺν αὐτοῖς, ὑπαρχόντων γάρ μοι"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "ἐν Διὸς πόλει προγονικῶν οἰκιῶν,",
+      "translit": "ἐν Διὸς πόλει προγονικῶν οἰκιῶν,"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "ὧν καὶ τῶν προγόνων μου κεκυριευ",
+      "translit": "ὧν καὶ τῶν προγόνων μου κεκυριευ"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "κότων, ἐφʼ ὅσον περιῆσαν χρόνον,",
+      "translit": "κότων, ἐφʼ ὅσον περιῆσαν χρόνον,"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "οἱ ἐνκαλούμενοι τὴν κατοικίαν",
+      "translit": "οἱ ἐνκαλούμενοι τὴν κατοικίαν"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "ἔχοντες ἐν τοῖς Μεμνονείοις",
+      "translit": "ἔχοντες ἐν τοῖς Μεμνονείοις"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "ἔτι ἀπʼ ἀρχῆς διὰ τὸ μὴ συνχωρεῖσθαι",
+      "translit": "ἔτι ἀπʼ ἀρχῆς διὰ τὸ μὴ συνχωρεῖσθαι"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "αὐτοῖς ἐν τῆι Διὸς πόλει οἰκεῖν,",
+      "translit": "αὐτοῖς ἐν τῆι Διὸς πόλει οἰκεῖν,"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "ἐν δὲ τῆι τῶν καιρῶν περιστάσει",
+      "translit": "ἐν δὲ τῆι τῶν καιρῶν περιστάσει"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "καταγνόντες ἐπὶ τῶι ἄλλου τὴν",
+      "translit": "καταγνόντες ἐπὶ τῶι ἄλλου τὴν"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "κατοικίαν ἔχειν με ἐπελθόντες…ελθοντες",
+      "translit": "κατοικίαν ἔχειν με ἐπελθόντες…ελθοντες"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "ἐπὶ μίαν μου τῶν προγεγραμ",
+      "translit": "ἐπὶ μίαν μου τῶν προγεγραμ"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "μένων οἰκίαν, ἥ ἐστιν ἐκ τοῦ",
+      "translit": "μένων οἰκίαν, ἥ ἐστιν ἐκ τοῦ"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "πρὸς νότον καὶ λίβα τῆς Διὸς",
+      "translit": "πρὸς νότον καὶ λίβα τῆς Διὸς"
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "πόλεως, ἀπὸ βορρᾶ τοῦ δρόμου",
+      "translit": "πόλεως, ἀπὸ βορρᾶ τοῦ δρόμου"
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "τῆς μεγίστης θεᾶς Ἥρας τοῦ ἄγον",
+      "translit": "τῆς μεγίστης θεᾶς Ἥρας τοῦ ἄγον"
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "τος ἐπὶ ποταμόν, ἧς τοῖχοι ἦσαν",
+      "translit": "τος ἐπὶ ποταμόν, ἧς τοῖχοι ἦσαν"
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "ὀικοδομημένοι, οἰκοδομήσαντες τὰ",
+      "translit": "ὀικοδομημένοι, οἰκοδομήσαντες τὰ"
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "καθειρημένα αὐτῆς ἐνοικοῦσιν ἀντιποιούμενοι",
+      "translit": "καθειρημένα αὐτῆς ἐνοικοῦσιν ἀντιποιούμενοι"
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "ἀδίκως. ὑπὲρ ὧν μεταλαβὼν ἐν τῶι μϛ ἔτει",
+      "translit": "ἀδίκως. ὑπὲρ ὧν μεταλαβὼν ἐν τῶι μϛ ἔτει"
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "παραγενομένου μου εἰς τὴν Διὸς πόλιν ἐπέδωκα",
+      "translit": "παραγενομένου μου εἰς τὴν Διὸς πόλιν ἐπέδωκα"
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "ὑπόμνημα κατʼ ἀτῶν Ἑρμίαι τῶι στρατηγῶι καὶ παραγγε",
+      "translit": "ὑπόμνημα κατʼ ἀτῶν Ἑρμίαι τῶι στρατηγῶι καὶ παραγγε"
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "λέντος αὐτοῖς ἔρχεσθαι εἰς τὸ κριτήριον συν",
+      "translit": "λέντος αὐτοῖς ἔρχεσθαι εἰς τὸ κριτήριον συν"
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "ιστοροῦντεςσυν…στορουντες ἑαυτοῖς οὐθὲν βέβαιον ἔχουσι",
+      "translit": "ιστοροῦντεςσυν…στορουντες ἑαυτοῖς οὐθὲν βέβαιον ἔχουσι"
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "ἐξέκλιναν. ὁμοίως καὶ ἐν τῶι μθ ἔτει τοῦ",
+      "translit": "ἐξέκλιναν. ὁμοίως καὶ ἐν τῶι μθ ἔτει τοῦ"
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "Ἑρμίου ἐπιβαλόντος εἰς τὴν Διὸς πόλιν καὶ περὶ",
+      "translit": "Ἑρμίου ἐπιβαλόντος εἰς τὴν Διὸς πόλιν καὶ περὶ"
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "τα αὐτῶν ἐντυχόντος μου καὶ ἐκτοπισάντων",
+      "translit": "τα αὐτῶν ἐντυχόντος μου καὶ ἐκτοπισάντων"
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "αὐτῶν, συνέταξεν Ἑρμογένει τῶι τῶι",
+      "translit": "αὐτῶν, συνέταξεν Ἑρμογένει τῶι τῶι"
+    },
+    {
+      "type": "line",
+      "n": "37",
+      "atf": "τότε ἀρχιφυλακίτηι παραδοῦναί μοι τὴν οἰκίαν",
+      "translit": "τότε ἀρχιφυλακίτηι παραδοῦναί μοι τὴν οἰκίαν"
+    },
+    {
+      "type": "line",
+      "n": "38",
+      "atf": "παραδοῦναί μοι τὴν οἰκίαν. χωρισθέντος",
+      "translit": "παραδοῦναί μοι τὴν οἰκίαν. χωρισθέντος"
+    },
+    {
+      "type": "line",
+      "n": "39",
+      "atf": "δέ μου εἰς τὸν Ὀμβίτην πάλιν ἐπελθόντες",
+      "translit": "δέ μου εἰς τὸν Ὀμβίτην πάλιν ἐπελθόντες"
+    },
+    {
+      "type": "line",
+      "n": "40",
+      "atf": "ἐπὶ τήνδε τὴν οἰκίαν ἐνοικοῦσιν. διὸ ἀξιῶ, ἐὰν",
+      "translit": "ἐπὶ τήνδε τὴν οἰκίαν ἐνοικοῦσιν. διὸ ἀξιῶ, ἐὰν"
+    },
+    {
+      "type": "line",
+      "n": "41",
+      "atf": "φαίνηται, συντάξαι καταστῆσαι τοὺς ἐνκα",
+      "translit": "φαίνηται, συντάξαι καταστῆσαι τοὺς ἐνκα"
+    },
+    {
+      "type": "line",
+      "n": "42",
+      "atf": "λουμένους εἰς κρίσιν, ἵνʼ ἐὰν παραδεικνύω",
+      "translit": "λουμένους εἰς κρίσιν, ἵνʼ ἐὰν παραδεικνύω"
+    },
+    {
+      "type": "line",
+      "n": "43",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "44",
+      "atf": "ταῦθʼ οὕτως ἔχοντα, συναναγ",
+      "translit": "ταῦθʼ οὕτως ἔχοντα, συναναγ"
+    },
+    {
+      "type": "line",
+      "n": "45",
+      "atf": "κασθῶσιν ἐκ τῆς οἰκίας ἐγχωρεῖν",
+      "translit": "κασθῶσιν ἐκ τῆς οἰκίας ἐγχωρεῖν"
+    },
+    {
+      "type": "line",
+      "n": "46",
+      "atf": "περι … ποιησω γαρ",
+      "translit": "περι … ποιησω γαρ"
+    },
+    {
+      "type": "line",
+      "n": "47",
+      "atf": "… γραμμεν",
+      "translit": "… γραμμεν"
+    },
+    {
+      "type": "line",
+      "n": "48",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "49",
+      "atf": "καὶ νεκροὺς ἀπηρεισμένων",
+      "translit": "καὶ νεκροὺς ἀπηρεισμένων"
+    },
+    {
+      "type": "line",
+      "n": "50",
+      "atf": "ἐν τῆι δηλουμένηι οἰκίαι διαλαβεῖν",
+      "translit": "ἐν τῆι δηλουμένηι οἰκίαι διαλαβεῖν"
+    },
+    {
+      "type": "line",
+      "n": "51",
+      "atf": "περὶ αὐτ…· τούτου δὲ γενομένου",
+      "translit": "περὶ αὐτ…· τούτου δὲ γενομένου"
+    },
+    {
+      "type": "line",
+      "n": "52",
+      "atf": "ἔσομαι τετευχὼς τοῦ δικαίου.",
+      "translit": "ἔσομαι τετευχὼς τοῦ δικαίου."
+    },
+    {
+      "type": "line",
+      "n": "53",
+      "atf": "εὐτύχει.",
+      "translit": "εὐτύχει."
+    }
+  ],
+  "content_lines": 53,
+  "machine_chunks": [
+    {
+      "chunk_idx": 1,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "having come to me, they have come to one of the houses which I have mentioned, which is in the southern and eastern part of Diospolis, from the north of the road of the greatest goddess Hera, which leads to the river, whose walls were built, having built the walls which were set up, they are living in it, making unjust claims. For which reason I, having taken up the case in the 46th year, came to Diospolis and presented a petition to the strategos, and he ordered them to come to the tribunal, and they came, but they gave no satisfactory answer. Likewise in the 49th year of the same",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "having come to me, they have come to one of the houses which I have mentioned, which is in the southern and eastern part of Diospolis, from the north of the road of the greatest goddess Hera, which leads to the river, whose walls were built, having built the walls which were set up, they are living in it, making unjust claims. For which reason I, having taken up the case in the 46th year, came to Diospolis and presented a petition to the strategos, and he ordered them to come to the tribunal, and they came, but they gave no satisfactory answer. Likewise in the 49th year of the same",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 3,
+  "chunks_missing": 2,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

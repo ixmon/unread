@@ -1,0 +1,200 @@
+{
+  "id": "tm:4781",
+  "file": "tm-4781",
+  "designation": "BGU 7 1531",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4781",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4781",
+    "ddb-hybrid": "bgu;7;1531",
+    "ddb-filename": "bgu.7.1531",
+    "ddb-perseus": "0001;7;1531",
+    "hgv": "4781",
+    "publication": "BGU 7 1531",
+    "idp_file": "DDbDP/4/4781.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1531. TM 4781: https://papyri.info/hgv/4781",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1531. TM 4781: https://papyri.info/hgv/4781",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1531. TM 4781: https://papyri.info/hgv/4781",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;7;1531",
+  "tm_url": "https://papyri.info/hgv/4781",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;7;1531",
+    "tm": "https://papyri.info/hgv/4781",
+    "trismegistos": "https://www.trismegistos.org/text/4781"
+  },
+  "greek": "ἐσκάφασι ἐν τῶι παραδείσωι …\nἐργάται γίνονται κθ κγ τ…\nπαιδάρια κ,\nἔχει σκαφεῖον Πατροῦις τὸ παιδάριον, …\nἀνάλωκα εἰς τὴν νῦν μεταβολὴν …\nἔχουσι οἱ ἐκ τοῦ Ψεῖ δραχμὰς ξ,\nἔχει ὁ ἐκ Τάνεως καταμήνιος χωρὶς\nτῆς δικέλλης ἄμιον.\nἔχει Μένανδρος ἀξείνην\nἔχει Ἀξεῖς τὴν Κελείβιος ἄμην\nκαὶ δίκελλαν.\nἔχει Ἀξεῖς πρασόκουρον.\n…\nχερσοκοπ… κε ϛ\nπαιδάρια γ κϛ γ παιδά\nρια γ.\nηρ …\n…\nἤργασται κλειβάνους ἡμέρ\nας β γίνονται κλείβανοι νϛ.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἐσκάφασι ἐν τῶι παραδείσωι …",
+      "translit": "ἐσκάφασι ἐν τῶι παραδείσωι …"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἐργάται γίνονται κθ κγ τ…",
+      "translit": "ἐργάται γίνονται κθ κγ τ…"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "παιδάρια κ,",
+      "translit": "παιδάρια κ,"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἔχει σκαφεῖον Πατροῦις τὸ παιδάριον, …",
+      "translit": "ἔχει σκαφεῖον Πατροῦις τὸ παιδάριον, …"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ἀνάλωκα εἰς τὴν νῦν μεταβολὴν …",
+      "translit": "ἀνάλωκα εἰς τὴν νῦν μεταβολὴν …"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "ἔχουσι οἱ ἐκ τοῦ Ψεῖ δραχμὰς ξ,",
+      "translit": "ἔχουσι οἱ ἐκ τοῦ Ψεῖ δραχμὰς ξ,"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "ἔχει ὁ ἐκ Τάνεως καταμήνιος χωρὶς",
+      "translit": "ἔχει ὁ ἐκ Τάνεως καταμήνιος χωρὶς"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "τῆς δικέλλης ἄμιον.",
+      "translit": "τῆς δικέλλης ἄμιον."
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ἔχει Μένανδρος ἀξείνην",
+      "translit": "ἔχει Μένανδρος ἀξείνην"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "ἔχει Ἀξεῖς τὴν Κελείβιος ἄμην",
+      "translit": "ἔχει Ἀξεῖς τὴν Κελείβιος ἄμην"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "καὶ δίκελλαν.",
+      "translit": "καὶ δίκελλαν."
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "ἔχει Ἀξεῖς πρασόκουρον.",
+      "translit": "ἔχει Ἀξεῖς πρασόκουρον."
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "χερσοκοπ… κε ϛ",
+      "translit": "χερσοκοπ… κε ϛ"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "παιδάρια γ κϛ γ παιδά",
+      "translit": "παιδάρια γ κϛ γ παιδά"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "ρια γ.",
+      "translit": "ρια γ."
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "ηρ …",
+      "translit": "ηρ …"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "ἤργασται κλειβάνους ἡμέρ",
+      "translit": "ἤργασται κλειβάνους ἡμέρ"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "ας β γίνονται κλείβανοι νϛ.",
+      "translit": "ας β γίνονται κλείβανοι νϛ."
+    }
+  ],
+  "content_lines": 20,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "The diggers in the garden ... the workmen are 29 2/3 1/24 ... boys 20, Patroüs has the boy's place ... I have spent for the present change ... those from Psis have 60 drachmae ... the man from Taneus has a monthly allowance without the two drachmae ... Menander has a donkey ... Axies has the donkey of Celebios and the two drachmae ... Axies has a mule ... ... the chersokop ... 25 1/6 ... boys 3 1/6 1/24 ... boys 3. ... ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "The diggers in the garden ... the workmen are 29 2/3 1/24 ... boys 20, Patroüs has the boy's place ... I have spent for the present change ... those from Psis have 60 drachmae ... the man from Taneus has a monthly allowance without the two drachmae ... Menander has a donkey ... Axies has the donkey of Celebios and the two drachmae ... Axies has a mule ... ... the chersokop ... 25 1/6 ... boys 3 1/6 1/24 ... boys 3. ... ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

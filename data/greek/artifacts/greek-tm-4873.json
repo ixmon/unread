@@ -1,0 +1,205 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4873",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4873",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1792",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1792",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1792",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4873",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1792",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1792. TM 4873: https://papyri.info/hgv/4873",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4873",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…\nπρουποκειμένων α…\nμηδʼ ἀπόρρητόν τι ἐνθ…\nεἰς τὰ πλοῖα μηδʼ ἄλλο τι κατὰ τῶν …\nτελωνικῶν ἢ τῶν ἄλλων νόμων διατε\nλέσειν ἐξυπηρετήσειν τατε… ἕκαστα δὲ ποιήσειν κατὰ τὰ\nπροστάγματα καὶ διαγράμματα …\n… καὶ ὑπέγγυα διδόμενα …\n……νη…\n…",
+        "sha256": "0da7bd9b8a4cd13f9f4db5a645008f7550cc234ecf5ef6709c79b2d18df60440",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1792. TM 4873: https://papyri.info/hgv/4873",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0002",
+          "translit": "προυποκειμένων α…",
+          "atf": "προυποκειμένων α…"
+        },
+        {
+          "id": "l0003",
+          "translit": "μηδʼ ἀπόρρητόν τι ἐνθ…",
+          "atf": "μηδʼ ἀπόρρητόν τι ἐνθ…"
+        },
+        {
+          "id": "l0004",
+          "translit": "εἰς τὰ πλοῖα μηδʼ ἄλλο τι κατὰ τῶν …",
+          "atf": "εἰς τὰ πλοῖα μηδʼ ἄλλο τι κατὰ τῶν …"
+        },
+        {
+          "id": "l0005",
+          "translit": "τελωνικῶν ἢ τῶν ἄλλων νόμων διατε",
+          "atf": "τελωνικῶν ἢ τῶν ἄλλων νόμων διατε"
+        },
+        {
+          "id": "l0006",
+          "translit": "λέσειν ἐξυπηρετήσειν τατε… ἕκαστα δὲ ποιήσειν κατὰ τὰ",
+          "atf": "λέσειν ἐξυπηρετήσειν τατε… ἕκαστα δὲ ποιήσειν κατὰ τὰ"
+        },
+        {
+          "id": "l0007",
+          "translit": "προστάγματα καὶ διαγράμματα …",
+          "atf": "προστάγματα καὶ διαγράμματα …"
+        },
+        {
+          "id": "l0008",
+          "translit": "… καὶ ὑπέγγυα διδόμενα …",
+          "atf": "… καὶ ὑπέγγυα διδόμενα …"
+        },
+        {
+          "id": "l0009",
+          "translit": "……νη…",
+          "atf": "……νη…"
+        },
+        {
+          "id": "l0010",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1792. TM 4873: https://papyri.info/hgv/4873",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1792. TM 4873: https://papyri.info/hgv/4873",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010"
+              ],
+              "text": "… of the aforesaid … and no secret matter … for the boats and no other matter according to the … taxes or the other laws … will fulfil … and will do everything according to the commands and the diagrams … and the guarantees given …"
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "0da7bd9b8a4cd13f9f4db5a645008f7550cc234ecf5ef6709c79b2d18df60440",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "ba534a60d65188c9055d5e117a7147e9ae5769ee4d4a1af53bf3629f13e49b9b",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4873",
+      "url": "https://papyri.info/hgv/4873"
+    }
+  ]
+}

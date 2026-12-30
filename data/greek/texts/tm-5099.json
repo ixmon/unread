@@ -1,0 +1,248 @@
+{
+  "id": "tm:5099",
+  "file": "tm-5099",
+  "designation": "P.Frankf. 5",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5099",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5099",
+    "ddb-hybrid": "p.frankf;;5",
+    "ddb-filename": "p.frankf.5",
+    "ddb-perseus": "0113;;5",
+    "hgv": "5099",
+    "publication": "P.Frankf. 5",
+    "idp_file": "DDbDP/5/5099.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.frankf;;5. TM 5099: https://papyri.info/hgv/5099",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.frankf;;5. TM 5099: https://papyri.info/hgv/5099",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.frankf;;5. TM 5099: https://papyri.info/hgv/5099",
+  "papyri_url": "https://papyri.info/ddbdp/p.frankf;;5",
+  "tm_url": "https://papyri.info/hgv/5099",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.frankf;;5",
+    "tm": "https://papyri.info/hgv/5099",
+    "trismegistos": "https://www.trismegistos.org/text/5099"
+  },
+  "greek": "ἔτους ἕκτου … ἀπογραφὴ λείας\nΤαρουθίνας Θρᾶιξ τῶν Ἀετοῦ … ἀπογράφομαι\nεἰς τὸ ἕβδομον ἔτος πρόβατα σὺν ἀρνάσιν\nδιακόσια, αἶγα μίαν … ἐρίφους\nδύο, τράγον ἕνα. ὑπάρχει δέ μοι εἰς τὴν ἰδίαν\nχρείαν … ὗς τοκὰς μία, ταύτης\nδέλφακες πέντε, τόμιοι δύο … πρόβατα σ γίνεται σ\n…\nἔτος ϛ … ἀπογραφὴ λείας\nΤαρουθίνας Θρᾶιξ τῶν Ἀετοῦ\n… ἀπογράφομαι εἰς τὸ\nἕβδομον ἔτος πρόβατα σὺν\nἀρνάσιν διακόσια, αἶγα\nμίαν ἐρίφους δύο, τράγον ἕνα.\nὑπάρχι δέ μοι εἰς τὴν ἰδίαν χρείαν\nὗς τοκὰς μία, ταύτης δέλφακες\nπέντε, τόμιοι δύο.\nἀπογράφομαι καὶ εἰς τὰ ἁλικὰ Ταρουθίνας Θρᾶιξ, γυνὴ\nΘεοδότη, ἀδελφὸς Ἀσσκληπιάδης, πατρὸς ἀδελφὸς Σαραπίων,\nπατρὸς ἀδελφὴ Φιλουμένη, ταύτης ὑοὶ Νικάνωρ Ἀν\nδρόμαχος, πατρὸς ἀδελφὸς Πτολεμαῖος, υἱὸς\nΔιογένης.\nΤαρουθίνας Θεοφίλωι\nχαίρειν. ἀπέσταλκά σοι\nτὴν ἀπογραφὴν τῶν\nμοι ὑπαρχόντων προβάτων\nκαὶ εἰς τὰ ἁλικὰ εἰς τὸ ζ ἔτος\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους ἕκτου … ἀπογραφὴ λείας",
+      "translit": "ἔτους ἕκτου … ἀπογραφὴ λείας"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "Ταρουθίνας Θρᾶιξ τῶν Ἀετοῦ … ἀπογράφομαι",
+      "translit": "Ταρουθίνας Θρᾶιξ τῶν Ἀετοῦ … ἀπογράφομαι"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "εἰς τὸ ἕβδομον ἔτος πρόβατα σὺν ἀρνάσιν",
+      "translit": "εἰς τὸ ἕβδομον ἔτος πρόβατα σὺν ἀρνάσιν"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "διακόσια, αἶγα μίαν … ἐρίφους",
+      "translit": "διακόσια, αἶγα μίαν … ἐρίφους"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "δύο, τράγον ἕνα. ὑπάρχει δέ μοι εἰς τὴν ἰδίαν",
+      "translit": "δύο, τράγον ἕνα. ὑπάρχει δέ μοι εἰς τὴν ἰδίαν"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "χρείαν … ὗς τοκὰς μία, ταύτης",
+      "translit": "χρείαν … ὗς τοκὰς μία, ταύτης"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "δέλφακες πέντε, τόμιοι δύο … πρόβατα σ γίνεται σ",
+      "translit": "δέλφακες πέντε, τόμιοι δύο … πρόβατα σ γίνεται σ"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ἔτος ϛ … ἀπογραφὴ λείας",
+      "translit": "ἔτος ϛ … ἀπογραφὴ λείας"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "Ταρουθίνας Θρᾶιξ τῶν Ἀετοῦ",
+      "translit": "Ταρουθίνας Θρᾶιξ τῶν Ἀετοῦ"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "… ἀπογράφομαι εἰς τὸ",
+      "translit": "… ἀπογράφομαι εἰς τὸ"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "ἕβδομον ἔτος πρόβατα σὺν",
+      "translit": "ἕβδομον ἔτος πρόβατα σὺν"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "ἀρνάσιν διακόσια, αἶγα",
+      "translit": "ἀρνάσιν διακόσια, αἶγα"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "μίαν ἐρίφους δύο, τράγον ἕνα.",
+      "translit": "μίαν ἐρίφους δύο, τράγον ἕνα."
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "ὑπάρχι δέ μοι εἰς τὴν ἰδίαν χρείαν",
+      "translit": "ὑπάρχι δέ μοι εἰς τὴν ἰδίαν χρείαν"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "ὗς τοκὰς μία, ταύτης δέλφακες",
+      "translit": "ὗς τοκὰς μία, ταύτης δέλφακες"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "πέντε, τόμιοι δύο.",
+      "translit": "πέντε, τόμιοι δύο."
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "ἀπογράφομαι καὶ εἰς τὰ ἁλικὰ Ταρουθίνας Θρᾶιξ, γυνὴ",
+      "translit": "ἀπογράφομαι καὶ εἰς τὰ ἁλικὰ Ταρουθίνας Θρᾶιξ, γυνὴ"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "Θεοδότη, ἀδελφὸς Ἀσσκληπιάδης, πατρὸς ἀδελφὸς Σαραπίων,",
+      "translit": "Θεοδότη, ἀδελφὸς Ἀσσκληπιάδης, πατρὸς ἀδελφὸς Σαραπίων,"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "πατρὸς ἀδελφὴ Φιλουμένη, ταύτης ὑοὶ Νικάνωρ Ἀν",
+      "translit": "πατρὸς ἀδελφὴ Φιλουμένη, ταύτης ὑοὶ Νικάνωρ Ἀν"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "δρόμαχος, πατρὸς ἀδελφὸς Πτολεμαῖος, υἱὸς",
+      "translit": "δρόμαχος, πατρὸς ἀδελφὸς Πτολεμαῖος, υἱὸς"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "Διογένης.",
+      "translit": "Διογένης."
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "Ταρουθίνας Θεοφίλωι",
+      "translit": "Ταρουθίνας Θεοφίλωι"
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "χαίρειν. ἀπέσταλκά σοι",
+      "translit": "χαίρειν. ἀπέσταλκά σοι"
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "τὴν ἀπογραφὴν τῶν",
+      "translit": "τὴν ἀπογραφὴν τῶν"
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "μοι ὑπαρχόντων προβάτων",
+      "translit": "μοι ὑπαρχόντων προβάτων"
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "καὶ εἰς τὰ ἁλικὰ εἰς τὸ ζ ἔτος",
+      "translit": "καὶ εἰς τὰ ἁλικὰ εἰς τὸ ζ ἔτος"
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 28,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "The sixth year ... declaration of the flock of Tarouthina daughter of Thrax, son of Aetos ... I declare for the seventh year two hundred sheep and goats, one goat, two eriphous, one tragus. I have for my own use ... a he-goat, one, five doves, two tomies, 200 sheep, total 200 ... The sixth year ... declaration of the flock of Tarouthina daughter of Thrax, son of Aetos ... I declare for the seventh year two hundred sheep and goats, one goat, two eriphous, one tragus. I have for my own use ... a he-goat, one, five doves, two tomies. I declare for the fishing rights of Tarouthina daughter of Thrax, wife of Theodotes, brother of Assclepiades, uncle of Sarapion, aunt of Philomene, her sons Nikanor son of Andromachus, uncle of Ptolemaeus, son of Diogenes. Tarouthina to Theophilus, greetings. I have sent you the declaration of the sheep I have and for the fishing rights for the 7th year ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "The sixth year ... declaration of the flock of Tarouthina daughter of Thrax, son of Aetos ... I declare for the seventh year two hundred sheep and goats, one goat, two eriphous, one tragus. I have for my own use ... a he-goat, one, five doves, two tomies, 200 sheep, total 200 ... The sixth year ... declaration of the flock of Tarouthina daughter of Thrax, son of Aetos ... I declare for the seventh year two hundred sheep and goats, one goat, two eriphous, one tragus. I have for my own use ... a he-goat, one, five doves, two tomies. I declare for the fishing rights of Tarouthina daughter of Thrax, wife of Theodotes, brother of Assclepiades, uncle of Sarapion, aunt of Philomene, her sons Nikanor son of Andromachus, uncle of Ptolemaeus, son of Diogenes. Tarouthina to Theophilus, greetings. I have sent you the declaration of the sheep I have and for the fishing rights for the 7th year ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

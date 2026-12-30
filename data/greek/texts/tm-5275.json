@@ -1,0 +1,116 @@
+{
+  "id": "tm:5275",
+  "file": "tm-5275",
+  "designation": "P.Rein. 2 124",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5275",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5275",
+    "ddb-hybrid": "p.rein;2;124",
+    "ddb-filename": "p.rein.2.124",
+    "ddb-perseus": "0195;2;124",
+    "hgv": "5275",
+    "publication": "P.Rein. 2 124",
+    "idp_file": "DDbDP/5/5275.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.rein;2;124. TM 5275: https://papyri.info/hgv/5275",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.rein;2;124. TM 5275: https://papyri.info/hgv/5275",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.rein;2;124. TM 5275: https://papyri.info/hgv/5275",
+  "papyri_url": "https://papyri.info/ddbdp/p.rein;2;124",
+  "tm_url": "https://papyri.info/hgv/5275",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.rein;2;124",
+    "tm": "https://papyri.info/hgv/5275",
+    "trismegistos": "https://www.trismegistos.org/text/5275"
+  },
+  "greek": "ἔτους η Φαρμοῦθι ε. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει\nτῆι μεγάληι τράπεζαν τρίτης περιστερεώνων ὀγδόου ἔτους\nΠτολεμαῖος Πρωτάρχου\nτρισχιλίας ἑξακοσίας γίνονται Γχ\nἙρμόφιλος τραπεζίτης\nΔτκ",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους η Φαρμοῦθι ε. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει",
+      "translit": "ἔτους η Φαρμοῦθι ε. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "τῆι μεγάληι τράπεζαν τρίτης περιστερεώνων ὀγδόου ἔτους",
+      "translit": "τῆι μεγάληι τράπεζαν τρίτης περιστερεώνων ὀγδόου ἔτους"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "Πτολεμαῖος Πρωτάρχου",
+      "translit": "Πτολεμαῖος Πρωτάρχου"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "τρισχιλίας ἑξακοσίας γίνονται Γχ",
+      "translit": "τρισχιλίας ἑξακοσίας γίνονται Γχ"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Ἑρμόφιλος τραπεζίτης",
+      "translit": "Ἑρμόφιλος τραπεζίτης"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Δτκ",
+      "translit": "Δτκ"
+    }
+  ],
+  "content_lines": 6,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 8, Pharmouthi 5. Paid to the bank in Diospolis Magna for the third year of the pigeon years of the eighth year by Ptolemaios, son of Protarchos, three thousand six hundred drachmas, that is, 3600 drachmas.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Year 8, Pharmouthi 5. Paid to the bank in Diospolis Magna for the third year of the pigeon years of the eighth year by Ptolemaios, son of Protarchos, three thousand six hundred drachmas, that is, 3600 drachmas.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

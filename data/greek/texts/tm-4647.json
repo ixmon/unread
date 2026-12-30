@@ -1,0 +1,116 @@
+{
+  "id": "tm:4647",
+  "file": "tm-4647",
+  "designation": "BGU 6 1340",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4647",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4647",
+    "ddb-hybrid": "bgu;6;1340",
+    "ddb-filename": "bgu.6.1340",
+    "ddb-perseus": "0001;6;1340",
+    "hgv": "4647",
+    "publication": "BGU 6 1340",
+    "idp_file": "DDbDP/4/4647.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1340. TM 4647: https://papyri.info/hgv/4647",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1340. TM 4647: https://papyri.info/hgv/4647",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1340. TM 4647: https://papyri.info/hgv/4647",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1340",
+  "tm_url": "https://papyri.info/hgv/4647",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1340",
+    "tm": "https://papyri.info/hgv/4647",
+    "trismegistos": "https://www.trismegistos.org/text/4647"
+  },
+  "greek": "ἔτους να Ἐπεὶφ τέτάκται ἐπὶ τὴν ἐν Ἀ\nπόλλωνος πόλει τῆι μεγάληι τράπεζαν\nἀπομοίρας τοῦ αὐτοῦ ἔτους\nἈπολλώνιος Δωσιθείου\nδιακοσίας ο γίνονται σο.\nΧαρμογένης τραπεζίτης.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους να Ἐπεὶφ τέτάκται ἐπὶ τὴν ἐν Ἀ",
+      "translit": "ἔτους να Ἐπεὶφ τέτάκται ἐπὶ τὴν ἐν Ἀ"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "πόλλωνος πόλει τῆι μεγάληι τράπεζαν",
+      "translit": "πόλλωνος πόλει τῆι μεγάληι τράπεζαν"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἀπομοίρας τοῦ αὐτοῦ ἔτους",
+      "translit": "ἀπομοίρας τοῦ αὐτοῦ ἔτους"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "Ἀπολλώνιος Δωσιθείου",
+      "translit": "Ἀπολλώνιος Δωσιθείου"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "διακοσίας ο γίνονται σο.",
+      "translit": "διακοσίας ο γίνονται σο."
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Χαρμογένης τραπεζίτης.",
+      "translit": "Χαρμογένης τραπεζίτης."
+    }
+  ],
+  "content_lines": 6,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 51, Epeiph, has paid to the bank in the great city of Apollonopolis for the receipts of the same year, Apollonius, son of Dosithieus, two hundred drachmas, that is, 200 drachmas. (Docketed) Char(moge)nes, banker.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Year 51, Epeiph, has paid to the bank in the great city of Apollonopolis for the receipts of the same year, Apollonius, son of Dosithieus, two hundred drachmas, that is, 200 drachmas. (Docketed) Char(moge)nes, banker.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

@@ -1,0 +1,110 @@
+{
+  "id": "tm:4330",
+  "file": "tm-4330",
+  "designation": "P.Hamb. 2 176",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4330",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4330",
+    "ddb-hybrid": "p.hamb;2;176",
+    "ddb-filename": "p.hamb.2.176",
+    "ddb-perseus": "0128;2;176",
+    "hgv": "4330",
+    "publication": "P.Hamb. 2 176",
+    "idp_file": "DDbDP/4/4330.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;2;176. TM 4330: https://papyri.info/hgv/4330",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;2;176. TM 4330: https://papyri.info/hgv/4330",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;2;176. TM 4330: https://papyri.info/hgv/4330",
+  "papyri_url": "https://papyri.info/ddbdp/p.hamb;2;176",
+  "tm_url": "https://papyri.info/hgv/4330",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.hamb;2;176",
+    "tm": "https://papyri.info/hgv/4330",
+    "trismegistos": "https://www.trismegistos.org/text/4330"
+  },
+  "greek": "Ἀμμώνιος Νικάνορι χαίρειν. δὸς Τελέστηι τῶι παρʼ ἡμῶν εἰς τὸ ἐπιστολο\nγραφῖον χάρτας δέκα πέντε . ἔρρωσο. ἔτους ϛ Χοιὰχ κζ.\nΧοιὰχ λ Ἀμμώνιος\nΝικάνορι.\nΤελέστης περὶ χαρτῶν ιε.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Ἀμμώνιος Νικάνορι χαίρειν. δὸς Τελέστηι τῶι παρʼ ἡμῶν εἰς τὸ ἐπιστολο",
+      "translit": "Ἀμμώνιος Νικάνορι χαίρειν. δὸς Τελέστηι τῶι παρʼ ἡμῶν εἰς τὸ ἐπιστολο"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "γραφῖον χάρτας δέκα πέντε . ἔρρωσο. ἔτους ϛ Χοιὰχ κζ.",
+      "translit": "γραφῖον χάρτας δέκα πέντε . ἔρρωσο. ἔτους ϛ Χοιὰχ κζ."
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "Χοιὰχ λ Ἀμμώνιος",
+      "translit": "Χοιὰχ λ Ἀμμώνιος"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "Νικάνορι.",
+      "translit": "Νικάνορι."
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Τελέστης περὶ χαρτῶν ιε.",
+      "translit": "Τελέστης περὶ χαρτῶν ιε."
+    }
+  ],
+  "content_lines": 5,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Ammonius to Nikanor, greeting. Give Telesetes, our agent, for the postal office fifteen tablets. Farewell. The 6th year, Choiach 27. Choiach 30. Ammonius to Nikanor. Telesetes about 15 tablets.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Ammonius to Nikanor, greeting. Give Telesetes, our agent, for the postal office fifteen tablets. Farewell. The 6th year, Choiach 27. Choiach 30. Ammonius to Nikanor. Telesetes about 15 tablets.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

@@ -1,0 +1,253 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4842",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4842",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1761",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1761",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1761",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4842",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1761",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1761. TM 4842: https://papyri.info/hgv/4842",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4842",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Πρώταρχος Σελεύκωι χαίρειν. τοῦ δεδομένου ὑπομνήματος παρʼ Ἡρωίδου\nἀντίγραφον ὑπόκειται. ἐὰν οὖν ἦι οἷα προφέρεται, τον μὲν ἐγκαλουμενον τῶν …\nτοῦ Ἡρωίδου πατρικῶν ἐκβίβασον, τῶι δὲ Ἡρωίδηι συνεπίσχυε. …\nἔρρωσο ἔτους β Ξανθικῶι ια Μεχεὶρ ια\nΠρωτάρχωι παρὰ Ἡρωίδου τοῦ …μωνος τοῦ διαιτάρχου. τοῦ προγεγραμμένου μου πατρὸς …\nτῶν ἐν τῶι Ἡρακλεοπολίτηι κατοίκων ἱππέων μεταλάξαντος ἐν τοῖς δηλουμένοις τόποις\nπάντων τῶν ὑπὸ τοῦ πατρός μου καταλελιμμένων ἐμοὶ καθηκόντων καταφρονήσασα …\n… τῶν ἀπὸ κώμης Τοκόεως τοῦ αὐτοῦ νομοῦ συνέργους ἐπισπάσασά\nτινας τῶν ἐν τῆι αὐτῆι κατοικούντων ἐμβεβάτευκεν ἐν τῶι ἐνεστῶτι ἔτει εἰς τὰς ἀπολελιμμένας\nμοι περὶ … ἀρούρας … εἰσβεβίασται δὲ καὶ εἰς τὴν συναπολελιμμένην ἐν τῆι αὐτῆι κώμηι\nοἰκίαν καὶ ἀπενήνοχέ τι τῶν ἐνόντων. διὸ προηγμένος ἐπὶ σὲ προελθεῖν ἀξιῶι ἐὰν\nφαίνηται συντάξαι γράψαι Σελεύκωι τῶι συγγενεῖ καὶ στρατηγῶι τοῦ νομοῦ πρὸ μὲν πάντων\nκατέχεσθαί μοι τὰ τῶν … ἀρουρῶν γενήματα, τὴν δὲ ἐνκαλουμένην ἐξαποστῖλαι ἐπὶ σὲ μετὰ φυλακῆς\nπρὶν ἂν τολμήσῃ ἔτι πλείω ἀποβιάσασθαι, ἵνα πέσηι ὑπὸ τὴν καταξίαν τῶν διαπεπραγμένων διάλημψιν\nδιὰ τὸ …νέχθαι αὐτὴν κατὰ τὴν οἰκίαν. ἡ ἀξία τούτων ἀργυρίου δραχμαὶ σ, αὐτόθεν δὲ\nσυνεπισχύειν μοι … διακρατοῦντι τῶν πατρικῶν, ἵνʼ ὦι ἀντιλημμένος. εὐτύχει.\nπαραγγελῆναι ἔτους β Φαμενὼθ ιγ\n…",
+        "sha256": "a0017dc7cc0d63532613a014e18329bb2f57a8d779142d4356828f93363e4ca6",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1761. TM 4842: https://papyri.info/hgv/4842",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Πρώταρχος Σελεύκωι χαίρειν. τοῦ δεδομένου ὑπομνήματος παρʼ Ἡρωίδου",
+          "atf": "Πρώταρχος Σελεύκωι χαίρειν. τοῦ δεδομένου ὑπομνήματος παρʼ Ἡρωίδου"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἀντίγραφον ὑπόκειται. ἐὰν οὖν ἦι οἷα προφέρεται, τον μὲν ἐγκαλουμενον τῶν …",
+          "atf": "ἀντίγραφον ὑπόκειται. ἐὰν οὖν ἦι οἷα προφέρεται, τον μὲν ἐγκαλουμενον τῶν …"
+        },
+        {
+          "id": "l0003",
+          "translit": "τοῦ Ἡρωίδου πατρικῶν ἐκβίβασον, τῶι δὲ Ἡρωίδηι συνεπίσχυε. …",
+          "atf": "τοῦ Ἡρωίδου πατρικῶν ἐκβίβασον, τῶι δὲ Ἡρωίδηι συνεπίσχυε. …"
+        },
+        {
+          "id": "l0004",
+          "translit": "ἔρρωσο ἔτους β Ξανθικῶι ια Μεχεὶρ ια",
+          "atf": "ἔρρωσο ἔτους β Ξανθικῶι ια Μεχεὶρ ια"
+        },
+        {
+          "id": "l0005",
+          "translit": "Πρωτάρχωι παρὰ Ἡρωίδου τοῦ …μωνος τοῦ διαιτάρχου. τοῦ προγεγραμμένου μου πατρὸς …",
+          "atf": "Πρωτάρχωι παρὰ Ἡρωίδου τοῦ …μωνος τοῦ διαιτάρχου. τοῦ προγεγραμμένου μου πατρὸς …"
+        },
+        {
+          "id": "l0006",
+          "translit": "τῶν ἐν τῶι Ἡρακλεοπολίτηι κατοίκων ἱππέων μεταλάξαντος ἐν τοῖς δηλουμένοις τόποις",
+          "atf": "τῶν ἐν τῶι Ἡρακλεοπολίτηι κατοίκων ἱππέων μεταλάξαντος ἐν τοῖς δηλουμένοις τόποις"
+        },
+        {
+          "id": "l0007",
+          "translit": "πάντων τῶν ὑπὸ τοῦ πατρός μου καταλελιμμένων ἐμοὶ καθηκόντων καταφρονήσασα …",
+          "atf": "πάντων τῶν ὑπὸ τοῦ πατρός μου καταλελιμμένων ἐμοὶ καθηκόντων καταφρονήσασα …"
+        },
+        {
+          "id": "l0008",
+          "translit": "… τῶν ἀπὸ κώμης Τοκόεως τοῦ αὐτοῦ νομοῦ συνέργους ἐπισπάσασά",
+          "atf": "… τῶν ἀπὸ κώμης Τοκόεως τοῦ αὐτοῦ νομοῦ συνέργους ἐπισπάσασά"
+        },
+        {
+          "id": "l0009",
+          "translit": "τινας τῶν ἐν τῆι αὐτῆι κατοικούντων ἐμβεβάτευκεν ἐν τῶι ἐνεστῶτι ἔτει εἰς τὰς ἀπολελιμμένας",
+          "atf": "τινας τῶν ἐν τῆι αὐτῆι κατοικούντων ἐμβεβάτευκεν ἐν τῶι ἐνεστῶτι ἔτει εἰς τὰς ἀπολελιμμένας"
+        },
+        {
+          "id": "l0010",
+          "translit": "μοι περὶ … ἀρούρας … εἰσβεβίασται δὲ καὶ εἰς τὴν συναπολελιμμένην ἐν τῆι αὐτῆι κώμηι",
+          "atf": "μοι περὶ … ἀρούρας … εἰσβεβίασται δὲ καὶ εἰς τὴν συναπολελιμμένην ἐν τῆι αὐτῆι κώμηι"
+        },
+        {
+          "id": "l0011",
+          "translit": "οἰκίαν καὶ ἀπενήνοχέ τι τῶν ἐνόντων. διὸ προηγμένος ἐπὶ σὲ προελθεῖν ἀξιῶι ἐὰν",
+          "atf": "οἰκίαν καὶ ἀπενήνοχέ τι τῶν ἐνόντων. διὸ προηγμένος ἐπὶ σὲ προελθεῖν ἀξιῶι ἐὰν"
+        },
+        {
+          "id": "l0012",
+          "translit": "φαίνηται συντάξαι γράψαι Σελεύκωι τῶι συγγενεῖ καὶ στρατηγῶι τοῦ νομοῦ πρὸ μὲν πάντων",
+          "atf": "φαίνηται συντάξαι γράψαι Σελεύκωι τῶι συγγενεῖ καὶ στρατηγῶι τοῦ νομοῦ πρὸ μὲν πάντων"
+        },
+        {
+          "id": "l0013",
+          "translit": "κατέχεσθαί μοι τὰ τῶν … ἀρουρῶν γενήματα, τὴν δὲ ἐνκαλουμένην ἐξαποστῖλαι ἐπὶ σὲ μετὰ φυλακῆς",
+          "atf": "κατέχεσθαί μοι τὰ τῶν … ἀρουρῶν γενήματα, τὴν δὲ ἐνκαλουμένην ἐξαποστῖλαι ἐπὶ σὲ μετὰ φυλακῆς"
+        },
+        {
+          "id": "l0014",
+          "translit": "πρὶν ἂν τολμήσῃ ἔτι πλείω ἀποβιάσασθαι, ἵνα πέσηι ὑπὸ τὴν καταξίαν τῶν διαπεπραγμένων διάλημψιν",
+          "atf": "πρὶν ἂν τολμήσῃ ἔτι πλείω ἀποβιάσασθαι, ἵνα πέσηι ὑπὸ τὴν καταξίαν τῶν διαπεπραγμένων διάλημψιν"
+        },
+        {
+          "id": "l0015",
+          "translit": "διὰ τὸ …νέχθαι αὐτὴν κατὰ τὴν οἰκίαν. ἡ ἀξία τούτων ἀργυρίου δραχμαὶ σ, αὐτόθεν δὲ",
+          "atf": "διὰ τὸ …νέχθαι αὐτὴν κατὰ τὴν οἰκίαν. ἡ ἀξία τούτων ἀργυρίου δραχμαὶ σ, αὐτόθεν δὲ"
+        },
+        {
+          "id": "l0016",
+          "translit": "συνεπισχύειν μοι … διακρατοῦντι τῶν πατρικῶν, ἵνʼ ὦι ἀντιλημμένος. εὐτύχει.",
+          "atf": "συνεπισχύειν μοι … διακρατοῦντι τῶν πατρικῶν, ἵνʼ ὦι ἀντιλημμένος. εὐτύχει."
+        },
+        {
+          "id": "l0017",
+          "translit": "παραγγελῆναι ἔτους β Φαμενὼθ ιγ",
+          "atf": "παραγγελῆναι ἔτους β Φαμενὼθ ιγ"
+        },
+        {
+          "id": "l0018",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1761. TM 4842: https://papyri.info/hgv/4842",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "partial",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1761. TM 4842: https://papyri.info/hgv/4842",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018"
+              ],
+              "text": "To Seleucus his kinsman and strategus of the nome, I beg you to come forward against him, if it seems good to you, and write to him that I claim the produce of the arourae of ... and that you send the woman who is accused to me with a guard before she dares to commit any further outrage, that she may be punished for the wrongs she has done, because she is in the house. The value of these things is 500 silver drachmae, and I claim the right of execution against her, because she is a patrician. Farewell."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "a0017dc7cc0d63532613a014e18329bb2f57a8d779142d4356828f93363e4ca6",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "3c09d851c10a22aaf42c173350454e38c8c27440c7a2f2c7ad6d7344d1bde4ab",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4842",
+      "url": "https://papyri.info/hgv/4842"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "tm:4699",
+  "file": "tm-4699",
+  "designation": "BGU 6 1400",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4699",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4699",
+    "ddb-hybrid": "bgu;6;1400",
+    "ddb-filename": "bgu.6.1400",
+    "ddb-perseus": "0001;6;1400",
+    "hgv": "4699",
+    "publication": "BGU 6 1400",
+    "idp_file": "DDbDP/4/4699.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1400. TM 4699: https://papyri.info/hgv/4699",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1400. TM 4699: https://papyri.info/hgv/4699",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1400. TM 4699: https://papyri.info/hgv/4699",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1400",
+  "tm_url": "https://papyri.info/hgv/4699",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1400",
+    "tm": "https://papyri.info/hgv/4699",
+    "trismegistos": "https://www.trismegistos.org/text/4699"
+  },
+  "greek": "τέτακται εἰς τὴν σύν\nταξιν τῶν πορθμι\nκῶν τοῦ ι ἔτους Πατοῦς\nἉρεμσύνιος χαλκοῦ δραχμὰς υ γίνονται υ.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "τέτακται εἰς τὴν σύν",
+      "translit": "τέτακται εἰς τὴν σύν"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ταξιν τῶν πορθμι",
+      "translit": "ταξιν τῶν πορθμι"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "κῶν τοῦ ι ἔτους Πατοῦς",
+      "translit": "κῶν τοῦ ι ἔτους Πατοῦς"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "Ἁρεμσύνιος χαλκοῦ δραχμὰς υ γίνονται υ.",
+      "translit": "Ἁρεμσύνιος χαλκοῦ δραχμὰς υ γίνονται υ."
+    }
+  ],
+  "content_lines": 4,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "(m. 2) Paid to the tax on the passage dues of the 10th year, Patous, son of Harem[synis], 4 bronze drachmas, = 4 drachmas.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "(m. 2) Paid to the tax on the passage dues of the 10th year, Patous, son of Harem[synis], 4 bronze drachmas, = 4 drachmas.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

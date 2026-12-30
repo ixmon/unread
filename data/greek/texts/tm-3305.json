@@ -1,0 +1,164 @@
+{
+  "id": "tm:3305",
+  "file": "tm-3305",
+  "designation": "P.Enteux. 30",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3305",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3305",
+    "ddb-hybrid": "p.enteux;;30",
+    "ddb-filename": "p.enteux.30",
+    "ddb-perseus": "0106;;30",
+    "hgv": "3305",
+    "publication": "P.Enteux. 30",
+    "idp_file": "DDbDP/3/3305.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;30. TM 3305: https://papyri.info/hgv/3305",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;30. TM 3305: https://papyri.info/hgv/3305",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;30. TM 3305: https://papyri.info/hgv/3305",
+  "papyri_url": "https://papyri.info/ddbdp/p.enteux;;30",
+  "tm_url": "https://papyri.info/hgv/3305",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.enteux;;30",
+    "tm": "https://papyri.info/hgv/3305",
+    "trismegistos": "https://www.trismegistos.org/text/3305"
+  },
+  "greek": "βασιλεῖ Πτολεμαίωι χαίρειν … τῶν ἐν τῆι Ἀλεξάνδρου νήσωι. ἀδικοῦμαι ὑπὸ\nΔωροθέου … … αὐτὴν κώμην. τοῦ γὰρ ε ἔτους, ὡς αἱ πρόσοδοι, Φαμενὼθ\n… τῆι συνερίθωι μου προσνοήσας ἱμάτιόν μου\n… αὐτὸ ὤιχετο ἔχων. αἰσθομένης δέ μου κατε…\n… τὸ ἱμάτιον ἐν τῆι προσευχῆι τῶν Ἰουδαίων ἐπιλα\n…ωπους· ἐπιπαραγίνεται δὲ Λήζελμις, ἑκατοντάρουρος\n… τὸ ἱμάτιον Νικομάχωι τῶι νακόρωι ἕως κρίσεως\n… δέομαι οὖν σου, βασιλεῦ, προστάξαι Διοφάνει\nτῶι στρατηγῶι γράψαι … τῶι ἐπιστάτει ἀποστεῖλαι τὸν Δωρόθεον καὶ Νι\nκόμαχον … ἱμάτιον ἐπʼ αὐτὸν καί, ἐὰν ἦι ἃ γράφω ἀληθῆ,\nἐπαναγκάσαι αὐτὸν ἀποδοῦναί μοι τὸ ἱμάτιον ἢ τὴν τιμήν, περὶ δὲ τῆς ῥαιδιουργίας\n… τούτου γὰρ γενομένου, ἔσομαι διὰ σέ, βασιλεῦ,\nτοῦ δικαίου τετευχυῖα. εὐτύχει.\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "βασιλεῖ Πτολεμαίωι χαίρειν … τῶν ἐν τῆι Ἀλεξάνδρου νήσωι. ἀδικοῦμαι ὑπὸ",
+      "translit": "βασιλεῖ Πτολεμαίωι χαίρειν … τῶν ἐν τῆι Ἀλεξάνδρου νήσωι. ἀδικοῦμαι ὑπὸ"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "Δωροθέου … … αὐτὴν κώμην. τοῦ γὰρ ε ἔτους, ὡς αἱ πρόσοδοι, Φαμενὼθ",
+      "translit": "Δωροθέου … … αὐτὴν κώμην. τοῦ γὰρ ε ἔτους, ὡς αἱ πρόσοδοι, Φαμενὼθ"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "… τῆι συνερίθωι μου προσνοήσας ἱμάτιόν μου",
+      "translit": "… τῆι συνερίθωι μου προσνοήσας ἱμάτιόν μου"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "… αὐτὸ ὤιχετο ἔχων. αἰσθομένης δέ μου κατε…",
+      "translit": "… αὐτὸ ὤιχετο ἔχων. αἰσθομένης δέ μου κατε…"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "… τὸ ἱμάτιον ἐν τῆι προσευχῆι τῶν Ἰουδαίων ἐπιλα",
+      "translit": "… τὸ ἱμάτιον ἐν τῆι προσευχῆι τῶν Ἰουδαίων ἐπιλα"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "…ωπους· ἐπιπαραγίνεται δὲ Λήζελμις, ἑκατοντάρουρος",
+      "translit": "…ωπους· ἐπιπαραγίνεται δὲ Λήζελμις, ἑκατοντάρουρος"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "… τὸ ἱμάτιον Νικομάχωι τῶι νακόρωι ἕως κρίσεως",
+      "translit": "… τὸ ἱμάτιον Νικομάχωι τῶι νακόρωι ἕως κρίσεως"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "… δέομαι οὖν σου, βασιλεῦ, προστάξαι Διοφάνει",
+      "translit": "… δέομαι οὖν σου, βασιλεῦ, προστάξαι Διοφάνει"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "τῶι στρατηγῶι γράψαι … τῶι ἐπιστάτει ἀποστεῖλαι τὸν Δωρόθεον καὶ Νι",
+      "translit": "τῶι στρατηγῶι γράψαι … τῶι ἐπιστάτει ἀποστεῖλαι τὸν Δωρόθεον καὶ Νι"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "κόμαχον … ἱμάτιον ἐπʼ αὐτὸν καί, ἐὰν ἦι ἃ γράφω ἀληθῆ,",
+      "translit": "κόμαχον … ἱμάτιον ἐπʼ αὐτὸν καί, ἐὰν ἦι ἃ γράφω ἀληθῆ,"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "ἐπαναγκάσαι αὐτὸν ἀποδοῦναί μοι τὸ ἱμάτιον ἢ τὴν τιμήν, περὶ δὲ τῆς ῥαιδιουργίας",
+      "translit": "ἐπαναγκάσαι αὐτὸν ἀποδοῦναί μοι τὸ ἱμάτιον ἢ τὴν τιμήν, περὶ δὲ τῆς ῥαιδιουργίας"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "… τούτου γὰρ γενομένου, ἔσομαι διὰ σέ, βασιλεῦ,",
+      "translit": "… τούτου γὰρ γενομένου, ἔσομαι διὰ σέ, βασιλεῦ,"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "τοῦ δικαίου τετευχυῖα. εὐτύχει.",
+      "translit": "τοῦ δικαίου τετευχυῖα. εὐτύχει."
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 14,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Ptolemy, king, greeting, from those in the island of Alexandria. I am wronged by Doroth... of the village of ... for in the 5th year, when the revenues were being collected, on the 25th of Phamenoth, he, having noticed my cloak, took it away with him. When I became aware of it, he had already sold it in the synagogue of the Jews. Now Lese... the centurion has brought the cloak to Nicomachus the collector, and I request you, O king, to order Diophanes the strategus to write to the epistatès to send Doroth... and Nicomachus... the cloak to him, and if my complaint is true, to compel him to restore the cloak to me or its value. As to the fraud... for if this is done, I shall be in a position to obtain my right through you, O king. Farewell.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "To Ptolemy, king, greeting, from those in the island of Alexandria. I am wronged by Doroth... of the village of ... for in the 5th year, when the revenues were being collected, on the 25th of Phamenoth, he, having noticed my cloak, took it away with him. When I became aware of it, he had already sold it in the synagogue of the Jews. Now Lese... the centurion has brought the cloak to Nicomachus the collector, and I request you, O king, to order Diophanes the strategus to write to the epistatès to send Doroth... and Nicomachus... the cloak to him, and if my complaint is true, to compel him to restore the cloak to me or its value. As to the fraud... for if this is done, I shall be in a position to obtain my right through you, O king. Farewell.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

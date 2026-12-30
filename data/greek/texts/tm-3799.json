@@ -1,0 +1,230 @@
+{
+  "id": "tm:3799",
+  "file": "tm-3799",
+  "designation": "P.Tebt. 1 164",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3799",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3799",
+    "ddb-hybrid": "p.tebt;1;164",
+    "ddb-filename": "p.tebt.1.164",
+    "ddb-perseus": "0206;1;164",
+    "hgv": "3799",
+    "publication": "P.Tebt. 1 164",
+    "idp_file": "DDbDP/3/3799.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;164. TM 3799: https://papyri.info/hgv/3799",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;164. TM 3799: https://papyri.info/hgv/3799",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;164. TM 3799: https://papyri.info/hgv/3799",
+  "papyri_url": "https://papyri.info/ddbdp/p.tebt;1;164",
+  "tm_url": "https://papyri.info/hgv/3799",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.tebt;1;164",
+    "tm": "https://papyri.info/hgv/3799",
+    "trismegistos": "https://www.trismegistos.org/text/3799"
+  },
+  "greek": "ἀντίγραφον συγγραφῆς Αἰγυπτίας …\nμεθηρμηνευμένης …… κατὰ τὸ δυνα\nτὸν … ἐν Κερκεοσίρει τῆς Πο\nλέμωνος μερίδος τοῦ Ἀρσινοείτου νομοῦ\nἝλλην ἐνχώριος τῶν κατοίκων …\nΠετεσοῦχος ὃς καὶ Ἀμμώνιος Μεγχῆτος\nτοῦ καὶ Ἀσκληπιάδου μητρὸς …ύγχιος…\nὁμολογῶι Ἕλλην ἐνχωρίωι τ…υτου…\nΜεγχῆτι τῶι καὶ Ἀσκλπιάδει Πετεσούχου\nτοῦ καὶ Ἀμμωνίου μητρὸς Θάσιτος τῶι υἱῶι\nαπ……ς… τοῦ ψιλοῦ τόπου τῶν ἄνευ ……\nλου ἐν β σφραγῖσι τῆς μὲν πρώτης σφρ σφαγῖ\nδος νότου ἐπὶ βορρᾶ πήχεις ιϛ, λιβὸς ἐπʼ ἀπηλιώτου πήχεις ιϛ ………\nσφαγῖδος νότου ἐπὶ βορρᾶ πήχεις ϛ 𐅵, λιβὸς ἐπʼ ἀπηλιώτου πήχεις\n… κατὰ τὸ … ον μέρος ἐν\nτῇ καὶ Κερκεοσείρει τῇ καὶ Κερκεοσίρει τῆς\nΠολέμωνος μερίδος ἀπὸ νο τῆς Ἀργαίτιδος\nδιώρυγος Εὐεργέτου τοῦ Ἀρσινοείτου νομοῦ\nγιτονο τούτων δύο σφραίδων τῶν τόπων\nνότου ἴσοδος Ὥρου καὶ Πολέμωνος ἥ ἐστιν πήχεις β ἐπὶ\nμῆκος τῆς ἰσόδου καὶ ἐξόδου Τοθίους Σενθέως\nκαὶ Πόρτιος τοῦ Πόρτου βορρᾶ τῶν β σφαγίδων\nτῶν τόπων ὧν καὶ οἱ πηχισμοὶ πρόκεινται καὶ ἀπὸ\nτῆς μερονήμερον ἡμέρας μὴ ἐπελεύσεσθαι ἐπὶ σέ.\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἀντίγραφον συγγραφῆς Αἰγυπτίας …",
+      "translit": "ἀντίγραφον συγγραφῆς Αἰγυπτίας …"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "μεθηρμηνευμένης …… κατὰ τὸ δυνα",
+      "translit": "μεθηρμηνευμένης …… κατὰ τὸ δυνα"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "τὸν … ἐν Κερκεοσίρει τῆς Πο",
+      "translit": "τὸν … ἐν Κερκεοσίρει τῆς Πο"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "λέμωνος μερίδος τοῦ Ἀρσινοείτου νομοῦ",
+      "translit": "λέμωνος μερίδος τοῦ Ἀρσινοείτου νομοῦ"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Ἕλλην ἐνχώριος τῶν κατοίκων …",
+      "translit": "Ἕλλην ἐνχώριος τῶν κατοίκων …"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Πετεσοῦχος ὃς καὶ Ἀμμώνιος Μεγχῆτος",
+      "translit": "Πετεσοῦχος ὃς καὶ Ἀμμώνιος Μεγχῆτος"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "τοῦ καὶ Ἀσκληπιάδου μητρὸς …ύγχιος…",
+      "translit": "τοῦ καὶ Ἀσκληπιάδου μητρὸς …ύγχιος…"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ὁμολογῶι Ἕλλην ἐνχωρίωι τ…υτου…",
+      "translit": "ὁμολογῶι Ἕλλην ἐνχωρίωι τ…υτου…"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "Μεγχῆτι τῶι καὶ Ἀσκλπιάδει Πετεσούχου",
+      "translit": "Μεγχῆτι τῶι καὶ Ἀσκλπιάδει Πετεσούχου"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "τοῦ καὶ Ἀμμωνίου μητρὸς Θάσιτος τῶι υἱῶι",
+      "translit": "τοῦ καὶ Ἀμμωνίου μητρὸς Θάσιτος τῶι υἱῶι"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "απ……ς… τοῦ ψιλοῦ τόπου τῶν ἄνευ ……",
+      "translit": "απ……ς… τοῦ ψιλοῦ τόπου τῶν ἄνευ ……"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "λου ἐν β σφραγῖσι τῆς μὲν πρώτης σφρ σφαγῖ",
+      "translit": "λου ἐν β σφραγῖσι τῆς μὲν πρώτης σφρ σφαγῖ"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "δος νότου ἐπὶ βορρᾶ πήχεις ιϛ, λιβὸς ἐπʼ ἀπηλιώτου πήχεις ιϛ ………",
+      "translit": "δος νότου ἐπὶ βορρᾶ πήχεις ιϛ, λιβὸς ἐπʼ ἀπηλιώτου πήχεις ιϛ ………"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "σφαγῖδος νότου ἐπὶ βορρᾶ πήχεις ϛ 𐅵, λιβὸς ἐπʼ ἀπηλιώτου πήχεις",
+      "translit": "σφαγῖδος νότου ἐπὶ βορρᾶ πήχεις ϛ 𐅵, λιβὸς ἐπʼ ἀπηλιώτου πήχεις"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "… κατὰ τὸ … ον μέρος ἐν",
+      "translit": "… κατὰ τὸ … ον μέρος ἐν"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "τῇ καὶ Κερκεοσείρει τῇ καὶ Κερκεοσίρει τῆς",
+      "translit": "τῇ καὶ Κερκεοσείρει τῇ καὶ Κερκεοσίρει τῆς"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "Πολέμωνος μερίδος ἀπὸ νο τῆς Ἀργαίτιδος",
+      "translit": "Πολέμωνος μερίδος ἀπὸ νο τῆς Ἀργαίτιδος"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "διώρυγος Εὐεργέτου τοῦ Ἀρσινοείτου νομοῦ",
+      "translit": "διώρυγος Εὐεργέτου τοῦ Ἀρσινοείτου νομοῦ"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "γιτονο τούτων δύο σφραίδων τῶν τόπων",
+      "translit": "γιτονο τούτων δύο σφραίδων τῶν τόπων"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "νότου ἴσοδος Ὥρου καὶ Πολέμωνος ἥ ἐστιν πήχεις β ἐπὶ",
+      "translit": "νότου ἴσοδος Ὥρου καὶ Πολέμωνος ἥ ἐστιν πήχεις β ἐπὶ"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "μῆκος τῆς ἰσόδου καὶ ἐξόδου Τοθίους Σενθέως",
+      "translit": "μῆκος τῆς ἰσόδου καὶ ἐξόδου Τοθίους Σενθέως"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "καὶ Πόρτιος τοῦ Πόρτου βορρᾶ τῶν β σφαγίδων",
+      "translit": "καὶ Πόρτιος τοῦ Πόρτου βορρᾶ τῶν β σφαγίδων"
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "τῶν τόπων ὧν καὶ οἱ πηχισμοὶ πρόκεινται καὶ ἀπὸ",
+      "translit": "τῶν τόπων ὧν καὶ οἱ πηχισμοὶ πρόκεινται καὶ ἀπὸ"
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "τῆς μερονήμερον ἡμέρας μὴ ἐπελεύσεσθαι ἐπὶ σέ.",
+      "translit": "τῆς μερονήμερον ἡμέρας μὴ ἐπελεύσεσθαι ἐπὶ σέ."
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 25,
+  "machine_chunks": [
+    {
+      "chunk_idx": 1,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Polem[on]os meris from the 50th of the Argaitid[is] diorys Euergetos of the Arsinoite nome, 2 cubits of these places, equal to the south of Horos and Polemon, that is, 2 cubits in length of the equal place and exit of Tothi[us] son of Senthis and Portios son of Portos, north of the 2 cubits of the places, of which the cubits are laid out, and from the meronemeron day, they shall not come to you.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Polem[on]os meris from the 50th of the Argaitid[is] diorys Euergetos of the Arsinoite nome, 2 cubits of these places, equal to the south of Horos and Polemon, that is, 2 cubits in length of the equal place and exit of Tothi[us] son of Senthis and Portios son of Portos, north of the 2 cubits of the places, of which the cubits are laid out, and from the meronemeron day, they shall not come to you.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 2,
+  "chunks_missing": 1,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

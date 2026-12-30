@@ -1,0 +1,140 @@
+{
+  "id": "tm:4686",
+  "file": "tm-4686",
+  "designation": "BGU 6 1387",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4686",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4686",
+    "ddb-hybrid": "bgu;6;1387",
+    "ddb-filename": "bgu.6.1387",
+    "ddb-perseus": "0001;6;1387",
+    "hgv": "4686",
+    "publication": "BGU 6 1387",
+    "idp_file": "DDbDP/4/4686.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1387. TM 4686: https://papyri.info/hgv/4686",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1387. TM 4686: https://papyri.info/hgv/4686",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1387. TM 4686: https://papyri.info/hgv/4686",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1387",
+  "tm_url": "https://papyri.info/hgv/4686",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1387",
+    "tm": "https://papyri.info/hgv/4686",
+    "trismegistos": "https://www.trismegistos.org/text/4686"
+  },
+  "greek": "ἔτους ε Μεσορὴ τέτακται\nἐπὶ τὴν ἐν Ἀπόλλωνος πόλει\nτῇ μεγάλῃ τράπεζαν πορθμίδων\nτοῦ αὐτοῦ ἔτους\nΠοῆρις\nἉρθώτου\nἐνακοσίας\nγίνονται ϡ.\nΧαρμόγενης τραπεζίτης.\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους ε Μεσορὴ τέτακται",
+      "translit": "ἔτους ε Μεσορὴ τέτακται"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει",
+      "translit": "ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "τῇ μεγάλῃ τράπεζαν πορθμίδων",
+      "translit": "τῇ μεγάλῃ τράπεζαν πορθμίδων"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "τοῦ αὐτοῦ ἔτους",
+      "translit": "τοῦ αὐτοῦ ἔτους"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Ποῆρις",
+      "translit": "Ποῆρις"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Ἁρθώτου",
+      "translit": "Ἁρθώτου"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "ἐνακοσίας",
+      "translit": "ἐνακοσίας"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "γίνονται ϡ.",
+      "translit": "γίνονται ϡ."
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "Χαρμόγενης τραπεζίτης.",
+      "translit": "Χαρμόγενης τραπεζίτης."
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 10,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 5, Mesore, has paid for the bank of boats in the great city of Apollonopolis for the same year nine hundred drachmas, that is, 900 drachmas. Char[mogenes], banker.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Year 5, Mesore, has paid for the bank of boats in the great city of Apollonopolis for the same year nine hundred drachmas, that is, 900 drachmas. Char[mogenes], banker.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

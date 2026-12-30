@@ -1,0 +1,381 @@
+{
+  "id": "tm:3487",
+  "file": "tm-3487",
+  "designation": "UPZ 1 96",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3487",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3487",
+    "ddb-hybrid": "upz;1;96",
+    "ddb-filename": "upz.1.96",
+    "ddb-perseus": "0245;1;96",
+    "hgv": "3487",
+    "publication": "UPZ 1 96",
+    "idp_file": "DDbDP/3/3487.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;96. TM 3487: https://papyri.info/hgv/3487",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;96. TM 3487: https://papyri.info/hgv/3487",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;96. TM 3487: https://papyri.info/hgv/3487",
+  "papyri_url": "https://papyri.info/ddbdp/upz;1;96",
+  "tm_url": "https://papyri.info/hgv/3487",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/upz;1;96",
+    "tm": "https://papyri.info/hgv/3487",
+    "trismegistos": "https://www.trismegistos.org/text/3487"
+  },
+  "greek": "ἔτους κγ Ἁθὺρ ιζ\nἔτους κγ τὸ ἀνηλωμ τω δειδυμῶν τοῦ πένθους τοῦ Μνήγειος·\nσίτου 𐅵\nθρόνα δραχμαὶ ιε\nἄρτων καθαρῶν δραχμαὶ κε\nἅλα δραχμαὶ κε\nνίτρου δραχμαὶ λ\nσίτου ἀρτάβη α δραχμαὶ τξ\nθροία δραχμαὶ ιε\nκβ κυλλῆστι δραχμαὶ ιε, κουρευτῖ δραχμαὶ κ\nκγ ἄρτοι δραχμαὶ λ\nκδ θροία δραχμαὶ λ, κυλλῆστι δραχμαὶ ιε\nκϛ κυλλῆστι δραχμαὶ ιε\nκζ ἄρτοι δραχμαὶ ιε\nκη κυλλῆστι δραχμαὶ ι\nγίνονται δραχμαὶ ψξ\nΧοίαχ ε θροία καὶ κυλλῆστι δραχμαὶ νε\nζ σίτου δραχμαὶ σο\nη παπύρους δραχμαὶ ϙ\nθ κυλλῆστι δραχμαὶ κε\nι κυλλῆστι δραχμαὶ ι\nια θροία δραχμαὶ ιε\nιβ ἄρτοι δραχμαὶ ιε\nιγ σίτου δραχμαὶ ροε\nιδ νίτρου δραχμαὶ ι, παπύρους δραχμαὶ ν γίνονται φρξ\nγίνονται ἥως Χοίαχ ιδ Ατκ\nἄλλας δραχμὰς ϡ\nκθ παπύρους καὶ θροία\nκαὶ ἄρτοι καὶ ἅλα δραχμαὶ τμ\nγίνονται ἥως Χοίαχ λ δραχμαὶ Ασμ\nγίνονται ἥως λ δραχμαὶ Βφξ\nτὸντων λόγον τῶν κιστῶν· Θεογίτωνι\nτῶν μεγάλων κιστῶν ζ\nτῶν μικρῶν β, τῶν μέσων\nε γίνονται ζ… γίνονται ἥως Τῦβι ε ιδιζ.\nτούτων παπύρους δραχμαὶ σ\nἄρτων δραχμαὶ μ, Ἀπολλωνίωι\nδραχμαὶ ψν γίνονται ϡϙ.\nΤῦβι α τὸ ἀνήλωμα\nΘεογιτων παπύρων καὶ\nἄρτων καὶ ἅλα δραχμαὶ σν\nθροία δραχμαὶ π, Ταοῦτι σίτου δραχμαὶ ρ\nχαλκῶν δραχμαὶ ξ, Ταγῆτι ἄρτων δραχμαὶ λ\nΣιμμίνι ἄρτων…ρτων δραχμαὶ σπ\nγίνονται ἥως Τῦβι λβ δραχμαὶ ΓΓω\nΜεχεὶρ α ἥως ι\nτὸ ἀνήλωμα\nἄρτων δραχμαὶ ρ\nΤαοῦτι δραχμαὶ τξ\nσίτου δραχμαὶ σκ γίνονται δραχμαὶ χξσξ",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους κγ Ἁθὺρ ιζ",
+      "translit": "ἔτους κγ Ἁθὺρ ιζ"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἔτους κγ τὸ ἀνηλωμ τω δειδυμῶν τοῦ πένθους τοῦ Μνήγειος·",
+      "translit": "ἔτους κγ τὸ ἀνηλωμ τω δειδυμῶν τοῦ πένθους τοῦ Μνήγειος·"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "σίτου 𐅵",
+      "translit": "σίτου 𐅵"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "θρόνα δραχμαὶ ιε",
+      "translit": "θρόνα δραχμαὶ ιε"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ἄρτων καθαρῶν δραχμαὶ κε",
+      "translit": "ἄρτων καθαρῶν δραχμαὶ κε"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "ἅλα δραχμαὶ κε",
+      "translit": "ἅλα δραχμαὶ κε"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "νίτρου δραχμαὶ λ",
+      "translit": "νίτρου δραχμαὶ λ"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "σίτου ἀρτάβη α δραχμαὶ τξ",
+      "translit": "σίτου ἀρτάβη α δραχμαὶ τξ"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "θροία δραχμαὶ ιε",
+      "translit": "θροία δραχμαὶ ιε"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "κβ κυλλῆστι δραχμαὶ ιε, κουρευτῖ δραχμαὶ κ",
+      "translit": "κβ κυλλῆστι δραχμαὶ ιε, κουρευτῖ δραχμαὶ κ"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "κγ ἄρτοι δραχμαὶ λ",
+      "translit": "κγ ἄρτοι δραχμαὶ λ"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "κδ θροία δραχμαὶ λ, κυλλῆστι δραχμαὶ ιε",
+      "translit": "κδ θροία δραχμαὶ λ, κυλλῆστι δραχμαὶ ιε"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "κϛ κυλλῆστι δραχμαὶ ιε",
+      "translit": "κϛ κυλλῆστι δραχμαὶ ιε"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "κζ ἄρτοι δραχμαὶ ιε",
+      "translit": "κζ ἄρτοι δραχμαὶ ιε"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "κη κυλλῆστι δραχμαὶ ι",
+      "translit": "κη κυλλῆστι δραχμαὶ ι"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "γίνονται δραχμαὶ ψξ",
+      "translit": "γίνονται δραχμαὶ ψξ"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "Χοίαχ ε θροία καὶ κυλλῆστι δραχμαὶ νε",
+      "translit": "Χοίαχ ε θροία καὶ κυλλῆστι δραχμαὶ νε"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "ζ σίτου δραχμαὶ σο",
+      "translit": "ζ σίτου δραχμαὶ σο"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "η παπύρους δραχμαὶ ϙ",
+      "translit": "η παπύρους δραχμαὶ ϙ"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "θ κυλλῆστι δραχμαὶ κε",
+      "translit": "θ κυλλῆστι δραχμαὶ κε"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "ι κυλλῆστι δραχμαὶ ι",
+      "translit": "ι κυλλῆστι δραχμαὶ ι"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "ια θροία δραχμαὶ ιε",
+      "translit": "ια θροία δραχμαὶ ιε"
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "ιβ ἄρτοι δραχμαὶ ιε",
+      "translit": "ιβ ἄρτοι δραχμαὶ ιε"
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "ιγ σίτου δραχμαὶ ροε",
+      "translit": "ιγ σίτου δραχμαὶ ροε"
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "ιδ νίτρου δραχμαὶ ι, παπύρους δραχμαὶ ν γίνονται φρξ",
+      "translit": "ιδ νίτρου δραχμαὶ ι, παπύρους δραχμαὶ ν γίνονται φρξ"
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "γίνονται ἥως Χοίαχ ιδ Ατκ",
+      "translit": "γίνονται ἥως Χοίαχ ιδ Ατκ"
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "ἄλλας δραχμὰς ϡ",
+      "translit": "ἄλλας δραχμὰς ϡ"
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "κθ παπύρους καὶ θροία",
+      "translit": "κθ παπύρους καὶ θροία"
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "καὶ ἄρτοι καὶ ἅλα δραχμαὶ τμ",
+      "translit": "καὶ ἄρτοι καὶ ἅλα δραχμαὶ τμ"
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "γίνονται ἥως Χοίαχ λ δραχμαὶ Ασμ",
+      "translit": "γίνονται ἥως Χοίαχ λ δραχμαὶ Ασμ"
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "γίνονται ἥως λ δραχμαὶ Βφξ",
+      "translit": "γίνονται ἥως λ δραχμαὶ Βφξ"
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "τὸντων λόγον τῶν κιστῶν· Θεογίτωνι",
+      "translit": "τὸντων λόγον τῶν κιστῶν· Θεογίτωνι"
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "τῶν μεγάλων κιστῶν ζ",
+      "translit": "τῶν μεγάλων κιστῶν ζ"
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "τῶν μικρῶν β, τῶν μέσων",
+      "translit": "τῶν μικρῶν β, τῶν μέσων"
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "ε γίνονται ζ… γίνονται ἥως Τῦβι ε ιδιζ.",
+      "translit": "ε γίνονται ζ… γίνονται ἥως Τῦβι ε ιδιζ."
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "τούτων παπύρους δραχμαὶ σ",
+      "translit": "τούτων παπύρους δραχμαὶ σ"
+    },
+    {
+      "type": "line",
+      "n": "37",
+      "atf": "ἄρτων δραχμαὶ μ, Ἀπολλωνίωι",
+      "translit": "ἄρτων δραχμαὶ μ, Ἀπολλωνίωι"
+    },
+    {
+      "type": "line",
+      "n": "38",
+      "atf": "δραχμαὶ ψν γίνονται ϡϙ.",
+      "translit": "δραχμαὶ ψν γίνονται ϡϙ."
+    },
+    {
+      "type": "line",
+      "n": "39",
+      "atf": "Τῦβι α τὸ ἀνήλωμα",
+      "translit": "Τῦβι α τὸ ἀνήλωμα"
+    },
+    {
+      "type": "line",
+      "n": "40",
+      "atf": "Θεογιτων παπύρων καὶ",
+      "translit": "Θεογιτων παπύρων καὶ"
+    },
+    {
+      "type": "line",
+      "n": "41",
+      "atf": "ἄρτων καὶ ἅλα δραχμαὶ σν",
+      "translit": "ἄρτων καὶ ἅλα δραχμαὶ σν"
+    },
+    {
+      "type": "line",
+      "n": "42",
+      "atf": "θροία δραχμαὶ π, Ταοῦτι σίτου δραχμαὶ ρ",
+      "translit": "θροία δραχμαὶ π, Ταοῦτι σίτου δραχμαὶ ρ"
+    },
+    {
+      "type": "line",
+      "n": "43",
+      "atf": "χαλκῶν δραχμαὶ ξ, Ταγῆτι ἄρτων δραχμαὶ λ",
+      "translit": "χαλκῶν δραχμαὶ ξ, Ταγῆτι ἄρτων δραχμαὶ λ"
+    },
+    {
+      "type": "line",
+      "n": "44",
+      "atf": "Σιμμίνι ἄρτων…ρτων δραχμαὶ σπ",
+      "translit": "Σιμμίνι ἄρτων…ρτων δραχμαὶ σπ"
+    },
+    {
+      "type": "line",
+      "n": "45",
+      "atf": "γίνονται ἥως Τῦβι λβ δραχμαὶ ΓΓω",
+      "translit": "γίνονται ἥως Τῦβι λβ δραχμαὶ ΓΓω"
+    },
+    {
+      "type": "line",
+      "n": "46",
+      "atf": "Μεχεὶρ α ἥως ι",
+      "translit": "Μεχεὶρ α ἥως ι"
+    },
+    {
+      "type": "line",
+      "n": "47",
+      "atf": "τὸ ἀνήλωμα",
+      "translit": "τὸ ἀνήλωμα"
+    },
+    {
+      "type": "line",
+      "n": "48",
+      "atf": "ἄρτων δραχμαὶ ρ",
+      "translit": "ἄρτων δραχμαὶ ρ"
+    },
+    {
+      "type": "line",
+      "n": "49",
+      "atf": "Ταοῦτι δραχμαὶ τξ",
+      "translit": "Ταοῦτι δραχμαὶ τξ"
+    },
+    {
+      "type": "line",
+      "n": "50",
+      "atf": "σίτου δραχμαὶ σκ γίνονται δραχμαὶ χξσξ",
+      "translit": "σίτου δραχμαὶ σκ γίνονται δραχμαὶ χξσξ"
+    }
+  ],
+  "content_lines": 50,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 2,
+      "loop_flag": true,
+      "hidden": false,
+      "text": "Year 23, Hathyr 17. Year 23, the 20th of the 4th indiction of the 5th consulship of M. Aemilius Lepidus. ½ artabas of wheat, 15 drachmae for a throne, 25 drachmae for bread, 25 drachmae for salt, 30 drachmae for nitre, 1 artabas of wheat, 16 drachmae,",
+      "note": "Machine output was cut at a repetition.",
+      "display_truncated": true,
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Year 23, Hathyr 17. Year 23, the 20th of the 4th indiction of the 5th consulship of M. Aemilius Lepidus. ½ artabas of wheat, 15 drachmae for a throne, 25 drachmae for bread, 25 drachmae for salt, 30 drachmae for nitre, 1 artabas of wheat, 16 drachmae,",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 2,
+  "chunks_missing": 1,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

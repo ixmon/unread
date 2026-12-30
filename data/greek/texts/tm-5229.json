@@ -1,0 +1,1208 @@
+{
+  "id": "tm:5229",
+  "file": "tm-5229",
+  "designation": "P.Iand. 8 146",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5229",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5229",
+    "ddb-hybrid": "p.iand;8;146",
+    "ddb-filename": "p.iand.8.146",
+    "ddb-perseus": "0138;8;146",
+    "hgv": "5229",
+    "publication": "P.Iand. 8 146",
+    "idp_file": "DDbDP/5/5229.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.iand;8;146. TM 5229: https://papyri.info/hgv/5229",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.iand;8;146. TM 5229: https://papyri.info/hgv/5229",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.iand;8;146. TM 5229: https://papyri.info/hgv/5229",
+  "papyri_url": "https://papyri.info/ddbdp/p.iand;8;146",
+  "tm_url": "https://papyri.info/hgv/5229",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.iand;8;146",
+    "tm": "https://papyri.info/hgv/5229",
+    "trismegistos": "https://www.trismegistos.org/text/5229"
+  },
+  "greek": "παρʼ Ἀπολλοδώρου …\nκαὶ παρʼ Ἀπολλωνίου Α\nκαὶ ἃς Πετερμοῦθις φ\nκαὶ παρὰ Πααλᾶτος φ\nγίνονται Γι\nιθ ὕδατος ε\nγναφεῖ ν\nἠπητῆι π\nκρεῶν ……\nξύλων ……\nὄξους ……\nχλοίης …\n…\n…\nκ λαχάνων …\nσοὶ …\nὄξους ι\nξύλων ε\nΧαιρήμονι ἐπάνω ϛ ψ\nστεφάνων μθ λ\nγναφεῖ ρμ\nκ Ἑρμίαι τῶι παιδίωι ι\nγίνονται ϡι λοιπὸν Αφοε …\nκα θυσίας … κ\nξύλων … ι\nὄξους … ιε\n…\n…\n… Ἀπολλωνίωι …\nλαχάνων ε\nὄξους γάρους ι\nναῦλον πορείων τ\nΠετεσουχίωνι ν\nἐλαίου κϛ\nἄρτου ι\nὁλοπύρων λ\nκεφαλίδος λ\nλαχάνων ε\nΠετεσούχωι … ρ\nτω… μ\nγίνονται ……\nκβ ……\n…\n…\n…τα… σμ\nτιμῆς τῶν ὁλοπύρων ρ\nγίνονται τιμῆς Αυνε\nτιμῆς ὑπὲρ ζυ ἕως κγ\nχαλκοῦ Αχξε\nἐπʼ ἐνεχύρων\nχαλκοῦ Δψ\n…\nἐνοικίου …\nλογοποιίας …\nκριοῦ …\nἐλαίου …\nγίνονται …\n…\n………\nκγ κίκιος …\nμαχίμοις ϛ\nλαχάνων ι\nὄξους ι\nΧαιρήμονι ι\nἈπολλωνίωι γραμματεῖ ϛ\nγίνονται χξ λοιπὸν Αϛ κδ\nκδ χάρτου τν\nἄρτων κ\nπράτηι ἄρτου ι\nἐλαίου ιε\nἀπόδομα\n………\n…… ψμε\n…\nἐλαίου ι …\nγίνονται Επε λοιπὸν υμδ\nκθ Πετεσούχωι τὸ γραμματικὸν υπ ἀπόδομα\nνίτρου μ\nἄρτων μ\nἩρακλείδηι μαχίμωι εἰς ὀψώνιον ρ\nτῶι παρὰ Ἀκου λιτῶι …\nεἰς τιμὴν τελῶν περὶ ἀχύριον μηνὸς ἑκάστου χμ\nγῆς Παχράτηι ι… Αχν\nδ\nε\nἐλαίου ιε\n……ει μ υμ\n……\n… ἐπὶ τὸ αὐτὸ\n…\n…\nΠετεσουχίωνι\nεἰς τιμὴν χλαμύδος Γ\nγίνονται Εφκ λοιπὸν Γψξε\nτῆι αὐτῆι\nστεφάνων κ\nσεύτλου ι\nὄξους ε\nα…ο…αλι… ε\nγίνονται …ι\nσεύτλου …ε\n…\n…\nΧαιρήμονι\nὤνια δῶρα τ\nπαραχύτηι λ\nὄξους ι\nγίνονται υνε\nλοιπὸν Γϡι\nα Πετεσουχίωνι\nεἰς συμπλήρωσιν τιμῆς\nχλαμύδος …\nὄψου …\nοἴνου Ἡρακλείδηι …\nστεφάνων …\n…\n…\n………\nἐπὶ τὸ αὐτὸ …\nφόρετρον σίτου …\nὄψου ν\nἄρτων κ\nΠετεσούχωι ο\nβαλανεῖ ε\nἐλαίου ιε\nἐνοικίου σ\nγίνονται Α λ μ\n……νγ λβ\n… ιε\n…… λαμβάνω\n…… τῆς Πτολε\nμαίδος Παῦνι ιε τάλαντον α Δ\n… ἐλαίου ιε\n…\n…\n…\n…τιμ… Γσι\n…των\nχηνὸς Α\nΖήνωνι συμβολῆς ϛ\nκρεῶν μ\nσεύτλου ι\nκαλάμων ε\nὄξους ιε\nἄρτων κ\nβαλανεῖ ……\n…το…\n…\n…\n…\nἐπιθήματος θ\nεἰς λουτρὰ κιθῶνος δραχμὰς ἀργυρίου η δραχμὰς Γσι\nκαὶ τόκου\nτῶι παρὰ τοῦ στρατηγοῦ σλε\nκαὶ εἰς τιμὴν χλόης ρ\nΠετεσουχίωνι χ\nκάτεργον σίτου Α\nγίνονται Γρνε λοιπὸν …\n… ἐλαιοπώλιδι …\n… καὶ ἔχω ἐλαίου τέσσαρας …\n…δ χόρτου π……\n… χόρτου …\n…\n…\n…\nἀργυρίου ε\nκαὶ χαλκοῦ φι\nὑπηρέτῃ κδ\n…\n…\n… μθ ϛ\n…ιε\n…ιε\n…ι\n……\n…\n…\nὕδατος …\nὄξους …\nὄψου …\nα…\nο\nγίνεται …\nιβ οἴνου … ὕδατος …\nὄψου …\nξύλων …\n…\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "παρʼ Ἀπολλοδώρου …",
+      "translit": "παρʼ Ἀπολλοδώρου …"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "καὶ παρʼ Ἀπολλωνίου Α",
+      "translit": "καὶ παρʼ Ἀπολλωνίου Α"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "καὶ ἃς Πετερμοῦθις φ",
+      "translit": "καὶ ἃς Πετερμοῦθις φ"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "καὶ παρὰ Πααλᾶτος φ",
+      "translit": "καὶ παρὰ Πααλᾶτος φ"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "γίνονται Γι",
+      "translit": "γίνονται Γι"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "ιθ ὕδατος ε",
+      "translit": "ιθ ὕδατος ε"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "γναφεῖ ν",
+      "translit": "γναφεῖ ν"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ἠπητῆι π",
+      "translit": "ἠπητῆι π"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "κρεῶν ……",
+      "translit": "κρεῶν ……"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "ξύλων ……",
+      "translit": "ξύλων ……"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "ὄξους ……",
+      "translit": "ὄξους ……"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "χλοίης …",
+      "translit": "χλοίης …"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "κ λαχάνων …",
+      "translit": "κ λαχάνων …"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "σοὶ …",
+      "translit": "σοὶ …"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "ὄξους ι",
+      "translit": "ὄξους ι"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "ξύλων ε",
+      "translit": "ξύλων ε"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "Χαιρήμονι ἐπάνω ϛ ψ",
+      "translit": "Χαιρήμονι ἐπάνω ϛ ψ"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "στεφάνων μθ λ",
+      "translit": "στεφάνων μθ λ"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "γναφεῖ ρμ",
+      "translit": "γναφεῖ ρμ"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "κ Ἑρμίαι τῶι παιδίωι ι",
+      "translit": "κ Ἑρμίαι τῶι παιδίωι ι"
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "γίνονται ϡι λοιπὸν Αφοε …",
+      "translit": "γίνονται ϡι λοιπὸν Αφοε …"
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "κα θυσίας … κ",
+      "translit": "κα θυσίας … κ"
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "ξύλων … ι",
+      "translit": "ξύλων … ι"
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "ὄξους … ιε",
+      "translit": "ὄξους … ιε"
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "… Ἀπολλωνίωι …",
+      "translit": "… Ἀπολλωνίωι …"
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "λαχάνων ε",
+      "translit": "λαχάνων ε"
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "ὄξους γάρους ι",
+      "translit": "ὄξους γάρους ι"
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "ναῦλον πορείων τ",
+      "translit": "ναῦλον πορείων τ"
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "Πετεσουχίωνι ν",
+      "translit": "Πετεσουχίωνι ν"
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "ἐλαίου κϛ",
+      "translit": "ἐλαίου κϛ"
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "ἄρτου ι",
+      "translit": "ἄρτου ι"
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "ὁλοπύρων λ",
+      "translit": "ὁλοπύρων λ"
+    },
+    {
+      "type": "line",
+      "n": "37",
+      "atf": "κεφαλίδος λ",
+      "translit": "κεφαλίδος λ"
+    },
+    {
+      "type": "line",
+      "n": "38",
+      "atf": "λαχάνων ε",
+      "translit": "λαχάνων ε"
+    },
+    {
+      "type": "line",
+      "n": "39",
+      "atf": "Πετεσούχωι … ρ",
+      "translit": "Πετεσούχωι … ρ"
+    },
+    {
+      "type": "line",
+      "n": "40",
+      "atf": "τω… μ",
+      "translit": "τω… μ"
+    },
+    {
+      "type": "line",
+      "n": "41",
+      "atf": "γίνονται ……",
+      "translit": "γίνονται ……"
+    },
+    {
+      "type": "line",
+      "n": "42",
+      "atf": "κβ ……",
+      "translit": "κβ ……"
+    },
+    {
+      "type": "line",
+      "n": "43",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "44",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "45",
+      "atf": "…τα… σμ",
+      "translit": "…τα… σμ"
+    },
+    {
+      "type": "line",
+      "n": "46",
+      "atf": "τιμῆς τῶν ὁλοπύρων ρ",
+      "translit": "τιμῆς τῶν ὁλοπύρων ρ"
+    },
+    {
+      "type": "line",
+      "n": "47",
+      "atf": "γίνονται τιμῆς Αυνε",
+      "translit": "γίνονται τιμῆς Αυνε"
+    },
+    {
+      "type": "line",
+      "n": "48",
+      "atf": "τιμῆς ὑπὲρ ζυ ἕως κγ",
+      "translit": "τιμῆς ὑπὲρ ζυ ἕως κγ"
+    },
+    {
+      "type": "line",
+      "n": "49",
+      "atf": "χαλκοῦ Αχξε",
+      "translit": "χαλκοῦ Αχξε"
+    },
+    {
+      "type": "line",
+      "n": "50",
+      "atf": "ἐπʼ ἐνεχύρων",
+      "translit": "ἐπʼ ἐνεχύρων"
+    },
+    {
+      "type": "line",
+      "n": "51",
+      "atf": "χαλκοῦ Δψ",
+      "translit": "χαλκοῦ Δψ"
+    },
+    {
+      "type": "line",
+      "n": "52",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "53",
+      "atf": "ἐνοικίου …",
+      "translit": "ἐνοικίου …"
+    },
+    {
+      "type": "line",
+      "n": "54",
+      "atf": "λογοποιίας …",
+      "translit": "λογοποιίας …"
+    },
+    {
+      "type": "line",
+      "n": "55",
+      "atf": "κριοῦ …",
+      "translit": "κριοῦ …"
+    },
+    {
+      "type": "line",
+      "n": "56",
+      "atf": "ἐλαίου …",
+      "translit": "ἐλαίου …"
+    },
+    {
+      "type": "line",
+      "n": "57",
+      "atf": "γίνονται …",
+      "translit": "γίνονται …"
+    },
+    {
+      "type": "line",
+      "n": "58",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "59",
+      "atf": "………",
+      "translit": "………"
+    },
+    {
+      "type": "line",
+      "n": "60",
+      "atf": "κγ κίκιος …",
+      "translit": "κγ κίκιος …"
+    },
+    {
+      "type": "line",
+      "n": "61",
+      "atf": "μαχίμοις ϛ",
+      "translit": "μαχίμοις ϛ"
+    },
+    {
+      "type": "line",
+      "n": "62",
+      "atf": "λαχάνων ι",
+      "translit": "λαχάνων ι"
+    },
+    {
+      "type": "line",
+      "n": "63",
+      "atf": "ὄξους ι",
+      "translit": "ὄξους ι"
+    },
+    {
+      "type": "line",
+      "n": "64",
+      "atf": "Χαιρήμονι ι",
+      "translit": "Χαιρήμονι ι"
+    },
+    {
+      "type": "line",
+      "n": "65",
+      "atf": "Ἀπολλωνίωι γραμματεῖ ϛ",
+      "translit": "Ἀπολλωνίωι γραμματεῖ ϛ"
+    },
+    {
+      "type": "line",
+      "n": "66",
+      "atf": "γίνονται χξ λοιπὸν Αϛ κδ",
+      "translit": "γίνονται χξ λοιπὸν Αϛ κδ"
+    },
+    {
+      "type": "line",
+      "n": "67",
+      "atf": "κδ χάρτου τν",
+      "translit": "κδ χάρτου τν"
+    },
+    {
+      "type": "line",
+      "n": "68",
+      "atf": "ἄρτων κ",
+      "translit": "ἄρτων κ"
+    },
+    {
+      "type": "line",
+      "n": "69",
+      "atf": "πράτηι ἄρτου ι",
+      "translit": "πράτηι ἄρτου ι"
+    },
+    {
+      "type": "line",
+      "n": "70",
+      "atf": "ἐλαίου ιε",
+      "translit": "ἐλαίου ιε"
+    },
+    {
+      "type": "line",
+      "n": "71",
+      "atf": "ἀπόδομα",
+      "translit": "ἀπόδομα"
+    },
+    {
+      "type": "line",
+      "n": "72",
+      "atf": "………",
+      "translit": "………"
+    },
+    {
+      "type": "line",
+      "n": "73",
+      "atf": "…… ψμε",
+      "translit": "…… ψμε"
+    },
+    {
+      "type": "line",
+      "n": "74",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "75",
+      "atf": "ἐλαίου ι …",
+      "translit": "ἐλαίου ι …"
+    },
+    {
+      "type": "line",
+      "n": "76",
+      "atf": "γίνονται Επε λοιπὸν υμδ",
+      "translit": "γίνονται Επε λοιπὸν υμδ"
+    },
+    {
+      "type": "line",
+      "n": "77",
+      "atf": "κθ Πετεσούχωι τὸ γραμματικὸν υπ ἀπόδομα",
+      "translit": "κθ Πετεσούχωι τὸ γραμματικὸν υπ ἀπόδομα"
+    },
+    {
+      "type": "line",
+      "n": "78",
+      "atf": "νίτρου μ",
+      "translit": "νίτρου μ"
+    },
+    {
+      "type": "line",
+      "n": "79",
+      "atf": "ἄρτων μ",
+      "translit": "ἄρτων μ"
+    },
+    {
+      "type": "line",
+      "n": "80",
+      "atf": "Ἡρακλείδηι μαχίμωι εἰς ὀψώνιον ρ",
+      "translit": "Ἡρακλείδηι μαχίμωι εἰς ὀψώνιον ρ"
+    },
+    {
+      "type": "line",
+      "n": "81",
+      "atf": "τῶι παρὰ Ἀκου λιτῶι …",
+      "translit": "τῶι παρὰ Ἀκου λιτῶι …"
+    },
+    {
+      "type": "line",
+      "n": "82",
+      "atf": "εἰς τιμὴν τελῶν περὶ ἀχύριον μηνὸς ἑκάστου χμ",
+      "translit": "εἰς τιμὴν τελῶν περὶ ἀχύριον μηνὸς ἑκάστου χμ"
+    },
+    {
+      "type": "line",
+      "n": "83",
+      "atf": "γῆς Παχράτηι ι… Αχν",
+      "translit": "γῆς Παχράτηι ι… Αχν"
+    },
+    {
+      "type": "line",
+      "n": "84",
+      "atf": "δ",
+      "translit": "δ"
+    },
+    {
+      "type": "line",
+      "n": "85",
+      "atf": "ε",
+      "translit": "ε"
+    },
+    {
+      "type": "line",
+      "n": "86",
+      "atf": "ἐλαίου ιε",
+      "translit": "ἐλαίου ιε"
+    },
+    {
+      "type": "line",
+      "n": "87",
+      "atf": "……ει μ υμ",
+      "translit": "……ει μ υμ"
+    },
+    {
+      "type": "line",
+      "n": "88",
+      "atf": "……",
+      "translit": "……"
+    },
+    {
+      "type": "line",
+      "n": "89",
+      "atf": "… ἐπὶ τὸ αὐτὸ",
+      "translit": "… ἐπὶ τὸ αὐτὸ"
+    },
+    {
+      "type": "line",
+      "n": "90",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "91",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "92",
+      "atf": "Πετεσουχίωνι",
+      "translit": "Πετεσουχίωνι"
+    },
+    {
+      "type": "line",
+      "n": "93",
+      "atf": "εἰς τιμὴν χλαμύδος Γ",
+      "translit": "εἰς τιμὴν χλαμύδος Γ"
+    },
+    {
+      "type": "line",
+      "n": "94",
+      "atf": "γίνονται Εφκ λοιπὸν Γψξε",
+      "translit": "γίνονται Εφκ λοιπὸν Γψξε"
+    },
+    {
+      "type": "line",
+      "n": "95",
+      "atf": "τῆι αὐτῆι",
+      "translit": "τῆι αὐτῆι"
+    },
+    {
+      "type": "line",
+      "n": "96",
+      "atf": "στεφάνων κ",
+      "translit": "στεφάνων κ"
+    },
+    {
+      "type": "line",
+      "n": "97",
+      "atf": "σεύτλου ι",
+      "translit": "σεύτλου ι"
+    },
+    {
+      "type": "line",
+      "n": "98",
+      "atf": "ὄξους ε",
+      "translit": "ὄξους ε"
+    },
+    {
+      "type": "line",
+      "n": "99",
+      "atf": "α…ο…αλι… ε",
+      "translit": "α…ο…αλι… ε"
+    },
+    {
+      "type": "line",
+      "n": "100",
+      "atf": "γίνονται …ι",
+      "translit": "γίνονται …ι"
+    },
+    {
+      "type": "line",
+      "n": "101",
+      "atf": "σεύτλου …ε",
+      "translit": "σεύτλου …ε"
+    },
+    {
+      "type": "line",
+      "n": "102",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "103",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "104",
+      "atf": "Χαιρήμονι",
+      "translit": "Χαιρήμονι"
+    },
+    {
+      "type": "line",
+      "n": "105",
+      "atf": "ὤνια δῶρα τ",
+      "translit": "ὤνια δῶρα τ"
+    },
+    {
+      "type": "line",
+      "n": "106",
+      "atf": "παραχύτηι λ",
+      "translit": "παραχύτηι λ"
+    },
+    {
+      "type": "line",
+      "n": "107",
+      "atf": "ὄξους ι",
+      "translit": "ὄξους ι"
+    },
+    {
+      "type": "line",
+      "n": "108",
+      "atf": "γίνονται υνε",
+      "translit": "γίνονται υνε"
+    },
+    {
+      "type": "line",
+      "n": "109",
+      "atf": "λοιπὸν Γϡι",
+      "translit": "λοιπὸν Γϡι"
+    },
+    {
+      "type": "line",
+      "n": "110",
+      "atf": "α Πετεσουχίωνι",
+      "translit": "α Πετεσουχίωνι"
+    },
+    {
+      "type": "line",
+      "n": "111",
+      "atf": "εἰς συμπλήρωσιν τιμῆς",
+      "translit": "εἰς συμπλήρωσιν τιμῆς"
+    },
+    {
+      "type": "line",
+      "n": "112",
+      "atf": "χλαμύδος …",
+      "translit": "χλαμύδος …"
+    },
+    {
+      "type": "line",
+      "n": "113",
+      "atf": "ὄψου …",
+      "translit": "ὄψου …"
+    },
+    {
+      "type": "line",
+      "n": "114",
+      "atf": "οἴνου Ἡρακλείδηι …",
+      "translit": "οἴνου Ἡρακλείδηι …"
+    },
+    {
+      "type": "line",
+      "n": "115",
+      "atf": "στεφάνων …",
+      "translit": "στεφάνων …"
+    },
+    {
+      "type": "line",
+      "n": "116",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "117",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "118",
+      "atf": "………",
+      "translit": "………"
+    },
+    {
+      "type": "line",
+      "n": "119",
+      "atf": "ἐπὶ τὸ αὐτὸ …",
+      "translit": "ἐπὶ τὸ αὐτὸ …"
+    },
+    {
+      "type": "line",
+      "n": "120",
+      "atf": "φόρετρον σίτου …",
+      "translit": "φόρετρον σίτου …"
+    },
+    {
+      "type": "line",
+      "n": "121",
+      "atf": "ὄψου ν",
+      "translit": "ὄψου ν"
+    },
+    {
+      "type": "line",
+      "n": "122",
+      "atf": "ἄρτων κ",
+      "translit": "ἄρτων κ"
+    },
+    {
+      "type": "line",
+      "n": "123",
+      "atf": "Πετεσούχωι ο",
+      "translit": "Πετεσούχωι ο"
+    },
+    {
+      "type": "line",
+      "n": "124",
+      "atf": "βαλανεῖ ε",
+      "translit": "βαλανεῖ ε"
+    },
+    {
+      "type": "line",
+      "n": "125",
+      "atf": "ἐλαίου ιε",
+      "translit": "ἐλαίου ιε"
+    },
+    {
+      "type": "line",
+      "n": "126",
+      "atf": "ἐνοικίου σ",
+      "translit": "ἐνοικίου σ"
+    },
+    {
+      "type": "line",
+      "n": "127",
+      "atf": "γίνονται Α λ μ",
+      "translit": "γίνονται Α λ μ"
+    },
+    {
+      "type": "line",
+      "n": "128",
+      "atf": "……νγ λβ",
+      "translit": "……νγ λβ"
+    },
+    {
+      "type": "line",
+      "n": "129",
+      "atf": "… ιε",
+      "translit": "… ιε"
+    },
+    {
+      "type": "line",
+      "n": "130",
+      "atf": "…… λαμβάνω",
+      "translit": "…… λαμβάνω"
+    },
+    {
+      "type": "line",
+      "n": "131",
+      "atf": "…… τῆς Πτολε",
+      "translit": "…… τῆς Πτολε"
+    },
+    {
+      "type": "line",
+      "n": "132",
+      "atf": "μαίδος Παῦνι ιε τάλαντον α Δ",
+      "translit": "μαίδος Παῦνι ιε τάλαντον α Δ"
+    },
+    {
+      "type": "line",
+      "n": "133",
+      "atf": "… ἐλαίου ιε",
+      "translit": "… ἐλαίου ιε"
+    },
+    {
+      "type": "line",
+      "n": "134",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "135",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "136",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "137",
+      "atf": "…τιμ… Γσι",
+      "translit": "…τιμ… Γσι"
+    },
+    {
+      "type": "line",
+      "n": "138",
+      "atf": "…των",
+      "translit": "…των"
+    },
+    {
+      "type": "line",
+      "n": "139",
+      "atf": "χηνὸς Α",
+      "translit": "χηνὸς Α"
+    },
+    {
+      "type": "line",
+      "n": "140",
+      "atf": "Ζήνωνι συμβολῆς ϛ",
+      "translit": "Ζήνωνι συμβολῆς ϛ"
+    },
+    {
+      "type": "line",
+      "n": "141",
+      "atf": "κρεῶν μ",
+      "translit": "κρεῶν μ"
+    },
+    {
+      "type": "line",
+      "n": "142",
+      "atf": "σεύτλου ι",
+      "translit": "σεύτλου ι"
+    },
+    {
+      "type": "line",
+      "n": "143",
+      "atf": "καλάμων ε",
+      "translit": "καλάμων ε"
+    },
+    {
+      "type": "line",
+      "n": "144",
+      "atf": "ὄξους ιε",
+      "translit": "ὄξους ιε"
+    },
+    {
+      "type": "line",
+      "n": "145",
+      "atf": "ἄρτων κ",
+      "translit": "ἄρτων κ"
+    },
+    {
+      "type": "line",
+      "n": "146",
+      "atf": "βαλανεῖ ……",
+      "translit": "βαλανεῖ ……"
+    },
+    {
+      "type": "line",
+      "n": "147",
+      "atf": "…το…",
+      "translit": "…το…"
+    },
+    {
+      "type": "line",
+      "n": "148",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "149",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "150",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "151",
+      "atf": "ἐπιθήματος θ",
+      "translit": "ἐπιθήματος θ"
+    },
+    {
+      "type": "line",
+      "n": "152",
+      "atf": "εἰς λουτρὰ κιθῶνος δραχμὰς ἀργυρίου η δραχμὰς Γσι",
+      "translit": "εἰς λουτρὰ κιθῶνος δραχμὰς ἀργυρίου η δραχμὰς Γσι"
+    },
+    {
+      "type": "line",
+      "n": "153",
+      "atf": "καὶ τόκου",
+      "translit": "καὶ τόκου"
+    },
+    {
+      "type": "line",
+      "n": "154",
+      "atf": "τῶι παρὰ τοῦ στρατηγοῦ σλε",
+      "translit": "τῶι παρὰ τοῦ στρατηγοῦ σλε"
+    },
+    {
+      "type": "line",
+      "n": "155",
+      "atf": "καὶ εἰς τιμὴν χλόης ρ",
+      "translit": "καὶ εἰς τιμὴν χλόης ρ"
+    },
+    {
+      "type": "line",
+      "n": "156",
+      "atf": "Πετεσουχίωνι χ",
+      "translit": "Πετεσουχίωνι χ"
+    },
+    {
+      "type": "line",
+      "n": "157",
+      "atf": "κάτεργον σίτου Α",
+      "translit": "κάτεργον σίτου Α"
+    },
+    {
+      "type": "line",
+      "n": "158",
+      "atf": "γίνονται Γρνε λοιπὸν …",
+      "translit": "γίνονται Γρνε λοιπὸν …"
+    },
+    {
+      "type": "line",
+      "n": "159",
+      "atf": "… ἐλαιοπώλιδι …",
+      "translit": "… ἐλαιοπώλιδι …"
+    },
+    {
+      "type": "line",
+      "n": "160",
+      "atf": "… καὶ ἔχω ἐλαίου τέσσαρας …",
+      "translit": "… καὶ ἔχω ἐλαίου τέσσαρας …"
+    },
+    {
+      "type": "line",
+      "n": "161",
+      "atf": "…δ χόρτου π……",
+      "translit": "…δ χόρτου π……"
+    },
+    {
+      "type": "line",
+      "n": "162",
+      "atf": "… χόρτου …",
+      "translit": "… χόρτου …"
+    },
+    {
+      "type": "line",
+      "n": "163",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "164",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "165",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "166",
+      "atf": "ἀργυρίου ε",
+      "translit": "ἀργυρίου ε"
+    },
+    {
+      "type": "line",
+      "n": "167",
+      "atf": "καὶ χαλκοῦ φι",
+      "translit": "καὶ χαλκοῦ φι"
+    },
+    {
+      "type": "line",
+      "n": "168",
+      "atf": "ὑπηρέτῃ κδ",
+      "translit": "ὑπηρέτῃ κδ"
+    },
+    {
+      "type": "line",
+      "n": "169",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "170",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "171",
+      "atf": "… μθ ϛ",
+      "translit": "… μθ ϛ"
+    },
+    {
+      "type": "line",
+      "n": "172",
+      "atf": "…ιε",
+      "translit": "…ιε"
+    },
+    {
+      "type": "line",
+      "n": "173",
+      "atf": "…ιε",
+      "translit": "…ιε"
+    },
+    {
+      "type": "line",
+      "n": "174",
+      "atf": "…ι",
+      "translit": "…ι"
+    },
+    {
+      "type": "line",
+      "n": "175",
+      "atf": "……",
+      "translit": "……"
+    },
+    {
+      "type": "line",
+      "n": "176",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "177",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "178",
+      "atf": "ὕδατος …",
+      "translit": "ὕδατος …"
+    },
+    {
+      "type": "line",
+      "n": "179",
+      "atf": "ὄξους …",
+      "translit": "ὄξους …"
+    },
+    {
+      "type": "line",
+      "n": "180",
+      "atf": "ὄψου …",
+      "translit": "ὄψου …"
+    },
+    {
+      "type": "line",
+      "n": "181",
+      "atf": "α…",
+      "translit": "α…"
+    },
+    {
+      "type": "line",
+      "n": "182",
+      "atf": "ο",
+      "translit": "ο"
+    },
+    {
+      "type": "line",
+      "n": "183",
+      "atf": "γίνεται …",
+      "translit": "γίνεται …"
+    },
+    {
+      "type": "line",
+      "n": "184",
+      "atf": "ιβ οἴνου … ὕδατος …",
+      "translit": "ιβ οἴνου … ὕδατος …"
+    },
+    {
+      "type": "line",
+      "n": "185",
+      "atf": "ὄψου …",
+      "translit": "ὄψου …"
+    },
+    {
+      "type": "line",
+      "n": "186",
+      "atf": "ξύλων …",
+      "translit": "ξύλων …"
+    },
+    {
+      "type": "line",
+      "n": "187",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "188",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 188,
+  "machine_chunks": [
+    {
+      "chunk_idx": 1,
+      "chunk_count": 4,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "23rd. To ... machimoi 6. Of vegetables 10. Of vinegar 10. To Chaeremon 10. To Apollonius, secretary, 6. Total 66. Remainder 16 24. 24 sheets of papyrus. 20 loaves. 1 artabas of bread. 15 artabas of oil. To be paid ... ... 45 ... 1 artabas of oil. Total 250. Remainder 54. 29th. To Petesouchos, the secretary, by means of a payment ... 40 artabas of nitre. 40 artabas of bread. To Herakleides, machimos, for a cloak 100. To Akos, litos ... For the price of taxes about the achyrion for each month 600. For the land of Pachrates 10 ... 124. 5. 15 artabas of oil. ... 40 ... 54 ... To the same. 20 artabas of oil. ... ... To Chaeremon. 20 artabas of gifts. 30 artabas of wine. 10 artabas of vinegar. Total 50. Remainder 391. 1st. To Petesouchos. For the price of a cloak 3. Total 250. Remainder 375. To the same. 20 artabas of oil. ... ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "23rd. To ... machimoi 6. Of vegetables 10. Of vinegar 10. To Chaeremon 10. To Apollonius, secretary, 6. Total 66. Remainder 16 24. 24 sheets of papyrus. 20 loaves. 1 artabas of bread. 15 artabas of oil. To be paid ... ... 45 ... 1 artabas of oil. Total 250. Remainder 54. 29th. To Petesouchos, the secretary, by means of a payment ... 40 artabas of nitre. 40 artabas of bread. To Herakleides, machimos, for a cloak 100. To Akos, litos ... For the price of taxes about the achyrion for each month 600. For the land of Pachrates 10 ... 124. 5. 15 artabas of oil. ... 40 ... 54 ... To the same. 20 artabas of oil. ... ... To Chaeremon. 20 artabas of gifts. 30 artabas of wine. 10 artabas of vinegar. Total 50. Remainder 391. 1st. To Petesouchos. For the price of a cloak 3. Total 250. Remainder 375. To the same. 20 artabas of oil. ... ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 4,
+  "chunks_missing": 3,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

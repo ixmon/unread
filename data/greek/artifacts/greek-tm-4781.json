@@ -1,0 +1,265 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4781",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4781",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;7;1531",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.7.1531",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;7;1531",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4781",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 7 1531",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1531. TM 4781: https://papyri.info/hgv/4781",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4781",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἐσκάφασι ἐν τῶι παραδείσωι …\nἐργάται γίνονται κθ κγ τ…\nπαιδάρια κ,\nἔχει σκαφεῖον Πατροῦις τὸ παιδάριον, …\nἀνάλωκα εἰς τὴν νῦν μεταβολὴν …\nἔχουσι οἱ ἐκ τοῦ Ψεῖ δραχμὰς ξ,\nἔχει ὁ ἐκ Τάνεως καταμήνιος χωρὶς\nτῆς δικέλλης ἄμιον.\nἔχει Μένανδρος ἀξείνην\nἔχει Ἀξεῖς τὴν Κελείβιος ἄμην\nκαὶ δίκελλαν.\nἔχει Ἀξεῖς πρασόκουρον.\n…\nχερσοκοπ… κε ϛ\nπαιδάρια γ κϛ γ παιδά\nρια γ.\nηρ …\n…\nἤργασται κλειβάνους ἡμέρ\nας β γίνονται κλείβανοι νϛ.",
+        "sha256": "aadb1eef302395372b014b7663ecea5224ff12b240acf996e65a5eb7bbce2866",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1531. TM 4781: https://papyri.info/hgv/4781",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἐσκάφασι ἐν τῶι παραδείσωι …",
+          "atf": "ἐσκάφασι ἐν τῶι παραδείσωι …"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἐργάται γίνονται κθ κγ τ…",
+          "atf": "ἐργάται γίνονται κθ κγ τ…"
+        },
+        {
+          "id": "l0003",
+          "translit": "παιδάρια κ,",
+          "atf": "παιδάρια κ,"
+        },
+        {
+          "id": "l0004",
+          "translit": "ἔχει σκαφεῖον Πατροῦις τὸ παιδάριον, …",
+          "atf": "ἔχει σκαφεῖον Πατροῦις τὸ παιδάριον, …"
+        },
+        {
+          "id": "l0005",
+          "translit": "ἀνάλωκα εἰς τὴν νῦν μεταβολὴν …",
+          "atf": "ἀνάλωκα εἰς τὴν νῦν μεταβολὴν …"
+        },
+        {
+          "id": "l0006",
+          "translit": "ἔχουσι οἱ ἐκ τοῦ Ψεῖ δραχμὰς ξ,",
+          "atf": "ἔχουσι οἱ ἐκ τοῦ Ψεῖ δραχμὰς ξ,"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἔχει ὁ ἐκ Τάνεως καταμήνιος χωρὶς",
+          "atf": "ἔχει ὁ ἐκ Τάνεως καταμήνιος χωρὶς"
+        },
+        {
+          "id": "l0008",
+          "translit": "τῆς δικέλλης ἄμιον.",
+          "atf": "τῆς δικέλλης ἄμιον."
+        },
+        {
+          "id": "l0009",
+          "translit": "ἔχει Μένανδρος ἀξείνην",
+          "atf": "ἔχει Μένανδρος ἀξείνην"
+        },
+        {
+          "id": "l0010",
+          "translit": "ἔχει Ἀξεῖς τὴν Κελείβιος ἄμην",
+          "atf": "ἔχει Ἀξεῖς τὴν Κελείβιος ἄμην"
+        },
+        {
+          "id": "l0011",
+          "translit": "καὶ δίκελλαν.",
+          "atf": "καὶ δίκελλαν."
+        },
+        {
+          "id": "l0012",
+          "translit": "ἔχει Ἀξεῖς πρασόκουρον.",
+          "atf": "ἔχει Ἀξεῖς πρασόκουρον."
+        },
+        {
+          "id": "l0013",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0014",
+          "translit": "χερσοκοπ… κε ϛ",
+          "atf": "χερσοκοπ… κε ϛ"
+        },
+        {
+          "id": "l0015",
+          "translit": "παιδάρια γ κϛ γ παιδά",
+          "atf": "παιδάρια γ κϛ γ παιδά"
+        },
+        {
+          "id": "l0016",
+          "translit": "ρια γ.",
+          "atf": "ρια γ."
+        },
+        {
+          "id": "l0017",
+          "translit": "ηρ …",
+          "atf": "ηρ …"
+        },
+        {
+          "id": "l0018",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0019",
+          "translit": "ἤργασται κλειβάνους ἡμέρ",
+          "atf": "ἤργασται κλειβάνους ἡμέρ"
+        },
+        {
+          "id": "l0020",
+          "translit": "ας β γίνονται κλείβανοι νϛ.",
+          "atf": "ας β γίνονται κλείβανοι νϛ."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1531. TM 4781: https://papyri.info/hgv/4781",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1531. TM 4781: https://papyri.info/hgv/4781",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020"
+              ],
+              "text": "The diggers in the garden ... the workmen are 29 2/3 1/24 ... boys 20, Patroüs has the boy's place ... I have spent for the present change ... those from Psis have 60 drachmae ... the man from Taneus has a monthly allowance without the two drachmae ... Menander has a donkey ... Axies has the donkey of Celebios and the two drachmae ... Axies has a mule ... ... the chersokop ... 25 1/6 ... boys 3 1/6 1/24 ... boys 3. ... ..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "aadb1eef302395372b014b7663ecea5224ff12b240acf996e65a5eb7bbce2866",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "147b504583949ce0f86bfc0d8e4bbbca1d6efc66d31c72a3ef7aeb00750913ca",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4781",
+      "url": "https://papyri.info/hgv/4781"
+    }
+  ]
+}

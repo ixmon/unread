@@ -1,0 +1,241 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4251",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4251",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "sb;14;11596",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "sb.14.11596",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0239;14;11596",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4251",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "SB 14 11596",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11596. TM 4251: https://papyri.info/hgv/4251",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4251",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Μουσαῖος Ζήνωνι χαίρειν· ἀπέσταλκά σοι τὸ ἀντίγραφον τῆς\nγεγραμμένης ἡμῖν ἐπιστολῆς παρʼ Ἀπολλωνίου τοῦ οἰκονομήσαντος\nτὴν κάτω τοπαρχίαν· καλῶς οὖν ποιήσεις παραδοὺς τοῖς ἀπεσταλμένοις παρ…τ…\n…ἐαμ μὴ ἑκόντες βούλωνται τὰ δίκαια ποιῆσαι\n…… ἀποκαταστήσοντας αὐτοὺς εἰς τὸν τόπον.\n… ἐρρωσω. ἔτους λγ Φαῶφι κε.\nἈπολλώνιος Μουσαίωι χαίρειν· τῶν ἐκ τῆς τοπαρχίας ταπιδυφαντῶν\n…σα εἰς τὸν Ἀρσινοίτην ἔχοντες παρʼ ἡμῶν\n……υ……… εἶναι ἐν τῆι\nτοπαρχίαι καλῶς ἂν οὖν ποιήσαις, εἴ σοι δοκεῖ, γράψας αὐτῶι\n…… τὰ δίκαια ἡμῖν ποῆσαι· ἐὰν δὲ\n… ἐπιτρέπειν αὐτοῖς ἀλλὰ καὶ παραδοῦναι\n… ὅπως μηθὲν τῶι βασιλεῖ διαπέσηι. ἔτους λγ\n……\nτης περὶ ταπι\nδυφαντῶν",
+        "sha256": "1fdcf2849d0bfc55fbd4ce1b786990fa682e9efef7b51021438570cbf56dcb66",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11596. TM 4251: https://papyri.info/hgv/4251",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Μουσαῖος Ζήνωνι χαίρειν· ἀπέσταλκά σοι τὸ ἀντίγραφον τῆς",
+          "atf": "Μουσαῖος Ζήνωνι χαίρειν· ἀπέσταλκά σοι τὸ ἀντίγραφον τῆς"
+        },
+        {
+          "id": "l0002",
+          "translit": "γεγραμμένης ἡμῖν ἐπιστολῆς παρʼ Ἀπολλωνίου τοῦ οἰκονομήσαντος",
+          "atf": "γεγραμμένης ἡμῖν ἐπιστολῆς παρʼ Ἀπολλωνίου τοῦ οἰκονομήσαντος"
+        },
+        {
+          "id": "l0003",
+          "translit": "τὴν κάτω τοπαρχίαν· καλῶς οὖν ποιήσεις παραδοὺς τοῖς ἀπεσταλμένοις παρ…τ…",
+          "atf": "τὴν κάτω τοπαρχίαν· καλῶς οὖν ποιήσεις παραδοὺς τοῖς ἀπεσταλμένοις παρ…τ…"
+        },
+        {
+          "id": "l0004",
+          "translit": "…ἐαμ μὴ ἑκόντες βούλωνται τὰ δίκαια ποιῆσαι",
+          "atf": "…ἐαμ μὴ ἑκόντες βούλωνται τὰ δίκαια ποιῆσαι"
+        },
+        {
+          "id": "l0005",
+          "translit": "…… ἀποκαταστήσοντας αὐτοὺς εἰς τὸν τόπον.",
+          "atf": "…… ἀποκαταστήσοντας αὐτοὺς εἰς τὸν τόπον."
+        },
+        {
+          "id": "l0006",
+          "translit": "… ἐρρωσω. ἔτους λγ Φαῶφι κε.",
+          "atf": "… ἐρρωσω. ἔτους λγ Φαῶφι κε."
+        },
+        {
+          "id": "l0007",
+          "translit": "Ἀπολλώνιος Μουσαίωι χαίρειν· τῶν ἐκ τῆς τοπαρχίας ταπιδυφαντῶν",
+          "atf": "Ἀπολλώνιος Μουσαίωι χαίρειν· τῶν ἐκ τῆς τοπαρχίας ταπιδυφαντῶν"
+        },
+        {
+          "id": "l0008",
+          "translit": "…σα εἰς τὸν Ἀρσινοίτην ἔχοντες παρʼ ἡμῶν",
+          "atf": "…σα εἰς τὸν Ἀρσινοίτην ἔχοντες παρʼ ἡμῶν"
+        },
+        {
+          "id": "l0009",
+          "translit": "……υ……… εἶναι ἐν τῆι",
+          "atf": "……υ……… εἶναι ἐν τῆι"
+        },
+        {
+          "id": "l0010",
+          "translit": "τοπαρχίαι καλῶς ἂν οὖν ποιήσαις, εἴ σοι δοκεῖ, γράψας αὐτῶι",
+          "atf": "τοπαρχίαι καλῶς ἂν οὖν ποιήσαις, εἴ σοι δοκεῖ, γράψας αὐτῶι"
+        },
+        {
+          "id": "l0011",
+          "translit": "…… τὰ δίκαια ἡμῖν ποῆσαι· ἐὰν δὲ",
+          "atf": "…… τὰ δίκαια ἡμῖν ποῆσαι· ἐὰν δὲ"
+        },
+        {
+          "id": "l0012",
+          "translit": "… ἐπιτρέπειν αὐτοῖς ἀλλὰ καὶ παραδοῦναι",
+          "atf": "… ἐπιτρέπειν αὐτοῖς ἀλλὰ καὶ παραδοῦναι"
+        },
+        {
+          "id": "l0013",
+          "translit": "… ὅπως μηθὲν τῶι βασιλεῖ διαπέσηι. ἔτους λγ",
+          "atf": "… ὅπως μηθὲν τῶι βασιλεῖ διαπέσηι. ἔτους λγ"
+        },
+        {
+          "id": "l0014",
+          "translit": "……",
+          "atf": "……"
+        },
+        {
+          "id": "l0015",
+          "translit": "της περὶ ταπι",
+          "atf": "της περὶ ταπι"
+        },
+        {
+          "id": "l0016",
+          "translit": "δυφαντῶν",
+          "atf": "δυφαντῶν"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11596. TM 4251: https://papyri.info/hgv/4251",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11596. TM 4251: https://papyri.info/hgv/4251",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016"
+              ],
+              "text": "Musaeus to Zenon, greeting. I have sent you a copy of the letter which we have received from Apollonius, the administrator of the lower toparchy. Please, therefore, give it to those who have been sent to... if they are unwilling to do what is right... restore them to their place. I am well. Year 33, Phaophi 25.\n Apollonius to Musaeus, greeting. The tapiphanes of the toparchy... to the Arsinoite, having... from us... in the toparchy. Please, therefore, if you think fit, write to him... that he do what is right for us. If... permit them... and give them... so that nothing may be lost to the king. Year 33."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "1fdcf2849d0bfc55fbd4ce1b786990fa682e9efef7b51021438570cbf56dcb66",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "e139fd31f26d4400e76bde7927e3f7ffb0ce961065596233126cd055f4296d9d",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4251",
+      "url": "https://papyri.info/hgv/4251"
+    }
+  ]
+}

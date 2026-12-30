@@ -1,0 +1,199 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5201",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5201",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.hib;2;242",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.hib.2.242",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0135;2;242",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5201",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Hib. 2 242",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;242. TM 5201: https://papyri.info/hgv/5201",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5201",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "πρὸς Ἀπολλώνιον ……ανεπ…\nπαρατηρεῖ σε νῦν καὶ τὰ γνήσια… οὐκ\nἀγνοεῖν ὃν τρόπον ἀνακεχωρήκασιν οἱ\nγεωργοὶ εἰς τὸν Ἡρακλεοπολίτην πρὶν σὲ\nπαραγενέσθαι. …… τοῖς γειν…\nἐπὶ πᾶσι τοῖς δικαίοις ἀν…\nἐπιστέλλων μὴ λίαν ε……\nτυνχάνω πεπομφὼς …\n…",
+        "sha256": "0fb15e48f36bf2e6999b5f95774e9993983b4d324f34c0d96e0c73f8f2f08d0e",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;242. TM 5201: https://papyri.info/hgv/5201",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "πρὸς Ἀπολλώνιον ……ανεπ…",
+          "atf": "πρὸς Ἀπολλώνιον ……ανεπ…"
+        },
+        {
+          "id": "l0002",
+          "translit": "παρατηρεῖ σε νῦν καὶ τὰ γνήσια… οὐκ",
+          "atf": "παρατηρεῖ σε νῦν καὶ τὰ γνήσια… οὐκ"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἀγνοεῖν ὃν τρόπον ἀνακεχωρήκασιν οἱ",
+          "atf": "ἀγνοεῖν ὃν τρόπον ἀνακεχωρήκασιν οἱ"
+        },
+        {
+          "id": "l0004",
+          "translit": "γεωργοὶ εἰς τὸν Ἡρακλεοπολίτην πρὶν σὲ",
+          "atf": "γεωργοὶ εἰς τὸν Ἡρακλεοπολίτην πρὶν σὲ"
+        },
+        {
+          "id": "l0005",
+          "translit": "παραγενέσθαι. …… τοῖς γειν…",
+          "atf": "παραγενέσθαι. …… τοῖς γειν…"
+        },
+        {
+          "id": "l0006",
+          "translit": "ἐπὶ πᾶσι τοῖς δικαίοις ἀν…",
+          "atf": "ἐπὶ πᾶσι τοῖς δικαίοις ἀν…"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἐπιστέλλων μὴ λίαν ε……",
+          "atf": "ἐπιστέλλων μὴ λίαν ε……"
+        },
+        {
+          "id": "l0008",
+          "translit": "τυνχάνω πεπομφὼς …",
+          "atf": "τυνχάνω πεπομφὼς …"
+        },
+        {
+          "id": "l0009",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;242. TM 5201: https://papyri.info/hgv/5201",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;242. TM 5201: https://papyri.info/hgv/5201",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009"
+              ],
+              "text": "To Apollonius ... I now see that the true ... do not know in what way the farmers have withdrawn to the Herakleopolite before your arrival. ... to the ... in all ways ... I write you not to be too ... I have sent ..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "0fb15e48f36bf2e6999b5f95774e9993983b4d324f34c0d96e0c73f8f2f08d0e",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "9585ed94d48517de0ea25a9690453c52cfe70e40a34e1a028bdc703a26fc51bb",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5201",
+      "url": "https://papyri.info/hgv/5201"
+    }
+  ]
+}

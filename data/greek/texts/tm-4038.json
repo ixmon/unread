@@ -1,0 +1,218 @@
+{
+  "id": "tm:4038",
+  "file": "tm-4038",
+  "designation": "BGU 14 2442",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4038",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4038",
+    "ddb-hybrid": "bgu;14;2442",
+    "ddb-filename": "bgu.14.2442",
+    "ddb-perseus": "0001;14;2442",
+    "hgv": "4038",
+    "publication": "BGU 14 2442",
+    "idp_file": "DDbDP/4/4038.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2442. TM 4038: https://papyri.info/hgv/4038",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2442. TM 4038: https://papyri.info/hgv/4038",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2442. TM 4038: https://papyri.info/hgv/4038",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;14;2442",
+  "tm_url": "https://papyri.info/hgv/4038",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;14;2442",
+    "tm": "https://papyri.info/hgv/4038",
+    "trismegistos": "https://www.trismegistos.org/text/4038"
+  },
+  "greek": "…\n…\n……\n…ρα…· Ἡρακλείδου Ὀρύντου πυρῷ γ γεωργὸς αὐτὸς β γίνονται ε χέρσου κδ 𐅵 δ,\nΠρωτογείνου ξγ 𐅵 δ η, ἐκ τοῦ ἐπιγεγραμμένου Θοτεῖ\nκαὶ τοῖς μετόχοις δ…νη αν… ἐξ ἐπιγενημάτων ὧν γεωργοῦσι\nτόπου ἱππικοῦ ἀρουρῶν ι ἀρούρας ε, χέρσου νη 𐅵 δ η, Ἡγησίνου μα 𐅵 χέρσου\nγίνονται δ… 𐅵 δ η … γεωργὸς Ἥρων καὶ οἱ μέτοχοι πυρῷ ρϙε 𐅵\nἀπὸ χέρσου ξγ δ η σκωληκοβρώτου β γίνονται ξε δ η γίνονται σξ 𐅵 δ η\nἀσπόρου ἐπιγεγραμμένου Θοτεῖ καὶ τοῖς μετόχοις ε γίνονται σξε 𐅵 δ η\nχέρσου ρκε 𐅵 δ η γίνονται α… 𐅵 δ η γίνονται δ… 𐅵 δ η ὧν σκωληκοβρώτου β\n…\n… γίνονται ……\nὧν σκωληκοβρώτου α 𐅵 δ … φακῷ πυρῷ κδ\nκριθῇ γ φακῷ γ, Δαλίσκου κδ … γεωργὸς Ἡρακ πυρῷ κ σκωληκοβρώτου β\nἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ γίνονται μγ ὧν πυρῷ λζ δ η κριθῇ γ φακῷ γ γίνονται μγ 𐅵 δ σκωληκοβρώτου γ 𐅵 δ η\nγίνονται μζ ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ ὧν σκωληκοβρώτου γ 𐅵 δ η\nἰδίου λόγου πρότερον Α……\nΝικαίου α 𐅵 γίνονται γ 𐅵 χέρσου\nγίνονται …… ιγ 𐅵\nπερὶ αὐτὸν φερομεν εἰς τ… …\nἩρακλείδου τοῦ Διονυσίου ὃ ἦν Δημητρίου\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "……",
+      "translit": "……"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "…ρα…· Ἡρακλείδου Ὀρύντου πυρῷ γ γεωργὸς αὐτὸς β γίνονται ε χέρσου κδ 𐅵 δ,",
+      "translit": "…ρα…· Ἡρακλείδου Ὀρύντου πυρῷ γ γεωργὸς αὐτὸς β γίνονται ε χέρσου κδ 𐅵 δ,"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Πρωτογείνου ξγ 𐅵 δ η, ἐκ τοῦ ἐπιγεγραμμένου Θοτεῖ",
+      "translit": "Πρωτογείνου ξγ 𐅵 δ η, ἐκ τοῦ ἐπιγεγραμμένου Θοτεῖ"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "καὶ τοῖς μετόχοις δ…νη αν… ἐξ ἐπιγενημάτων ὧν γεωργοῦσι",
+      "translit": "καὶ τοῖς μετόχοις δ…νη αν… ἐξ ἐπιγενημάτων ὧν γεωργοῦσι"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "τόπου ἱππικοῦ ἀρουρῶν ι ἀρούρας ε, χέρσου νη 𐅵 δ η, Ἡγησίνου μα 𐅵 χέρσου",
+      "translit": "τόπου ἱππικοῦ ἀρουρῶν ι ἀρούρας ε, χέρσου νη 𐅵 δ η, Ἡγησίνου μα 𐅵 χέρσου"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "γίνονται δ… 𐅵 δ η … γεωργὸς Ἥρων καὶ οἱ μέτοχοι πυρῷ ρϙε 𐅵",
+      "translit": "γίνονται δ… 𐅵 δ η … γεωργὸς Ἥρων καὶ οἱ μέτοχοι πυρῷ ρϙε 𐅵"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ἀπὸ χέρσου ξγ δ η σκωληκοβρώτου β γίνονται ξε δ η γίνονται σξ 𐅵 δ η",
+      "translit": "ἀπὸ χέρσου ξγ δ η σκωληκοβρώτου β γίνονται ξε δ η γίνονται σξ 𐅵 δ η"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "ἀσπόρου ἐπιγεγραμμένου Θοτεῖ καὶ τοῖς μετόχοις ε γίνονται σξε 𐅵 δ η",
+      "translit": "ἀσπόρου ἐπιγεγραμμένου Θοτεῖ καὶ τοῖς μετόχοις ε γίνονται σξε 𐅵 δ η"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "χέρσου ρκε 𐅵 δ η γίνονται α… 𐅵 δ η γίνονται δ… 𐅵 δ η ὧν σκωληκοβρώτου β",
+      "translit": "χέρσου ρκε 𐅵 δ η γίνονται α… 𐅵 δ η γίνονται δ… 𐅵 δ η ὧν σκωληκοβρώτου β"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "… γίνονται ……",
+      "translit": "… γίνονται ……"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "ὧν σκωληκοβρώτου α 𐅵 δ … φακῷ πυρῷ κδ",
+      "translit": "ὧν σκωληκοβρώτου α 𐅵 δ … φακῷ πυρῷ κδ"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "κριθῇ γ φακῷ γ, Δαλίσκου κδ … γεωργὸς Ἡρακ πυρῷ κ σκωληκοβρώτου β",
+      "translit": "κριθῇ γ φακῷ γ, Δαλίσκου κδ … γεωργὸς Ἡρακ πυρῷ κ σκωληκοβρώτου β"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ γίνονται μγ ὧν πυρῷ λζ δ η κριθῇ γ φακῷ γ γίνονται μγ 𐅵 δ σκωληκοβρώτου γ 𐅵 δ η",
+      "translit": "ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ γίνονται μγ ὧν πυρῷ λζ δ η κριθῇ γ φακῷ γ γίνονται μγ 𐅵 δ σκωληκοβρώτου γ 𐅵 δ η"
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "γίνονται μζ ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ ὧν σκωληκοβρώτου γ 𐅵 δ η",
+      "translit": "γίνονται μζ ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ ὧν σκωληκοβρώτου γ 𐅵 δ η"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "ἰδίου λόγου πρότερον Α……",
+      "translit": "ἰδίου λόγου πρότερον Α……"
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "Νικαίου α 𐅵 γίνονται γ 𐅵 χέρσου",
+      "translit": "Νικαίου α 𐅵 γίνονται γ 𐅵 χέρσου"
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "γίνονται …… ιγ 𐅵",
+      "translit": "γίνονται …… ιγ 𐅵"
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "περὶ αὐτὸν φερομεν εἰς τ… …",
+      "translit": "περὶ αὐτὸν φερομεν εἰς τ… …"
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "Ἡρακλείδου τοῦ Διονυσίου ὃ ἦν Δημητρίου",
+      "translit": "Ἡρακλείδου τοῦ Διονυσίου ὃ ἦν Δημητρίου"
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 23,
+  "machine_chunks": [
+    {
+      "chunk_idx": 1,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "From the asporos from the arakos: 22 1/2 1/8 1/32, total 43. Of which: 27 1/4 1/8 by wheat, 6 1/4 1/8 by barley, 3 1/4 1/8 by beans, total 43 1/2 1/4 1/8. From the asporos from the arakos: 22 1/2 1/8 1/4, of which: 3 1/2 1/4 1/8 by beans. From his own account: previously: 1 of Nikaios, total 1 1/2. By land: total 13 1/2. We are bringing to [NN] about him. From Herakleides, son of Dionysios, who was son of Demetrios.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "From the asporos from the arakos: 22 1/2 1/8 1/32, total 43. Of which: 27 1/4 1/8 by wheat, 6 1/4 1/8 by barley, 3 1/4 1/8 by beans, total 43 1/2 1/4 1/8. From the asporos from the arakos: 22 1/2 1/8 1/4, of which: 3 1/2 1/4 1/8 by beans. From his own account: previously: 1 of Nikaios, total 1 1/2. By land: total 13 1/2. We are bringing to [NN] about him. From Herakleides, son of Dionysios, who was son of Demetrios.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 2,
+  "chunks_missing": 1,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

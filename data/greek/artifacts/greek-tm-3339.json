@@ -1,0 +1,235 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3339",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3339",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;64",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.64",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;64",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3339",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 64",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;64. TM 3339: https://papyri.info/hgv/3339",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3339",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι χαίρειν Πτολέμα. ἀδικοῦμαι ὑπὸ Νείλου. ἐγλαβόντος γὰρ Θεοδότου, τοῦ\n…υ τοὺς καρποὺς τοῦ ὑπάρχοντος αὐτῶι φοινικῶνος περὶ Σαμαρείαν εἰς\n… τοῦ Θεοδότου τὴν τιμὴν τῶν καρπῶν, περὶ ὧν καὶ ἐπιστολὴν προήκατο\n… τελευτήσαντος τοῦ Θεοδότου πρὸ τοῦ αὐτὸν ἀπενεγκ…… τοὺς καρπούς, ἐμοῦ δὲ\n… τῶν ὑπὸ τοῦ Θεοδότου καταλελειμμένων καὶ διατη…ης τοὺς καρποὺς\n…τροφὴν καὶ τοῖς χρήσταις ὑπὲρ τοῦ Θεοδότου α…δω, ἐπελθὼν Νεῖ\nλος … Μεσορὴ ἐξέβαλέν με ἐκ τοῦ προειρημένου φοινικῶνος παρ……οκ…ινων\n… ἐπεὶ οὖν οὐ δύναμαι δίκην αὐτ… γράψασθαι δι…ν ε…υγγράφης\n… τά τε πράγματά μου προσδεῖται τῆς ἐπὶ τοῦ στρατηγοῦ ἐπισκέψεως\nδέομαι σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατηγῶι γράψαι … τῶι ἐπιστάτηι ἀποστεῖλαι\nΝεῖλον … ἐὰν δὲ ἦι καθότι γράφω, ἐπαναγκάσαι αὐτὸν ἀποδοῦναί μοι τὴν τιμὴν\n… δραχμὰς ρ, περὶ δὲ τῆς ἐγβολῆς Διοφάνην διαγνῶναι καθότι ἂν αὐτῶι φαίνηται.\nτούτου δὲ γενομένου, διὰ σέ, βασιλεῦ, τοῦ δικαίου τεύξομαι. εὐτύχει.\n… μάλιστα διάλυσον αὐτούς· εἰ δὲ μὴ, ἀπόστειλον ὅπως κατὰ τοὺς νόμους τὸ δίκαιον λάβωσιν.\nἔτους α, Γορπιαίου λ, Τῦβι ιγ.",
+        "sha256": "5702fa7cf4a1cbb665b9a0fcf0086b4eadab2347c104ce75aa95680d9ce60bf1",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;64. TM 3339: https://papyri.info/hgv/3339",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Πτολέμα. ἀδικοῦμαι ὑπὸ Νείλου. ἐγλαβόντος γὰρ Θεοδότου, τοῦ",
+          "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Πτολέμα. ἀδικοῦμαι ὑπὸ Νείλου. ἐγλαβόντος γὰρ Θεοδότου, τοῦ"
+        },
+        {
+          "id": "l0002",
+          "translit": "…υ τοὺς καρποὺς τοῦ ὑπάρχοντος αὐτῶι φοινικῶνος περὶ Σαμαρείαν εἰς",
+          "atf": "…υ τοὺς καρποὺς τοῦ ὑπάρχοντος αὐτῶι φοινικῶνος περὶ Σαμαρείαν εἰς"
+        },
+        {
+          "id": "l0003",
+          "translit": "… τοῦ Θεοδότου τὴν τιμὴν τῶν καρπῶν, περὶ ὧν καὶ ἐπιστολὴν προήκατο",
+          "atf": "… τοῦ Θεοδότου τὴν τιμὴν τῶν καρπῶν, περὶ ὧν καὶ ἐπιστολὴν προήκατο"
+        },
+        {
+          "id": "l0004",
+          "translit": "… τελευτήσαντος τοῦ Θεοδότου πρὸ τοῦ αὐτὸν ἀπενεγκ…… τοὺς καρπούς, ἐμοῦ δὲ",
+          "atf": "… τελευτήσαντος τοῦ Θεοδότου πρὸ τοῦ αὐτὸν ἀπενεγκ…… τοὺς καρπούς, ἐμοῦ δὲ"
+        },
+        {
+          "id": "l0005",
+          "translit": "… τῶν ὑπὸ τοῦ Θεοδότου καταλελειμμένων καὶ διατη…ης τοὺς καρποὺς",
+          "atf": "… τῶν ὑπὸ τοῦ Θεοδότου καταλελειμμένων καὶ διατη…ης τοὺς καρποὺς"
+        },
+        {
+          "id": "l0006",
+          "translit": "…τροφὴν καὶ τοῖς χρήσταις ὑπὲρ τοῦ Θεοδότου α…δω, ἐπελθὼν Νεῖ",
+          "atf": "…τροφὴν καὶ τοῖς χρήσταις ὑπὲρ τοῦ Θεοδότου α…δω, ἐπελθὼν Νεῖ"
+        },
+        {
+          "id": "l0007",
+          "translit": "λος … Μεσορὴ ἐξέβαλέν με ἐκ τοῦ προειρημένου φοινικῶνος παρ……οκ…ινων",
+          "atf": "λος … Μεσορὴ ἐξέβαλέν με ἐκ τοῦ προειρημένου φοινικῶνος παρ……οκ…ινων"
+        },
+        {
+          "id": "l0008",
+          "translit": "… ἐπεὶ οὖν οὐ δύναμαι δίκην αὐτ… γράψασθαι δι…ν ε…υγγράφης",
+          "atf": "… ἐπεὶ οὖν οὐ δύναμαι δίκην αὐτ… γράψασθαι δι…ν ε…υγγράφης"
+        },
+        {
+          "id": "l0009",
+          "translit": "… τά τε πράγματά μου προσδεῖται τῆς ἐπὶ τοῦ στρατηγοῦ ἐπισκέψεως",
+          "atf": "… τά τε πράγματά μου προσδεῖται τῆς ἐπὶ τοῦ στρατηγοῦ ἐπισκέψεως"
+        },
+        {
+          "id": "l0010",
+          "translit": "δέομαι σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατηγῶι γράψαι … τῶι ἐπιστάτηι ἀποστεῖλαι",
+          "atf": "δέομαι σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατηγῶι γράψαι … τῶι ἐπιστάτηι ἀποστεῖλαι"
+        },
+        {
+          "id": "l0011",
+          "translit": "Νεῖλον … ἐὰν δὲ ἦι καθότι γράφω, ἐπαναγκάσαι αὐτὸν ἀποδοῦναί μοι τὴν τιμὴν",
+          "atf": "Νεῖλον … ἐὰν δὲ ἦι καθότι γράφω, ἐπαναγκάσαι αὐτὸν ἀποδοῦναί μοι τὴν τιμὴν"
+        },
+        {
+          "id": "l0012",
+          "translit": "… δραχμὰς ρ, περὶ δὲ τῆς ἐγβολῆς Διοφάνην διαγνῶναι καθότι ἂν αὐτῶι φαίνηται.",
+          "atf": "… δραχμὰς ρ, περὶ δὲ τῆς ἐγβολῆς Διοφάνην διαγνῶναι καθότι ἂν αὐτῶι φαίνηται."
+        },
+        {
+          "id": "l0013",
+          "translit": "τούτου δὲ γενομένου, διὰ σέ, βασιλεῦ, τοῦ δικαίου τεύξομαι. εὐτύχει.",
+          "atf": "τούτου δὲ γενομένου, διὰ σέ, βασιλεῦ, τοῦ δικαίου τεύξομαι. εὐτύχει."
+        },
+        {
+          "id": "l0014",
+          "translit": "… μάλιστα διάλυσον αὐτούς· εἰ δὲ μὴ, ἀπόστειλον ὅπως κατὰ τοὺς νόμους τὸ δίκαιον λάβωσιν.",
+          "atf": "… μάλιστα διάλυσον αὐτούς· εἰ δὲ μὴ, ἀπόστειλον ὅπως κατὰ τοὺς νόμους τὸ δίκαιον λάβωσιν."
+        },
+        {
+          "id": "l0015",
+          "translit": "ἔτους α, Γορπιαίου λ, Τῦβι ιγ.",
+          "atf": "ἔτους α, Γορπιαίου λ, Τῦβι ιγ."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;64. TM 3339: https://papyri.info/hgv/3339",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "partial",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;64. TM 3339: https://papyri.info/hgv/3339",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015"
+              ],
+              "text": "I beg you, O king, to order Diophanes the strategus to write to the epistates and send Nilus... If my request is granted, compel him to pay me the price... 100 drachmae, and to adjudicate the matter of the deposit to Diophanes as he thinks fit. If this is done, I shall obtain my right through you, O king. Farewell. ... Resolve the matter as far as possible; if not, send them so that they may obtain their right according to the laws. Year 1, Gorpiaios 30, Tybi 13."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "5702fa7cf4a1cbb665b9a0fcf0086b4eadab2347c104ce75aa95680d9ce60bf1",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "806523142d36d27bac22c1b1e19a8f91e13f7bb9db4ea7fa823bb1e836dd3a6a",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3339",
+      "url": "https://papyri.info/hgv/3339"
+    }
+  ]
+}

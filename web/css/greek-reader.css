@@ -41,6 +41,34 @@
   margin: 0.6rem 0 0.2rem;
 }
 .tradition-switch label { color: var(--text-dim); font-size: 0.9rem; }
+.greek-mt-chunk {
+  border-top: 1px solid var(--border, #2e3540);
+  padding: 0.75rem 0 0.35rem;
+}
+.greek-mt-chunk:first-child { border-top: 0; padding-top: 0; }
+.greek-mt-label {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  margin: 0 0 0.4rem;
+}
+.greek-loop-note,
+.greek-chunk-hidden {
+  color: var(--warn, #c4a04a);
+  font-size: 0.88rem;
+  margin: 0 0 0.4rem;
+}
+.greek-chunk-idx {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-faint);
+  margin-bottom: 0.2rem;
+}
+.greek-attrib {
+  margin: 0.8rem 0 0;
+  font-size: 0.82rem;
+  color: var(--text-dim);
+}
+.greek-list-hits { margin-bottom: 1rem; }
 .greek-unconfigured {
   border: 1px solid var(--border, #2e3540);
   background: var(--bg-panel, #1c2027);

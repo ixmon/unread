@@ -1,0 +1,229 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5110",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5110",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.freib;3;21",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.freib.3.21",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0115;3;21",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5110",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Freib. 3 21",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.freib;3;21. TM 5110: https://papyri.info/hgv/5110",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5110",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ιη\nβασιλευόντων Κλεοπάτρας τῆς μητρὸς θεᾶς Ἐπιφανοῦς καὶ Πτολεμαίου τοῦ Πτολεμαίου θεοῦ Ἐπιφανοῦς ἔτους τρίτου, ἐφʼ ἱερέως Φίλωνος τοῦ Κάστορος Ἀλεξάνδρου καὶ θεῶν Σωτήρων καὶ θεῶν\nἈδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως Πτολεμαίου Φιλομήτορος, ἀθλοφόρου Βερενίκης Εὐεργέτιδος Σιμαρίστης τῆς Εὐφράνορος,\nκανηφόρου Ἀρσινόης Φιλαδέλφου Ἑλένης τῆς Φιλοξένου, ἱερείας Ἀρσινόης Φιλοπάτορος Εἰρήνης τῆς Πτολεμαίου μηνὸς Περιτίου ὀκτωκαιδεκάτηι Μεσορὴ ὀκτωκαιδεκάτηι, ἐν Φιλαδελ\nφείαι τοῦ Ἀρσινοίτου νομοῦ. ἐμίσθωσεν ὁ δεῖνα τοῦ δεῖνος … τριακοντάρουρος Πτολεμαίωι Μακεδόνι τῶν Γαλέστου τρια\nκονταρούρωι ἀπὸ τοῦ ἑαυτοῦ …κονταρουρικοῦ κλήρου τοῦ ὄντος … υ ἀπὸ ἀπηλιώτου καὶ βορρᾶ … ἀρούρας\nδέκα πέντε εἰς ἔτη τρία ἀπὸ τοῦ κατὰ τὸ τέταρτον ἔτος σπόρου, σπόρους τρεῖς , ἐκφορίου τὴν ἄρουραν ἑκάστην πυρῶν ἀρταβῶν ἓξ ἄσπερμον καὶ ἀκίνδυνον παντὸς κινδύνου\nκαὶ ἀνυπόλογον πάσης φθορᾶς πλὴν τῆς ἐμβρόχου καὶ ἀβρόχου, ἥτις ἂν γένηται ἐν τῆι γῆι ταύτηι. τῆς δὲ ἀβρόχου γῆς γενομένης μὴ ἀποτινέτω Πτολεμαῖος τὸ ἔλλειμμα … ἐξέστω μὲν\nΠτολεμαίωι διελθόντος τοῦ κατὰ τὴν μίσθωσιν χρόνου … ἐκφορίων, τὰ δὲ προ…\n… τὸ ἐπὶ ποτισμὸν ὕδωρ παρέχ … βρεχείσης τῆς γῆς …\n…α… καθʼ ἕκαστον ἔτος … πυρὸν καὶ ἐ…\n… πλὴν ἐλαικῶν φορτίων ἔτος … ἀποτεισάτω …\n… ὑπολογησα …\n… ὀφθαλμοφανοῦς",
+        "sha256": "06d8ea8441678f7e473913ab475117b8b68321871c8c97fb26c5401912ddf9e3",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.freib;3;21. TM 5110: https://papyri.info/hgv/5110",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ιη",
+          "atf": "ιη"
+        },
+        {
+          "id": "l0002",
+          "translit": "βασιλευόντων Κλεοπάτρας τῆς μητρὸς θεᾶς Ἐπιφανοῦς καὶ Πτολεμαίου τοῦ Πτολεμαίου θεοῦ Ἐπιφανοῦς ἔτους τρίτου, ἐφʼ ἱερέως Φίλωνος τοῦ Κάστορος Ἀλεξάνδρου καὶ θεῶν Σωτήρων καὶ θεῶν",
+          "atf": "βασιλευόντων Κλεοπάτρας τῆς μητρὸς θεᾶς Ἐπιφανοῦς καὶ Πτολεμαίου τοῦ Πτολεμαίου θεοῦ Ἐπιφανοῦς ἔτους τρίτου, ἐφʼ ἱερέως Φίλωνος τοῦ Κάστορος Ἀλεξάνδρου καὶ θεῶν Σωτήρων καὶ θεῶν"
+        },
+        {
+          "id": "l0003",
+          "translit": "Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως Πτολεμαίου Φιλομήτορος, ἀθλοφόρου Βερενίκης Εὐεργέτιδος Σιμαρίστης τῆς Εὐφράνορος,",
+          "atf": "Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως Πτολεμαίου Φιλομήτορος, ἀθλοφόρου Βερενίκης Εὐεργέτιδος Σιμαρίστης τῆς Εὐφράνορος,"
+        },
+        {
+          "id": "l0004",
+          "translit": "κανηφόρου Ἀρσινόης Φιλαδέλφου Ἑλένης τῆς Φιλοξένου, ἱερείας Ἀρσινόης Φιλοπάτορος Εἰρήνης τῆς Πτολεμαίου μηνὸς Περιτίου ὀκτωκαιδεκάτηι Μεσορὴ ὀκτωκαιδεκάτηι, ἐν Φιλαδελ",
+          "atf": "κανηφόρου Ἀρσινόης Φιλαδέλφου Ἑλένης τῆς Φιλοξένου, ἱερείας Ἀρσινόης Φιλοπάτορος Εἰρήνης τῆς Πτολεμαίου μηνὸς Περιτίου ὀκτωκαιδεκάτηι Μεσορὴ ὀκτωκαιδεκάτηι, ἐν Φιλαδελ"
+        },
+        {
+          "id": "l0005",
+          "translit": "φείαι τοῦ Ἀρσινοίτου νομοῦ. ἐμίσθωσεν ὁ δεῖνα τοῦ δεῖνος … τριακοντάρουρος Πτολεμαίωι Μακεδόνι τῶν Γαλέστου τρια",
+          "atf": "φείαι τοῦ Ἀρσινοίτου νομοῦ. ἐμίσθωσεν ὁ δεῖνα τοῦ δεῖνος … τριακοντάρουρος Πτολεμαίωι Μακεδόνι τῶν Γαλέστου τρια"
+        },
+        {
+          "id": "l0006",
+          "translit": "κονταρούρωι ἀπὸ τοῦ ἑαυτοῦ …κονταρουρικοῦ κλήρου τοῦ ὄντος … υ ἀπὸ ἀπηλιώτου καὶ βορρᾶ … ἀρούρας",
+          "atf": "κονταρούρωι ἀπὸ τοῦ ἑαυτοῦ …κονταρουρικοῦ κλήρου τοῦ ὄντος … υ ἀπὸ ἀπηλιώτου καὶ βορρᾶ … ἀρούρας"
+        },
+        {
+          "id": "l0007",
+          "translit": "δέκα πέντε εἰς ἔτη τρία ἀπὸ τοῦ κατὰ τὸ τέταρτον ἔτος σπόρου, σπόρους τρεῖς , ἐκφορίου τὴν ἄρουραν ἑκάστην πυρῶν ἀρταβῶν ἓξ ἄσπερμον καὶ ἀκίνδυνον παντὸς κινδύνου",
+          "atf": "δέκα πέντε εἰς ἔτη τρία ἀπὸ τοῦ κατὰ τὸ τέταρτον ἔτος σπόρου, σπόρους τρεῖς , ἐκφορίου τὴν ἄρουραν ἑκάστην πυρῶν ἀρταβῶν ἓξ ἄσπερμον καὶ ἀκίνδυνον παντὸς κινδύνου"
+        },
+        {
+          "id": "l0008",
+          "translit": "καὶ ἀνυπόλογον πάσης φθορᾶς πλὴν τῆς ἐμβρόχου καὶ ἀβρόχου, ἥτις ἂν γένηται ἐν τῆι γῆι ταύτηι. τῆς δὲ ἀβρόχου γῆς γενομένης μὴ ἀποτινέτω Πτολεμαῖος τὸ ἔλλειμμα … ἐξέστω μὲν",
+          "atf": "καὶ ἀνυπόλογον πάσης φθορᾶς πλὴν τῆς ἐμβρόχου καὶ ἀβρόχου, ἥτις ἂν γένηται ἐν τῆι γῆι ταύτηι. τῆς δὲ ἀβρόχου γῆς γενομένης μὴ ἀποτινέτω Πτολεμαῖος τὸ ἔλλειμμα … ἐξέστω μὲν"
+        },
+        {
+          "id": "l0009",
+          "translit": "Πτολεμαίωι διελθόντος τοῦ κατὰ τὴν μίσθωσιν χρόνου … ἐκφορίων, τὰ δὲ προ…",
+          "atf": "Πτολεμαίωι διελθόντος τοῦ κατὰ τὴν μίσθωσιν χρόνου … ἐκφορίων, τὰ δὲ προ…"
+        },
+        {
+          "id": "l0010",
+          "translit": "… τὸ ἐπὶ ποτισμὸν ὕδωρ παρέχ … βρεχείσης τῆς γῆς …",
+          "atf": "… τὸ ἐπὶ ποτισμὸν ὕδωρ παρέχ … βρεχείσης τῆς γῆς …"
+        },
+        {
+          "id": "l0011",
+          "translit": "…α… καθʼ ἕκαστον ἔτος … πυρὸν καὶ ἐ…",
+          "atf": "…α… καθʼ ἕκαστον ἔτος … πυρὸν καὶ ἐ…"
+        },
+        {
+          "id": "l0012",
+          "translit": "… πλὴν ἐλαικῶν φορτίων ἔτος … ἀποτεισάτω …",
+          "atf": "… πλὴν ἐλαικῶν φορτίων ἔτος … ἀποτεισάτω …"
+        },
+        {
+          "id": "l0013",
+          "translit": "… ὑπολογησα …",
+          "atf": "… ὑπολογησα …"
+        },
+        {
+          "id": "l0014",
+          "translit": "… ὀφθαλμοφανοῦς",
+          "atf": "… ὀφθαλμοφανοῦς"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.freib;3;21. TM 5110: https://papyri.info/hgv/5110",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "partial",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.freib;3;21. TM 5110: https://papyri.info/hgv/5110",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014"
+              ],
+              "text": "To the censitor from his own ... aroura of the censitor's lot, which is ... 4000 arouras, from the east and north ... fifteen arouras for three years from the sowing of the fourth year, three sowing, at the rent the aroura at the rate of six artabae of wheat per annum, free from all risk and liability to deduction for any loss except for the unwatered and unharvested land which may occur in this land. If the unharvested land occurs, Ptolemaeus shall not be liable for the deficiency. Let the rent be paid to Ptolemaeus during the period of the lease ... and let the water for irrigation be supplied ... when the land is irrigated ... each year ... wheat and ... except for the oil-bearing trees ... let the rent be paid ..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 3
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "06d8ea8441678f7e473913ab475117b8b68321871c8c97fb26c5401912ddf9e3",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "ed0686cf47348232d0c2d1114e42acc6e8d3dc119b8cc132ecb15198a6187b9c",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5110",
+      "url": "https://papyri.info/hgv/5110"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "tm:4251",
+  "file": "tm-4251",
+  "designation": "SB 14 11596",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4251",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4251",
+    "ddb-hybrid": "sb;14;11596",
+    "ddb-filename": "sb.14.11596",
+    "ddb-perseus": "0239;14;11596",
+    "hgv": "4251",
+    "publication": "SB 14 11596",
+    "idp_file": "DDbDP/4/4251.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11596. TM 4251: https://papyri.info/hgv/4251",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11596. TM 4251: https://papyri.info/hgv/4251",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11596. TM 4251: https://papyri.info/hgv/4251",
+  "papyri_url": "https://papyri.info/ddbdp/sb;14;11596",
+  "tm_url": "https://papyri.info/hgv/4251",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/sb;14;11596",
+    "tm": "https://papyri.info/hgv/4251",
+    "trismegistos": "https://www.trismegistos.org/text/4251"
+  },
+  "greek": "Μουσαῖος Ζήνωνι χαίρειν· ἀπέσταλκά σοι τὸ ἀντίγραφον τῆς\nγεγραμμένης ἡμῖν ἐπιστολῆς παρʼ Ἀπολλωνίου τοῦ οἰκονομήσαντος\nτὴν κάτω τοπαρχίαν· καλῶς οὖν ποιήσεις παραδοὺς τοῖς ἀπεσταλμένοις παρ…τ…\n…ἐαμ μὴ ἑκόντες βούλωνται τὰ δίκαια ποιῆσαι\n…… ἀποκαταστήσοντας αὐτοὺς εἰς τὸν τόπον.\n… ἐρρωσω. ἔτους λγ Φαῶφι κε.\nἈπολλώνιος Μουσαίωι χαίρειν· τῶν ἐκ τῆς τοπαρχίας ταπιδυφαντῶν\n…σα εἰς τὸν Ἀρσινοίτην ἔχοντες παρʼ ἡμῶν\n……υ……… εἶναι ἐν τῆι\nτοπαρχίαι καλῶς ἂν οὖν ποιήσαις, εἴ σοι δοκεῖ, γράψας αὐτῶι\n…… τὰ δίκαια ἡμῖν ποῆσαι· ἐὰν δὲ\n… ἐπιτρέπειν αὐτοῖς ἀλλὰ καὶ παραδοῦναι\n… ὅπως μηθὲν τῶι βασιλεῖ διαπέσηι. ἔτους λγ\n……\nτης περὶ ταπι\nδυφαντῶν",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Μουσαῖος Ζήνωνι χαίρειν· ἀπέσταλκά σοι τὸ ἀντίγραφον τῆς",
+      "translit": "Μουσαῖος Ζήνωνι χαίρειν· ἀπέσταλκά σοι τὸ ἀντίγραφον τῆς"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "γεγραμμένης ἡμῖν ἐπιστολῆς παρʼ Ἀπολλωνίου τοῦ οἰκονομήσαντος",
+      "translit": "γεγραμμένης ἡμῖν ἐπιστολῆς παρʼ Ἀπολλωνίου τοῦ οἰκονομήσαντος"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "τὴν κάτω τοπαρχίαν· καλῶς οὖν ποιήσεις παραδοὺς τοῖς ἀπεσταλμένοις παρ…τ…",
+      "translit": "τὴν κάτω τοπαρχίαν· καλῶς οὖν ποιήσεις παραδοὺς τοῖς ἀπεσταλμένοις παρ…τ…"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "…ἐαμ μὴ ἑκόντες βούλωνται τὰ δίκαια ποιῆσαι",
+      "translit": "…ἐαμ μὴ ἑκόντες βούλωνται τὰ δίκαια ποιῆσαι"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "…… ἀποκαταστήσοντας αὐτοὺς εἰς τὸν τόπον.",
+      "translit": "…… ἀποκαταστήσοντας αὐτοὺς εἰς τὸν τόπον."
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "… ἐρρωσω. ἔτους λγ Φαῶφι κε.",
+      "translit": "… ἐρρωσω. ἔτους λγ Φαῶφι κε."
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "Ἀπολλώνιος Μουσαίωι χαίρειν· τῶν ἐκ τῆς τοπαρχίας ταπιδυφαντῶν",
+      "translit": "Ἀπολλώνιος Μουσαίωι χαίρειν· τῶν ἐκ τῆς τοπαρχίας ταπιδυφαντῶν"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "…σα εἰς τὸν Ἀρσινοίτην ἔχοντες παρʼ ἡμῶν",
+      "translit": "…σα εἰς τὸν Ἀρσινοίτην ἔχοντες παρʼ ἡμῶν"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "……υ……… εἶναι ἐν τῆι",
+      "translit": "……υ……… εἶναι ἐν τῆι"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "τοπαρχίαι καλῶς ἂν οὖν ποιήσαις, εἴ σοι δοκεῖ, γράψας αὐτῶι",
+      "translit": "τοπαρχίαι καλῶς ἂν οὖν ποιήσαις, εἴ σοι δοκεῖ, γράψας αὐτῶι"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "…… τὰ δίκαια ἡμῖν ποῆσαι· ἐὰν δὲ",
+      "translit": "…… τὰ δίκαια ἡμῖν ποῆσαι· ἐὰν δὲ"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "… ἐπιτρέπειν αὐτοῖς ἀλλὰ καὶ παραδοῦναι",
+      "translit": "… ἐπιτρέπειν αὐτοῖς ἀλλὰ καὶ παραδοῦναι"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "… ὅπως μηθὲν τῶι βασιλεῖ διαπέσηι. ἔτους λγ",
+      "translit": "… ὅπως μηθὲν τῶι βασιλεῖ διαπέσηι. ἔτους λγ"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "……",
+      "translit": "……"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "της περὶ ταπι",
+      "translit": "της περὶ ταπι"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "δυφαντῶν",
+      "translit": "δυφαντῶν"
+    }
+  ],
+  "content_lines": 16,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Musaeus to Zenon, greeting. I have sent you a copy of the letter which we have received from Apollonius, the administrator of the lower toparchy. Please, therefore, give it to those who have been sent to... if they are unwilling to do what is right... restore them to their place. I am well. Year 33, Phaophi 25.\n Apollonius to Musaeus, greeting. The tapiphanes of the toparchy... to the Arsinoite, having... from us... in the toparchy. Please, therefore, if you think fit, write to him... that he do what is right for us. If... permit them... and give them... so that nothing may be lost to the king. Year 33.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Musaeus to Zenon, greeting. I have sent you a copy of the letter which we have received from Apollonius, the administrator of the lower toparchy. Please, therefore, give it to those who have been sent to... if they are unwilling to do what is right... restore them to their place. I am well. Year 33, Phaophi 25.\n Apollonius to Musaeus, greeting. The tapiphanes of the toparchy... to the Arsinoite, having... from us... in the toparchy. Please, therefore, if you think fit, write to him... that he do what is right for us. If... permit them... and give them... so that nothing may be lost to the king. Year 33.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

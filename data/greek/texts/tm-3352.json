@@ -1,0 +1,134 @@
+{
+  "id": "tm:3352",
+  "file": "tm-3352",
+  "designation": "P.Enteux. 77",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3352",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3352",
+    "ddb-hybrid": "p.enteux;;77",
+    "ddb-filename": "p.enteux.77",
+    "ddb-perseus": "0106;;77",
+    "hgv": "3352",
+    "publication": "P.Enteux. 77",
+    "idp_file": "DDbDP/3/3352.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;77. TM 3352: https://papyri.info/hgv/3352",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;77. TM 3352: https://papyri.info/hgv/3352",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;77. TM 3352: https://papyri.info/hgv/3352",
+  "papyri_url": "https://papyri.info/ddbdp/p.enteux;;77",
+  "tm_url": "https://papyri.info/hgv/3352",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.enteux;;77",
+    "tm": "https://papyri.info/hgv/3352",
+    "trismegistos": "https://www.trismegistos.org/text/3352"
+  },
+  "greek": "βασιλεῖ Πτολεμαίωι χαίρειν Σι……εμφ…ηι. ἀδικοῦμαι ὑπὸ Ὥρου τοῦ\nἉρπαήσιος βουκόλου ἐκ τῆς αὐτῆς κώμης …… τοῦ γὰρ β ἔτους, Τῦβι ϛ, εἰσελθὼν εἰς τὴν\nἐμὴν οἰκίαν οὗ οἰκ… πληγάς μοι ἐνέβαλεν καὶ … με ἐκ τῆς κώμης παρὰ τὸ συμφ\n… τῶι πα…του καὶ ἐπ…υ. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δο\nκεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι γράψαι …… καὶ Ἀπιμηνεῖ ἀρχιφυλακίτηι\nἀποστέλλειν τὸν Ὧρον ἐπὶ Διοφάνην … τῆς προσηκούσης τίμωρίας, ἵνα …\n… βουλ… σωτῆρα τοῦ δικαίου τύχω.\nεὐτύχει.\n… ἔτους α, Γορπιαίου κη, Τῦβι ιβ.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Σι……εμφ…ηι. ἀδικοῦμαι ὑπὸ Ὥρου τοῦ",
+      "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Σι……εμφ…ηι. ἀδικοῦμαι ὑπὸ Ὥρου τοῦ"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "Ἁρπαήσιος βουκόλου ἐκ τῆς αὐτῆς κώμης …… τοῦ γὰρ β ἔτους, Τῦβι ϛ, εἰσελθὼν εἰς τὴν",
+      "translit": "Ἁρπαήσιος βουκόλου ἐκ τῆς αὐτῆς κώμης …… τοῦ γὰρ β ἔτους, Τῦβι ϛ, εἰσελθὼν εἰς τὴν"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἐμὴν οἰκίαν οὗ οἰκ… πληγάς μοι ἐνέβαλεν καὶ … με ἐκ τῆς κώμης παρὰ τὸ συμφ",
+      "translit": "ἐμὴν οἰκίαν οὗ οἰκ… πληγάς μοι ἐνέβαλεν καὶ … με ἐκ τῆς κώμης παρὰ τὸ συμφ"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "… τῶι πα…του καὶ ἐπ…υ. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δο",
+      "translit": "… τῶι πα…του καὶ ἐπ…υ. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δο"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "κεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι γράψαι …… καὶ Ἀπιμηνεῖ ἀρχιφυλακίτηι",
+      "translit": "κεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι γράψαι …… καὶ Ἀπιμηνεῖ ἀρχιφυλακίτηι"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "ἀποστέλλειν τὸν Ὧρον ἐπὶ Διοφάνην … τῆς προσηκούσης τίμωρίας, ἵνα …",
+      "translit": "ἀποστέλλειν τὸν Ὧρον ἐπὶ Διοφάνην … τῆς προσηκούσης τίμωρίας, ἵνα …"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "… βουλ… σωτῆρα τοῦ δικαίου τύχω.",
+      "translit": "… βουλ… σωτῆρα τοῦ δικαίου τύχω."
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "εὐτύχει.",
+      "translit": "εὐτύχει."
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "… ἔτους α, Γορπιαίου κη, Τῦβι ιβ.",
+      "translit": "… ἔτους α, Γορπιαίου κη, Τῦβι ιβ."
+    }
+  ],
+  "content_lines": 9,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Ptolemy, king, greeting. I am being wronged by Horos, son of Harpaesis, a cowherd of the same village, for the 2nd year, Tybi 6, who entered my house and struck me and ... from the village to my father and ... . I therefore pray you, king, if you think fit, to order Diophanes, the strategus, to write ... and to Apimenes, chief of police, to send Horos to Diophanes ... the appropriate punishment, that I may ... the just man. Farewell. The 1st year, Gorpiaios 28, Tybi 12.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "To Ptolemy, king, greeting. I am being wronged by Horos, son of Harpaesis, a cowherd of the same village, for the 2nd year, Tybi 6, who entered my house and struck me and ... from the village to my father and ... . I therefore pray you, king, if you think fit, to order Diophanes, the strategus, to write ... and to Apimenes, chief of police, to send Horos to Diophanes ... the appropriate punishment, that I may ... the just man. Farewell. The 1st year, Gorpiaios 28, Tybi 12.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

@@ -1,0 +1,122 @@
+{
+  "id": "tm:4648",
+  "file": "tm-4648",
+  "designation": "BGU 6 1341",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4648",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4648",
+    "ddb-hybrid": "bgu;6;1341",
+    "ddb-filename": "bgu.6.1341",
+    "ddb-perseus": "0001;6;1341",
+    "hgv": "4648",
+    "publication": "BGU 6 1341",
+    "idp_file": "DDbDP/4/4648.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1341. TM 4648: https://papyri.info/hgv/4648",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1341. TM 4648: https://papyri.info/hgv/4648",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1341. TM 4648: https://papyri.info/hgv/4648",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1341",
+  "tm_url": "https://papyri.info/hgv/4648",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1341",
+    "tm": "https://papyri.info/hgv/4648",
+    "trismegistos": "https://www.trismegistos.org/text/4648"
+  },
+  "greek": "ἔτους ιγ τοῦ καὶ ι Μεσορὴ κγκθ\nτέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῇ μεγάλῃ τράπεζαν ἀπομοίρας\nτοῦ αὐτοῦ ἔτους Ἀπολλώνιος\nΔωσιθείου τετρακισχιλίας\nπεντακοσίας\nγίνονται Δφ.\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους ιγ τοῦ καὶ ι Μεσορὴ κγκθ",
+      "translit": "ἔτους ιγ τοῦ καὶ ι Μεσορὴ κγκθ"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "τέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῇ μεγάλῃ τράπεζαν ἀπομοίρας",
+      "translit": "τέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῇ μεγάλῃ τράπεζαν ἀπομοίρας"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "τοῦ αὐτοῦ ἔτους Ἀπολλώνιος",
+      "translit": "τοῦ αὐτοῦ ἔτους Ἀπολλώνιος"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "Δωσιθείου τετρακισχιλίας",
+      "translit": "Δωσιθείου τετρακισχιλίας"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "πεντακοσίας",
+      "translit": "πεντακοσίας"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "γίνονται Δφ.",
+      "translit": "γίνονται Δφ."
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 7,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 13 also called 11, Mesore 23, has paid to the bank in the great city of Apollonopolis for the same year Apollonius, son of Dositheus, four thousand five hundred drachmas, that is, 4500 drachmas.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Year 13 also called 11, Mesore 23, has paid to the bank in the great city of Apollonopolis for the same year Apollonius, son of Dositheus, four thousand five hundred drachmas, that is, 4500 drachmas.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

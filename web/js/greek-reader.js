@@ -6,7 +6,7 @@
   const ID_PATTERNS = [
     { scheme: "cdli", re: /^P\d+$/i },
     { scheme: "museum", re: /^(?:K|BM|MLC|VAT|AO|Sm)\.?\s*\d+/i },
-    { scheme: "tm", re: /^TM\s*\d+$/i },
+    { scheme: "tm", re: /^TM[:\s]*\d+$/i },
     { scheme: "cts-urn", re: /^urn:cts:/i },
     { scheme: "tlg", re: /^tlg\d{4}(?:\.tlg\d{3})?/i },
     { scheme: "isicily", re: /^ISic\d+$/i },

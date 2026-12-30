@@ -1,0 +1,271 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4914",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4914",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1835",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1835",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1835",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4914",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1835",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1835. TM 4914: https://papyri.info/hgv/4914",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4914",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "stamp\nΣωτέλεισσωτελει συγγενεῖ καὶ στρατηγῶι καὶ\nἐπὶ τῶν προσόδων\nπαρὰ τῶν ἱερέων τοῦ ἐν Ἱερας\nΝησου ἱεροῦ Σεμαρποχράτου\nθεοῦ κραταιοῦ. οὐ διαλίπομεν\nκαθʼ ἡμέραν ἑκάστην εὐχόμενοι\nὑπέρ τε σοῦ καὶ τῶν τέκνων\nτάς τε θυσίας καὶ σπονδὰς καὶ\nλυχνοκαίας. νυνεὶ δὲ διʼ ἀσ\nθένειαν καὶ ὀλιανδρίαν συνέβη\nπάντας τοὺς ἀπὸ τῆς κώμης\nσὺν πανοικίᾳ ἀνακεχωρηκοτας\nεἰς ἑτέρους τόπους ἔτι ἀπὸ\nΜεσορὴ τοῦ β ἔτους, ὥστε ἡμᾶς\nεἶναι μονωτάτους ἐν τῶι ἱερῶι\nπρὸς συντήρησιν. ἐκ τοῦ τοιούτου\nτὰ …μια τὰ ἀνιερωμένα μέχρι\nτοῦ νῦν μήπω μηδέναμηδενι ἀντεσχη\nμένον …\n…",
+        "sha256": "a1e00d7a96d3e9adb30123c136ec4bfdfe3ecf8ee55cf1cd36738429f8bb4a5c",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1835. TM 4914: https://papyri.info/hgv/4914",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "stamp",
+          "atf": "stamp"
+        },
+        {
+          "id": "l0002",
+          "translit": "Σωτέλεισσωτελει συγγενεῖ καὶ στρατηγῶι καὶ",
+          "atf": "Σωτέλεισσωτελει συγγενεῖ καὶ στρατηγῶι καὶ"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἐπὶ τῶν προσόδων",
+          "atf": "ἐπὶ τῶν προσόδων"
+        },
+        {
+          "id": "l0004",
+          "translit": "παρὰ τῶν ἱερέων τοῦ ἐν Ἱερας",
+          "atf": "παρὰ τῶν ἱερέων τοῦ ἐν Ἱερας"
+        },
+        {
+          "id": "l0005",
+          "translit": "Νησου ἱεροῦ Σεμαρποχράτου",
+          "atf": "Νησου ἱεροῦ Σεμαρποχράτου"
+        },
+        {
+          "id": "l0006",
+          "translit": "θεοῦ κραταιοῦ. οὐ διαλίπομεν",
+          "atf": "θεοῦ κραταιοῦ. οὐ διαλίπομεν"
+        },
+        {
+          "id": "l0007",
+          "translit": "καθʼ ἡμέραν ἑκάστην εὐχόμενοι",
+          "atf": "καθʼ ἡμέραν ἑκάστην εὐχόμενοι"
+        },
+        {
+          "id": "l0008",
+          "translit": "ὑπέρ τε σοῦ καὶ τῶν τέκνων",
+          "atf": "ὑπέρ τε σοῦ καὶ τῶν τέκνων"
+        },
+        {
+          "id": "l0009",
+          "translit": "τάς τε θυσίας καὶ σπονδὰς καὶ",
+          "atf": "τάς τε θυσίας καὶ σπονδὰς καὶ"
+        },
+        {
+          "id": "l0010",
+          "translit": "λυχνοκαίας. νυνεὶ δὲ διʼ ἀσ",
+          "atf": "λυχνοκαίας. νυνεὶ δὲ διʼ ἀσ"
+        },
+        {
+          "id": "l0011",
+          "translit": "θένειαν καὶ ὀλιανδρίαν συνέβη",
+          "atf": "θένειαν καὶ ὀλιανδρίαν συνέβη"
+        },
+        {
+          "id": "l0012",
+          "translit": "πάντας τοὺς ἀπὸ τῆς κώμης",
+          "atf": "πάντας τοὺς ἀπὸ τῆς κώμης"
+        },
+        {
+          "id": "l0013",
+          "translit": "σὺν πανοικίᾳ ἀνακεχωρηκοτας",
+          "atf": "σὺν πανοικίᾳ ἀνακεχωρηκοτας"
+        },
+        {
+          "id": "l0014",
+          "translit": "εἰς ἑτέρους τόπους ἔτι ἀπὸ",
+          "atf": "εἰς ἑτέρους τόπους ἔτι ἀπὸ"
+        },
+        {
+          "id": "l0015",
+          "translit": "Μεσορὴ τοῦ β ἔτους, ὥστε ἡμᾶς",
+          "atf": "Μεσορὴ τοῦ β ἔτους, ὥστε ἡμᾶς"
+        },
+        {
+          "id": "l0016",
+          "translit": "εἶναι μονωτάτους ἐν τῶι ἱερῶι",
+          "atf": "εἶναι μονωτάτους ἐν τῶι ἱερῶι"
+        },
+        {
+          "id": "l0017",
+          "translit": "πρὸς συντήρησιν. ἐκ τοῦ τοιούτου",
+          "atf": "πρὸς συντήρησιν. ἐκ τοῦ τοιούτου"
+        },
+        {
+          "id": "l0018",
+          "translit": "τὰ …μια τὰ ἀνιερωμένα μέχρι",
+          "atf": "τὰ …μια τὰ ἀνιερωμένα μέχρι"
+        },
+        {
+          "id": "l0019",
+          "translit": "τοῦ νῦν μήπω μηδέναμηδενι ἀντεσχη",
+          "atf": "τοῦ νῦν μήπω μηδέναμηδενι ἀντεσχη"
+        },
+        {
+          "id": "l0020",
+          "translit": "μένον …",
+          "atf": "μένον …"
+        },
+        {
+          "id": "l0021",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1835. TM 4914: https://papyri.info/hgv/4914",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1835. TM 4914: https://papyri.info/hgv/4914",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021"
+              ],
+              "text": "To Soteles, his kinsman and strategus, and to the priests of the temple of Semarpocharis, the strong god, at Hiera Nesos, concerning the revenues. We do not cease to offer daily prayers for you and your children, and the sacrifices and libations and light-offerings. But now, through sickness and poverty, all the people of the village, with their families, have removed to other places since the 2nd year, so that we are the only ones in the temple to maintain it. Therefore the offerings of the past have not been paid up to the present time, and no one has yet paid them."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "a1e00d7a96d3e9adb30123c136ec4bfdfe3ecf8ee55cf1cd36738429f8bb4a5c",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "141dd8fd1c258d923becb2ba00a70a4261fa2d37a72db55b781dc22e22ed97f3",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4914",
+      "url": "https://papyri.info/hgv/4914"
+    }
+  ]
+}

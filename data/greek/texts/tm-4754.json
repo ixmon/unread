@@ -1,0 +1,170 @@
+{
+  "id": "tm:4754",
+  "file": "tm-4754",
+  "designation": "BGU 7 1504",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4754",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4754",
+    "ddb-hybrid": "bgu;7;1504",
+    "ddb-filename": "bgu.7.1504",
+    "ddb-perseus": "0001;7;1504",
+    "hgv": "4754",
+    "publication": "BGU 7 1504",
+    "idp_file": "DDbDP/4/4754.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1504. TM 4754: https://papyri.info/hgv/4754",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1504. TM 4754: https://papyri.info/hgv/4754",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;7;1504. TM 4754: https://papyri.info/hgv/4754",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;7;1504",
+  "tm_url": "https://papyri.info/hgv/4754",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;7;1504",
+    "tm": "https://papyri.info/hgv/4754",
+    "trismegistos": "https://www.trismegistos.org/text/4754"
+  },
+  "greek": "ἔτους ιϛ\nΠαμμένῃ κεράμιον α,\nΠτολεμαῖος δωρεακὸς διὰ τοῦ\nἀδελφοῦ κεράμια ε,\nὁ σκορδευτὴς κεράμιον α, ἀπέχω\nΣτοτοήτει κεραμεῖ κεράμιον α,\nΠετ …\n…\nἔχει Ὁρπαὰτ κεράμιον α,\n…\nΠετοσεῖρις χειριστὴς κεράμιον α,\n…\n…… κεράμια …\nἔχει Μαρρῆς κεράμια ……\nΤεῦθ κεράμιον α.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους ιϛ",
+      "translit": "ἔτους ιϛ"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "Παμμένῃ κεράμιον α,",
+      "translit": "Παμμένῃ κεράμιον α,"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "Πτολεμαῖος δωρεακὸς διὰ τοῦ",
+      "translit": "Πτολεμαῖος δωρεακὸς διὰ τοῦ"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἀδελφοῦ κεράμια ε,",
+      "translit": "ἀδελφοῦ κεράμια ε,"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ὁ σκορδευτὴς κεράμιον α, ἀπέχω",
+      "translit": "ὁ σκορδευτὴς κεράμιον α, ἀπέχω"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Στοτοήτει κεραμεῖ κεράμιον α,",
+      "translit": "Στοτοήτει κεραμεῖ κεράμιον α,"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "Πετ …",
+      "translit": "Πετ …"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ἔχει Ὁρπαὰτ κεράμιον α,",
+      "translit": "ἔχει Ὁρπαὰτ κεράμιον α,"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "Πετοσεῖρις χειριστὴς κεράμιον α,",
+      "translit": "Πετοσεῖρις χειριστὴς κεράμιον α,"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "…… κεράμια …",
+      "translit": "…… κεράμια …"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "ἔχει Μαρρῆς κεράμια ……",
+      "translit": "ἔχει Μαρρῆς κεράμια ……"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "Τεῦθ κεράμιον α.",
+      "translit": "Τεῦθ κεράμιον α."
+    }
+  ],
+  "content_lines": 15,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 16. To Pammene, 1 keramion. Ptolemaios, son of a freedman, through his brother, 5 keramia. The scordytês, 1 keramion. I have received from Stotoetis, 1 keramion. Pet ... Horpaas, 1 keramion. Petosiris, the assistant, 1 keramion. ... keramia. Marres, keramia. Teuth, 1 keramion.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Year 16. To Pammene, 1 keramion. Ptolemaios, son of a freedman, through his brother, 5 keramia. The scordytês, 1 keramion. I have received from Stotoetis, 1 keramion. Pet ... Horpaas, 1 keramion. Petosiris, the assistant, 1 keramion. ... keramia. Marres, keramia. Teuth, 1 keramion.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

@@ -1,0 +1,128 @@
+{
+  "id": "tm:4566",
+  "file": "tm-4566",
+  "designation": "BGU 6 1309",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4566",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4566",
+    "ddb-hybrid": "bgu;6;1309",
+    "ddb-filename": "bgu.6.1309",
+    "ddb-perseus": "0001;6;1309",
+    "hgv": "4566",
+    "publication": "BGU 6 1309",
+    "idp_file": "DDbDP/4/4566.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1309. TM 4566: https://papyri.info/hgv/4566",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1309. TM 4566: https://papyri.info/hgv/4566",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1309. TM 4566: https://papyri.info/hgv/4566",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1309",
+  "tm_url": "https://papyri.info/hgv/4566",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1309",
+    "tm": "https://papyri.info/hgv/4566",
+    "trismegistos": "https://www.trismegistos.org/text/4566"
+  },
+  "greek": "ἔτους ε Ἁθὺρ γ τέτακται\nἐπὶ τὴν ἐν Συήνῃ τράπεζαν ἐφʼ ἧς\nἈμμώνιος εἰς τὸ αὐτὸ ἔτος ἀκροδρύων οἱ ἱερεῖς\nτοῦ Ἀσκληπιοῦ θεοῦ μεγίστου\nχαλκοῦ οὗ ἀλλαγὴ χιλίας φ γίνονται Αφ.\nἈμμώνιος τραπεζίτης.\nΑω.\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους ε Ἁθὺρ γ τέτακται",
+      "translit": "ἔτους ε Ἁθὺρ γ τέτακται"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἐπὶ τὴν ἐν Συήνῃ τράπεζαν ἐφʼ ἧς",
+      "translit": "ἐπὶ τὴν ἐν Συήνῃ τράπεζαν ἐφʼ ἧς"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "Ἀμμώνιος εἰς τὸ αὐτὸ ἔτος ἀκροδρύων οἱ ἱερεῖς",
+      "translit": "Ἀμμώνιος εἰς τὸ αὐτὸ ἔτος ἀκροδρύων οἱ ἱερεῖς"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "τοῦ Ἀσκληπιοῦ θεοῦ μεγίστου",
+      "translit": "τοῦ Ἀσκληπιοῦ θεοῦ μεγίστου"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "χαλκοῦ οὗ ἀλλαγὴ χιλίας φ γίνονται Αφ.",
+      "translit": "χαλκοῦ οὗ ἀλλαγὴ χιλίας φ γίνονται Αφ."
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Ἀμμώνιος τραπεζίτης.",
+      "translit": "Ἀμμώνιος τραπεζίτης."
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "Αω.",
+      "translit": "Αω."
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 8,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 5, Hathyr 3, has paid for the bank in Syene, to which Ammonius is paying the interest on the same year for the priests of the greatest god Asclepius in bronze, the exchange being 1000 for 900, that is, 1,000 bronze drachmas. Ammonius, banker.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Year 5, Hathyr 3, has paid for the bank in Syene, to which Ammonius is paying the interest on the same year for the priests of the greatest god Asclepius in bronze, the exchange being 1000 for 900, that is, 1,000 bronze drachmas. Ammonius, banker.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

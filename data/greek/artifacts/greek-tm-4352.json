@@ -1,0 +1,229 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4352",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4352",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "sb;12;10845",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "sb.12.10845",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0239;12;10845",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4352",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "SB 12 10845",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;12;10845. TM 4352: https://papyri.info/hgv/4352",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4352",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Ζέφυρος Νεκετενίβει χαίρειν. τῆς πρὸς Ἀσκληπιάδην τὸν τοπάρχην ἐπιστο\nλῆς ὑπόκειταί σοι τὸ ἀντίγραφον. ἀναδὸς οὖν ἐπὶ τῆς διαγραφῆς τοῦ σπόρου\nτῶν σκεπαζομένων γεωργῶν τὴν γῆν τοῖς λελειτουργηκόσι τὰς παραπεπτω\nκυίας βασιλικὰς χρείας ἀκολούθως οἷς ἀπεστάλκαμεν. ἔρρωσο, ἔτους α Μεσορὴ\nἈσκληπιάδει. ἐκομισάμην τὴν παρὰ σοῦ γραφεῖσαν ἐπιστολὴν περὶ τῶν\nγεωργούντων περὶ Ἀρσινόην καὶ ἤδη προα……ουμένων ἄγειν τ…\nτ………ς πρὸς τὸν ποτισμὸν ……μη τὰ ἐμβλήματα καὶ τὰ̓́λλα …\nτὴν κώμην Λυσιμαχίδα θύρας η……αν … τοίνυν …\nἀναδὸς τῶν τοιούτων τὴν γῆν πᾶσαν τοῖς … τοὺς γεωργοὺς τῆς\nδιαγραφῆς τοῦ σπόρου καταχώρισον εἰς αὐτοὺς ἱκανῶς πρὸς τὸν ιστ… τῆι ἐπι\nστολῆι τῶν εἰς Πτολεμαίδα πεμπομένων σωμάτων ………\nκαὶ τῆς ἄλλης χορηγίας πρὸς τὴν βοήθειαν τῶν …\n… ……\nΝεκτενίβει",
+        "sha256": "81222c5c48a4e8748d546880e006b856afcf7eb281bced2059531f1d186de2e3",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;12;10845. TM 4352: https://papyri.info/hgv/4352",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Ζέφυρος Νεκετενίβει χαίρειν. τῆς πρὸς Ἀσκληπιάδην τὸν τοπάρχην ἐπιστο",
+          "atf": "Ζέφυρος Νεκετενίβει χαίρειν. τῆς πρὸς Ἀσκληπιάδην τὸν τοπάρχην ἐπιστο"
+        },
+        {
+          "id": "l0002",
+          "translit": "λῆς ὑπόκειταί σοι τὸ ἀντίγραφον. ἀναδὸς οὖν ἐπὶ τῆς διαγραφῆς τοῦ σπόρου",
+          "atf": "λῆς ὑπόκειταί σοι τὸ ἀντίγραφον. ἀναδὸς οὖν ἐπὶ τῆς διαγραφῆς τοῦ σπόρου"
+        },
+        {
+          "id": "l0003",
+          "translit": "τῶν σκεπαζομένων γεωργῶν τὴν γῆν τοῖς λελειτουργηκόσι τὰς παραπεπτω",
+          "atf": "τῶν σκεπαζομένων γεωργῶν τὴν γῆν τοῖς λελειτουργηκόσι τὰς παραπεπτω"
+        },
+        {
+          "id": "l0004",
+          "translit": "κυίας βασιλικὰς χρείας ἀκολούθως οἷς ἀπεστάλκαμεν. ἔρρωσο, ἔτους α Μεσορὴ",
+          "atf": "κυίας βασιλικὰς χρείας ἀκολούθως οἷς ἀπεστάλκαμεν. ἔρρωσο, ἔτους α Μεσορὴ"
+        },
+        {
+          "id": "l0005",
+          "translit": "Ἀσκληπιάδει. ἐκομισάμην τὴν παρὰ σοῦ γραφεῖσαν ἐπιστολὴν περὶ τῶν",
+          "atf": "Ἀσκληπιάδει. ἐκομισάμην τὴν παρὰ σοῦ γραφεῖσαν ἐπιστολὴν περὶ τῶν"
+        },
+        {
+          "id": "l0006",
+          "translit": "γεωργούντων περὶ Ἀρσινόην καὶ ἤδη προα……ουμένων ἄγειν τ…",
+          "atf": "γεωργούντων περὶ Ἀρσινόην καὶ ἤδη προα……ουμένων ἄγειν τ…"
+        },
+        {
+          "id": "l0007",
+          "translit": "τ………ς πρὸς τὸν ποτισμὸν ……μη τὰ ἐμβλήματα καὶ τὰ̓́λλα …",
+          "atf": "τ………ς πρὸς τὸν ποτισμὸν ……μη τὰ ἐμβλήματα καὶ τὰ̓́λλα …"
+        },
+        {
+          "id": "l0008",
+          "translit": "τὴν κώμην Λυσιμαχίδα θύρας η……αν … τοίνυν …",
+          "atf": "τὴν κώμην Λυσιμαχίδα θύρας η……αν … τοίνυν …"
+        },
+        {
+          "id": "l0009",
+          "translit": "ἀναδὸς τῶν τοιούτων τὴν γῆν πᾶσαν τοῖς … τοὺς γεωργοὺς τῆς",
+          "atf": "ἀναδὸς τῶν τοιούτων τὴν γῆν πᾶσαν τοῖς … τοὺς γεωργοὺς τῆς"
+        },
+        {
+          "id": "l0010",
+          "translit": "διαγραφῆς τοῦ σπόρου καταχώρισον εἰς αὐτοὺς ἱκανῶς πρὸς τὸν ιστ… τῆι ἐπι",
+          "atf": "διαγραφῆς τοῦ σπόρου καταχώρισον εἰς αὐτοὺς ἱκανῶς πρὸς τὸν ιστ… τῆι ἐπι"
+        },
+        {
+          "id": "l0011",
+          "translit": "στολῆι τῶν εἰς Πτολεμαίδα πεμπομένων σωμάτων ………",
+          "atf": "στολῆι τῶν εἰς Πτολεμαίδα πεμπομένων σωμάτων ………"
+        },
+        {
+          "id": "l0012",
+          "translit": "καὶ τῆς ἄλλης χορηγίας πρὸς τὴν βοήθειαν τῶν …",
+          "atf": "καὶ τῆς ἄλλης χορηγίας πρὸς τὴν βοήθειαν τῶν …"
+        },
+        {
+          "id": "l0013",
+          "translit": "… ……",
+          "atf": "… ……"
+        },
+        {
+          "id": "l0014",
+          "translit": "Νεκτενίβει",
+          "atf": "Νεκτενίβει"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;12;10845. TM 4352: https://papyri.info/hgv/4352",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;12;10845. TM 4352: https://papyri.info/hgv/4352",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014"
+              ],
+              "text": "Zephyrus to Nectenibis, greeting. The copy of the letter to Asclepiades the toparch is enclosed for your information. Please, therefore, on the occasion of the sowing of the land of the cultivators, give the land to those who have performed the duties of the royal tax-gatherers, in accordance with the instructions which we have sent. Farewell, year 1, Mesore, to Asclepiades. I have received the letter which you wrote about the cultivators in the Arsinoite nome and the fact that they are already being led to the irrigation works. Please, therefore, give the whole of the land of this kind to the cultivators, and register the cultivators in the list of the sowing of the land in their own names, in accordance with the letter sent to the bodies in Ptolemais and the other supplies for the assistance of the cultivators."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "81222c5c48a4e8748d546880e006b856afcf7eb281bced2059531f1d186de2e3",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "01f04b12d4a594c85c9b8382ac0edad37e81174da52ec5f7836c251d059dea4c",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4352",
+      "url": "https://papyri.info/hgv/4352"
+    }
+  ]
+}

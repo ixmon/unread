@@ -1,0 +1,211 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4298",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4298",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "sb;14;12055",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "sb.14.12055",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0239;14;12055",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4298",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "SB 14 12055",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;12055. TM 4298: https://papyri.info/hgv/4298",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4298",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "… ἐπιδέξασθαι ἀπεστάλκαμεν …\n… ἐὰν οὖν ἔτι σοι χρεία ἦι σίτου …\n… πλοῖον. τὰ δὲ δείγματα καὶ τὰς ἐπιστολὰς\n…ται Σκίρτος ἐφʼ οὗ ἐπίσημον Διόνυσος\n… πολιπέσθαι ῥυθμῶι ἐν τῶι Ἀρσινοίτηι\n… περὶ Ἐπικράτην Νεχθοσῖριν\n…ησαι πρὸς σὲ τὸν σῖτον ἀσινῆ καὶ ἄδολον\n… δεῖγμα ἐσφραγισμένον\n…… τοῦ Ἀρσινοίτου εἰς τὴν\n…… τοῦ κε ἔτους ἐγ κερκούρωι\n…… πυρῶν ἀρταβ Ασ.",
+        "sha256": "15024f37ea63270e3dd9a92f9c50a6c283add96cd768c5352ea3cdcec37b423f",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;12055. TM 4298: https://papyri.info/hgv/4298",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "… ἐπιδέξασθαι ἀπεστάλκαμεν …",
+          "atf": "… ἐπιδέξασθαι ἀπεστάλκαμεν …"
+        },
+        {
+          "id": "l0002",
+          "translit": "… ἐὰν οὖν ἔτι σοι χρεία ἦι σίτου …",
+          "atf": "… ἐὰν οὖν ἔτι σοι χρεία ἦι σίτου …"
+        },
+        {
+          "id": "l0003",
+          "translit": "… πλοῖον. τὰ δὲ δείγματα καὶ τὰς ἐπιστολὰς",
+          "atf": "… πλοῖον. τὰ δὲ δείγματα καὶ τὰς ἐπιστολὰς"
+        },
+        {
+          "id": "l0004",
+          "translit": "…ται Σκίρτος ἐφʼ οὗ ἐπίσημον Διόνυσος",
+          "atf": "…ται Σκίρτος ἐφʼ οὗ ἐπίσημον Διόνυσος"
+        },
+        {
+          "id": "l0005",
+          "translit": "… πολιπέσθαι ῥυθμῶι ἐν τῶι Ἀρσινοίτηι",
+          "atf": "… πολιπέσθαι ῥυθμῶι ἐν τῶι Ἀρσινοίτηι"
+        },
+        {
+          "id": "l0006",
+          "translit": "… περὶ Ἐπικράτην Νεχθοσῖριν",
+          "atf": "… περὶ Ἐπικράτην Νεχθοσῖριν"
+        },
+        {
+          "id": "l0007",
+          "translit": "…ησαι πρὸς σὲ τὸν σῖτον ἀσινῆ καὶ ἄδολον",
+          "atf": "…ησαι πρὸς σὲ τὸν σῖτον ἀσινῆ καὶ ἄδολον"
+        },
+        {
+          "id": "l0008",
+          "translit": "… δεῖγμα ἐσφραγισμένον",
+          "atf": "… δεῖγμα ἐσφραγισμένον"
+        },
+        {
+          "id": "l0009",
+          "translit": "…… τοῦ Ἀρσινοίτου εἰς τὴν",
+          "atf": "…… τοῦ Ἀρσινοίτου εἰς τὴν"
+        },
+        {
+          "id": "l0010",
+          "translit": "…… τοῦ κε ἔτους ἐγ κερκούρωι",
+          "atf": "…… τοῦ κε ἔτους ἐγ κερκούρωι"
+        },
+        {
+          "id": "l0011",
+          "translit": "…… πυρῶν ἀρταβ Ασ.",
+          "atf": "…… πυρῶν ἀρταβ Ασ."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;12055. TM 4298: https://papyri.info/hgv/4298",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;12055. TM 4298: https://papyri.info/hgv/4298",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011"
+              ],
+              "text": "… we have sent … if you still need grain … a boat. The samples and the letters … Scirtos, in whose charge Dionysos … to be brought in the Arsinoite … to you, the grain, unadulterated and unaltered … sample sealed … of the Arsinoite … of the 25th year … artabas of wheat 1250."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "15024f37ea63270e3dd9a92f9c50a6c283add96cd768c5352ea3cdcec37b423f",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "16326be64fc04eb4a56fc76dded8592ea6f6fe68a1eb5d0a0b80fc8998310fe5",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4298",
+      "url": "https://papyri.info/hgv/4298"
+    }
+  ]
+}

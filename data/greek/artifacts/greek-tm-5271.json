@@ -1,0 +1,181 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5271",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5271",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.rein;2;120",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.rein.2.120",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0195;2;120",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5271",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Rein. 2 120",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.rein;2;120. TM 5271: https://papyri.info/hgv/5271",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5271",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους λα Χοίαχ β. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει\nτῆι μεγάληι τράπεζαν, ἐφʼ ἧς Ἡρακλείδης, ἀπὸ τιμῆς\nὀθονίων βασιλικῶν λα ἔτους Ψενχῶνσις\nΠατήμιος δισχιλίας γίνονται Β\nἩρακλείδης τραπεζίτης Β\n…",
+        "sha256": "a9cda01a303d5f564904ef8d164a3c4317c2cccf99c2922caa134280b47b4017",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.rein;2;120. TM 5271: https://papyri.info/hgv/5271",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους λα Χοίαχ β. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει",
+          "atf": "ἔτους λα Χοίαχ β. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει"
+        },
+        {
+          "id": "l0002",
+          "translit": "τῆι μεγάληι τράπεζαν, ἐφʼ ἧς Ἡρακλείδης, ἀπὸ τιμῆς",
+          "atf": "τῆι μεγάληι τράπεζαν, ἐφʼ ἧς Ἡρακλείδης, ἀπὸ τιμῆς"
+        },
+        {
+          "id": "l0003",
+          "translit": "ὀθονίων βασιλικῶν λα ἔτους Ψενχῶνσις",
+          "atf": "ὀθονίων βασιλικῶν λα ἔτους Ψενχῶνσις"
+        },
+        {
+          "id": "l0004",
+          "translit": "Πατήμιος δισχιλίας γίνονται Β",
+          "atf": "Πατήμιος δισχιλίας γίνονται Β"
+        },
+        {
+          "id": "l0005",
+          "translit": "Ἡρακλείδης τραπεζίτης Β",
+          "atf": "Ἡρακλείδης τραπεζίτης Β"
+        },
+        {
+          "id": "l0006",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.rein;2;120. TM 5271: https://papyri.info/hgv/5271",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.rein;2;120. TM 5271: https://papyri.info/hgv/5271",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "Year 31, Choiak 2. Paid to the bank in Diospolis Magna, on which Herakleides, from the price of royal cloth of the 31st year, for Psenchonsis, son of Patemis, two thousand drachmas, that is, 2000. Herakleides, banker, 2000."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "a9cda01a303d5f564904ef8d164a3c4317c2cccf99c2922caa134280b47b4017",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "c12758a9e0be3f6abe4f07990315d4c93b3be683cc912f1c6b5e89269e6bc07c",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5271",
+      "url": "https://papyri.info/hgv/5271"
+    }
+  ]
+}

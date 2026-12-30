@@ -1,0 +1,379 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5340",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5340",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.tebt;3.1;737",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.tebt.3.1.737",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0206;3.1;737",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5340",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Tebt. 3 .1 737",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.1;737. TM 5340: https://papyri.info/hgv/5340",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5340",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεοῦ Εὐπάτορος καὶ θεῶνθεου\nΦιλομητόρων καὶ θεῶν Εὐεργετῶν Ἀρχιβίωι χαίρειν.\n… Πετεσῆφ καὶ Τηιήτει θεοῖς\nμεγίστοις … καὶ Ἀφροδίτην\n… τὸν ἅπαντα χρόνον\n… οὐδενὸς οὐδεμίαν ἔχοντος\nαἰτίαν … ἀλλὰ τὰς τελουμένας\nθυσίας καὶ σπονδὰς καὶ τἆλλα τὰ νομιζόμενα χορηγή\nσαντες ……αι ἀξιοῦμέν σε\n…ς διακείμενος\nσυντάξαι γράψαι … ἐπιμελητῆι καὶ\n… συγχωρῆσαι ἡμῖν ἀπὸ τῆς πρὸς\nὄλυραν καὶ χαλκὸν ……ν εἰς ἔτη κ\n…… ἐφʼ ὧι κατερ\nγαζόμενοι … τὴν γῆν ἀπὸ χέρσου καὶ τοῦ\nἄλλου ὑπολόγου … εἰς ἄλλα δὲ\nκ ἔτη …\n…\nπαρὰ τῶν γραμματέων. ἐν…\nεὑρίσκομεν τῶν ἱερέων τῶν προκειμένων\nἀδράστων θεῶν μεγίστων προφερομένων\nἐν τῶι λγ ἔτει μισθωθῆναι αὑτοῖς ἀπὸ τῆς\nἀφορολογήτου χέρσου ἀρούρας πεντακοσίας\nἐφʼ ὧι ἐπὶ μὲν ἔτη ε τελέσουσι τῆς ἀρούρας\nὀλύρας ἀρτάβης δ, εἰς δὲ τὸν λοιπὸν χρόνον …\nκ…αι πρὸς ταῦτʼ ἀνενεχθ… ὑπομνήματα τὰ\nκαὶ παρεπιγραφέντα συνχωρηθῆναι τὴν γῆν\nἐφʼ ὧι ἀφορὶ ἕξουσιν ἐπʼ ἔτη δέκα μετὰ δὲ\nταῦτα τελέσουσι τῆς ἀρούρας πυροῦ ἀρτάβας …\nἐπʼ ἄλλα δὲ ἔτη ι τῆς ἀρούρας πυροῦ ἀρτάβας …\nτοιούτων ὄντων δʼ ἄλλων ἱερέων …\nσυνχωρηθῆναι αὑτοῖς ἀπὸ τῆς ἀφορολογήτου\nχέρσου καὶ τοῦ ἄλλου ὑπολόγου κα…… πρὸς\nὄλυραν καὶ χαλκὸν μισθουμένων …\nτὰς φ ἀρούρας ἐπʼ ἔτη κ ἐφʼ ὧι κατεργαζόμενοι\nτ……ς τὴν γῆν ἀπὸ χέρσου καὶ τοῦ ἄλλου\nὑπολόγου ἕξουσι ἐπὶ μὲν ἔτη ι …\n……ετα…\n…",
+        "sha256": "35afce86436c11bf9ce1b05f477ce24cd8782bacb1c9ff6d4a94dd07506dbd32",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.1;737. TM 5340: https://papyri.info/hgv/5340",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεοῦ Εὐπάτορος καὶ θεῶνθεου",
+          "atf": "Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεοῦ Εὐπάτορος καὶ θεῶνθεου"
+        },
+        {
+          "id": "l0002",
+          "translit": "Φιλομητόρων καὶ θεῶν Εὐεργετῶν Ἀρχιβίωι χαίρειν.",
+          "atf": "Φιλομητόρων καὶ θεῶν Εὐεργετῶν Ἀρχιβίωι χαίρειν."
+        },
+        {
+          "id": "l0003",
+          "translit": "… Πετεσῆφ καὶ Τηιήτει θεοῖς",
+          "atf": "… Πετεσῆφ καὶ Τηιήτει θεοῖς"
+        },
+        {
+          "id": "l0004",
+          "translit": "μεγίστοις … καὶ Ἀφροδίτην",
+          "atf": "μεγίστοις … καὶ Ἀφροδίτην"
+        },
+        {
+          "id": "l0005",
+          "translit": "… τὸν ἅπαντα χρόνον",
+          "atf": "… τὸν ἅπαντα χρόνον"
+        },
+        {
+          "id": "l0006",
+          "translit": "… οὐδενὸς οὐδεμίαν ἔχοντος",
+          "atf": "… οὐδενὸς οὐδεμίαν ἔχοντος"
+        },
+        {
+          "id": "l0007",
+          "translit": "αἰτίαν … ἀλλὰ τὰς τελουμένας",
+          "atf": "αἰτίαν … ἀλλὰ τὰς τελουμένας"
+        },
+        {
+          "id": "l0008",
+          "translit": "θυσίας καὶ σπονδὰς καὶ τἆλλα τὰ νομιζόμενα χορηγή",
+          "atf": "θυσίας καὶ σπονδὰς καὶ τἆλλα τὰ νομιζόμενα χορηγή"
+        },
+        {
+          "id": "l0009",
+          "translit": "σαντες ……αι ἀξιοῦμέν σε",
+          "atf": "σαντες ……αι ἀξιοῦμέν σε"
+        },
+        {
+          "id": "l0010",
+          "translit": "…ς διακείμενος",
+          "atf": "…ς διακείμενος"
+        },
+        {
+          "id": "l0011",
+          "translit": "συντάξαι γράψαι … ἐπιμελητῆι καὶ",
+          "atf": "συντάξαι γράψαι … ἐπιμελητῆι καὶ"
+        },
+        {
+          "id": "l0012",
+          "translit": "… συγχωρῆσαι ἡμῖν ἀπὸ τῆς πρὸς",
+          "atf": "… συγχωρῆσαι ἡμῖν ἀπὸ τῆς πρὸς"
+        },
+        {
+          "id": "l0013",
+          "translit": "ὄλυραν καὶ χαλκὸν ……ν εἰς ἔτη κ",
+          "atf": "ὄλυραν καὶ χαλκὸν ……ν εἰς ἔτη κ"
+        },
+        {
+          "id": "l0014",
+          "translit": "…… ἐφʼ ὧι κατερ",
+          "atf": "…… ἐφʼ ὧι κατερ"
+        },
+        {
+          "id": "l0015",
+          "translit": "γαζόμενοι … τὴν γῆν ἀπὸ χέρσου καὶ τοῦ",
+          "atf": "γαζόμενοι … τὴν γῆν ἀπὸ χέρσου καὶ τοῦ"
+        },
+        {
+          "id": "l0016",
+          "translit": "ἄλλου ὑπολόγου … εἰς ἄλλα δὲ",
+          "atf": "ἄλλου ὑπολόγου … εἰς ἄλλα δὲ"
+        },
+        {
+          "id": "l0017",
+          "translit": "κ ἔτη …",
+          "atf": "κ ἔτη …"
+        },
+        {
+          "id": "l0018",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0019",
+          "translit": "παρὰ τῶν γραμματέων. ἐν…",
+          "atf": "παρὰ τῶν γραμματέων. ἐν…"
+        },
+        {
+          "id": "l0020",
+          "translit": "εὑρίσκομεν τῶν ἱερέων τῶν προκειμένων",
+          "atf": "εὑρίσκομεν τῶν ἱερέων τῶν προκειμένων"
+        },
+        {
+          "id": "l0021",
+          "translit": "ἀδράστων θεῶν μεγίστων προφερομένων",
+          "atf": "ἀδράστων θεῶν μεγίστων προφερομένων"
+        },
+        {
+          "id": "l0022",
+          "translit": "ἐν τῶι λγ ἔτει μισθωθῆναι αὑτοῖς ἀπὸ τῆς",
+          "atf": "ἐν τῶι λγ ἔτει μισθωθῆναι αὑτοῖς ἀπὸ τῆς"
+        },
+        {
+          "id": "l0023",
+          "translit": "ἀφορολογήτου χέρσου ἀρούρας πεντακοσίας",
+          "atf": "ἀφορολογήτου χέρσου ἀρούρας πεντακοσίας"
+        },
+        {
+          "id": "l0024",
+          "translit": "ἐφʼ ὧι ἐπὶ μὲν ἔτη ε τελέσουσι τῆς ἀρούρας",
+          "atf": "ἐφʼ ὧι ἐπὶ μὲν ἔτη ε τελέσουσι τῆς ἀρούρας"
+        },
+        {
+          "id": "l0025",
+          "translit": "ὀλύρας ἀρτάβης δ, εἰς δὲ τὸν λοιπὸν χρόνον …",
+          "atf": "ὀλύρας ἀρτάβης δ, εἰς δὲ τὸν λοιπὸν χρόνον …"
+        },
+        {
+          "id": "l0026",
+          "translit": "κ…αι πρὸς ταῦτʼ ἀνενεχθ… ὑπομνήματα τὰ",
+          "atf": "κ…αι πρὸς ταῦτʼ ἀνενεχθ… ὑπομνήματα τὰ"
+        },
+        {
+          "id": "l0027",
+          "translit": "καὶ παρεπιγραφέντα συνχωρηθῆναι τὴν γῆν",
+          "atf": "καὶ παρεπιγραφέντα συνχωρηθῆναι τὴν γῆν"
+        },
+        {
+          "id": "l0028",
+          "translit": "ἐφʼ ὧι ἀφορὶ ἕξουσιν ἐπʼ ἔτη δέκα μετὰ δὲ",
+          "atf": "ἐφʼ ὧι ἀφορὶ ἕξουσιν ἐπʼ ἔτη δέκα μετὰ δὲ"
+        },
+        {
+          "id": "l0029",
+          "translit": "ταῦτα τελέσουσι τῆς ἀρούρας πυροῦ ἀρτάβας …",
+          "atf": "ταῦτα τελέσουσι τῆς ἀρούρας πυροῦ ἀρτάβας …"
+        },
+        {
+          "id": "l0030",
+          "translit": "ἐπʼ ἄλλα δὲ ἔτη ι τῆς ἀρούρας πυροῦ ἀρτάβας …",
+          "atf": "ἐπʼ ἄλλα δὲ ἔτη ι τῆς ἀρούρας πυροῦ ἀρτάβας …"
+        },
+        {
+          "id": "l0031",
+          "translit": "τοιούτων ὄντων δʼ ἄλλων ἱερέων …",
+          "atf": "τοιούτων ὄντων δʼ ἄλλων ἱερέων …"
+        },
+        {
+          "id": "l0032",
+          "translit": "συνχωρηθῆναι αὑτοῖς ἀπὸ τῆς ἀφορολογήτου",
+          "atf": "συνχωρηθῆναι αὑτοῖς ἀπὸ τῆς ἀφορολογήτου"
+        },
+        {
+          "id": "l0033",
+          "translit": "χέρσου καὶ τοῦ ἄλλου ὑπολόγου κα…… πρὸς",
+          "atf": "χέρσου καὶ τοῦ ἄλλου ὑπολόγου κα…… πρὸς"
+        },
+        {
+          "id": "l0034",
+          "translit": "ὄλυραν καὶ χαλκὸν μισθουμένων …",
+          "atf": "ὄλυραν καὶ χαλκὸν μισθουμένων …"
+        },
+        {
+          "id": "l0035",
+          "translit": "τὰς φ ἀρούρας ἐπʼ ἔτη κ ἐφʼ ὧι κατεργαζόμενοι",
+          "atf": "τὰς φ ἀρούρας ἐπʼ ἔτη κ ἐφʼ ὧι κατεργαζόμενοι"
+        },
+        {
+          "id": "l0036",
+          "translit": "τ……ς τὴν γῆν ἀπὸ χέρσου καὶ τοῦ ἄλλου",
+          "atf": "τ……ς τὴν γῆν ἀπὸ χέρσου καὶ τοῦ ἄλλου"
+        },
+        {
+          "id": "l0037",
+          "translit": "ὑπολόγου ἕξουσι ἐπὶ μὲν ἔτη ι …",
+          "atf": "ὑπολόγου ἕξουσι ἐπὶ μὲν ἔτη ι …"
+        },
+        {
+          "id": "l0038",
+          "translit": "……ετα…",
+          "atf": "……ετα…"
+        },
+        {
+          "id": "l0039",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.1;737. TM 5340: https://papyri.info/hgv/5340",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "partial",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.1;737. TM 5340: https://papyri.info/hgv/5340",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023",
+                "l0024",
+                "l0025",
+                "l0026",
+                "l0027",
+                "l0028",
+                "l0029",
+                "l0030",
+                "l0031",
+                "l0032",
+                "l0033",
+                "l0034",
+                "l0035",
+                "l0036",
+                "l0037",
+                "l0038",
+                "l0039"
+              ],
+              "text": "To Archibius, son of Peteseph, and Teites, most great gods, and Aphrodite, ... for all time ... having no cause ... but having performed the sacrifices and libations and other customary rites ... we request you, ... in charge ... to write ... and to grant us from the ... for 20 years ... in consideration of which we will cultivate the land from the dry land and the other ... for 20 years ..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 3
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "35afce86436c11bf9ce1b05f477ce24cd8782bacb1c9ff6d4a94dd07506dbd32",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "3689bbc856e5ffeed2f1109aa1b4ba8d4053acdebfe4e0f335c25c6c67857379",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5340",
+      "url": "https://papyri.info/hgv/5340"
+    }
+  ]
+}

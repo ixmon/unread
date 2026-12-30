@@ -1,0 +1,140 @@
+{
+  "id": "tm:5220",
+  "file": "tm-5220",
+  "designation": "P.Hib. 2 264",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5220",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5220",
+    "ddb-hybrid": "p.hib;2;264",
+    "ddb-filename": "p.hib.2.264",
+    "ddb-perseus": "0135;2;264",
+    "hgv": "5220",
+    "publication": "P.Hib. 2 264",
+    "idp_file": "DDbDP/5/5220.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;264. TM 5220: https://papyri.info/hgv/5220",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;264. TM 5220: https://papyri.info/hgv/5220",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;264. TM 5220: https://papyri.info/hgv/5220",
+  "papyri_url": "https://papyri.info/ddbdp/p.hib;2;264",
+  "tm_url": "https://papyri.info/hgv/5220",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.hib;2;264",
+    "tm": "https://papyri.info/hgv/5220",
+    "trismegistos": "https://www.trismegistos.org/text/5220"
+  },
+  "greek": "…\nἔτους λζ Ἁθὺρ ι. συγγραφὴ\nπερὶ Πτολεμαίου ζυτικῶν\nὧν ὤφειλεν. Ὦφις Τεῶς Ψε\nννῆς Ἀπολλόδωρος Ποτα\nμώνιος ὀλυρῶν ἀρταβῶν κε δραχμῶν\nὀκτώ . ἔγγυος Δημήτρι\nος Χαλκιδεύς. λοιπὰ προσ\nωφείλησα ἀπὸ Μεχεὶρ ἕως\nΜεσορὴ δραχμὰς ρ.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…",
+      "translit": "…"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἔτους λζ Ἁθὺρ ι. συγγραφὴ",
+      "translit": "ἔτους λζ Ἁθὺρ ι. συγγραφὴ"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "περὶ Πτολεμαίου ζυτικῶν",
+      "translit": "περὶ Πτολεμαίου ζυτικῶν"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ὧν ὤφειλεν. Ὦφις Τεῶς Ψε",
+      "translit": "ὧν ὤφειλεν. Ὦφις Τεῶς Ψε"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ννῆς Ἀπολλόδωρος Ποτα",
+      "translit": "ννῆς Ἀπολλόδωρος Ποτα"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "μώνιος ὀλυρῶν ἀρταβῶν κε δραχμῶν",
+      "translit": "μώνιος ὀλυρῶν ἀρταβῶν κε δραχμῶν"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "ὀκτώ . ἔγγυος Δημήτρι",
+      "translit": "ὀκτώ . ἔγγυος Δημήτρι"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ος Χαλκιδεύς. λοιπὰ προσ",
+      "translit": "ος Χαλκιδεύς. λοιπὰ προσ"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ωφείλησα ἀπὸ Μεχεὶρ ἕως",
+      "translit": "ωφείλησα ἀπὸ Μεχεὶρ ἕως"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "Μεσορὴ δραχμὰς ρ.",
+      "translit": "Μεσορὴ δραχμὰς ρ."
+    }
+  ],
+  "content_lines": 10,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 37, Hathyr 10. Contract concerning the debts of Ptolemaios. Ophis, son of Theos, son of Psennes, son of Apollodorus, son of Potamon, 25 artabas of wheat, eight drachmas. Security: Demetrios, son of Chalkideus. I owe a further 100 drachmas from Mecheir to Mesore.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "Year 37, Hathyr 10. Contract concerning the debts of Ptolemaios. Ophis, son of Theos, son of Psennes, son of Apollodorus, son of Potamon, 25 artabas of wheat, eight drachmas. Security: Demetrios, son of Chalkideus. I owe a further 100 drachmas from Mecheir to Mesore.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

@@ -1,0 +1,188 @@
+{
+  "id": "tm:4842",
+  "file": "tm-4842",
+  "designation": "BGU 8 1761",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4842",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4842",
+    "ddb-hybrid": "bgu;8;1761",
+    "ddb-filename": "bgu.8.1761",
+    "ddb-perseus": "0001;8;1761",
+    "hgv": "4842",
+    "publication": "BGU 8 1761",
+    "idp_file": "DDbDP/4/4842.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1761. TM 4842: https://papyri.info/hgv/4842",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1761. TM 4842: https://papyri.info/hgv/4842",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1761. TM 4842: https://papyri.info/hgv/4842",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;8;1761",
+  "tm_url": "https://papyri.info/hgv/4842",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;8;1761",
+    "tm": "https://papyri.info/hgv/4842",
+    "trismegistos": "https://www.trismegistos.org/text/4842"
+  },
+  "greek": "Πρώταρχος Σελεύκωι χαίρειν. τοῦ δεδομένου ὑπομνήματος παρʼ Ἡρωίδου\nἀντίγραφον ὑπόκειται. ἐὰν οὖν ἦι οἷα προφέρεται, τον μὲν ἐγκαλουμενον τῶν …\nτοῦ Ἡρωίδου πατρικῶν ἐκβίβασον, τῶι δὲ Ἡρωίδηι συνεπίσχυε. …\nἔρρωσο ἔτους β Ξανθικῶι ια Μεχεὶρ ια\nΠρωτάρχωι παρὰ Ἡρωίδου τοῦ …μωνος τοῦ διαιτάρχου. τοῦ προγεγραμμένου μου πατρὸς …\nτῶν ἐν τῶι Ἡρακλεοπολίτηι κατοίκων ἱππέων μεταλάξαντος ἐν τοῖς δηλουμένοις τόποις\nπάντων τῶν ὑπὸ τοῦ πατρός μου καταλελιμμένων ἐμοὶ καθηκόντων καταφρονήσασα …\n… τῶν ἀπὸ κώμης Τοκόεως τοῦ αὐτοῦ νομοῦ συνέργους ἐπισπάσασά\nτινας τῶν ἐν τῆι αὐτῆι κατοικούντων ἐμβεβάτευκεν ἐν τῶι ἐνεστῶτι ἔτει εἰς τὰς ἀπολελιμμένας\nμοι περὶ … ἀρούρας … εἰσβεβίασται δὲ καὶ εἰς τὴν συναπολελιμμένην ἐν τῆι αὐτῆι κώμηι\nοἰκίαν καὶ ἀπενήνοχέ τι τῶν ἐνόντων. διὸ προηγμένος ἐπὶ σὲ προελθεῖν ἀξιῶι ἐὰν\nφαίνηται συντάξαι γράψαι Σελεύκωι τῶι συγγενεῖ καὶ στρατηγῶι τοῦ νομοῦ πρὸ μὲν πάντων\nκατέχεσθαί μοι τὰ τῶν … ἀρουρῶν γενήματα, τὴν δὲ ἐνκαλουμένην ἐξαποστῖλαι ἐπὶ σὲ μετὰ φυλακῆς\nπρὶν ἂν τολμήσῃ ἔτι πλείω ἀποβιάσασθαι, ἵνα πέσηι ὑπὸ τὴν καταξίαν τῶν διαπεπραγμένων διάλημψιν\nδιὰ τὸ …νέχθαι αὐτὴν κατὰ τὴν οἰκίαν. ἡ ἀξία τούτων ἀργυρίου δραχμαὶ σ, αὐτόθεν δὲ\nσυνεπισχύειν μοι … διακρατοῦντι τῶν πατρικῶν, ἵνʼ ὦι ἀντιλημμένος. εὐτύχει.\nπαραγγελῆναι ἔτους β Φαμενὼθ ιγ\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Πρώταρχος Σελεύκωι χαίρειν. τοῦ δεδομένου ὑπομνήματος παρʼ Ἡρωίδου",
+      "translit": "Πρώταρχος Σελεύκωι χαίρειν. τοῦ δεδομένου ὑπομνήματος παρʼ Ἡρωίδου"
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἀντίγραφον ὑπόκειται. ἐὰν οὖν ἦι οἷα προφέρεται, τον μὲν ἐγκαλουμενον τῶν …",
+      "translit": "ἀντίγραφον ὑπόκειται. ἐὰν οὖν ἦι οἷα προφέρεται, τον μὲν ἐγκαλουμενον τῶν …"
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "τοῦ Ἡρωίδου πατρικῶν ἐκβίβασον, τῶι δὲ Ἡρωίδηι συνεπίσχυε. …",
+      "translit": "τοῦ Ἡρωίδου πατρικῶν ἐκβίβασον, τῶι δὲ Ἡρωίδηι συνεπίσχυε. …"
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἔρρωσο ἔτους β Ξανθικῶι ια Μεχεὶρ ια",
+      "translit": "ἔρρωσο ἔτους β Ξανθικῶι ια Μεχεὶρ ια"
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Πρωτάρχωι παρὰ Ἡρωίδου τοῦ …μωνος τοῦ διαιτάρχου. τοῦ προγεγραμμένου μου πατρὸς …",
+      "translit": "Πρωτάρχωι παρὰ Ἡρωίδου τοῦ …μωνος τοῦ διαιτάρχου. τοῦ προγεγραμμένου μου πατρὸς …"
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "τῶν ἐν τῶι Ἡρακλεοπολίτηι κατοίκων ἱππέων μεταλάξαντος ἐν τοῖς δηλουμένοις τόποις",
+      "translit": "τῶν ἐν τῶι Ἡρακλεοπολίτηι κατοίκων ἱππέων μεταλάξαντος ἐν τοῖς δηλουμένοις τόποις"
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "πάντων τῶν ὑπὸ τοῦ πατρός μου καταλελιμμένων ἐμοὶ καθηκόντων καταφρονήσασα …",
+      "translit": "πάντων τῶν ὑπὸ τοῦ πατρός μου καταλελιμμένων ἐμοὶ καθηκόντων καταφρονήσασα …"
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "… τῶν ἀπὸ κώμης Τοκόεως τοῦ αὐτοῦ νομοῦ συνέργους ἐπισπάσασά",
+      "translit": "… τῶν ἀπὸ κώμης Τοκόεως τοῦ αὐτοῦ νομοῦ συνέργους ἐπισπάσασά"
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "τινας τῶν ἐν τῆι αὐτῆι κατοικούντων ἐμβεβάτευκεν ἐν τῶι ἐνεστῶτι ἔτει εἰς τὰς ἀπολελιμμένας",
+      "translit": "τινας τῶν ἐν τῆι αὐτῆι κατοικούντων ἐμβεβάτευκεν ἐν τῶι ἐνεστῶτι ἔτει εἰς τὰς ἀπολελιμμένας"
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "μοι περὶ … ἀρούρας … εἰσβεβίασται δὲ καὶ εἰς τὴν συναπολελιμμένην ἐν τῆι αὐτῆι κώμηι",
+      "translit": "μοι περὶ … ἀρούρας … εἰσβεβίασται δὲ καὶ εἰς τὴν συναπολελιμμένην ἐν τῆι αὐτῆι κώμηι"
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "οἰκίαν καὶ ἀπενήνοχέ τι τῶν ἐνόντων. διὸ προηγμένος ἐπὶ σὲ προελθεῖν ἀξιῶι ἐὰν",
+      "translit": "οἰκίαν καὶ ἀπενήνοχέ τι τῶν ἐνόντων. διὸ προηγμένος ἐπὶ σὲ προελθεῖν ἀξιῶι ἐὰν"
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "φαίνηται συντάξαι γράψαι Σελεύκωι τῶι συγγενεῖ καὶ στρατηγῶι τοῦ νομοῦ πρὸ μὲν πάντων",
+      "translit": "φαίνηται συντάξαι γράψαι Σελεύκωι τῶι συγγενεῖ καὶ στρατηγῶι τοῦ νομοῦ πρὸ μὲν πάντων"
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "κατέχεσθαί μοι τὰ τῶν … ἀρουρῶν γενήματα, τὴν δὲ ἐνκαλουμένην ἐξαποστῖλαι ἐπὶ σὲ μετὰ φυλακῆς",
+      "translit": "κατέχεσθαί μοι τὰ τῶν … ἀρουρῶν γενήματα, τὴν δὲ ἐνκαλουμένην ἐξαποστῖλαι ἐπὶ σὲ μετὰ φυλακῆς"
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "πρὶν ἂν τολμήσῃ ἔτι πλείω ἀποβιάσασθαι, ἵνα πέσηι ὑπὸ τὴν καταξίαν τῶν διαπεπραγμένων διάλημψιν",
+      "translit": "πρὶν ἂν τολμήσῃ ἔτι πλείω ἀποβιάσασθαι, ἵνα πέσηι ὑπὸ τὴν καταξίαν τῶν διαπεπραγμένων διάλημψιν"
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "διὰ τὸ …νέχθαι αὐτὴν κατὰ τὴν οἰκίαν. ἡ ἀξία τούτων ἀργυρίου δραχμαὶ σ, αὐτόθεν δὲ",
+      "translit": "διὰ τὸ …νέχθαι αὐτὴν κατὰ τὴν οἰκίαν. ἡ ἀξία τούτων ἀργυρίου δραχμαὶ σ, αὐτόθεν δὲ"
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "συνεπισχύειν μοι … διακρατοῦντι τῶν πατρικῶν, ἵνʼ ὦι ἀντιλημμένος. εὐτύχει.",
+      "translit": "συνεπισχύειν μοι … διακρατοῦντι τῶν πατρικῶν, ἵνʼ ὦι ἀντιλημμένος. εὐτύχει."
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "παραγγελῆναι ἔτους β Φαμενὼθ ιγ",
+      "translit": "παραγγελῆναι ἔτους β Φαμενὼθ ιγ"
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "…",
+      "translit": "…"
+    }
+  ],
+  "content_lines": 18,
+  "machine_chunks": [
+    {
+      "chunk_idx": 1,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Seleucus his kinsman and strategus of the nome, I beg you to come forward against him, if it seems good to you, and write to him that I claim the produce of the arourae of ... and that you send the woman who is accused to me with a guard before she dares to commit any further outrage, that she may be punished for the wrongs she has done, because she is in the house. The value of these things is 500 silver drachmae, and I claim the right of execution against her, because she is a patrician. Farewell.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english": "To Seleucus his kinsman and strategus of the nome, I beg you to come forward against him, if it seems good to you, and write to him that I claim the produce of the arourae of ... and that you send the woman who is accused to me with a guard before she dares to commit any further outrage, that she may be punished for the wrongs she has done, because she is in the house. The value of these things is 500 silver drachmae, and I claim the right of execution against her, because she is a patrician. Farewell.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 2,
+  "chunks_missing": 1,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}
