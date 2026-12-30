@@ -53,37 +53,43 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους η Φαρμοῦθι ε. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει",
-      "translit": "ἔτους η Φαρμοῦθι ε. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει"
+      "translit": "ἔτους η Φαρμοῦθι ε. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "τῆι μεγάληι τράπεζαν τρίτης περιστερεώνων ὀγδόου ἔτους",
-      "translit": "τῆι μεγάληι τράπεζαν τρίτης περιστερεώνων ὀγδόου ἔτους"
+      "translit": "τῆι μεγάληι τράπεζαν τρίτης περιστερεώνων ὀγδόου ἔτους",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "Πτολεμαῖος Πρωτάρχου",
-      "translit": "Πτολεμαῖος Πρωτάρχου"
+      "translit": "Πτολεμαῖος Πρωτάρχου",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "τρισχιλίας ἑξακοσίας γίνονται Γχ",
-      "translit": "τρισχιλίας ἑξακοσίας γίνονται Γχ"
+      "translit": "τρισχιλίας ἑξακοσίας γίνονται Γχ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "Ἑρμόφιλος τραπεζίτης",
-      "translit": "Ἑρμόφιλος τραπεζίτης"
+      "translit": "Ἑρμόφιλος τραπεζίτης",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "Δτκ",
-      "translit": "Δτκ"
+      "translit": "Δτκ",
+      "align": 1
     }
   ],
   "content_lines": 6,
@@ -98,6 +104,38 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 8, Pharmouthi 5.",
+      "lines": [
+        1
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Paid to the bank in Diospolis Magna for the third year of the pigeon years of the eighth year by Ptolemaios, son of Protarchos, three thousand six hundred drachmas, that is, 3600 drachmas.",
+      "lines": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 3.0,
+    "lines_aligned": 6,
+    "line_count": 6
+  },
   "english": "Year 8, Pharmouthi 5. Paid to the bank in Diospolis Magna for the third year of the pigeon years of the eighth year by Ptolemaios, son of Protarchos, three thousand six hundred drachmas, that is, 3600 drachmas.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

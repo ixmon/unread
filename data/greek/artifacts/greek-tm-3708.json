@@ -2459,7 +2459,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -2494,486 +2494,18 @@
                 "l0020",
                 "l0021",
                 "l0022",
-                "l0023",
-                "l0024",
-                "l0025",
-                "l0026",
-                "l0027",
-                "l0028",
-                "l0029",
-                "l0030",
-                "l0031",
-                "l0032",
-                "l0033",
-                "l0034",
-                "l0035",
-                "l0036",
-                "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
-                "l0045",
-                "l0046",
-                "l0047",
-                "l0048",
-                "l0049",
-                "l0050",
-                "l0051",
-                "l0052",
-                "l0053",
-                "l0054",
-                "l0055",
-                "l0056",
-                "l0057",
-                "l0058",
-                "l0059",
-                "l0060",
-                "l0061",
-                "l0062",
-                "l0063",
-                "l0064",
-                "l0065",
-                "l0066",
-                "l0067",
-                "l0068",
-                "l0069",
-                "l0070",
-                "l0071",
-                "l0072",
-                "l0073",
-                "l0074",
-                "l0075",
-                "l0076",
-                "l0077",
-                "l0078",
-                "l0079",
-                "l0080",
-                "l0081",
-                "l0082",
-                "l0083",
-                "l0084",
-                "l0085",
-                "l0086",
-                "l0087",
-                "l0088",
-                "l0089",
-                "l0090",
-                "l0091",
-                "l0092",
-                "l0093",
-                "l0094",
-                "l0095",
-                "l0096",
-                "l0097",
-                "l0098",
-                "l0099",
-                "l0100",
-                "l0101",
-                "l0102",
-                "l0103",
-                "l0104",
-                "l0105",
-                "l0106",
-                "l0107",
-                "l0108",
-                "l0109",
-                "l0110",
-                "l0111",
-                "l0112",
-                "l0113",
-                "l0114",
-                "l0115",
-                "l0116",
-                "l0117",
-                "l0118",
-                "l0119",
-                "l0120",
-                "l0121",
-                "l0122",
-                "l0123",
-                "l0124",
-                "l0125",
-                "l0126",
-                "l0127",
-                "l0128",
-                "l0129",
-                "l0130",
-                "l0131",
-                "l0132",
-                "l0133",
-                "l0134",
-                "l0135",
-                "l0136",
-                "l0137",
-                "l0138",
-                "l0139",
-                "l0140",
-                "l0141",
-                "l0142",
-                "l0143",
-                "l0144",
-                "l0145",
-                "l0146",
-                "l0147",
-                "l0148",
-                "l0149",
-                "l0150",
-                "l0151",
-                "l0152",
-                "l0153",
-                "l0154",
-                "l0155",
-                "l0156",
-                "l0157",
-                "l0158",
-                "l0159",
-                "l0160",
-                "l0161",
-                "l0162",
-                "l0163",
-                "l0164",
-                "l0165",
-                "l0166",
-                "l0167",
-                "l0168",
-                "l0169",
-                "l0170",
-                "l0171",
-                "l0172",
-                "l0173",
-                "l0174",
-                "l0175",
-                "l0176",
-                "l0177",
-                "l0178",
-                "l0179",
-                "l0180",
-                "l0181",
-                "l0182",
-                "l0183",
-                "l0184",
-                "l0185",
-                "l0186",
-                "l0187",
-                "l0188",
-                "l0189",
-                "l0190",
-                "l0191",
-                "l0192",
-                "l0193",
-                "l0194",
-                "l0195",
-                "l0196",
-                "l0197",
-                "l0198",
-                "l0199",
-                "l0200",
-                "l0201",
-                "l0202",
-                "l0203",
-                "l0204",
-                "l0205",
-                "l0206",
-                "l0207",
-                "l0208",
-                "l0209",
-                "l0210",
-                "l0211",
-                "l0212",
-                "l0213",
-                "l0214",
-                "l0215",
-                "l0216",
-                "l0217",
-                "l0218",
-                "l0219",
-                "l0220",
-                "l0221",
-                "l0222",
-                "l0223",
-                "l0224",
-                "l0225",
-                "l0226",
-                "l0227",
-                "l0228",
-                "l0229",
-                "l0230",
-                "l0231",
-                "l0232",
-                "l0233",
-                "l0234",
-                "l0235",
-                "l0236",
-                "l0237",
-                "l0238",
-                "l0239",
-                "l0240",
-                "l0241",
-                "l0242",
-                "l0243",
-                "l0244",
-                "l0245",
-                "l0246",
-                "l0247",
-                "l0248",
-                "l0249",
-                "l0250",
-                "l0251",
-                "l0252",
-                "l0253",
-                "l0254",
-                "l0255",
-                "l0256",
-                "l0257",
-                "l0258",
-                "l0259",
-                "l0260",
-                "l0261",
-                "l0262",
-                "l0263",
-                "l0264",
-                "l0265",
-                "l0266",
-                "l0267",
-                "l0268",
-                "l0269",
-                "l0270",
-                "l0271",
-                "l0272",
-                "l0273",
-                "l0274",
-                "l0275",
-                "l0276",
-                "l0277",
-                "l0278",
-                "l0279",
-                "l0280",
-                "l0281",
-                "l0282",
-                "l0283",
-                "l0284",
-                "l0285",
-                "l0286",
-                "l0287",
-                "l0288",
-                "l0289",
-                "l0290",
-                "l0291",
-                "l0292",
-                "l0293",
-                "l0294",
-                "l0295",
-                "l0296",
-                "l0297",
-                "l0298",
-                "l0299",
-                "l0300",
-                "l0301",
-                "l0302",
-                "l0303",
-                "l0304",
-                "l0305",
-                "l0306",
-                "l0307",
-                "l0308",
-                "l0309",
-                "l0310",
-                "l0311",
-                "l0312",
-                "l0313",
-                "l0314",
-                "l0315",
-                "l0316",
-                "l0317",
-                "l0318",
-                "l0319",
-                "l0320",
-                "l0321",
-                "l0322",
-                "l0323",
-                "l0324",
-                "l0325",
-                "l0326",
-                "l0327",
-                "l0328",
-                "l0329",
-                "l0330",
-                "l0331",
-                "l0332",
-                "l0333",
-                "l0334",
-                "l0335",
-                "l0336",
-                "l0337",
-                "l0338",
-                "l0339",
-                "l0340",
-                "l0341",
-                "l0342",
-                "l0343",
-                "l0344",
-                "l0345",
-                "l0346",
-                "l0347",
-                "l0348",
-                "l0349",
-                "l0350",
-                "l0351",
-                "l0352",
-                "l0353",
-                "l0354",
-                "l0355",
-                "l0356",
-                "l0357",
-                "l0358",
-                "l0359",
-                "l0360",
-                "l0361",
-                "l0362",
-                "l0363",
-                "l0364",
-                "l0365",
-                "l0366",
-                "l0367",
-                "l0368",
-                "l0369",
-                "l0370",
-                "l0371",
-                "l0372",
-                "l0373",
-                "l0374",
-                "l0375",
-                "l0376",
-                "l0377",
-                "l0378",
-                "l0379",
-                "l0380",
-                "l0381",
-                "l0382",
-                "l0383",
-                "l0384",
-                "l0385",
-                "l0386",
-                "l0387",
-                "l0388",
-                "l0389",
-                "l0390",
-                "l0391",
-                "l0392",
-                "l0393",
-                "l0394",
-                "l0395",
-                "l0396",
-                "l0397",
-                "l0398",
-                "l0399",
-                "l0400",
-                "l0401",
-                "l0402",
-                "l0403",
-                "l0404",
-                "l0405",
-                "l0406",
-                "l0407",
-                "l0408",
-                "l0409",
-                "l0410",
-                "l0411",
-                "l0412",
-                "l0413",
-                "l0414",
-                "l0415",
-                "l0416",
-                "l0417",
-                "l0418",
-                "l0419",
-                "l0420",
-                "l0421",
-                "l0422",
-                "l0423",
-                "l0424",
-                "l0425",
-                "l0426",
-                "l0427",
-                "l0428",
-                "l0429",
-                "l0430",
-                "l0431",
-                "l0432",
-                "l0433",
-                "l0434",
-                "l0435",
-                "l0436",
-                "l0437",
-                "l0438",
-                "l0439",
-                "l0440",
-                "l0441",
-                "l0442",
-                "l0443",
-                "l0444",
-                "l0445",
-                "l0446",
-                "l0447",
-                "l0448",
-                "l0449",
-                "l0450",
-                "l0451",
-                "l0452",
-                "l0453",
-                "l0454",
-                "l0455",
-                "l0456",
-                "l0457",
-                "l0458",
-                "l0459",
-                "l0460",
-                "l0461",
-                "l0462",
-                "l0463",
-                "l0464",
-                "l0465",
-                "l0466",
-                "l0467",
-                "l0468",
-                "l0469",
-                "l0470",
-                "l0471",
-                "l0472",
-                "l0473"
+                "l0023"
               ],
-              "text": "[...] 2 1/2 1/3 artabas, of which 36 1/2 1/3 artabas of wheat and 3 1/3 chalcas. From the water of the year 14, because of the rain, from the dike of Tbiris, to the water that is below, [...] 12 1/2 1/3 1/12 artabas, of which 123 1/2\nMachine output was cut at a repetition."
+              "text": "... of the ... of the account of the edephou ... of"
             },
             {
               "refs": [
-                "l0001",
-                "l0002",
-                "l0003",
-                "l0004",
-                "l0005",
-                "l0006",
-                "l0007",
-                "l0008",
-                "l0009",
-                "l0010",
-                "l0011",
-                "l0012",
-                "l0013",
-                "l0014",
-                "l0015",
-                "l0016",
-                "l0017",
-                "l0018",
-                "l0019",
-                "l0020",
-                "l0021",
-                "l0022",
-                "l0023",
-                "l0024",
+                "l0024"
+              ],
+              "text": "The 4th year."
+            },
+            {
+              "refs": [
                 "l0025",
                 "l0026",
                 "l0027",
@@ -2981,60 +2513,190 @@
                 "l0029",
                 "l0030",
                 "l0031",
-                "l0032",
-                "l0033",
+                "l0032"
+              ],
+              "text": "The rent of the land leased by the praefect of the 50th legion to Phaes, Marres, Horus, and their associates, the pastophori of Mestasymtis, son of the great Theus, great, 10, ... of the ... year, 1,000,000 ... of which 2,500,000 ..."
+            },
+            {
+              "refs": [
+                "l0033"
+              ],
+              "text": "3,000,000 ..."
+            },
+            {
+              "refs": [
                 "l0034",
                 "l0035",
                 "l0036",
                 "l0037",
-                "l0038",
-                "l0039",
+                "l0038"
+              ],
+              "text": "12,000,000 ... 29,000,000 ... 6,000,000 ... for 10 years at 400,000 ... and for 10 years at 500,000 ... and for the remainder at 100,000 ... at 400,000 ..."
+            },
+            {
+              "refs": [
+                "l0039"
+              ],
+              "text": "2,500,000 ... 500,000 ... 100,000 ... 1,000,000"
+            },
+            {
+              "refs": [
                 "l0040",
                 "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
+                "l0042"
+              ],
+              "text": "The previous owner was a tax-collector of the 24th cleruchy, and he had 24 arourae, 110 of which were in the hands of others, and the rent of which was 1 1/4 arourae, the difference being 9 1/6."
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "The produce of the 24th nomos, through the cultivators in their several parts."
+            },
+            {
+              "refs": [
+                "l0044"
+              ],
+              "text": "Total of the produce of the 40th year 123 1/3 1/12."
+            },
+            {
+              "refs": [
                 "l0045",
                 "l0046",
-                "l0047",
+                "l0047"
+              ],
+              "text": "And of the years 31 to 39, before the period of the amalgamation, the arourae allotted in the 39th year to the brother of the king, by Chaeremon the superintendant."
+            },
+            {
+              "refs": [
                 "l0048",
                 "l0049",
                 "l0050",
-                "l0051",
+                "l0051"
+              ],
+              "text": "To Petermouthis, son of Pnepheros, from the salt-land, 15 1/2 arourae, 14 1/2 of which were in the hands of others, and the rent of which was 1 15 1/2, the difference being 59 1/2."
+            },
+            {
+              "refs": [
                 "l0052",
-                "l0053",
-                "l0054",
-                "l0055",
+                "l0053"
+              ],
+              "text": "The produce of the 24th nomos, of the 15th chorion, through the cultivators in their several parts."
+            },
+            {
+              "refs": [
+                "l0054"
+              ],
+              "text": "The produce of wheat ... 1/2 arourae, of barley 15 ..."
+            },
+            {
+              "refs": [
+                "l0055"
+              ],
+              "text": "1/2, through the cultivators in their several parts, from the division made between them."
+            },
+            {
+              "refs": [
                 "l0056",
                 "l0057",
                 "l0058",
                 "l0059",
-                "l0060",
+                "l0060"
+              ],
+              "text": "And the arouras, 81, which were found in the inspection, which the rent was charged on, in the same way, from the value, of which 4 1/2 1/3 1/8 1/48 were, in respect of which 101 artabas were charged from the value, 1/4 1/3 1/12 1/48 of a chalcus, 1/3 1/27 of a chalcus."
+            },
+            {
+              "refs": [
                 "l0061",
                 "l0062",
                 "l0063",
                 "l0064",
                 "l0065",
-                "l0066",
-                "l0067",
-                "l0068",
+                "l0066"
+              ],
+              "text": "And the arouras, 65, which were cultivated in the 25th year by the cultivators in their several parts, from the rent of the outside, 69 1/2 1/4, of which 4 1/2 1/3 1/12 1/48 were, in respect of which 243 1/2 artabas were charged from the value, with the additional artabas, 225, 1/4 1/3 1/12 of a chalcus."
+            },
+            {
+              "refs": [
+                "l0067"
+              ],
+              "text": "Sowing with barley 25 artabas, with wheat 26 1/2 1/4 artabas, with beans 18 artabas,"
+            },
+            {
+              "refs": [
+                "l0068"
+              ],
+              "text": "Total for the period without exchange:"
+            },
+            {
+              "refs": [
                 "l0069",
                 "l0070",
-                "l0071",
+                "l0071"
+              ],
+              "text": "466 1/2 1/4 artabas, of which wheat 100 1/2 1/3 chalc., Total for the period up to the 39th year:"
+            },
+            {
+              "refs": [
                 "l0072",
-                "l0073",
-                "l0074",
-                "l0075",
-                "l0076",
-                "l0077",
-                "l0078",
-                "l0079",
-                "l0080",
+                "l0073"
+              ],
+              "text": "722 1/2 1/3 1/12 artabas. From the 29th year, through the rain, from the waters of the mountain canal:"
+            },
+            {
+              "refs": [
+                "l0074"
+              ],
+              "text": "101 1/2 1/6 artabas, of which wheat 102 1/2 1/3 chalc., of which arourae 10 at 5 1/2 1/3 1/12 artabas, 11 at 4 1/2 1/3 1/12 artabas."
+            },
+            {
+              "refs": [
+                "l0075"
+              ],
+              "text": "From the 28th year, through the rain, from the waters of the adjacent canal:"
+            },
+            {
+              "refs": [
+                "l0076"
+              ],
+              "text": "34 at 4 1/2 1/3 1/12 artabas, Total:"
+            },
+            {
+              "refs": [
+                "l0077"
+              ],
+              "text": "137 1/2 artabas, of which wheat 136 chalc."
+            },
+            {
+              "refs": [
+                "l0078"
+              ],
+              "text": "From the 27th year: 5 at 4 1/2 1/3 1/12 artabas, Total: 44 1/2 1/12 artabas."
+            },
+            {
+              "refs": [
+                "l0079"
+              ],
+              "text": "From the 25th year, through the rain, from the waters of the canal of the great wall of Theogonidas:"
+            },
+            {
+              "refs": [
+                "l0080"
+              ],
+              "text": "100 1/2 1/6 artabas, of which wheat 102 1/2 1/3 chalc."
+            },
+            {
+              "refs": [
                 "l0081",
                 "l0082",
                 "l0083",
                 "l0084",
-                "l0085",
+                "l0085"
+              ],
+              "text": "[...] 2 1/2 1/3 artabas, of which 36 1/2 1/3 artabas of wheat and 3 1/3 chalcas."
+            },
+            {
+              "refs": [
                 "l0086",
                 "l0087",
                 "l0088",
@@ -3042,24 +2704,49 @@
                 "l0090",
                 "l0091",
                 "l0092",
-                "l0093",
+                "l0093"
+              ],
+              "text": "From the water of the year 14, because of the rain, from the dike of Tbiris, to the water that is below, [...] 12 1/2 1/3 1/12 artabas, of which 123 1/2"
+            },
+            {
+              "refs": [
                 "l0094",
                 "l0095",
-                "l0096",
+                "l0096"
+              ],
+              "text": "Of the 16th year: 4 1/2 1/3 1/12 artabas, 224 1/2 1/12 artabas of wheat."
+            },
+            {
+              "refs": [
                 "l0097",
                 "l0098",
                 "l0099",
                 "l0100",
-                "l0101",
+                "l0101"
+              ],
+              "text": "Of the 13th year: 6 1/2 1/4 1/4 artabas, 4 1/2 1/3 1/12 artabas, 40 artabas of wheat, 6 1/2 artabas of barley, 2 1/2 artabas of copper."
+            },
+            {
+              "refs": [
                 "l0102",
                 "l0103",
                 "l0104",
-                "l0105",
+                "l0105"
+              ],
+              "text": "Total: 2,299 1/8 artabas, 1,244 1/2 1/4 artabas of wheat, 14 1/3 1/12 artabas of barley, 68"
+            },
+            {
+              "refs": [
                 "l0106",
                 "l0107",
                 "l0108",
                 "l0109",
-                "l0110",
+                "l0110"
+              ],
+              "text": "In the 33rd year, because the cultivator is liable to the less than the tenth part of the rent, which is added to the demands annually, and because nothing is paid in this year, until the 34th year, 33 artabae 1/2 1/58 1/59 of wheat, 113 1/2 1/3 1/7 1/14 artabae of barley, which is not ground, 10 artabae of wheat, 725 bronze drachmae."
+            },
+            {
+              "refs": [
                 "l0111",
                 "l0112",
                 "l0113",
@@ -3067,7 +2754,12 @@
                 "l0115",
                 "l0116",
                 "l0117",
-                "l0118",
+                "l0118"
+              ],
+              "text": "Of the 23rd year, from the arrears of the cultivators, in the 12th year, which is also the 1st year, for which the village scribe is responsible, the cultivators are liable to the rent which was assessed by Osororius, the former royal scribe, in former times, which we set down in the reckoning, 27 arourae, 117 artabae of wheat, 143 1/2 1/3 1/7 1/14 artabae of barley, which is not ground, 15 artabae of wheat, 1/4 bronze drachmae."
+            },
+            {
+              "refs": [
                 "l0119",
                 "l0120",
                 "l0121",
@@ -3082,7 +2774,12 @@
                 "l0130",
                 "l0131",
                 "l0132",
-                "l0133",
+                "l0133"
+              ],
+              "text": "The total for the year 11 is 166 1/2 1/4 artabae of emmer, of which 12 1/12 artabae are wheat, 1/3 art. of barley, 1/12 art. of pulses, and 4 1/6 bronze drachmae."
+            },
+            {
+              "refs": [
                 "l0134",
                 "l0135",
                 "l0136",
@@ -3097,7 +2794,12 @@
                 "l0145",
                 "l0146",
                 "l0147",
-                "l0148",
+                "l0148"
+              ],
+              "text": "And it is entered in the reckoning of the 50th year and from the 49th year, which are to be examined, in the books which have been handed over for the transaction of the survey of the land, that certain of those who have been admitted to the settlement have had measured out to them from the arable and the other land which is not suitable, the amount of 2,000 artabae of wheat, 1/2 1/12 artaba of barley, 1/3 1/12 artaba of beans, 1/3 1/12 artaba of copper, total 2,000 1/2 artabae of wheat, 1/2 1/12 artaba of barley, 1/3 1/12 artaba of beans, 1/3 1/12 artaba of copper, total 2,000 1/2 artabae."
+            },
+            {
+              "refs": [
                 "l0149",
                 "l0150",
                 "l0151",
@@ -3106,14 +2808,24 @@
                 "l0154",
                 "l0155",
                 "l0156",
-                "l0157",
+                "l0157"
+              ],
+              "text": "And when these things have been signed, let them be presented at the meeting of the katoikoi held by Apollodorus, the former epistatês and secretary of the katoikoi cavalry, the edicts concerning the katoikoi, and let Archibius, the former dioiketes, be added to the meeting, and let him be informed of the same."
+            },
+            {
+              "refs": [
                 "l0158",
                 "l0159",
                 "l0160",
                 "l0161",
                 "l0162",
                 "l0163",
-                "l0164",
+                "l0164"
+              ],
+              "text": "If they have occupied from the land that is sown instead of the land that is dry, and if they have made a false declaration, let them be subject to the edicts concerning the katoikoi in the katoikion, and let them pay the rent of one year, if they are able, and let them lease the land that is dry at the same price."
+            },
+            {
+              "refs": [
                 "l0165",
                 "l0166",
                 "l0167",
@@ -3129,7 +2841,12 @@
                 "l0177",
                 "l0178",
                 "l0179",
-                "l0180",
+                "l0180"
+              ],
+              "text": "and in the 32nd year, the 19th of which is the present year, the 13th of the month Pharmouthi, the 10th of the month Thoth,"
+            },
+            {
+              "refs": [
                 "l0181",
                 "l0182",
                 "l0183",
@@ -3143,7 +2860,12 @@
                 "l0191",
                 "l0192",
                 "l0193",
-                "l0194",
+                "l0194"
+              ],
+              "text": "I, [N]e[so]n, son of [N]e[so]n, farmer, from the village of Karanis, am submitting this declaration."
+            },
+            {
+              "refs": [
                 "l0195",
                 "l0196",
                 "l0197",
@@ -3153,26 +2875,96 @@
                 "l0201",
                 "l0202",
                 "l0203",
-                "l0204",
+                "l0204"
+              ],
+              "text": "The royal scribe shall have a survey made of it by him, and if the land is included in the survey, the lessees shall not encroach or add to it. It is known that the lessees are included in the survey and that the topographer who wrote the lessees are included in the survey."
+            },
+            {
+              "refs": [
                 "l0205",
-                "l0206",
-                "l0207",
+                "l0206"
+              ],
+              "text": "The land was surveyed by Phanios, the nomarch, in the 34th year."
+            },
+            {
+              "refs": [
+                "l0207"
+              ],
+              "text": "Sarapion, son of Apollonios, 20 1/2 1/3 1/12 1/9 1/72 arouras, of which 1 aroura, the difference 29 1/72 arouras."
+            },
+            {
+              "refs": [
                 "l0208",
-                "l0209",
-                "l0210",
-                "l0211",
-                "l0212",
-                "l0213",
+                "l0209"
+              ],
+              "text": "The land was surveyed in the 31st year by Ptolemaios, the superintendant."
+            },
+            {
+              "refs": [
+                "l0210"
+              ],
+              "text": "Nektenibis, son of Pokrourios, 10 1/2 1/3 1/12 1/9 1/72 arouras, of which 1 aroura, the difference 19 1/72 arouras."
+            },
+            {
+              "refs": [
+                "l0211"
+              ],
+              "text": "Translation: from P.Oxy."
+            },
+            {
+              "refs": [
+                "l0212"
+              ],
+              "text": "1 To the partners of the Thoerian company, 20, of which 4 1/2 were in the hands of the 9th, 6 of the 56th, the difference being 38 1/6."
+            },
+            {
+              "refs": [
+                "l0213"
+              ],
+              "text": "And for the 29th year, under Apollonius, the overseer:"
+            },
+            {
+              "refs": [
                 "l0214",
-                "l0215",
-                "l0216",
-                "l0217",
+                "l0215"
+              ],
+              "text": "to Hermogenes, son of Hermogenes, 25, of which 1 1/2 were in the hands of the 9th, 1/2 of the 56th, for 10 years at 1/2, and for the remainder of the time at 1/25, the difference being 12 1/2."
+            },
+            {
+              "refs": [
+                "l0216"
+              ],
+              "text": "Total 124 1/3 artabae."
+            },
+            {
+              "refs": [
+                "l0217"
+              ],
+              "text": "And when the 47th year is paid and the 2nd year is added to the demands, 10 1/6, the remainder is 10 1/6."
+            },
+            {
+              "refs": [
                 "l0218",
-                "l0219",
+                "l0219"
+              ],
+              "text": "Total of the 2nd year 47 1/3 arourae, 144 1/4 artabae."
+            },
+            {
+              "refs": [
                 "l0220",
-                "l0221",
+                "l0221"
+              ],
+              "text": "Total of the 1st year 168 1/6 arourae, 1,000 1/2 artabae."
+            },
+            {
+              "refs": [
                 "l0222",
-                "l0223",
+                "l0223"
+              ],
+              "text": "So that the total of the aforesaid arourae is 2,366 1/2 1/31 artabae 1,000 1/2."
+            },
+            {
+              "refs": [
                 "l0224",
                 "l0225",
                 "l0226",
@@ -3184,31 +2976,81 @@
                 "l0232",
                 "l0233",
                 "l0234",
-                "l0235",
+                "l0235"
+              ],
+              "text": "The receipts of the 3rd year, 4 1/2 artabae, of the rent of the 1st year, 10 1/3 artabae, of the extra-rent of the 16th year, 73 1/6 artabae, in comparison, 802 1/4 artabae, the deduction, 866 1/2 artabae, total, 1,266 1/2 artabae, 1,266 1/2 artabae, 32 artabae, 1,298 1/2 artabae."
+            },
+            {
+              "refs": [
                 "l0236",
                 "l0237",
-                "l0238",
+                "l0238"
+              ],
+              "text": "The receipts of the 3rd year, 24 1/3 arourae, 1,298 1/2 artabae."
+            },
+            {
+              "refs": [
                 "l0239",
                 "l0240",
                 "l0241",
                 "l0242",
                 "l0243",
-                "l0244",
-                "l0245",
-                "l0246",
-                "l0247",
+                "l0244"
+              ],
+              "text": "The seven warriors of Chomenis, who had been detained for the purpose of the sale of sheep, having had the amount of the sale measured by the irrenaeus of his kinsman and bailiff, who was then strategus, and the yearly rent on the revenues, the measurement of the year ..."
+            },
+            {
+              "refs": [
+                "l0245"
+              ],
+              "text": "32 1/2."
+            },
+            {
+              "refs": [
+                "l0246"
+              ],
+              "text": "Total 4 men, 66 arourae, 713 1/2 1/4 artabae."
+            },
+            {
+              "refs": [
+                "l0247"
+              ],
+              "text": "And the rent for the crown of the acquisition:"
+            },
+            {
+              "refs": [
                 "l0248",
-                "l0249",
+                "l0249"
+              ],
+              "text": "Meniskus son of Ptolemaeus, who has received the right of possession from Ptolemaeus his son, in the sum of 2000 gold pieces."
+            },
+            {
+              "refs": [
                 "l0250",
                 "l0251",
                 "l0252",
                 "l0253",
                 "l0254",
-                "l0255",
+                "l0255"
+              ],
+              "text": "And of the ... by the bailiff after the sowing of the 54th year, of which Apollonius, who has been their secretary, has received 2000 gold pieces, and because the calculation is found to be in arrears, the yearly rent of the same is demanded, and the gold money of 2000 gold pieces and 1000 silver pieces."
+            },
+            {
+              "refs": [
                 "l0256",
-                "l0257",
+                "l0257"
+              ],
+              "text": "Aruras 24, of which the rent is 120."
+            },
+            {
+              "refs": [
                 "l0258",
-                "l0259",
+                "l0259"
+              ],
+              "text": "For which year 49, 31 1/3 artabas of barley, unharvested."
+            },
+            {
+              "refs": [
                 "l0260",
                 "l0261",
                 "l0262",
@@ -3235,14 +3077,24 @@
                 "l0283",
                 "l0284",
                 "l0285",
-                "l0286",
+                "l0286"
+              ],
+              "text": "And of the revenue from the land assigned to Asklepiades, the overseer, for the difference between the revenue of the sheep …, on which the amount of the rent paid to the overseer has been assessed by Eirenaeus, the koinon’s relative, … … of the seven aruras … … … and of the … of the … of Asklepiades … from the … of the … of the … of the revenue … of Eirenaeus, the former epistates and secretary of the katoikoi, strategos … … … in the 2nd year after the harvest … … …"
+            },
+            {
+              "refs": [
                 "l0287",
                 "l0288",
                 "l0289",
                 "l0290",
                 "l0291",
                 "l0292",
-                "l0293",
+                "l0293"
+              ],
+              "text": "... of the 2nd year, 127 sheep ..."
+            },
+            {
+              "refs": [
                 "l0294",
                 "l0295",
                 "l0296",
@@ -3257,27 +3109,62 @@
                 "l0305",
                 "l0306",
                 "l0307",
-                "l0308",
+                "l0308"
+              ],
+              "text": "96 talents 1/2000 1/300 ... ... of the cleruchy ... through the accounting ... for the ... of the ... having been adjudged ..."
+            },
+            {
+              "refs": [
                 "l0309",
-                "l0310",
+                "l0310"
+              ],
+              "text": "Grain-sown land The 60 arourae, which have been distributed in the same way, have a rent of 60, and have been allotted from wheat."
+            },
+            {
+              "refs": [
                 "l0311",
                 "l0312",
                 "l0313",
-                "l0314",
+                "l0314"
+              ],
+              "text": "Seed-corn Up to Mesore of the 3rd year nothing is recorded as having been sown, but 112 1/2 arourae have been sown with wheat for the same year."
+            },
+            {
+              "refs": [
                 "l0315",
                 "l0316",
                 "l0317",
                 "l0318",
-                "l0319",
+                "l0319"
+              ],
+              "text": "Another category of land The 1,234 1/4 arourae sown as aforesaid, of which 7 arourae have a rent of 1/2 1/4 of wheat, 91 arourae of grassland, total 98, and 113 1/2 arourae of land not sown, total 113 1/2, in the remaining 112 1/2 arourae 1/2 1/2 1/4 arourae of wheat."
+            },
+            {
+              "refs": [
                 "l0320",
                 "l0321",
-                "l0322",
+                "l0322"
+              ],
+              "text": "The granary-guardian has received 24 of barley, equivalent to 14 1/3 1/2 of wheat, and 1/2 of Theban beer, and 112 1/2 1/4 1/2 1/3 arourae of trichoinic land."
+            },
+            {
+              "refs": [
                 "l0323",
-                "l0324",
+                "l0324"
+              ],
+              "text": "Loans It is recorded that a loan has been made..."
+            },
+            {
+              "refs": [
                 "l0325",
                 "l0326",
                 "l0327",
-                "l0328",
+                "l0328"
+              ],
+              "text": "The sitologos ... for the 19th year with the cultivators, on condition that they shall pay at the same time the rent of 120 artabae of wheat and 120 of barley."
+            },
+            {
+              "refs": [
                 "l0329",
                 "l0330",
                 "l0331",
@@ -3290,7 +3177,12 @@
                 "l0338",
                 "l0339",
                 "l0340",
-                "l0341",
+                "l0341"
+              ],
+              "text": "And of the 47th year from the 51st to the 54th, 45th to the 48th, 43rd to the 46th, 41st to the 44th, 39th to the 42nd, 37th to the 40th, 35th to the 38th, 33rd to the 36th, 31st to the 34th, 29th to the 32nd, 27th to the 30th, 25th to the 28th, 23rd to the 26th, 21st to the 24th, 19th to the 22nd, 17th to the 20th, 15th to the 18th, 13th to the 16th, 11th to the 14th, 9th to the 12th, 7th to the 10th, 5th to the 8th, 3rd to the 6th, 1st to the 4th,"
+            },
+            {
+              "refs": [
                 "l0342",
                 "l0343",
                 "l0344",
@@ -3305,9 +3197,19 @@
                 "l0353",
                 "l0354",
                 "l0355",
-                "l0356",
+                "l0356"
+              ],
+              "text": "The epigone of the land, which was attached in the 30th year, in the cultivated land through Prokles, the son of the hipparchs, for the sake of the privilege of leasing to other cultivators more than the previous rents, of which also the rent with seed was measured out to the royal granary, but in the 31st year, when the proper time for the rent fell, because the cultivators in the same year left the land and returned to other places, because of the above mentioned reason, Ptolemaios, the former epimeletes, was appointed to another place, so that the above mentioned epigone will not be demanded and the seed will be supplied to them, and it will be done."
+            },
+            {
+              "refs": [
                 "l0357",
-                "l0358",
+                "l0358"
+              ],
+              "text": "And after this, when they met Phanias, the former strategos, and"
+            },
+            {
+              "refs": [
                 "l0359",
                 "l0360",
                 "l0361",
@@ -3315,17 +3217,32 @@
                 "l0363",
                 "l0364",
                 "l0365",
-                "l0366",
+                "l0366"
+              ],
+              "text": "because the sowing was late, and they wished to water the land, but were prevented by the farmers of the Thesmophorus in the village of Berenikis, who were ready to sell the land to those who wanted it, so that nothing that was good would be left out."
+            },
+            {
+              "refs": [
                 "l0367",
                 "l0368",
-                "l0369",
+                "l0369"
+              ],
+              "text": "And when he came to the village and went to the farm, he found the seed bad and the crops withered."
+            },
+            {
+              "refs": [
                 "l0370",
                 "l0371",
                 "l0372",
                 "l0373",
                 "l0374",
                 "l0375",
-                "l0376",
+                "l0376"
+              ],
+              "text": "And because it was not possible for those who were able to get out of the way, he urged the farmers to harvest and carry the crops to the granaries, and they did so, and the crops were examined from the suspicion that had been aroused. And after this, the farmers were unable to sell the land,"
+            },
+            {
+              "refs": [
                 "l0377",
                 "l0378",
                 "l0379",
@@ -3334,15 +3251,30 @@
                 "l0382",
                 "l0383",
                 "l0384",
-                "l0385",
+                "l0385"
+              ],
+              "text": "The arourae of the 25th year, 20 1/5 1/8 1/48 1/256 1/3 1/12, ... of other arourae 77 1/2 1/4 1/3 1/12 1/12, ... of other arourae 14 1/2 1/2 1/16 1/4, ... total 1283 1/2 1/12."
+            },
+            {
+              "refs": [
                 "l0386",
                 "l0387",
                 "l0388",
                 "l0389",
                 "l0390",
                 "l0391",
-                "l0392",
-                "l0393",
+                "l0392"
+              ],
+              "text": "And for the extension of the arourae added in the 30th year 122 1/5 1/8 1/4 1/256 1/48 1/24, ... of other arourae 14 1/4 1/3 1/12 1/2 1/12, ... total 1204 1/2 1/12."
+            },
+            {
+              "refs": [
+                "l0393"
+              ],
+              "text": "Total 2487 1/2 1/12."
+            },
+            {
+              "refs": [
                 "l0394",
                 "l0395",
                 "l0396",
@@ -3363,7 +3295,12 @@
                 "l0411",
                 "l0412",
                 "l0413",
-                "l0414",
+                "l0414"
+              ],
+              "text": "From 7000 artabae at 210 art. per aroura, 1200 art. from 100 arouras, 6"
+            },
+            {
+              "refs": [
                 "l0415",
                 "l0416",
                 "l0417",
@@ -3372,24 +3309,64 @@
                 "l0420",
                 "l0421",
                 "l0422",
-                "l0423",
+                "l0423"
+              ],
+              "text": "And for the surplus of the above mentioned, which were produced in the 22nd year by Apollonios, son of a certain Apollonios, the cultivator, through Penematos, because the people before us did not come to the cultivation, 8 arouras, of which there were 1/2 1/31 1/62 arouras,"
+            },
+            {
+              "refs": [
                 "l0424",
                 "l0425",
-                "l0426",
+                "l0426"
+              ],
+              "text": "of which 1/5 1/2 1/31 1/62 arouras were set aside, the remaining"
+            },
+            {
+              "refs": [
                 "l0427",
-                "l0428",
-                "l0429",
+                "l0428"
+              ],
+              "text": "8 1/2 1/4 arouras. Total 29 1/2 1/4 arouras."
+            },
+            {
+              "refs": [
+                "l0429"
+              ],
+              "text": "Total of these ... 17 1/6 arouras."
+            },
+            {
+              "refs": [
                 "l0430",
                 "l0431",
                 "l0432",
                 "l0433",
                 "l0434",
-                "l0435",
+                "l0435"
+              ],
+              "text": "And for the account of the period up to the 12th year, which is in this order: For the embrochous 119 1/2 1/31 1/62 Arz ..."
+            },
+            {
+              "refs": [
                 "l0436",
-                "l0437",
-                "l0438",
+                "l0437"
+              ],
+              "text": "For the katekysménos ... For the halmyris ... For the 1/4"
+            },
+            {
+              "refs": [
+                "l0438"
+              ],
+              "text": "Total: 2,560 artabas."
+            },
+            {
+              "refs": [
                 "l0439",
-                "l0440",
+                "l0440"
+              ],
+              "text": "Of the 2,560 artabas in the district: 1,160 artabas 1/2 1/12."
+            },
+            {
+              "refs": [
                 "l0441",
                 "l0442",
                 "l0443",
@@ -3400,35 +3377,65 @@
                 "l0448",
                 "l0449",
                 "l0450",
-                "l0451",
+                "l0451"
+              ],
+              "text": "[...] 47 [...] in the 52nd year, to be known [...] of the village scribe from the capital [...] of the 21st year [...] which also in the 20th year was announced [...] by [...] the person who took over the office of village scribe in the time of Ptolemaios, the administrator, whenever he imposed taxes on the places, to be deducted from the revenues of the land which was cultivated in the past by the people of Dionysios, the former chief of police, to be reckoned from that time, and in the siticic registration made in the time of Eirenaios, the glotist, the amount of the additional rent which was paid in addition to the lease of Athenodorus."
+            },
+            {
+              "refs": [
                 "l0452",
                 "l0453",
                 "l0454",
                 "l0455",
                 "l0456",
-                "l0457",
+                "l0457"
+              ],
+              "text": "The Eirenaios has added a note that no such thing has been brought to account in the village up to the present year, and that the account should be made in the present year, and if it is not collected ... the account of the village shall be made in the next year."
+            },
+            {
+              "refs": [
                 "l0458",
-                "l0459",
+                "l0459"
+              ],
+              "text": "The calculation of the village has not been made, and the collector of the tax"
+            },
+            {
+              "refs": [
                 "l0460",
-                "l0461",
+                "l0461"
+              ],
+              "text": "has not been sent for, and the property of the collector shall be confiscated"
+            },
+            {
+              "refs": [
                 "l0462",
                 "l0463",
                 "l0464",
-                "l0465",
+                "l0465"
+              ],
+              "text": "The collector of the tax ... has sent a copy of the account to the collector of the tax at Memphis, and has been instructed to send the property of the collector."
+            },
+            {
+              "refs": [
                 "l0466",
                 "l0467",
                 "l0468",
-                "l0469",
+                "l0469"
+              ],
+              "text": "If the royal scribe is unable to have it done, do not bring it. The village scribe having made his defence that he has not received it after the reckoning, the scribe puts it in the list of those to be examined by the scribes:"
+            },
+            {
+              "refs": [
                 "l0470",
                 "l0471",
                 "l0472",
                 "l0473"
               ],
-              "text": "Of the 16th year: 4 1/2 1/3 1/12 artabas, 224 1/2 1/12 artabas of wheat. Of the 13th year: 6 1/2 1/4 1/4 artabas, 4 1/2 1/3 1/12 artabas, 40 artabas of wheat, 6 1/2 artabas of barley, 2 1/2 artabas of copper. Total: 2,299 1/8 artabas, 1,244 1/2 1/4 artabas of wheat, 14 1/3 1/12 artabas of barley, 68\nMachine output was cut at a repetition."
+              "text": "58 arouras, of which 45 arouras were 45 arouras at 1/2 1/24 artabas 1,240 1/4 1/8 1/24 artabas, 35 more at 6 artabas 21, 29 1/2 1/4 1/8 1/24 artabas at 1 1/2 1/24 artabas, 46 1/4 1/8 1/24 artabas, total 1,200 1/2 1/3 1/24 artabas, of which 4 1/2 1/24 artabas, difference 6 artabas."
             }
           ],
           "coverage": {
-            "translated": 2,
+            "translated": 29,
             "total": 29
           }
         }
@@ -3447,7 +3454,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "6af19fb9817941feabc40981224a09c50fb12e5acc29999322aea6d015d2cd32",
+      "sha256": "041a1478de7458985b0a430672fb7d61b6685c884a6ba5e7237af56076d13eef",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

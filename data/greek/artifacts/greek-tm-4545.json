@@ -219,7 +219,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -235,20 +235,40 @@
                 "l0001",
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "Petenouris, son of ..., of the Thebaid, ... of the ... of Petesiris, son of Hareus, about the payment of 800 talents of bronze, the rent of the wool, which he paid to him in the 27th year, and his not prosecuting him through Harpotes, son of Harpebekis, gardener of the Hermopolite nome, about 34 years old, of medium stature, with a short beard, a tall man, with a long face, with a straight nose, with a scar on the left side of his chin, to Petosiris alias Pchotes, son of Petenais, of the same nome."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006",
                 "l0007",
                 "l0008",
-                "l0009",
+                "l0009"
+              ],
+              "text": "... concerning the work of a cobbler at the ... in the ... from Tho[uth] of the 28th year to Mesore of the same year at the daily wage of ... bronze drachmae 7 1/3, and if he does not remain, a fine of 2 talents of bronze, and let him give ... through Harpotos ... son of Seephchemis, son of Sefibius, about 21 years old, of medium stature, with a fair complexion, long face, straight nose, and ... on both sides, to the same Petosiris, the same fine through Harpotos ... borrowed from Inarous, great son of Katytis, farmer of Hermopolis, about 37 years old, of medium stature, with a fair complexion, humpback, round-faced ... to Auranus, son of Nicaeus, 2 drachmae, repayment on Pachon 28th year, or the same fine half a talent through Haronn[etis] ..."
+            },
+            {
+              "refs": [
                 "l0010",
                 "l0011",
                 "l0012",
-                "l0013",
+                "l0013"
+              ],
+              "text": "Lease of Amalalis, daughter of Amalalis, widow of an unknown man, hawk-catcher of Hermopolis, about 49 years old, of medium stature, with a scar on the left foot, to Diades, son of Patrocles, ex-governor and cavalry commander, for the men of the quarter of the hawk-catcher belonging to him, the fifth part, in the southern and western part of Hermopolis, for the 28th year, 4 talents of bronze, to be paid in accordance with the terms of the lease, 12 talents of bronze on loan to the same person, to be repaid 2 talents at Phaphi, and 5 months from Phamenoth 2 talents per month, and if he does not pay, he shall be liable to a fine of half a talent by Harro[n]etis."
+            },
+            {
+              "refs": [
                 "l0014",
                 "l0015",
                 "l0016",
-                "l0017",
+                "l0017"
+              ],
+              "text": "A loan was given to Menepasis, son of Petosiris, farmer of the village of Apollon, about 26 years old, of medium height, with a fair complexion, with a scar on the left side of the nose, to Korax, son of Dionysius, bearer of the signet of Pasisinus, 3 artabae of wheat, repayment due on the 28th of Choiak of the ... year, at Hermopolis, the price of each artaba being 1 1/2 talents of bronze, through Harpotos."
+            },
+            {
+              "refs": [
                 "l0018",
                 "l0019",
                 "l0020",
@@ -262,7 +282,7 @@
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 5,
             "total": 5
           }
         }
@@ -281,7 +301,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "297bda8a97c9b472cc3a6e43fe315213593615b1aff66a55bc1e695d9dbee049",
+      "sha256": "b52127cc6ee2fc1b68d7955da94b623f17c0673fbb6de454cd40e55d722f4b1c",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

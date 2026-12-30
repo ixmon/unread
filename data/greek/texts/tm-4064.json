@@ -53,31 +53,36 @@
       "type": "line",
       "n": "1",
       "atf": "Κα ……ωνι χαίρειν·",
-      "translit": "Κα ……ωνι χαίρειν·"
+      "translit": "Κα ……ωνι χαίρειν·",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "δοθῆτι ……αρι τῶι",
-      "translit": "δοθῆτι ……αρι τῶι"
+      "translit": "δοθῆτι ……αρι τῶι",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "ἀδελφῶι χαλκοῦ ἑκατὸν",
-      "translit": "ἀδελφῶι χαλκοῦ ἑκατὸν"
+      "translit": "ἀδελφῶι χαλκοῦ ἑκατὸν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "ὀγδοήκοντα γίνονται ρπ",
-      "translit": "ὀγδοήκοντα γίνονται ρπ"
+      "translit": "ὀγδοήκοντα γίνονται ρπ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "ἔτους λε Πα κβ",
-      "translit": "ἔτους λε Πα κβ"
+      "translit": "ἔτους λε Πα κβ",
+      "align": 2
     }
   ],
   "content_lines": 5,
@@ -92,6 +97,44 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "K[– – –]on, greetings.",
+      "lines": [
+        1
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "Give [– – –] to my brother one hundred and eighty bronze drachmas, that is, 180 dr.",
+      "lines": [
+        2,
+        3,
+        4
+      ],
+      "cue": 3
+    },
+    {
+      "align": 2,
+      "text": "Year 35, Pa[– – –] 22.",
+      "lines": [
+        5
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 1.67,
+    "lines_aligned": 5,
+    "line_count": 5
+  },
   "english": "K[– – –]on, greetings. Give [– – –] to my brother one hundred and eighty bronze drachmas, that is, 180 dr. Year 35, Pa[– – –] 22.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

@@ -137,14 +137,24 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "Year 31, Choiak 2."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "Paid to the bank in Diospolis Magna, on which Herakleides, from the price of royal cloth of the 31st year, for Psenchonsis, son of Patemis, two thousand drachmas, that is, 2000."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006"
               ],
-              "text": "Year 31, Choiak 2. Paid to the bank in Diospolis Magna, on which Herakleides, from the price of royal cloth of the 31st year, for Psenchonsis, son of Patemis, two thousand drachmas, that is, 2000. Herakleides, banker, 2000."
+              "text": "Herakleides, banker, 2000."
             }
           ],
           "coverage": {

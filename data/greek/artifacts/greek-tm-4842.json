@@ -184,7 +184,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -197,15 +197,40 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "Protarchus to Seleucus, greeting. A copy of the memorandum given by Heroides is attached."
+            },
+            {
+              "refs": [
                 "l0002",
-                "l0003",
-                "l0004",
-                "l0005",
+                "l0003"
+              ],
+              "text": "If the above statement is true, I shall eject the accused from the estate of Heroides, and shall assist Heroides."
+            },
+            {
+              "refs": [
+                "l0004"
+              ],
+              "text": "... Year 2, Xanthikos 11, Mecheir 11."
+            },
+            {
+              "refs": [
+                "l0005"
+              ],
+              "text": "To Protarchus from Heroides, son of ... the monos, the diatarch."
+            },
+            {
+              "refs": [
                 "l0006",
                 "l0007",
                 "l0008",
-                "l0009",
+                "l0009"
+              ],
+              "text": "My father, ... one of the horsemen of the katoikoi of Heracleopolis, having transferred to the aforesaid places all the property belonging to my father which was left to me, ... the assistants from the village of Tokoeus in the same nome, having dragged some of the inhabitants of the same village, entered in the present year into the places left to me by my father."
+            },
+            {
+              "refs": [
                 "l0010",
                 "l0011",
                 "l0012",
@@ -213,14 +238,19 @@
                 "l0014",
                 "l0015",
                 "l0016",
-                "l0017",
+                "l0017"
+              ],
+              "text": "To Seleucus his kinsman and strategus of the nome, I beg you to come forward against him, if it seems good to you, and write to him that I claim the produce of the arourae of ... and that you send the woman who is accused to me with a guard before she dares to commit any further outrage, that she may be punished for the wrongs she has done, because she is in the house. The value of these things is 500 silver drachmae, and I claim the right of execution against her, because she is a patrician."
+            },
+            {
+              "refs": [
                 "l0018"
               ],
-              "text": "To Seleucus his kinsman and strategus of the nome, I beg you to come forward against him, if it seems good to you, and write to him that I claim the produce of the arourae of ... and that you send the woman who is accused to me with a guard before she dares to commit any further outrage, that she may be punished for the wrongs she has done, because she is in the house. The value of these things is 500 silver drachmae, and I claim the right of execution against her, because she is a patrician. Farewell."
+              "text": "Farewell."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -239,7 +269,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "3c09d851c10a22aaf42c173350454e38c8c27440c7a2f2c7ad6d7344d1bde4ab",
+      "sha256": "5896f53edb816908085e03c5cab04c9d6a65e757a523ced5488c5a7b8cb89a94",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

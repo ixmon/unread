@@ -53,503 +53,614 @@
       "type": "line",
       "n": "1",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "καὶ τὰς ὀφειλομένας πρὸς τὰ καθήκοντα ἐκφόρια τοῦ ιη καὶ ιθ ἔτους τοῦ Δημητρίου τοῦ περὶ τοῦ κλήρου ἀναληφθέντος δʼ εἰς τὸ βασιλικὸν πρ… ὧν προφέρεται …των γραμματέα τῶν λογευτικῶν. τοῦ δὲ ιθ ἔτους Θεόφαντον τοῦ γενομένου μετρη.",
-      "translit": "καὶ τὰς ὀφειλομένας πρὸς τὰ καθήκοντα ἐκφόρια τοῦ ιη καὶ ιθ ἔτους τοῦ Δημητρίου τοῦ περὶ τοῦ κλήρου ἀναληφθέντος δʼ εἰς τὸ βασιλικὸν πρ… ὧν προφέρεται …των γραμματέα τῶν λογευτικῶν. τοῦ δὲ ιθ ἔτους Θεόφαντον τοῦ γενομένου μετρη."
+      "translit": "καὶ τὰς ὀφειλομένας πρὸς τὰ καθήκοντα ἐκφόρια τοῦ ιη καὶ ιθ ἔτους τοῦ Δημητρίου τοῦ περὶ τοῦ κλήρου ἀναληφθέντος δʼ εἰς τὸ βασιλικὸν πρ… ὧν προφέρεται …των γραμματέα τῶν λογευτικῶν. τοῦ δὲ ιθ ἔτους Θεόφαντον τοῦ γενομένου μετρη.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "τῶν δʼ ἐξ ὀφειλημάτων πυροῦ μυριάδες λδ Βϡπθ",
-      "translit": "τῶν δʼ ἐξ ὀφειλημάτων πυροῦ μυριάδες λδ Βϡπθ"
+      "translit": "τῶν δʼ ἐξ ὀφειλημάτων πυροῦ μυριάδες λδ Βϡπθ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "7",
       "atf": "χαλκοῦ οὗ ἀλλαγὴ τάλαντα μζ Εσν ἰσονόμου τάλαντα Αϙδ Βυι σιδήρου τάλαντα ι.",
-      "translit": "χαλκοῦ οὗ ἀλλαγὴ τάλαντα μζ Εσν ἰσονόμου τάλαντα Αϙδ Βυι σιδήρου τάλαντα ι."
+      "translit": "χαλκοῦ οὗ ἀλλαγὴ τάλαντα μζ Εσν ἰσονόμου τάλαντα Αϙδ Βυι σιδήρου τάλαντα ι.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "ὥστʼ εἶναι πυροῦ μυριάδες μϛ Αξζ ϛ χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ",
-      "translit": "ὥστʼ εἶναι πυροῦ μυριάδες μϛ Αξζ ϛ χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ"
+      "translit": "ὥστʼ εἶναι πυροῦ μυριάδες μϛ Αξζ ϛ χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "9",
       "atf": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι.",
-      "translit": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι."
+      "translit": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι.",
+      "align": 2
     },
     {
       "type": "line",
       "n": "10",
       "atf": "καὶ προσανατιθέμεθα",
-      "translit": "καὶ προσανατιθέμεθα"
+      "translit": "καὶ προσανατιθέμεθα",
+      "align": 2
     },
     {
       "type": "line",
       "n": "11",
       "atf": "τοῦ ἀναφερομένου ὑπὸ Παγκράτου ἀνειλῆφθαι",
-      "translit": "τοῦ ἀναφερομένου ὑπὸ Παγκράτου ἀνειλῆφθαι"
+      "translit": "τοῦ ἀναφερομένου ὑπὸ Παγκράτου ἀνειλῆφθαι",
+      "align": 3
     },
     {
       "type": "line",
       "n": "12",
       "atf": "κλήρου ὑπὸ δὲ Πτολεμαίου τοῦ βασιλικοῦ γραμματέως ἐν ἀφέσει",
-      "translit": "κλήρου ὑπὸ δὲ Πτολεμαίου τοῦ βασιλικοῦ γραμματέως ἐν ἀφέσει"
+      "translit": "κλήρου ὑπὸ δὲ Πτολεμαίου τοῦ βασιλικοῦ γραμματέως ἐν ἀφέσει",
+      "align": 3
     },
     {
       "type": "line",
       "n": "13",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 3
     },
     {
       "type": "line",
       "n": "14",
       "atf": "…των παραδοθῆναι εἰς τὴν",
-      "translit": "…των παραδοθῆναι εἰς τὴν"
+      "translit": "…των παραδοθῆναι εἰς τὴν",
+      "align": 3
     },
     {
       "type": "line",
       "n": "15",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 3
     },
     {
       "type": "line",
       "n": "16",
       "atf": "… τὰ ἐκφόρια ἐκ τῆς περὶ τὴν κώμην",
-      "translit": "… τὰ ἐκφόρια ἐκ τῆς περὶ τὴν κώμην"
+      "translit": "… τὰ ἐκφόρια ἐκ τῆς περὶ τὴν κώμην",
+      "align": 3
     },
     {
       "type": "line",
       "n": "17",
       "atf": "καὶ σι ἀπὸ υν",
-      "translit": "καὶ σι ἀπὸ υν"
+      "translit": "καὶ σι ἀπὸ υν",
+      "align": 4
     },
     {
       "type": "line",
       "n": "18",
       "atf": "ἐπιβολῆς ἀπὸ ἀρταβῶν υοη γ τὸ παρὰ τοῦτο πυροῦ υκη ϛ,",
-      "translit": "ἐπιβολῆς ἀπὸ ἀρταβῶν υοη γ τὸ παρὰ τοῦτο πυροῦ υκη ϛ,"
+      "translit": "ἐπιβολῆς ἀπὸ ἀρταβῶν υοη γ τὸ παρὰ τοῦτο πυροῦ υκη ϛ,",
+      "align": 4
     },
     {
       "type": "line",
       "n": "19",
       "atf": "εἰς τὸ αὐτὸ πυροῦ μυριάδες μϛ Αφμε β χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ",
-      "translit": "εἰς τὸ αὐτὸ πυροῦ μυριάδες μϛ Αφμε β χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ"
+      "translit": "εἰς τὸ αὐτὸ πυροῦ μυριάδες μϛ Αφμε β χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ",
+      "align": 4
     },
     {
       "type": "line",
       "n": "20",
       "atf": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι.",
-      "translit": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι."
+      "translit": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι.",
+      "align": 4
     },
     {
       "type": "line",
       "n": "21",
       "atf": "ἐξ ὧν μεμετρῆσθαι εἰς Μεσορὴ",
-      "translit": "ἐξ ὧν μεμετρῆσθαι εἰς Μεσορὴ"
+      "translit": "ἐξ ὧν μεμετρῆσθαι εἰς Μεσορὴ",
+      "align": 5
     },
     {
       "type": "line",
       "n": "22",
       "atf": "εἰς τὴν τοῦ λγ ἔτους … μυριάδες β Θψξβ 𐅵,",
-      "translit": "εἰς τὴν τοῦ λγ ἔτους … μυριάδες β Θψξβ 𐅵,"
+      "translit": "εἰς τὴν τοῦ λγ ἔτους … μυριάδες β Θψξβ 𐅵,",
+      "align": 5
     },
     {
       "type": "line",
       "n": "23",
       "atf": "εἰς τοὺς ἕως τοῦ λβ ἔτους Βρλζ 𐅵 δ, γίνονται μυριάδες γ Αϡ δ,",
-      "translit": "εἰς τοὺς ἕως τοῦ λβ ἔτους Βρλζ 𐅵 δ, γίνονται μυριάδες γ Αϡ δ,"
+      "translit": "εἰς τοὺς ἕως τοῦ λβ ἔτους Βρλζ 𐅵 δ, γίνονται μυριάδες γ Αϡ δ,",
+      "align": 6
     },
     {
       "type": "line",
       "n": "24",
       "atf": "εἰς τὴν τ… μυριάδες γ Βωϙβ δ,",
-      "translit": "εἰς τὴν τ… μυριάδες γ Βωϙβ δ,"
+      "translit": "εἰς τὴν τ… μυριάδες γ Βωϙβ δ,",
+      "align": 7
     },
     {
       "type": "line",
       "n": "25",
       "atf": "γίνονται … μυριάδες ϛ Δψϙβ 𐅵.",
-      "translit": "γίνονται … μυριάδες ϛ Δψϙβ 𐅵."
+      "translit": "γίνονται … μυριάδες ϛ Δψϙβ 𐅵.",
+      "align": 8
     },
     {
       "type": "line",
       "n": "26",
       "atf": "ὀφείλει πυροῦ μυριάδες λθ Ϛψνβ 𐅵 χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ",
-      "translit": "ὀφείλει πυροῦ μυριάδες λθ Ϛψνβ 𐅵 χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ"
+      "translit": "ὀφείλει πυροῦ μυριάδες λθ Ϛψνβ 𐅵 χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ",
+      "align": 9
     },
     {
       "type": "line",
       "n": "27",
       "atf": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι.",
-      "translit": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι."
+      "translit": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι.",
+      "align": 9
     },
     {
       "type": "line",
       "n": "28",
       "atf": "τούτων",
-      "translit": "τούτων"
+      "translit": "τούτων",
+      "align": 9
     },
     {
       "type": "line",
       "n": "29",
       "atf": "πρὸς τὴν τοῦ λγ ἔτους β ἀρτάβην πυροῦ μυριάδες γ σν…",
-      "translit": "πρὸς τὴν τοῦ λγ ἔτους β ἀρτάβην πυροῦ μυριάδες γ σν…"
+      "translit": "πρὸς τὴν τοῦ λγ ἔτους β ἀρτάβην πυροῦ μυριάδες γ σν…",
+      "align": 10
     },
     {
       "type": "line",
       "n": "30",
       "atf": "πρὸς τὴν τοῦ λγ ἔτους ἐπιγραφὴν μυριάδες β Εφϙ…",
-      "translit": "πρὸς τὴν τοῦ λγ ἔτους ἐπιγραφὴν μυριάδες β Εφϙ…"
+      "translit": "πρὸς τὴν τοῦ λγ ἔτους ἐπιγραφὴν μυριάδες β Εφϙ…",
+      "align": 10
     },
     {
       "type": "line",
       "n": "31",
       "atf": "χαλκοῦ οὗ ἀλλαγὴ τάλαντα δ Εσ ἰσονόμου τάλαντον α φ,",
-      "translit": "χαλκοῦ οὗ ἀλλαγὴ τάλαντα δ Εσ ἰσονόμου τάλαντον α φ,"
+      "translit": "χαλκοῦ οὗ ἀλλαγὴ τάλαντα δ Εσ ἰσονόμου τάλαντον α φ,",
+      "align": 10
     },
     {
       "type": "line",
       "n": "32",
       "atf": "πρὸς τοὺς ἕως τοῦ λβ ἔτους χρόνους πυροῦ μυριάδες λδμυριάδες λϛ ……",
-      "translit": "πρὸς τοὺς ἕως τοῦ λβ ἔτους χρόνους πυροῦ μυριάδες λδμυριάδες λϛ ……"
+      "translit": "πρὸς τοὺς ἕως τοῦ λβ ἔτους χρόνους πυροῦ μυριάδες λδμυριάδες λϛ ……",
+      "align": 11
     },
     {
       "type": "line",
       "n": "33",
       "atf": "χαλκοῦ οὗ ἀλλαγὴ τάλαντα μζ Εσν ἰσονόμου τάλαντα Αϙδ Βυι σιδήρου τάλαντα ι.",
-      "translit": "χαλκοῦ οὗ ἀλλαγὴ τάλαντα μζ Εσν ἰσονόμου τάλαντα Αϙδ Βυι σιδήρου τάλαντα ι."
+      "translit": "χαλκοῦ οὗ ἀλλαγὴ τάλαντα μζ Εσν ἰσονόμου τάλαντα Αϙδ Βυι σιδήρου τάλαντα ι.",
+      "align": 11
     },
     {
       "type": "line",
       "n": "34",
       "atf": "εἰς ταύτας ας ἀναφέρει Παγκράτης μεμετρῆσθαι",
-      "translit": "εἰς ταύτας ας ἀναφέρει Παγκράτης μεμετρῆσθαι"
+      "translit": "εἰς ταύτας ας ἀναφέρει Παγκράτης μεμετρῆσθαι",
+      "align": 11
     },
     {
       "type": "line",
       "n": "35",
       "atf": "ἐν τῶι Θωὺθ πυροῦ μυριὰς α Ϛφνγ ϛ ἀνθʼ ὧν τ…",
-      "translit": "ἐν τῶι Θωὺθ πυροῦ μυριὰς α Ϛφνγ ϛ ἀνθʼ ὧν τ…"
+      "translit": "ἐν τῶι Θωὺθ πυροῦ μυριὰς α Ϛφνγ ϛ ἀνθʼ ὧν τ…",
+      "align": 11
     },
     {
       "type": "line",
       "n": "36",
       "atf": "ἃς γράφει Πτολεμαῖος ὁ βασιλικὸς γραμματεὺς διὰ τὸ τὸν Παγκράτην",
-      "translit": "ἃς γράφει Πτολεμαῖος ὁ βασιλικὸς γραμματεὺς διὰ τὸ τὸν Παγκράτην"
+      "translit": "ἃς γράφει Πτολεμαῖος ὁ βασιλικὸς γραμματεὺς διὰ τὸ τὸν Παγκράτην",
+      "align": 11
     },
     {
       "type": "line",
       "n": "37",
       "atf": "τὰ ἕως Θωὺθ κε μεμετρημένα ἀνειληφέναι β ἀρτάβης …",
-      "translit": "τὰ ἕως Θωὺθ κε μεμετρημένα ἀνειληφέναι β ἀρτάβης …"
+      "translit": "τὰ ἕως Θωὺθ κε μεμετρημένα ἀνειληφέναι β ἀρτάβης …",
+      "align": 11
     },
     {
       "type": "line",
       "n": "38",
       "atf": "ἱππικῆς προσόδου λγ ἔτους Ζτοζ 𐅵 δ, καὶ εἰς τοὺς ἕως τοῦ λβ ἔτους χρόνους …",
-      "translit": "ἱππικῆς προσόδου λγ ἔτους Ζτοζ 𐅵 δ, καὶ εἰς τοὺς ἕως τοῦ λβ ἔτους χρόνους …"
+      "translit": "ἱππικῆς προσόδου λγ ἔτους Ζτοζ 𐅵 δ, καὶ εἰς τοὺς ἕως τοῦ λβ ἔτους χρόνους …",
+      "align": 11
     },
     {
       "type": "line",
       "n": "39",
       "atf": "γίνονται πυροῦ μυριὰς α Ηφμ…",
-      "translit": "γίνονται πυροῦ μυριὰς α Ηφμ…"
+      "translit": "γίνονται πυροῦ μυριὰς α Ηφμ…",
+      "align": 11
     },
     {
       "type": "line",
       "n": "40",
       "atf": "λοιπαὶ πυροῦ μυριάδες λζ Ηοδ χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ …",
-      "translit": "λοιπαὶ πυροῦ μυριάδες λζ Ηοδ χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ …"
+      "translit": "λοιπαὶ πυροῦ μυριάδες λζ Ηοδ χαλκοῦ οὗ ἀλλαγὴ τάλαντα νβ Δυξ …",
+      "align": 11
     },
     {
       "type": "line",
       "n": "41",
       "atf": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι.",
-      "translit": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι."
+      "translit": "ἰσονόμου τάλαντα Αϙε Βϡι σιδήρου τάλαντα ι.",
+      "align": 11
     },
     {
       "type": "line",
       "n": "42",
       "atf": "… ων τίθεται ἐν ἐπιστάσει ασκ…",
-      "translit": "… ων τίθεται ἐν ἐπιστάσει ασκ…"
+      "translit": "… ων τίθεται ἐν ἐπιστάσει ασκ…",
+      "align": 11
     },
     {
       "type": "line",
       "n": "43",
       "atf": "… ἐτ τοῦ ὑπάρχοντος κλ…",
-      "translit": "… ἐτ τοῦ ὑπάρχοντος κλ…"
+      "translit": "… ἐτ τοῦ ὑπάρχοντος κλ…",
+      "align": 11
     },
     {
       "type": "line",
       "n": "44",
       "atf": "…ι… τῶι ἐπιστάτει τῶν ἔνδον παίδων …",
-      "translit": "…ι… τῶι ἐπιστάτει τῶν ἔνδον παίδων …"
+      "translit": "…ι… τῶι ἐπιστάτει τῶν ἔνδον παίδων …",
+      "align": 12
     },
     {
       "type": "line",
       "n": "45",
       "atf": "…ν ἐπεστάλθαι παρὰ τοῦ διοικητοῦ μη……",
-      "translit": "…ν ἐπεστάλθαι παρὰ τοῦ διοικητοῦ μη……"
+      "translit": "…ν ἐπεστάλθαι παρὰ τοῦ διοικητοῦ μη……",
+      "align": 12
     },
     {
       "type": "line",
       "n": "46",
       "atf": "α……… διὰ τὸ ἀναδεδέχθαι ἐν Ἀλεξανδρείαι μετ…",
-      "translit": "α……… διὰ τὸ ἀναδεδέχθαι ἐν Ἀλεξανδρείαι μετ…"
+      "translit": "α……… διὰ τὸ ἀναδεδέχθαι ἐν Ἀλεξανδρείαι μετ…",
+      "align": 12
     },
     {
       "type": "line",
       "n": "47",
       "atf": "οἷς καὶ Πτολεμαῖον τὸν βασιλικὸν γραμματέα προσμεμαρτυρηκέναι",
-      "translit": "οἷς καὶ Πτολεμαῖον τὸν βασιλικὸν γραμματέα προσμεμαρτυρηκέναι"
+      "translit": "οἷς καὶ Πτολεμαῖον τὸν βασιλικὸν γραμματέα προσμεμαρτυρηκέναι",
+      "align": 12
     },
     {
       "type": "line",
       "n": "48",
       "atf": "καὶ τὰ καθήκοντα παραδοθῆναι παρὰ Μελ…",
-      "translit": "καὶ τὰ καθήκοντα παραδοθῆναι παρὰ Μελ…"
+      "translit": "καὶ τὰ καθήκοντα παραδοθῆναι παρὰ Μελ…",
+      "align": 12
     },
     {
       "type": "line",
       "n": "49",
       "atf": "καὶ Μελσαίδου τοῦ υἱοῦ εἰς τὴν τοῦ λγ ἔτους β ἀρτάβην ἃς γράφει",
-      "translit": "καὶ Μελσαίδου τοῦ υἱοῦ εἰς τὴν τοῦ λγ ἔτους β ἀρτάβην ἃς γράφει"
+      "translit": "καὶ Μελσαίδου τοῦ υἱοῦ εἰς τὴν τοῦ λγ ἔτους β ἀρτάβην ἃς γράφει",
+      "align": 12
     },
     {
       "type": "line",
       "n": "50",
       "atf": "δεῖν ἀπολογισθῆναι εἰς τὰ ὀφειλήματα πρὸς τὰς ἀρτάβας το…",
-      "translit": "δεῖν ἀπολογισθῆναι εἰς τὰ ὀφειλήματα πρὸς τὰς ἀρτάβας το…"
+      "translit": "δεῖν ἀπολογισθῆναι εἰς τὰ ὀφειλήματα πρὸς τὰς ἀρτάβας το…",
+      "align": 12
     },
     {
       "type": "line",
       "n": "51",
       "atf": "ἐπισταλεῖσαν διὰ τοῦ ὑποκειμένου χρηματισμοῦ δου…",
-      "translit": "ἐπισταλεῖσαν διὰ τοῦ ὑποκειμένου χρηματισμοῦ δου…"
+      "translit": "ἐπισταλεῖσαν διὰ τοῦ ὑποκειμένου χρηματισμοῦ δου…",
+      "align": 12
     },
     {
       "type": "line",
       "n": "52",
       "atf": "πυροῦ ……",
-      "translit": "πυροῦ ……"
+      "translit": "πυροῦ ……",
+      "align": 12
     },
     {
       "type": "line",
       "n": "53",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 12
     },
     {
       "type": "line",
       "n": "54",
       "atf": "Διοσκουρίδης Ἀλεξάνδρου Μακεδὼν φ.",
-      "translit": "Διοσκουρίδης Ἀλεξάνδρου Μακεδὼν φ."
+      "translit": "Διοσκουρίδης Ἀλεξάνδρου Μακεδὼν φ.",
+      "align": 12
     },
     {
       "type": "line",
       "n": "55",
       "atf": "παραγράφεται ἀναδοχῆς Ἀντιπάτρου τοῦ ϛ ἔτους ξ γ ιβ,",
-      "translit": "παραγράφεται ἀναδοχῆς Ἀντιπάτρου τοῦ ϛ ἔτους ξ γ ιβ,"
+      "translit": "παραγράφεται ἀναδοχῆς Ἀντιπάτρου τοῦ ϛ ἔτους ξ γ ιβ,",
+      "align": 12
     },
     {
       "type": "line",
       "n": "56",
       "atf": "καὶ πρὸς τὴν εἰσφορὰν τοῦ κα ἔτους τῶν κα……οωματα",
-      "translit": "καὶ πρὸς τὴν εἰσφορὰν τοῦ κα ἔτους τῶν κα……οωματα"
+      "translit": "καὶ πρὸς τὴν εἰσφορὰν τοῦ κα ἔτους τῶν κα……οωματα",
+      "align": 12
     },
     {
       "type": "line",
       "n": "57",
       "atf": "τὰς ἐν Προπέλλωι ὑπὲρ ὧν ἀντιλέγει προφερόμενος",
-      "translit": "τὰς ἐν Προπέλλωι ὑπὲρ ὧν ἀντιλέγει προφερόμενος"
+      "translit": "τὰς ἐν Προπέλλωι ὑπὲρ ὧν ἀντιλέγει προφερόμενος",
+      "align": 12
     },
     {
       "type": "line",
       "n": "58",
       "atf": "μήτε ἀπενηνέχθαι μηθὲν ἐκ τοῦ κλήρου εἶναί τε",
-      "translit": "μήτε ἀπενηνέχθαι μηθὲν ἐκ τοῦ κλήρου εἶναί τε"
+      "translit": "μήτε ἀπενηνέχθαι μηθὲν ἐκ τοῦ κλήρου εἶναί τε",
+      "align": 12
     },
     {
       "type": "line",
       "n": "59",
       "atf": "πρὸς Πτολεμαῖον Πτολεμαίου ἑκατοντάρουρον τῶν ἐκ τῆς",
-      "translit": "πρὸς Πτολεμαῖον Πτολεμαίου ἑκατοντάρουρον τῶν ἐκ τῆς"
+      "translit": "πρὸς Πτολεμαῖον Πτολεμαίου ἑκατοντάρουρον τῶν ἐκ τῆς",
+      "align": 13
     },
     {
       "type": "line",
       "n": "60",
       "atf": "αὐτῆς κώμης ρπ γ καὶ διάφορον ἐπιβολῆς με,",
-      "translit": "αὐτῆς κώμης ρπ γ καὶ διάφορον ἐπιβολῆς με,"
+      "translit": "αὐτῆς κώμης ρπ γ καὶ διάφορον ἐπιβολῆς με,",
+      "align": 13
     },
     {
       "type": "line",
       "n": "61",
       "atf": "γίνονται σκε γ, γίνονται σπε 𐅵 δ.",
-      "translit": "γίνονται σκε γ, γίνονται σπε 𐅵 δ."
+      "translit": "γίνονται σκε γ, γίνονται σπε 𐅵 δ.",
+      "align": 13
     },
     {
       "type": "line",
       "n": "62",
       "atf": "ἱππεὺς",
-      "translit": "ἱππεὺς"
+      "translit": "ἱππεὺς",
+      "align": 13
     },
     {
       "type": "line",
       "n": "63",
       "atf": "Πτολεμαῖος ὁ παρὰ Νικάνορος ἄρουραι υ.",
-      "translit": "Πτολεμαῖος ὁ παρὰ Νικάνορος ἄρουραι υ."
+      "translit": "Πτολεμαῖος ὁ παρὰ Νικάνορος ἄρουραι υ.",
+      "align": 14
     },
     {
       "type": "line",
       "n": "64",
       "atf": "παραγράφεται πρὸς τὴν ἐπιγραφὴν τοῦ λα ἔτους ἀπὸ ϙθ ἀρτάβας μδ 𐅵 γ κδ.",
-      "translit": "παραγράφεται πρὸς τὴν ἐπιγραφὴν τοῦ λα ἔτους ἀπὸ ϙθ ἀρτάβας μδ 𐅵 γ κδ."
+      "translit": "παραγράφεται πρὸς τὴν ἐπιγραφὴν τοῦ λα ἔτους ἀπὸ ϙθ ἀρτάβας μδ 𐅵 γ κδ.",
+      "align": 15
     },
     {
       "type": "line",
       "n": "65",
       "atf": "ἱππεὺς",
-      "translit": "ἱππεὺς"
+      "translit": "ἱππεὺς",
+      "align": 16
     },
     {
       "type": "line",
       "n": "66",
       "atf": "Κομανὸς Νίκωνος Ζήνειος ἄρουραι φ.",
-      "translit": "Κομανὸς Νίκωνος Ζήνειος ἄρουραι φ."
+      "translit": "Κομανὸς Νίκωνος Ζήνειος ἄρουραι φ.",
+      "align": 16
     },
     {
       "type": "line",
       "n": "67",
       "atf": "παραγράφεται ἐπιγραφῆς τοῦ λ ἔτους ἀνιππίας κδ 𐅵 γ κδ",
-      "translit": "παραγράφεται ἐπιγραφῆς τοῦ λ ἔτους ἀνιππίας κδ 𐅵 γ κδ"
+      "translit": "παραγράφεται ἐπιγραφῆς τοῦ λ ἔτους ἀνιππίας κδ 𐅵 γ κδ",
+      "align": 17
     },
     {
       "type": "line",
       "n": "68",
       "atf": "καὶ τοῦ κθ ἔτους ἀνιππίας σλγ, γίνονται σνζ 𐅵 γ κδ.",
-      "translit": "καὶ τοῦ κθ ἔτους ἀνιππίας σλγ, γίνονται σνζ 𐅵 γ κδ."
+      "translit": "καὶ τοῦ κθ ἔτους ἀνιππίας σλγ, γίνονται σνζ 𐅵 γ κδ.",
+      "align": 17
     },
     {
       "type": "line",
       "n": "69",
       "atf": "ἱππεὺς",
-      "translit": "ἱππεὺς"
+      "translit": "ἱππεὺς",
+      "align": 17
     },
     {
       "type": "line",
       "n": "70",
       "atf": "Εἰρηναῖος Ἀπολλωνίου Εὐεργέσιος ἄρουραι τλ γενημ τλ.",
-      "translit": "Εἰρηναῖος Ἀπολλωνίου Εὐεργέσιος ἄρουραι τλ γενημ τλ."
+      "translit": "Εἰρηναῖος Ἀπολλωνίου Εὐεργέσιος ἄρουραι τλ γενημ τλ.",
+      "align": 18
     },
     {
       "type": "line",
       "n": "71",
       "atf": "παραγράφεται πρὸς τὸν κατὰ κοινὸν στέφανον τοῦ κδ ἔτους",
-      "translit": "παραγράφεται πρὸς τὸν κατὰ κοινὸν στέφανον τοῦ κδ ἔτους"
+      "translit": "παραγράφεται πρὸς τὸν κατὰ κοινὸν στέφανον τοῦ κδ ἔτους",
+      "align": 18
     },
     {
       "type": "line",
       "n": "72",
       "atf": "πυροῦ ἀρτάβας νη.",
-      "translit": "πυροῦ ἀρτάβας νη."
+      "translit": "πυροῦ ἀρτάβας νη.",
+      "align": 19
     },
     {
       "type": "line",
       "n": "73",
       "atf": "γίνονται … τούτων πυροῦ Αρμθ β.",
-      "translit": "γίνονται … τούτων πυροῦ Αρμθ β."
+      "translit": "γίνονται … τούτων πυροῦ Αρμθ β.",
+      "align": 20
     },
     {
       "type": "line",
       "n": "74",
       "atf": "καὶ συγγενῶν τῶν ὡμολογηκότων καὶ τῶν μὴ κεχειρογραφηκότων ὁμολογίαν",
-      "translit": "καὶ συγγενῶν τῶν ὡμολογηκότων καὶ τῶν μὴ κεχειρογραφηκότων ὁμολογίαν"
+      "translit": "καὶ συγγενῶν τῶν ὡμολογηκότων καὶ τῶν μὴ κεχειρογραφηκότων ὁμολογίαν",
+      "align": 21
     },
     {
       "type": "line",
       "n": "75",
       "atf": "Ἀπολλώνιος Σωσιγένου λβ ἔτους ζ 𐅵 γ ιβ, λα ἔτους νθ 𐅵 δ, γίνονται ξζ β.",
-      "translit": "Ἀπολλώνιος Σωσιγένου λβ ἔτους ζ 𐅵 γ ιβ, λα ἔτους νθ 𐅵 δ, γίνονται ξζ β."
+      "translit": "Ἀπολλώνιος Σωσιγένου λβ ἔτους ζ 𐅵 γ ιβ, λα ἔτους νθ 𐅵 δ, γίνονται ξζ β.",
+      "align": 22
     },
     {
       "type": "line",
       "n": "76",
       "atf": "Πτολεμαῖος Πτολεμαίου λβ ἔτους κδ.",
-      "translit": "Πτολεμαῖος Πτολεμαίου λβ ἔτους κδ."
+      "translit": "Πτολεμαῖος Πτολεμαίου λβ ἔτους κδ.",
+      "align": 23
     },
     {
       "type": "line",
       "n": "77",
       "atf": "πρὸς ταῖς ἕως τοῦ λα ἔτους ϛ ϛ κδ, γίνονται ϛ δ.",
-      "translit": "πρὸς ταῖς ἕως τοῦ λα ἔτους ϛ ϛ κδ, γίνονται ϛ δ."
+      "translit": "πρὸς ταῖς ἕως τοῦ λα ἔτους ϛ ϛ κδ, γίνονται ϛ δ.",
+      "align": 24
     },
     {
       "type": "line",
       "n": "78",
       "atf": "Δημήτριος Φίλωνος λβ ἔτους ζ 𐅵 γ ιβ.",
-      "translit": "Δημήτριος Φίλωνος λβ ἔτους ζ 𐅵 γ ιβ."
+      "translit": "Δημήτριος Φίλωνος λβ ἔτους ζ 𐅵 γ ιβ.",
+      "align": 25
     },
     {
       "type": "line",
       "n": "79",
       "atf": "Θεόβουλος Κλεοδήμου λα ἔτους γ.",
-      "translit": "Θεόβουλος Κλεοδήμου λα ἔτους γ."
+      "translit": "Θεόβουλος Κλεοδήμου λα ἔτους γ.",
+      "align": 26
     },
     {
       "type": "line",
       "n": "80",
       "atf": "……θος Θεοκτήτου λβ ἔτους ια 𐅵 γ ιβ.",
-      "translit": "……θος Θεοκτήτου λβ ἔτους ια 𐅵 γ ιβ."
+      "translit": "……θος Θεοκτήτου λβ ἔτους ια 𐅵 γ ιβ.",
+      "align": 27
     },
     {
       "type": "line",
       "n": "81",
       "atf": "…ομασ…τ… λβ ἔτους ξγ, λα ἔτους ξϛ ιβ, γίνονται ρκθ ιβ.",
-      "translit": "…ομασ…τ… λβ ἔτους ξγ, λα ἔτους ξϛ ιβ, γίνονται ρκθ ιβ."
+      "translit": "…ομασ…τ… λβ ἔτους ξγ, λα ἔτους ξϛ ιβ, γίνονται ρκθ ιβ.",
+      "align": 28
     },
     {
       "type": "line",
       "n": "82",
       "atf": "γίνονται τῆς ὅλης λβ ἔτους ὁμολογίας ϙ 𐅵 δ, λα ἔτους ρλβ 𐅵, γίνονται σκγ δ.",
-      "translit": "γίνονται τῆς ὅλης λβ ἔτους ὁμολογίας ϙ 𐅵 δ, λα ἔτους ρλβ 𐅵, γίνονται σκγ δ."
+      "translit": "γίνονται τῆς ὅλης λβ ἔτους ὁμολογίας ϙ 𐅵 δ, λα ἔτους ρλβ 𐅵, γίνονται σκγ δ.",
+      "align": 29
     },
     {
       "type": "line",
       "n": "83",
       "atf": "ὥστʼ εἶναι …",
-      "translit": "ὥστʼ εἶναι …"
+      "translit": "ὥστʼ εἶναι …",
+      "align": 29
     }
   ],
   "content_lines": 83,
   "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "[...] and the rents due for the 18th and 19th year of the reign of Demetrius, the one who has received the right of inheritance [...] to the royal [...] of which [...] of the logeutic scribes. And for the 19th year Theophantus, the one who has been [...] of the [...] of the [...] from the debts [...] of wheat 340,000 [...] of bronze, the exchange of which is 47,000 talents 5,000 Esn, of isonomous bronze 19,000 talents 2,000 Byi, of iron 10,000 talents. So that in total there are [...] of wheat 340,000 [...] of bronze, the exchange of which is 47,000 talents 5,000 Esn, of isonomous bronze 19,000 talents 2,000 Byi, of iron 10,000 talents. And we have paid additionally [...] of the one referred to by Pan[...] to have been received [...] by Ptolemaios, the royal scribe, in [...] [...] to be handed over [...] [...] the rents from the area around the village [...]",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "And 280 from 500, on account of a levy, from 178 artabae, 3 1/2 of wheat, 128 1/6, for the same wheat 460,000, at Aphme 2 1/2, 1200 bronze, the exchange of which is 52 talents, at Dyx 1000, 231 isonomoi, 10 talents of iron. Out of these 2000 have been measured to Mesore for the year 33 ... 200,000 2,793 1/2, for the years up to the 32nd 2,135 1/4, total 300,000 1,934 1/4, for the ... 300,000 2,192 1/4, total ... 600,000 4,792 1/2. He owes 30,000 1,695 1/2 of wheat, 1200 bronze, the exchange of which is 52 talents, at Dyx 1000, 231 isonomoi, 10 talents of iron. Of these 2 artabae of wheat for the year 33 300,000 3,500, for the epigraphon of the year 33 200,000 2,500, 400 bronze, the exchange of which is 14 talents, 1 isonomus,",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 2,
+      "chunk_count": 6,
+      "loop_flag": true,
+      "hidden": false,
+      "text": "To the period up to the 32nd year, 341,000,000 (plus) 16,000,000 ... of wheat, 47,000 (plus) 5,000,000 (plus) 1,000,000 (plus) 100,000 (plus) 10,000 (plus) 1,000 (plus) 100 (plus) 10 (plus) 1 of bronze, the exchange of which is 47000 (plus) 5000 (plus) 1000",
+      "note": "Machine output was cut at a repetition.",
+      "display_truncated": true,
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
     {
       "chunk_idx": 3,
       "chunk_count": 6,
@@ -558,14 +669,337 @@
       "text": "... to the overseer of the boys in the city ... that he has been sent for by the dioiketes ... because he has received in Alexandria ... and that Ptolemaeus, the royal scribe, has given additional evidence and that the proper amount has been paid by Mel... and Mel... son of Mel... for the 33rd year 2 artabae, which he writes he ought to be credited with in the account of the artabae ... having been sent for by the aforesaid charge ...",
       "note": "",
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 4,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Ptolemaios, son of Ptolemaios, one hundred and forty artabas of the same village 173 1/3 and a differential tax of 45, total 219 1/3, total 219 1/2 1/4. Horseman Ptolemaios, son of Nikanor, 8 arouras. It is registered in the epigone of the 31st year from 99th artabas 44 1/2 1/3 1/24. Horseman Komanos, son of Nikon, Zenian, 20 arouras. It is registered in the epigone of the 30th year for the non-horsemen 24 1/2 1/3 1/24 and for the 29th year for the non-horsemen 31, total 55 1/2 1/3 1/24. Horseman Eirenaios, son of Apollonios, Euergeis, 90 1/3 arouras. It is registered in the crown tax of the 24th year for wheat 58 artabas. Total of these 1,200 2 artabas of wheat. And the agreement of the relatives of those who have agreed and those who have not signed is binding.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 5,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Apollonius son of Sosigenes, 32nd year 7 1/2 1/3 1/12, 31st year 59 1/4 1/2, total 67 1/2. Ptolemaeus son of Ptolemaeus, 32nd year 21. For the years up to the 31st year 6 1/6 1/24, total 6 1/4. Demetrius son of Philo, 32nd year 7 1/2 1/3 1/12. Theobulus son of Cleodemus, 31st year 3. ... son of Theoctetes, 32nd year 11 1/2 1/3 1/12. ... son of ..., 32nd year 63, 31st year 66 1/12, total 129 1/12. Total for the whole 32nd year 9 1/2 1/4, 31st year 111 1/2, total 121 1/4.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "... to the overseer of the boys in the city ... that he has been sent for by the dioiketes ... because he has received in Alexandria ... and that Ptolemaeus, the royal scribe, has given additional evidence and that the proper amount has been paid by Mel... and Mel... son of Mel... for the 33rd year 2 artabae, which he writes he ought to be credited with in the account of the artabae ... having been sent for by the aforesaid charge ...",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "[...] and the rents due for the 18th and 19th year of the reign of Demetrius, the one who has received the right of inheritance [...] to the royal [...] of which [...] of the logeutic scribes.",
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "And for the 19th year Theophantus, the one who has been [...] of the [...] of the [...] from the debts [...] of wheat 340,000 [...] of bronze, the exchange of which is 47,000 talents 5,000 Esn, of isonomous bronze 19,000 talents 2,000 Byi, of iron 10,000 talents.",
+      "lines": [
+        5,
+        6,
+        7
+      ],
+      "cue": 3
+    },
+    {
+      "align": 2,
+      "text": "So that in total there are [...] of wheat 340,000 [...] of bronze, the exchange of which is 47,000 talents 5,000 Esn, of isonomous bronze 19,000 talents 2,000 Byi, of iron 10,000 talents.",
+      "lines": [
+        8,
+        9,
+        10
+      ],
+      "cue": 3
+    },
+    {
+      "align": 3,
+      "text": "And we have paid additionally [...] of the one referred to by Pan[...] to have been received [...] by Ptolemaios, the royal scribe, in [...] [...] to be handed over [...] [...] the rents from the area around the village [...]",
+      "lines": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "cue": 2
+    },
+    {
+      "align": 4,
+      "text": "And 280 from 500, on account of a levy, from 178 artabae, 3 1/2 of wheat, 128 1/6, for the same wheat 460,000, at Aphme 2 1/2, 1200 bronze, the exchange of which is 52 talents, at Dyx 1000, 231 isonomoi, 10 talents of iron.",
+      "lines": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "cue": 5
+    },
+    {
+      "align": 5,
+      "text": "Out of these 2000 have been measured to Mesore for the year 33 ...",
+      "lines": [
+        21,
+        22
+      ],
+      "cue": 5
+    },
+    {
+      "align": 6,
+      "text": "200,000 2,793 1/2, for the years up to the 32nd 2,135 1/4, total 300,000 1,934 1/4, for the ...",
+      "lines": [
+        23
+      ],
+      "cue": 3
+    },
+    {
+      "align": 7,
+      "text": "300,000 2,192 1/4, total ...",
+      "lines": [
+        24
+      ],
+      "cue": 3
+    },
+    {
+      "align": 8,
+      "text": "600,000 4,792 1/2.",
+      "lines": [
+        25
+      ],
+      "cue": 0
+    },
+    {
+      "align": 9,
+      "text": "He owes 30,000 1,695 1/2 of wheat, 1200 bronze, the exchange of which is 52 talents, at Dyx 1000, 231 isonomoi, 10 talents of iron.",
+      "lines": [
+        26,
+        27,
+        28
+      ],
+      "cue": 3
+    },
+    {
+      "align": 10,
+      "text": "Of these 2 artabae of wheat for the year 33 300,000 3,500, for the epigraphon of the year 33 200,000 2,500, 400 bronze, the exchange of which is 14 talents, 1 isonomus,",
+      "lines": [
+        29,
+        30,
+        31
+      ],
+      "cue": 3
+    },
+    {
+      "align": 11,
+      "text": "To the period up to the 32nd year, 341,000,000 (plus) 16,000,000 ... of wheat, 47,000 (plus) 5,000,000 (plus) 1,000,000 (plus) 100,000 (plus) 10,000 (plus) 1,000 (plus) 100 (plus) 10 (plus) 1 of bronze, the exchange of which is 47000 (plus) 5000 (plus) 1000",
+      "lines": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "cue": 3
+    },
+    {
+      "align": 12,
+      "text": "... to the overseer of the boys in the city ... that he has been sent for by the dioiketes ... because he has received in Alexandria ... and that Ptolemaeus, the royal scribe, has given additional evidence and that the proper amount has been paid by Mel... and Mel... son of Mel... for the 33rd year 2 artabae, which he writes he ought to be credited with in the account of the artabae ... having been sent for by the aforesaid charge ...",
+      "lines": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "cue": 5
+    },
+    {
+      "align": 13,
+      "text": "To Ptolemaios, son of Ptolemaios, one hundred and forty artabas of the same village 173 1/3 and a differential tax of 45, total 219 1/3, total 219 1/2 1/4.",
+      "lines": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "cue": 5
+    },
+    {
+      "align": 14,
+      "text": "Horseman Ptolemaios, son of Nikanor, 8 arouras.",
+      "lines": [
+        63
+      ],
+      "cue": 2
+    },
+    {
+      "align": 15,
+      "text": "It is registered in the epigone of the 31st year from 99th artabas 44 1/2 1/3 1/24.",
+      "lines": [
+        64
+      ],
+      "cue": 3
+    },
+    {
+      "align": 16,
+      "text": "Horseman Komanos, son of Nikon, Zenian, 20 arouras.",
+      "lines": [
+        65,
+        66
+      ],
+      "cue": 2
+    },
+    {
+      "align": 17,
+      "text": "It is registered in the epigone of the 30th year for the non-horsemen 24 1/2 1/3 1/24 and for the 29th year for the non-horsemen 31, total 55 1/2 1/3 1/24.",
+      "lines": [
+        67,
+        68,
+        69
+      ],
+      "cue": 3
+    },
+    {
+      "align": 18,
+      "text": "Horseman Eirenaios, son of Apollonios, Euergeis, 90 1/3 arouras.",
+      "lines": [
+        70,
+        71
+      ],
+      "cue": 2
+    },
+    {
+      "align": 19,
+      "text": "It is registered in the crown tax of the 24th year for wheat 58 artabas.",
+      "lines": [
+        72
+      ],
+      "cue": 3
+    },
+    {
+      "align": 20,
+      "text": "Total of these 1,200 2 artabas of wheat.",
+      "lines": [
+        73
+      ],
+      "cue": 0
+    },
+    {
+      "align": 21,
+      "text": "And the agreement of the relatives of those who have agreed and those who have not signed is binding.",
+      "lines": [
+        74
+      ],
+      "cue": 0
+    },
+    {
+      "align": 22,
+      "text": "Apollonius son of Sosigenes, 32nd year 7 1/2 1/3 1/12, 31st year 59 1/4 1/2, total 67 1/2.",
+      "lines": [
+        75
+      ],
+      "cue": 5
+    },
+    {
+      "align": 23,
+      "text": "Ptolemaeus son of Ptolemaeus, 32nd year 21.",
+      "lines": [
+        76
+      ],
+      "cue": 5
+    },
+    {
+      "align": 24,
+      "text": "For the years up to the 31st year 6 1/6 1/24, total 6 1/4.",
+      "lines": [
+        77
+      ],
+      "cue": 3
+    },
+    {
+      "align": 25,
+      "text": "Demetrius son of Philo, 32nd year 7 1/2 1/3 1/12.",
+      "lines": [
+        78
+      ],
+      "cue": 5
+    },
+    {
+      "align": 26,
+      "text": "Theobulus son of Cleodemus, 31st year 3.",
+      "lines": [
+        79
+      ],
+      "cue": 5
+    },
+    {
+      "align": 27,
+      "text": "... son of Theoctetes, 32nd year 11 1/2 1/3 1/12.",
+      "lines": [
+        80
+      ],
+      "cue": 3
+    },
+    {
+      "align": 28,
+      "text": "... son of ..., 32nd year 63, 31st year 66 1/12, total 129 1/12.",
+      "lines": [
+        81
+      ],
+      "cue": 3
+    },
+    {
+      "align": 29,
+      "text": "Total for the whole 32nd year 9 1/2 1/4, 31st year 111 1/2, total 121 1/4.",
+      "lines": [
+        82,
+        83
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 6,
+    "chunk_count": 6,
+    "groups": 30,
+    "cue_groups": 27,
+    "mean_greek_lines_per_group": 2.77,
+    "lines_aligned": 83,
+    "line_count": 83
+  },
+  "english": "[...] and the rents due for the 18th and 19th year of the reign of Demetrius, the one who has received the right of inheritance [...] to the royal [...] of which [...] of the logeutic scribes. And for the 19th year Theophantus, the one who has been [...] of the [...] of the [...] from the debts [...] of wheat 340,000 [...] of bronze, the exchange of which is 47,000 talents 5,000 Esn, of isonomous bronze 19,000 talents 2,000 Byi, of iron 10,000 talents. So that in total there are [...] of wheat 340,000 [...] of bronze, the exchange of which is 47,000 talents 5,000 Esn, of isonomous bronze 19,000 talents 2,000 Byi, of iron 10,000 talents. And we have paid additionally [...] of the one referred to by Pan[...] to have been received [...] by Ptolemaios, the royal scribe, in [...] [...] to be handed over [...] [...] the rents from the area around the village [...] And 280 from 500, on account of a levy, from 178 artabae, 3 1/2 of wheat, 128 1/6, for the same wheat 460,000, at Aphme 2 1/2, 1200 bronze, the exchange of which is 52 talents, at Dyx 1000, 231 isonomoi, 10 talents of iron. Out of these 2000 have been measured to Mesore for the year 33 ... 200,000 2,793 1/2, for the years up to the 32nd 2,135 1/4, total 300,000 1,934 1/4, for the ... 300,000 2,192 1/4, total ... 600,000 4,792 1/2. He owes 30,000 1,695 1/2 of wheat, 1200 bronze, the exchange of which is 52 talents, at Dyx 1000, 231 isonomoi, 10 talents of iron. Of these 2 artabae of wheat for the year 33 300,000 3,500, for the epigraphon of the year 33 200,000 2,500, 400 bronze, the exchange of which is 14 talents, 1 isonomus, To the period up to the 32nd year, 341,000,000 (plus) 16,000,000 ... of wheat, 47,000 (plus) 5,000,000 (plus) 1,000,000 (plus) 100,000 (plus) 10,000 (plus) 1,000 (plus) 100 (plus) 10 (plus) 1 of bronze, the exchange of which is 47000 (plus) 5000 (plus) 1000 ... to the overseer of the boys in the city ... that he has been sent for by the dioiketes ... because he has received in Alexandria ... and that Ptolemaeus, the royal scribe, has given additional evidence and that the proper amount has been paid by Mel... and Mel... son of Mel... for the 33rd year 2 artabae, which he writes he ought to be credited with in the account of the artabae ... having been sent for by the aforesaid charge ... To Ptolemaios, son of Ptolemaios, one hundred and forty artabas of the same village 173 1/3 and a differential tax of 45, total 219 1/3, total 219 1/2 1/4. Horseman Ptolemaios, son of Nikanor, 8 arouras. It is registered in the epigone of the 31st year from 99th artabas 44 1/2 1/3 1/24. Horseman Komanos, son of Nikon, Zenian, 20 arouras. It is registered in the epigone of the 30th year for the non-horsemen 24 1/2 1/3 1/24 and for the 29th year for the non-horsemen 31, total 55 1/2 1/3 1/24. Horseman Eirenaios, son of Apollonios, Euergeis, 90 1/3 arouras. It is registered in the crown tax of the 24th year for wheat 58 artabas. Total of these 1,200 2 artabas of wheat. And the agreement of the relatives of those who have agreed and those who have not signed is binding. Apollonius son of Sosigenes, 32nd year 7 1/2 1/3 1/12, 31st year 59 1/4 1/2, total 67 1/2. Ptolemaeus son of Ptolemaeus, 32nd year 21. For the years up to the 31st year 6 1/6 1/24, total 6 1/4. Demetrius son of Philo, 32nd year 7 1/2 1/3 1/12. Theobulus son of Cleodemus, 31st year 3. ... son of Theoctetes, 32nd year 11 1/2 1/3 1/12. ... son of ..., 32nd year 63, 31st year 66 1/12, total 129 1/12. Total for the whole 32nd year 9 1/2 1/4, 31st year 111 1/2, total 121 1/4.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-  "chunks_present": 1,
+  "chunks_present": 6,
   "chunk_count": 6,
-  "chunks_missing": 5,
+  "chunks_missing": 0,
   "has_machine_draft": true,
   "translation_meta": {
     "model": "Unread Atlas Greek LoRA v1",

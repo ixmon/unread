@@ -289,7 +289,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -302,16 +302,36 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "To king Ptolemaios and queen Cleopatra, his sister, gods Philometors, greetings."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "From Ptolemaios, son of Glaucias, Macedonian, who is detained in the Great Serapeum of Astarte for ten years, not having been released from the prison, in which I have been detained up to this day."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006",
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "On the 16th of Thoth, Ptolemaios, who is in charge through the chief police officer in the Anoubieum, and Amosius, who has received the police officers from the high priest, entered the Great Serapeum of Astarte, in which I am detained, as I have said, up to this point."
+            },
+            {
+              "refs": [
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "Those who say that there are weapons in the place and who have searched the whole place and have found nothing of the police"
+            },
+            {
+              "refs": [
                 "l0011",
                 "l0012",
                 "l0013",
@@ -319,26 +339,61 @@
                 "l0015",
                 "l0016",
                 "l0017",
-                "l0018",
-                "l0019",
+                "l0018"
+              ],
+              "text": "Amosis, the son of the high priest, with Imouthes, the son of the overseer of the pastophoroi, and Harendotes, the son of Katytus, and Harendotes, the son of Nichthnibis, and Erbellestes, the son of Harimouthes, and Psenchonsis, the son of Amosis, came to me in the evening of the same day, and having forced me, and having plundered the temple, carried off all that had been plundered, and sealed up the rest, and on the seventeenth of the same month, in the morning, carried off the rest of what had been sealed up, and besides this, plundered the deposits of the other keepers."
+            },
+            {
+              "refs": [
+                "l0019"
+              ],
+              "text": "And when Harmas, the son of a certain man, perceived this, he came to me and said:"
+            },
+            {
+              "refs": [
                 "l0020",
-                "l0021",
+                "l0021"
+              ],
+              "text": "Amosis, however, entered the temple of the goddess in the night and broke the image so that it was in danger of being destroyed."
+            },
+            {
+              "refs": [
                 "l0022",
                 "l0023",
-                "l0024",
+                "l0024"
+              ],
+              "text": "When Amosis returned with Harimouthus, the son of the epistates, and entered the temple and found a bronze basin belonging to the goddess, he took it and carried it out."
+            },
+            {
+              "refs": [
                 "l0025",
                 "l0026",
                 "l0027",
-                "l0028",
+                "l0028"
+              ],
+              "text": "In addition, Pabelphis, son of Petarendotis, and Nichthnibis, son of Imouthes, and not of the astoches, entered and searched the place and found nothing useful, but found some leaden cups, nevertheless,"
+            },
+            {
+              "refs": [
                 "l0029",
                 "l0030",
-                "l0031",
+                "l0031"
+              ],
+              "text": "When we asked them why they had come, they replied that they had come to give security and had been sent by Psoulis, the overseer of the carriers, and handed over the cups to Cephalas, the doorkeeper."
+            },
+            {
+              "refs": [
                 "l0032",
                 "l0033",
                 "l0034",
                 "l0035",
                 "l0036",
-                "l0037",
+                "l0037"
+              ],
+              "text": "Therefore I beg you, O king, not to overlook me, who am being unjustly besieged, insulted and ill-treated by the aforesaid, but if it seems good to you, to appoint Demetrios, son of Sosus, Cretan, to defend me, because I am unable to defend myself, and to appoint the aforesaid, so that they may give me justice at your hands."
+            },
+            {
+              "refs": [
                 "l0038",
                 "l0039"
               ],
@@ -346,7 +401,7 @@
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 5,
             "total": 5
           }
         }
@@ -365,7 +420,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "6252c4e72004cadb12c9f9fefd570d18256b927c363f72b5680903b7975aad1e",
+      "sha256": "666f2bf44d61c39256e1a08aca5f68b5ef7d8ab6e73392b2f19ce187e6a8aea7",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

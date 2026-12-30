@@ -184,7 +184,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -197,9 +197,24 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
-                "l0003",
+                "l0001"
+              ],
+              "text": "Year [x]."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "I, Philotoras, son of [NN], [x] years old, farmer, from the village of [NN], [x]th [cleruchy], [x]th [village], [x]th [metropolis], [x]th [nomes], swear by the king [x]."
+            },
+            {
+              "refs": [
+                "l0003"
+              ],
+              "text": "I and my ancestors and Sarapis and Isis and all the other gods and goddesses."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
                 "l0006",
@@ -208,7 +223,12 @@
                 "l0009",
                 "l0010",
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "I, the son of the son of Mak[edon], one of the katoikoi horsemen, to the son of the son of [NN], one of the katoikoi horsemen, will remain and do to you and your associates all that is written in the contract which I have made for you through the same agoranomus together with this deed, [x], in which I transfer to you the garden which belongs to me about [x] in size, [x] in which there are palm trees, [x], whose boundaries are shown in the contract, in return for which you have used for the crowns and other royal dues in accordance with the oikonomia of [x] and I will not make any additional contract or do any mischief or anything else."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
                 "l0015",
@@ -220,7 +240,7 @@
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -239,7 +259,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "c51d4e0b1e5be2af95b850432c3247f3b02b83d771b48cb076d51e2a261075f1",
+      "sha256": "cde66bd401a3867fb63b3d029491b87bd0f4b9d39f3f17273b30af22f34b0e94",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

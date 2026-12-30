@@ -224,7 +224,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -239,16 +239,36 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "To Sarapion, one of the successors and assistant, from Tha[us and Tha]u[es], twins, serving in the office of the Great Sarapion at Memphis."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
                 "l0006",
-                "l0007",
+                "l0007"
+              ],
+              "text": "In many ways you have been a burden to us, because of which you have piety towards the divine. Some of our receipts have been taken away for the pay we receive, and some still because of the expenses of the subordinates."
+            },
+            {
+              "refs": [
                 "l0008",
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "You have been given a list and a copy by Mennides, the overseer, for the oil of sesame for the 20th year, in accordance with the contract you have made."
+            },
+            {
+              "refs": [
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "So that the scribes from us do not know what is referred to in the contracts, unless Mennides makes it clear, therefore, the scribes who wrote the list,"
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
                 "l0015",
@@ -261,14 +281,19 @@
                 "l0022",
                 "l0023",
                 "l0024",
-                "l0025",
+                "l0025"
+              ],
+              "text": "As the case is, and as the child of Apollonius, who is also your partner, is in our hands in the temple, being unmanageable and unable to take care of himself, we remind you of this opportunely, and as we have no other means of communication except the scribae’s route, except that we are being destroyed, which is not a reasonable way of doing business, we beg you to impose a fine on us, in whatever way it suits you, that we may not trouble you about the same thing."
+            },
+            {
+              "refs": [
                 "l0026"
               ],
-              "text": "As the case is, and as the child of Apollonius, who is also your partner, is in our hands in the temple, being unmanageable and unable to take care of himself, we remind you of this opportunely, and as we have no other means of communication except the scribae’s route, except that we are being destroyed, which is not a reasonable way of doing business, we beg you to impose a fine on us, in whatever way it suits you, that we may not trouble you about the same thing. Farewell."
+              "text": "Farewell."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -287,7 +312,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "cf1eba846d526cac1a56d975fbfe0c4c84b8e67501dfe8b7ab1ad6eb08da34dd",
+      "sha256": "3cbee02b6a7cc711a727c899bf98cfeb2b2afa652c5b4661d378188c64eaf119",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

@@ -53,37 +53,43 @@
       "type": "line",
       "n": "1",
       "atf": "Διονύσιος ὁ πρὸς",
-      "translit": "Διονύσιος ὁ πρὸς"
+      "translit": "Διονύσιος ὁ πρὸς",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "τῆι τετάρτηι σιτοποιῶν",
-      "translit": "τῆι τετάρτηι σιτοποιῶν"
+      "translit": "τῆι τετάρτηι σιτοποιῶν",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "Ἀφρῆτι χαίρειν. ἀπέ",
-      "translit": "Ἀφρῆτι χαίρειν. ἀπέ"
+      "translit": "Ἀφρῆτι χαίρειν. ἀπέ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "χω παρὰ σοῦ τὴν συν",
-      "translit": "χω παρὰ σοῦ τὴν συν"
+      "translit": "χω παρὰ σοῦ τὴν συν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "ταξειν τοῦ Φαῶφι.",
-      "translit": "ταξειν τοῦ Φαῶφι."
+      "translit": "ταξειν τοῦ Φαῶφι.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "ἔτους δ Φαῶφι …",
-      "translit": "ἔτους δ Φαῶφι …"
+      "translit": "ἔτους δ Φαῶφι …",
+      "align": 2
     }
   ],
   "content_lines": 6,
@@ -98,6 +104,45 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Dionysios, the sitopoion of the fourth, to Aphres, greetings.",
+      "lines": [
+        1,
+        2,
+        3
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "I have received from you the tax for Phaophi.",
+      "lines": [
+        4,
+        5
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "Year 4 Phaophi …",
+      "lines": [
+        6
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 3,
+    "mean_greek_lines_per_group": 2.0,
+    "lines_aligned": 6,
+    "line_count": 6
+  },
   "english": "Dionysios, the sitopoion of the fourth, to Aphres, greetings. I have received from you the tax for Phaophi. Year 4 Phaophi …",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

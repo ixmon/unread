@@ -2964,7 +2964,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -2977,8 +2977,18 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "... son of Onuphis ..."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "Petosiris, son of Herieus ..."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
@@ -2987,13 +2997,28 @@
                 "l0008",
                 "l0009",
                 "l0010",
-                "l0011",
+                "l0011"
+              ],
+              "text": "Nempnophris, wife ... total 2, of whom 1 ... bakers: Pasis ..."
+            },
+            {
+              "refs": [
                 "l0012",
                 "l0013",
-                "l0014",
+                "l0014"
+              ],
+              "text": "Terous, foster-child ..."
+            },
+            {
+              "refs": [
                 "l0015",
                 "l0016",
-                "l0017",
+                "l0017"
+              ],
+              "text": "Petosiris, son of Pasis ..."
+            },
+            {
+              "refs": [
                 "l0018",
                 "l0019",
                 "l0020",
@@ -3003,9 +3028,19 @@
                 "l0024",
                 "l0025",
                 "l0026",
-                "l0027",
+                "l0027"
+              ],
+              "text": "Tetosiris, wife ... total 4, of whom 2 ... floor-carpenters: Petosiris ..."
+            },
+            {
+              "refs": [
                 "l0028",
-                "l0029",
+                "l0029"
+              ],
+              "text": "Thethosiris,"
+            },
+            {
+              "refs": [
                 "l0030",
                 "l0031",
                 "l0032",
@@ -3023,7 +3058,12 @@
                 "l0044",
                 "l0045",
                 "l0046",
-                "l0047",
+                "l0047"
+              ],
+              "text": "... son of Bello ... wife ... daughter of Petesouchus ... son of ... grandson of Novonych ... brother ... son ... wife ... total 6 of whom 4 ... son of Horus ... daughter of Sentotoes ... son ... daughter of Sentotoes ... little son ... wife ... sister ... total 7 of whom 3 ... son ... daughter ... total 3 of whom 1 ... total 16 of whom 8 are males, 8 females, 8 slaves."
+            },
+            {
+              "refs": [
                 "l0048",
                 "l0049",
                 "l0050",
@@ -3036,13 +3076,23 @@
                 "l0057",
                 "l0058",
                 "l0059",
-                "l0060",
+                "l0060"
+              ],
+              "text": "... son ... daughter ... mother ... daughter of Bello ... wife ... son of Pasis ... daughter of Kos ... daughter ... son of Petemis ... daughter of Thalus ... son of Imouthes ... daughter ... total 12 of whom 6 are males, 6 shepherds."
+            },
+            {
+              "refs": [
                 "l0061",
                 "l0062",
                 "l0063",
                 "l0064",
                 "l0065",
-                "l0066",
+                "l0066"
+              ],
+              "text": "... son ... daughter ... mother ... daughter of Bello ... wife ... total 16 of whom 8 are males, 8 females, 8 slaves."
+            },
+            {
+              "refs": [
                 "l0067",
                 "l0068",
                 "l0069",
@@ -3079,18 +3129,43 @@
                 "l0100",
                 "l0101",
                 "l0102",
-                "l0103",
+                "l0103"
+              ],
+              "text": "[List of persons]"
+            },
+            {
+              "refs": [
                 "l0104",
                 "l0105",
-                "l0106",
+                "l0106"
+              ],
+              "text": "Tharmouthis, wife, 2, of whom 1 ..."
+            },
+            {
+              "refs": [
                 "l0107",
-                "l0108",
+                "l0108"
+              ],
+              "text": "Ar- ... Petemounis ..."
+            },
+            {
+              "refs": [
                 "l0109",
                 "l0110",
                 "l0111",
-                "l0112",
+                "l0112"
+              ],
+              "text": "Herieus, wife ... Thotomous, son of Petosiris ..."
+            },
+            {
+              "refs": [
                 "l0113",
-                "l0114",
+                "l0114"
+              ],
+              "text": "Otetlithis, wife ..."
+            },
+            {
+              "refs": [
                 "l0115",
                 "l0116",
                 "l0117",
@@ -3102,32 +3177,77 @@
                 "l0123",
                 "l0124",
                 "l0125",
-                "l0126",
+                "l0126"
+              ],
+              "text": "Harmais, son of Acoes ... Smitis, wife of Akes ... Senesis, son of Amenneus ..."
+            },
+            {
+              "refs": [
                 "l0127",
                 "l0128",
                 "l0129",
-                "l0130",
+                "l0130"
+              ],
+              "text": "Eptaphanoup ... Pha ..."
+            },
+            {
+              "refs": [
                 "l0131",
                 "l0132",
                 "l0133",
-                "l0134",
+                "l0134"
+              ],
+              "text": "Senesis, wife ..."
+            },
+            {
+              "refs": [
                 "l0135",
                 "l0136",
                 "l0137",
-                "l0138",
+                "l0138"
+              ],
+              "text": "Horos, son ... Pnepheros, son of Pet ..."
+            },
+            {
+              "refs": [
                 "l0139",
-                "l0140",
+                "l0140"
+              ],
+              "text": "Takeryis, wife ..."
+            },
+            {
+              "refs": [
                 "l0141",
                 "l0142",
                 "l0143",
                 "l0144",
-                "l0145",
+                "l0145"
+              ],
+              "text": "Sesenes, daughter ... Marres, son ..."
+            },
+            {
+              "refs": [
                 "l0146",
                 "l0147",
                 "l0148",
-                "l0149",
-                "l0150",
-                "l0151",
+                "l0149"
+              ],
+              "text": "Epimenis, son of Thamoous ..."
+            },
+            {
+              "refs": [
+                "l0150"
+              ],
+              "text": "K ..."
+            },
+            {
+              "refs": [
+                "l0151"
+              ],
+              "text": "Thasus ..."
+            },
+            {
+              "refs": [
                 "l0152",
                 "l0153",
                 "l0154",
@@ -3165,24 +3285,49 @@
                 "l0186",
                 "l0187",
                 "l0188",
-                "l0189",
+                "l0189"
+              ],
+              "text": "... wife ... son"
+            },
+            {
+              "refs": [
                 "l0190",
                 "l0191",
                 "l0192",
                 "l0193",
                 "l0194",
                 "l0195",
-                "l0196",
+                "l0196"
+              ],
+              "text": "Harphonis, mother, 2 female. Smitis, son of Pachos."
+            },
+            {
+              "refs": [
                 "l0197",
-                "l0198",
+                "l0198"
+              ],
+              "text": "Tethous, wife."
+            },
+            {
+              "refs": [
                 "l0199",
                 "l0200",
                 "l0201",
-                "l0202",
+                "l0202"
+              ],
+              "text": "Atibis, son of Paamis."
+            },
+            {
+              "refs": [
                 "l0203",
                 "l0204",
                 "l0205",
-                "l0206",
+                "l0206"
+              ],
+              "text": "Tanaeibis, wife, 4, of whom 2."
+            },
+            {
+              "refs": [
                 "l0207",
                 "l0208",
                 "l0209",
@@ -3204,10 +3349,20 @@
                 "l0225",
                 "l0226",
                 "l0227",
-                "l0228",
+                "l0228"
+              ],
+              "text": "Tanoupis, son of Paosiris. Taonsis, son of Onnophris. Cheser- - - . Nempnophris, wife, - - - . Thortataios, son of Pse- - - . Thasis, wife,"
+            },
+            {
+              "refs": [
                 "l0229",
                 "l0230",
-                "l0231",
+                "l0231"
+              ],
+              "text": "... of Teos ..."
+            },
+            {
+              "refs": [
                 "l0232",
                 "l0233",
                 "l0234",
@@ -3243,7 +3398,12 @@
                 "l0264",
                 "l0265",
                 "l0266",
-                "l0267",
+                "l0267"
+              ],
+              "text": "osiris, a woman, total 3, of whom 1 ...armonthis, son of Pto, ... ...thous, wife of Thalos, total 2,"
+            },
+            {
+              "refs": [
                 "l0268",
                 "l0269",
                 "l0270",
@@ -3281,19 +3441,39 @@
                 "l0302",
                 "l0303",
                 "l0304",
-                "l0305",
+                "l0305"
+              ],
+              "text": "... woman ... total 3 of whom 1 ... man ... total 2"
+            },
+            {
+              "refs": [
                 "l0306",
                 "l0307",
                 "l0308",
                 "l0309",
                 "l0310",
                 "l0311",
-                "l0312",
-                "l0313",
+                "l0312"
+              ],
+              "text": "Taamis his wife, 2, of whom 1;"
+            },
+            {
+              "refs": [
+                "l0313"
+              ],
+              "text": "...;"
+            },
+            {
+              "refs": [
                 "l0314",
                 "l0315",
                 "l0316",
-                "l0317",
+                "l0317"
+              ],
+              "text": "Thieithis his wife;"
+            },
+            {
+              "refs": [
                 "l0318",
                 "l0319",
                 "l0320",
@@ -3301,14 +3481,29 @@
                 "l0322",
                 "l0323",
                 "l0324",
-                "l0325",
+                "l0325"
+              ],
+              "text": "Thabos his wife; Horos his son;"
+            },
+            {
+              "refs": [
                 "l0326",
                 "l0327",
                 "l0328",
-                "l0329",
+                "l0329"
+              ],
+              "text": "Thathousis his wife;"
+            },
+            {
+              "refs": [
                 "l0330",
                 "l0331",
-                "l0332",
+                "l0332"
+              ],
+              "text": "Petosiris his son;"
+            },
+            {
+              "refs": [
                 "l0333",
                 "l0334",
                 "l0335",
@@ -3317,8 +3512,18 @@
                 "l0338",
                 "l0339",
                 "l0340",
-                "l0341",
-                "l0342",
+                "l0341"
+              ],
+              "text": "Thaues his wife, 6, of whom 3; ...;"
+            },
+            {
+              "refs": [
+                "l0342"
+              ],
+              "text": "Parmiou,"
+            },
+            {
+              "refs": [
                 "l0343",
                 "l0344",
                 "l0345",
@@ -3369,11 +3574,26 @@
                 "l0390",
                 "l0391",
                 "l0392",
-                "l0393",
-                "l0394",
+                "l0393"
+              ],
+              "text": "... wife of Tathous ..."
+            },
+            {
+              "refs": [
+                "l0394"
+              ],
+              "text": "... wife of K..."
+            },
+            {
+              "refs": [
                 "l0395",
                 "l0396",
-                "l0397",
+                "l0397"
+              ],
+              "text": "... daughter of Pathys ..."
+            },
+            {
+              "refs": [
                 "l0398",
                 "l0399",
                 "l0400",
@@ -3385,7 +3605,12 @@
                 "l0406",
                 "l0407",
                 "l0408",
-                "l0409",
+                "l0409"
+              ],
+              "text": "... wife ... total ... ... wife of Herieus ... ... son of Orsenouphis ..."
+            },
+            {
+              "refs": [
                 "l0410",
                 "l0411",
                 "l0412",
@@ -3397,11 +3622,26 @@
                 "l0418",
                 "l0419",
                 "l0420",
-                "l0421",
+                "l0421"
+              ],
+              "text": "... wife ... total 5 of whom 3 ... son of Theos ... ... daughter of Genotos ... total 6 of whom 4 ..."
+            },
+            {
+              "refs": [
                 "l0422",
-                "l0423",
+                "l0423"
+              ],
+              "text": "... son of"
+            },
+            {
+              "refs": [
                 "l0424",
-                "l0425",
+                "l0425"
+              ],
+              "text": "... total 8, of whom ..."
+            },
+            {
+              "refs": [
                 "l0426",
                 "l0427",
                 "l0428",
@@ -3415,31 +3655,76 @@
                 "l0436",
                 "l0437",
                 "l0438",
-                "l0439",
-                "l0440",
+                "l0439"
+              ],
+              "text": "Psenesis, son of Pasis ... total 2 ... Semthis, son of Thoortais ... total ..."
+            },
+            {
+              "refs": [
+                "l0440"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
                 "l0441",
                 "l0442",
                 "l0443",
-                "l0444",
+                "l0444"
+              ],
+              "text": "... total 5, of whom ... ..."
+            },
+            {
+              "refs": [
                 "l0445",
-                "l0446",
-                "l0447",
+                "l0446"
+              ],
+              "text": "... total ..."
+            },
+            {
+              "refs": [
+                "l0447"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
                 "l0448",
                 "l0449",
                 "l0450",
-                "l0451",
+                "l0451"
+              ],
+              "text": "... total 2, of whom ... ..."
+            },
+            {
+              "refs": [
                 "l0452",
                 "l0453",
                 "l0454",
                 "l0455",
                 "l0456",
-                "l0457",
+                "l0457"
+              ],
+              "text": "... total 10, of whom 5 ... ... total 3, of whom 1 ..."
+            },
+            {
+              "refs": [
                 "l0458",
                 "l0459",
                 "l0460",
                 "l0461",
-                "l0462",
-                "l0463",
+                "l0462"
+              ],
+              "text": "... total 5, of whom 2 ... total 8, of whom 4 ... total 2,"
+            },
+            {
+              "refs": [
+                "l0463"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
                 "l0464",
                 "l0465",
                 "l0466",
@@ -3469,8 +3754,18 @@
                 "l0490",
                 "l0491",
                 "l0492",
-                "l0493",
-                "l0494",
+                "l0493"
+              ],
+              "text": "Sme...is, wife of Harmaios ... Thabis, wife ..."
+            },
+            {
+              "refs": [
+                "l0494"
+              ],
+              "text": "Bakers:"
+            },
+            {
+              "refs": [
                 "l0495",
                 "l0496",
                 "l0497",
@@ -3510,7 +3805,12 @@
                 "l0531",
                 "l0532",
                 "l0533",
-                "l0534",
+                "l0534"
+              ],
+              "text": "Taes’ wife, total 4, of which 2 … Teos’ wife, total …, of which … Pachr … Tha …s’ wife … Horos … Tet …oros, total 4, of which 2 … Phaues’ brother … Taes’is’ wife, total 2, of which 1 … Pae … Horos … Pae …"
+            },
+            {
+              "refs": [
                 "l0535",
                 "l0536",
                 "l0537",
@@ -3552,11 +3852,11 @@
                 "l0573",
                 "l0574"
               ],
-              "text": "[List of persons]"
+              "text": "..."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 15,
             "total": 15
           }
         }
@@ -3575,7 +3875,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "fca4aa4e66814704899bab332e4f0419730fd2c3b601c2d09bf7c0c5c9cd3c0d",
+      "sha256": "ac10fe656aac1ff022984db24fbc816d9c93887c407f44f7608be85cc9c8520e",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

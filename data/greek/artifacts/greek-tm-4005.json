@@ -354,7 +354,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -374,13 +374,23 @@
                 "l0005",
                 "l0006",
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "Year 10, Hathyr … Dionysios, son of Dion, Persian of the epigone, son of Petenoupeis, son of Horos, of the village of Thmoinaousiris, acknowledges that he has leased from Dionysios …, son of those in the enclosure, 30 arouras of land, …, for the harvest of the 10th year, at a rent of 3 artabas per aroura."
+            },
+            {
+              "refs": [
                 "l0009",
                 "l0010",
                 "l0011",
                 "l0012",
                 "l0013",
-                "l0014",
+                "l0014"
+              ],
+              "text": "Dionysios has 12 artabas of wheat seed, including the cost, which he will repay together with the rent when he has rested 2 arouras, of which 1 aroura is for the threshing floor and 1 aroura …"
+            },
+            {
+              "refs": [
                 "l0015",
                 "l0016",
                 "l0017",
@@ -391,21 +401,46 @@
                 "l0022",
                 "l0023",
                 "l0024",
-                "l0025",
+                "l0025"
+              ],
+              "text": "Dionysius son of Aron, Persian of the epigone of Petenoupe son of Horos, of the village of Thmoinaousiris, acknowledges that he has leased from the land which he himself owns to Dionysius son of …, of the village of the Perihamma, thirty ten arouras of arouras in the perihamma, for the sowing of the tenth year, at a rent of three artabas of wheat per aroura, on condition that Dionysius shall provide the seed of wheat, twelve artabas in all, with extras, which he shall pay together with the rent, on condition that he shall have two arouras free, one of which is sown with phacoi and one with araki, as Dionysius himself received them."
+            },
+            {
+              "refs": [
                 "l0026",
                 "l0027",
                 "l0028",
-                "l0029",
+                "l0029"
+              ],
+              "text": "If Dionysios leaves out any arouras or fails to sow, he shall pay for it at the rate of 10 artabas of wheat, and if he fails to pay, he shall pay 5 artabas of wheat apart from the rent."
+            },
+            {
+              "refs": [
                 "l0030",
                 "l0031",
                 "l0032",
                 "l0033",
-                "l0034",
+                "l0034"
+              ],
+              "text": "Petenoupis shall guarantee to Dionysios … the land free from the royal dues … and he shall reap the rent … and all … to his own account."
+            },
+            {
+              "refs": [
                 "l0035",
                 "l0036",
                 "l0037",
-                "l0038",
-                "l0039",
+                "l0038"
+              ],
+              "text": "If he fails to pay, Petenoupis shall … Dionysios shall pay to Petenoupis on the spot a penalty of 20 talents of bronze money and the same amount to the royal treasury."
+            },
+            {
+              "refs": [
+                "l0039"
+              ],
+              "text": "And … of this lease … as written …"
+            },
+            {
+              "refs": [
                 "l0040",
                 "l0041",
                 "l0042",
@@ -420,11 +455,11 @@
                 "l0051",
                 "l0052"
               ],
-              "text": "If Dionysios leaves out any arouras or fails to sow, he shall pay for it at the rate of 10 artabas of wheat, and if he fails to pay, he shall pay 5 artabas of wheat apart from the rent. Petenoupis shall guarantee to Dionysios … the land free from the royal dues … and he shall reap the rent … and all … to his own account. If he fails to pay, Petenoupis shall … Dionysios shall pay to Petenoupis on the spot a penalty of 20 talents of bronze money and the same amount to the royal treasury. And … of this lease … as written …"
+              "text": "Dionysios son of Petenoupe shall deliver the rent and the seed in the month of Payni of the same tenth year, new wheat, wheat of the threshing-floor, pure, and … by the measure of the bronze …, …, … of the rent and seed … of the bronze …, if more … …"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 4,
             "total": 4
           }
         }
@@ -443,7 +478,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "8e907f0ef9b06aa6662a184b2539ff42b49e1e067d79769d00929d5e5540c4ae",
+      "sha256": "0b293e9cc5c6ae8d15d4fc1496ccd53a60a392cd8039a557e114274863277db5",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

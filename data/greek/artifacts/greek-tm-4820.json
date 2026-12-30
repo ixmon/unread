@@ -264,7 +264,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -279,46 +279,12 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
-                "l0004",
-                "l0005",
-                "l0006",
-                "l0007",
-                "l0008",
-                "l0009",
-                "l0010",
-                "l0011",
-                "l0012",
-                "l0013",
-                "l0014",
-                "l0015",
-                "l0016",
-                "l0017",
-                "l0018",
-                "l0019",
-                "l0020",
-                "l0021",
-                "l0022",
-                "l0023",
-                "l0024",
-                "l0025",
-                "l0026",
-                "l0027",
-                "l0028",
-                "l0029",
-                "l0030",
-                "l0031",
-                "l0032",
-                "l0033",
-                "l0034"
+                "l0003"
               ],
-              "text": "Year ten, month Dios, Thoth, the twenty second, in the city of Herakleus, above Memphis. We swear by the king Ptolemaios and the queen Cleopatra also called Tryphaena, the gods Philopator and Philadelphus and the goddess Philometor and the god Soter and the goddess Euergetis and the god Euergetes and the god Neon Philopator and the goddess Eupator and the gods Epiphaneis and the gods Philopator and the gods Euergetes and the gods Adelphoi and the gods Soteres and Sarapis and Isis and all the other gods and goddesses."
+              "text": "Year ten, month Dios, Thoth, the twenty second, in the city of Herakleus, above Memphis."
             },
             {
               "refs": [
-                "l0001",
-                "l0002",
-                "l0003",
                 "l0004",
                 "l0005",
                 "l0006",
@@ -327,7 +293,12 @@
                 "l0009",
                 "l0010",
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "We swear by the king Ptolemaios and the queen Cleopatra also called Tryphaena, the gods Philopator and Philadelphus and the goddess Philometor and the god Soter and the goddess Euergetis and the god Euergetes and the god Neon Philopator and the goddess Eupator and the gods Epiphaneis and the gods Philopator and the gods Euergetes and the gods Adelphoi and the gods Soteres and Sarapis and Isis and all the other gods and goddesses."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
                 "l0015",
@@ -340,7 +311,12 @@
                 "l0022",
                 "l0023",
                 "l0024",
-                "l0025",
+                "l0025"
+              ],
+              "text": "that you and your associates will do and perform all the things according to the contract written with you by the same agoranomus, which is referred to in this deed, in which we mutually agreed that Chaeremon, son of the aforementioned, about the … of the places …, is willing to the transfer, and the other is willing to the transfer and all that is indicated in the contract, and that he will not make any supplementary contract or do any fraud in accordance with the contract or in accordance with the things written in this deed, and that no lawsuit or trial will be brought against us by you or your associates against any official,"
+            },
+            {
+              "refs": [
                 "l0026",
                 "l0027",
                 "l0028",
@@ -355,7 +331,7 @@
             }
           ],
           "coverage": {
-            "translated": 2,
+            "translated": 3,
             "total": 3
           }
         }
@@ -374,7 +350,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "2bb946a0444dd496c93fbe1069125df96b4d35dac0ab5e9371a2d62e69c3e042",
+      "sha256": "424481a82b9bbc2e9e684bc7b3a2322de886ec5572d9849d3624eab6c9b70b95",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

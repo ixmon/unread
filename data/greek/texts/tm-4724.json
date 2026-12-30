@@ -53,43 +53,50 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους κδ Παῦνι ιε",
-      "translit": "ἔτους κδ Παῦνι ιε"
+      "translit": "ἔτους κδ Παῦνι ιε",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "μεμέτρηκεν εἰς τὸν ἐν Διὸς πόλει τῆι μεγάληι",
-      "translit": "μεμέτρηκεν εἰς τὸν ἐν Διὸς πόλει τῆι μεγάληι"
+      "translit": "μεμέτρηκεν εἰς τὸν ἐν Διὸς πόλει τῆι μεγάληι",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "θησαυρὸν ὑπὲρ τοῦ τοποῦ κδ ἔτους Ψεγχῶν",
-      "translit": "θησαυρὸν ὑπὲρ τοῦ τοποῦ κδ ἔτους Ψεγχῶν"
+      "translit": "θησαυρὸν ὑπὲρ τοῦ τοποῦ κδ ἔτους Ψεγχῶν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "σις Παβῦτος πυροῦ εἴκοσι",
-      "translit": "σις Παβῦτος πυροῦ εἴκοσι"
+      "translit": "σις Παβῦτος πυροῦ εἴκοσι",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "ὀκτὼ ἕκτον γίνονται πυροῦ κη ϛ. Ἀμβρύων",
-      "translit": "ὀκτὼ ἕκτον γίνονται πυροῦ κη ϛ. Ἀμβρύων"
+      "translit": "ὀκτὼ ἕκτον γίνονται πυροῦ κη ϛ. Ἀμβρύων",
+      "align": 2
     },
     {
       "type": "line",
       "n": "6",
       "atf": "Τ……ος μεμέτρημαι πυροῦ εἴκοσι ὀκτὼ",
-      "translit": "Τ……ος μεμέτρημαι πυροῦ εἴκοσι ὀκτὼ"
+      "translit": "Τ……ος μεμέτρημαι πυροῦ εἴκοσι ὀκτὼ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "7",
       "atf": "ἕκτον γίνονται πυροῦ κη ϛ.",
-      "translit": "ἕκτον γίνονται πυροῦ κη ϛ."
+      "translit": "ἕκτον γίνονται πυροῦ κη ϛ.",
+      "align": 2
     }
   ],
   "content_lines": 7,
@@ -104,6 +111,46 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 24, Pauni 15.",
+      "lines": [
+        1
+      ],
+      "cue": 3
+    },
+    {
+      "align": 1,
+      "text": "Ps[egchon]sis, son of Pab[ys], has paid for the granary in Diospolis Magna for the toparchy of year 24 twenty eight sixths of wheat, that is 28 1/6 of wheat.",
+      "lines": [
+        2,
+        3,
+        4
+      ],
+      "cue": 3
+    },
+    {
+      "align": 2,
+      "text": "I, Ambr[yon, son of T– – –], have had measured to me twenty eight sixths of wheat, that is 28 1/6 of wheat.",
+      "lines": [
+        5,
+        6,
+        7
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 3,
+    "mean_greek_lines_per_group": 2.33,
+    "lines_aligned": 7,
+    "line_count": 7
+  },
   "english": "Year 24, Pauni 15. Ps[egchon]sis, son of Pab[ys], has paid for the granary in Diospolis Magna for the toparchy of year 24 twenty eight sixths of wheat, that is 28 1/6 of wheat. I, Ambr[yon, son of T– – –], have had measured to me twenty eight sixths of wheat, that is 28 1/6 of wheat.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

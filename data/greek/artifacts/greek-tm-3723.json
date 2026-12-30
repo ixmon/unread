@@ -584,7 +584,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -599,26 +599,91 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "To the west, the area under cultivation beginning to the south and extending to the 2nd year from the revenue of the 2nd year 1/2 1/8 1/16 1/2 1/4 1/8 1/16, in all, extending to 1/16 1/32."
+            },
+            {
+              "refs": [
                 "l0004",
-                "l0005",
+                "l0005"
+              ],
+              "text": "To the north, the area under cultivation belonging to Pasis son of Phembroerius, royal land, not being written, in all, 1/4 1/2 1/4 1/8, in all, 1/8 1/16 1/32, for wheat."
+            },
+            {
+              "refs": [
                 "l0006",
-                "l0007",
-                "l0008",
-                "l0009",
-                "l0010",
-                "l0011",
-                "l0012",
+                "l0007"
+              ],
+              "text": "To the north, the area under cultivation belonging to Petesouchus son of Orseius, royal land, not being written, 1/2 1/4 1/8 1/8 1/32 1/4 1/16, in all, 1/4 1/16 1/32."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "Total ..."
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "To the west, the area under cultivation beginning to the south and extending to the 2nd year, the remaining part being separated, 1/4 1/16, in all, 1/4 1/16 1/32, in all, 1/2 1/4 1/32."
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "Total, the separated part, 1/2 1/8."
+            },
+            {
+              "refs": [
+                "l0011"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "Translation: from P.Oxy. 1 To the south, entering the north, along the line of the seven-are lot, 1 1/2 1/4 1/8 arouras."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
-                "l0015",
+                "l0015"
+              ],
+              "text": "The seven-are lot of Chomenis son of Pathebis, son of Teephraeus, 5 1/2 1/4 1/2 1/4 1/8 1/16 1/32 1/64 arouras, total 5 1/8 arouras, of which 4 arouras are for fodder and 1 1/8 arouras for grass."
+            },
+            {
+              "refs": [
                 "l0016",
                 "l0017",
-                "l0018",
-                "l0019",
-                "l0020",
+                "l0018"
+              ],
+              "text": "To the south, beginning to the south from the canal of the same lot, 1 1/4 1/16 arouras, total 1 1/4 1/16 arouras, of which 4 arouras are for fodder and 1 1/8 arouras for grass."
+            },
+            {
+              "refs": [
+                "l0019"
+              ],
+              "text": "The cultivator is himself."
+            },
+            {
+              "refs": [
+                "l0020"
+              ],
+              "text": "To the north, entering the south, along the canal of the same lot, 8 1/16 1/32 arouras."
+            },
+            {
+              "refs": [
                 "l0021",
-                "l0022",
+                "l0022"
+              ],
+              "text": "To the north, entering the west, along the canal of the same lot, 10 arouras, total 1 1/16 1/8 arouras."
+            },
+            {
+              "refs": [
                 "l0023",
                 "l0024",
                 "l0025",
@@ -629,8 +694,18 @@
                 "l0030",
                 "l0031",
                 "l0032",
-                "l0033",
-                "l0034",
+                "l0033"
+              ],
+              "text": "To the south, entering on the land belonging to the sacred land of Souchos, Asklepiades, son of Theon, 10 arouras."
+            },
+            {
+              "refs": [
+                "l0034"
+              ],
+              "text": "."
+            },
+            {
+              "refs": [
                 "l0035",
                 "l0036",
                 "l0037",
@@ -639,23 +714,58 @@
                 "l0040",
                 "l0041",
                 "l0042",
-                "l0043",
+                "l0043"
+              ],
+              "text": "On the north, a canal running eastwards, along the canal which has been previously measured, 8 1/2 1/8 1/16 1/32 1/64 arouras, of which 1 1/8 1/16 arouras belong to the blacksmith."
+            },
+            {
+              "refs": [
                 "l0044",
                 "l0045",
-                "l0046",
+                "l0046"
+              ],
+              "text": "On the north, a canal running westwards, along the canal which has been previously measured, 3"
+            },
+            {
+              "refs": [
                 "l0047",
-                "l0048",
+                "l0048"
+              ],
+              "text": "Total 9 1/2 4 1/8 1/16 1/32, of which 3 1/2 have been distributed to the sheep of Asclepiades son of Theon, black wool 6 1/2 4 1/8 1/16 1/32, more 1/16 1/32."
+            },
+            {
+              "refs": [
                 "l0049",
                 "l0050",
-                "l0051",
-                "l0052",
+                "l0051"
+              ],
+              "text": "To the north, a canal 4 schoeni long, running north from the dyke, a water-conduit 1 schoenus long, running south along the canal already measured."
+            },
+            {
+              "refs": [
+                "l0052"
+              ],
+              "text": "Total 4."
+            },
+            {
+              "refs": [
                 "l0053",
                 "l0054",
                 "l0055",
-                "l0056",
+                "l0056"
+              ],
+              "text": "5. In the same fields, running north from the canal already measured 16, Paopis son of Ptolemaeus, 1 1/4 1/8 1/16 1/32, more 1/16 1/32, by weight 1 1/4 1/8 1/16 1/32 1/16 1/32 1/16 1/32, total 1 1/4 1/8 1/16, by weight 1 1/4 1/8 1/16 1/32."
+            },
+            {
+              "refs": [
                 "l0057",
                 "l0058",
-                "l0059",
+                "l0059"
+              ],
+              "text": "To the south, Harmas son of Ptolemaeus and his associates, 1/2 1/16 1/32, similarly 1/2 4 1/8 1/16 1/32 1/16 1/32 1/16 1/32, total 1/16 1/32, by weight."
+            },
+            {
+              "refs": [
                 "l0060",
                 "l0061",
                 "l0062",
@@ -667,40 +777,140 @@
                 "l0068",
                 "l0069",
                 "l0070",
-                "l0071",
-                "l0072",
-                "l0073",
-                "l0074",
+                "l0071"
+              ],
+              "text": "To the west, on the north, by the unmeasured land, seven arouras of a plot of land, 16 1/2 1/32 1/64 1/128 1/256 1/512 1/1024 1/2048 1/4096 1/8192 1/16384 1/32768 1/65536 1/131072 1/262144 1/524288 1/1048576 1/2097152 1/4194304 1/8388608 1/16777216 1/33554432 1/67108864 1/134217728 1/268435456 1/536870912 1/1073741824 1/2147483648 1/4294967296 1/8589934592 1/17179869184 1/34359738368 1/68719476736 1/137438953472 1/274877906944 1/549755813888 1/1099511627776 1/2199023255552 1/4398046511104 1/8796093022208 1/17592186044416 1/35184372088832 1/70368744177664 1/140737488355328 1/281474976710656 1/562949953421312 1/1125899906842624 1/2251799813685248 1/4503599627370496 1/9007199254740992 1/18014398509481984 1/36028797018963968 1/72057594037927936 1/144115188075855872 1/288230376151711744 1/576460752303423488 1/1152921504606846976 1/2305843009213693952 1/4611686018427387904 1/9223372036854775808 1/18446744073709551616 1/36893488147419103232 1/73786976294838206464 1/147573952589676412928 1/295147905179352825856 1/590295810358705651712 1/1180591620717411303424 1/236118324143"
+            },
+            {
+              "refs": [
+                "l0072"
+              ],
+              "text": "The royal (land) 1/2 1/4 1/8 1/32, total 7, 4×1/2 1/4 1/8 1/32, 4 1/4 1/8 1/32, 1/8 1/32, 1/4 1/32, similarly 5 1/4 1/8, in wheat."
+            },
+            {
+              "refs": [
+                "l0073"
+              ],
+              "text": "The eastern boundary being held, the northern boundary beginning, the southern boundary entering, along the previously measured 16 1/32 1/64, the remaining ..."
+            },
+            {
+              "refs": [
+                "l0074"
+              ],
+              "text": "1 1/32 1/64, similarly 1 16 1/32 1/64, ... the northern boundary being held, the southern boundary beginning, 1/2 1/32 1/64, 1/2 1/8 1/32, similarly nothing, total 4 1/64, in wheat, the cultivator himself."
+            },
+            {
+              "refs": [
                 "l0075",
                 "l0076",
                 "l0077",
                 "l0078",
                 "l0079",
-                "l0080",
-                "l0081",
-                "l0082",
-                "l0083",
-                "l0084",
-                "l0085",
+                "l0080"
+              ],
+              "text": "The northern boundary being held, the southern boundary entering, the eastern boundary beginning, along the previously measured seven-are plot, 1 1/32 1/64 1/128 1/256 1/512 1/1024 1/2048 1/4096 1/8192 1/16384 1/32768 1/65536 1/131072 1/262144 1/524288 1/1048576 1/2097152 1/4194304 1/8388608 1/16777216 1/33554432 1/67108864 1/134217728 1/268435456 1/536870912 1/1073741824 1/2147483648 1/4294967296 1/8589934592 1/17179869184 1/34359738368 1/68719476736 1/137438953472 1/274877906944 1/549755813888 1/1099511627776 1/2199023255552 1/4398046511104 1/8796093022208 1/17592186044416 1/35184372088832 1/70368744177664 1/140737488355328 1/281474976710656 1/562949953421312 1/1125899906842624 1/2251799813685248 1/4503599627370496 1/9007199254740992 1/18014398509481984 1/36028797018963968 1/72057594037927936 1/144115188075855872 1/288230376151711744 1/576460752303423488 1/1152921504606846976 1/230584300921"
+            },
+            {
+              "refs": [
+                "l0081"
+              ],
+              "text": "The same 1/2 1/16 1/32 1/8 1/16 1/4, total 8, in wheat."
+            },
+            {
+              "refs": [
+                "l0082"
+              ],
+              "text": "On the east side, the same 1 1/8 1/16 1/4 1/16 1/32, total 4 1/64, in wheat."
+            },
+            {
+              "refs": [
+                "l0083"
+              ],
+              "text": "Total of the village 4 1/4 1/16 1/64, in wheat, equivalent to 1/3 1/12 1/16. Equivalent to 1/3 1/12 1/16."
+            },
+            {
+              "refs": [
+                "l0084"
+              ],
+              "text": "On the east side, the water-conduit belongs to ..."
+            },
+            {
+              "refs": [
+                "l0085"
+              ],
+              "text": "1/16."
+            },
+            {
+              "refs": [
                 "l0086",
-                "l0087",
-                "l0088",
-                "l0089",
-                "l0090",
-                "l0091",
-                "l0092",
-                "l0093",
+                "l0087"
+              ],
+              "text": "On the east side, the beginning of the south side, from the previously measured village, less 1200 cubits, through ... canal, also beginning at the south side of the Herat 1 1/2 1/4 1/16, total 2 1/2 1/4 1/8 1/32, in fodder."
+            },
+            {
+              "refs": [
+                "l0088"
+              ],
+              "text": "On the north side, the beginning of the east side ..."
+            },
+            {
+              "refs": [
+                "l0089"
+              ],
+              "text": "1/16, in fodder. Total of the village ..."
+            },
+            {
+              "refs": [
+                "l0090"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
+                "l0091"
+              ],
+              "text": "On the west side, the remaining part of the water-conduit belongs to ..."
+            },
+            {
+              "refs": [
+                "l0092"
+              ],
+              "text": "1/16."
+            },
+            {
+              "refs": [
+                "l0093"
+              ],
+              "text": "On the west side, the beginning of the Phemboeris canal of the god of the crocodile, through the Phemboeris canal, ..."
+            },
+            {
+              "refs": [
                 "l0094",
-                "l0095",
-                "l0096",
-                "l0097",
+                "l0095"
+              ],
+              "text": "on the 4th, 1/2 an aroura, of which 1/3 is 1/3 an aroura, 1 1/2 an aroura is 1 1/2 an aroura, 3 1/2 an aroura is 3 1/2 an aroura, 1 1/2 1/6 an aroura is 1 1/2 1/6 an aroura, 8 an aroura is 8 an aroura, 4 an aroura is 4 an aroura, totals 4 1/4 1/2 an aroura."
+            },
+            {
+              "refs": [
+                "l0096"
+              ],
+              "text": "The canal, which is in the possession of the state, flows south along the previously measured rope."
+            },
+            {
+              "refs": [
+                "l0097"
+              ],
+              "text": "[...] 1 1/2 1/6 an aroura is 1 1/2 1/6 an aroura, 4 1/2 an aroura is 4 1/2 an aroura, totals 1/2 1/2 1/6 an aroura."
+            },
+            {
+              "refs": [
                 "l0098"
               ],
-              "text": "To the west, on the north, by the unmeasured land, seven arouras of a plot of land, 16 1/2 1/32 1/64 1/128 1/256 1/512 1/1024 1/2048 1/4096 1/8192 1/16384 1/32768 1/65536 1/131072 1/262144 1/524288 1/1048576 1/2097152 1/4194304 1/8388608 1/16777216 1/33554432 1/67108864 1/134217728 1/268435456 1/536870912 1/1073741824 1/2147483648 1/4294967296 1/8589934592 1/17179869184 1/34359738368 1/68719476736 1/137438953472 1/274877906944 1/549755813888 1/1099511627776 1/2199023255552 1/4398046511104 1/8796093022208 1/17592186044416 1/35184372088832 1/70368744177664 1/140737488355328 1/281474976710656 1/562949953421312 1/1125899906842624 1/2251799813685248 1/4503599627370496 1/9007199254740992 1/18014398509481984 1/36028797018963968 1/72057594037927936 1/144115188075855872 1/288230376151711744 1/576460752303423488 1/1152921504606846976 1/2305843009213693952 1/4611686018427387904 1/9223372036854775808 1/18446744073709551616 1/36893488147419103232 1/73786976294838206464 1/147573952589676412928 1/295147905179352825856 1/590295810358705651712 1/1180591620717411303424 1/236118324143\nMachine output was cut at a repetition."
+              "text": "[...]"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 9,
             "total": 9
           }
         }
@@ -719,7 +929,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "6b5ae704cb00c64e866e9184a8ba99f0b40c03db090463ea7aacd0e7d36de8f5",
+      "sha256": "a9410087c294d3cb0ce5701958964bdb7cfb77f15bcd15a596623ffe75432b6d",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

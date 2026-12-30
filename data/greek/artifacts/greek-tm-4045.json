@@ -924,7 +924,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -939,22 +939,47 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "... Asklepiades ... of ..."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
-                "l0006",
-                "l0007",
+                "l0006"
+              ],
+              "text": "7 1/2 1/4 1/8 of which 2 1/2 by fire, 4 1/2 1/4 1/8 by water ... from Theogenes 2 by water ..."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "Herakleides ... left 4 1/16 1/32 1/64 of ..."
+            },
+            {
+              "refs": [
                 "l0008",
                 "l0009",
                 "l0010",
-                "l0011",
+                "l0011"
+              ],
+              "text": "Tryphon ... of Ptolemaios ..."
+            },
+            {
+              "refs": [
                 "l0012",
                 "l0013",
                 "l0014",
                 "l0015",
                 "l0016",
                 "l0017",
-                "l0018",
+                "l0018"
+              ],
+              "text": "2 1/3, total 3 1/4 1/8 ... from Nikolaos ... useful 2 1/4 ... was taken by Diodoros ... from Philippos, son of Timokrates ..."
+            },
+            {
+              "refs": [
                 "l0019",
                 "l0020",
                 "l0021",
@@ -962,60 +987,210 @@
                 "l0023",
                 "l0024",
                 "l0025",
-                "l0026",
+                "l0026"
+              ],
+              "text": "1, total 7 ... of which the grain tax 21 1/2 1/4 1/8 ... and Petosiris about ... from Philippos from linen equal to Horos, son of Leon ... about the ibion 8 of ... and in the perimetros of the village."
+            },
+            {
+              "refs": [
                 "l0027",
-                "l0028",
-                "l0029",
-                "l0030",
-                "l0031",
+                "l0028"
+              ],
+              "text": "From the former Petetis about the temple 16 of ..."
+            },
+            {
+              "refs": [
+                "l0029"
+              ],
+              "text": "Petosiris, son of Petosiris 16 of ..."
+            },
+            {
+              "refs": [
+                "l0030"
+              ],
+              "text": "Thermouth ..."
+            },
+            {
+              "refs": [
+                "l0031"
+              ],
+              "text": "8 of ... and in the Polemon, son of Dorion ..."
+            },
+            {
+              "refs": [
                 "l0032",
                 "l0033",
-                "l0034",
+                "l0034"
+              ],
+              "text": "and of those which were dedicated in the 6th year from the produce of the land:"
+            },
+            {
+              "refs": [
                 "l0035",
                 "l0036",
                 "l0037",
-                "l0038",
+                "l0038"
+              ],
+              "text": "Sarapion, son of Dorian, from Philip, son of Timocrates, 1 aroura of dry land and the one dedicated to the temple of the greatest God Eseph, in Tekmou of the sacred land;"
+            },
+            {
+              "refs": [
                 "l0039",
                 "l0040",
                 "l0041",
                 "l0042",
                 "l0043",
-                "l0044",
+                "l0044"
+              ],
+              "text": "Apollonius and Herakleides, both sons of Apollonius, from Pelmon, son of Dorian, 5 arouras, of which 1 aroura is useful and 1 1/16 arouras are left uncultivated, 3 1/2 1/4 1/8 1/16 arouras and the one dedicated from the royal land, of which the sixth is for the greatest God Eseph and the rest for the king’s taxes in silver."
+            },
+            {
+              "refs": [
                 "l0045",
-                "l0046",
+                "l0046"
+              ],
+              "text": "Ptolemaios, according to the half, from Nikolaos 1 1/2 and the adjoining embrochus 1, and in addition by survey 1, total 3 1/2, desert."
+            },
+            {
+              "refs": [
                 "l0047",
-                "l0048",
+                "l0048"
+              ],
+              "text": "Hephaisition, son of Xenarchos, from Philippus 1, useful 4, left 1/4, cut down, equal to 1/2."
+            },
+            {
+              "refs": [
                 "l0049",
-                "l0050",
-                "l0051",
-                "l0052",
-                "l0053",
-                "l0054",
-                "l0055",
+                "l0050"
+              ],
+              "text": "Thermouthis, daughter of Theodosios and Alexandros, which was the property of Herakleides, son of Philippus, 8 1/2 1/16, of which 2 of vineyards are left, desert 6 1/4 1/16."
+            },
+            {
+              "refs": [
+                "l0051"
+              ],
+              "text": "And in the perimeter of the village. Kalamos, son of Kalamos, 4 1/8 1/16, desert."
+            },
+            {
+              "refs": [
+                "l0052"
+              ],
+              "text": "And in the allotment of Herakleides, son of Apollonios, from Nikolaos 1 1/2, desert."
+            },
+            {
+              "refs": [
+                "l0053"
+              ],
+              "text": "Total of the garden 25 1/4 1/8 1/16."
+            },
+            {
+              "refs": [
+                "l0054"
+              ],
+              "text": "Total of the vineyards and the garden 58 1/2 1/8 1/16 1/32 1/64."
+            },
+            {
+              "refs": [
+                "l0055"
+              ],
+              "text": "In accordance with the private account of Theokleia, from Nikolaos 7, farmer."
+            },
+            {
+              "refs": [
                 "l0056",
-                "l0057",
-                "l0058",
-                "l0059",
-                "l0060",
-                "l0061",
-                "l0062",
-                "l0063",
+                "l0057"
+              ],
+              "text": "... from barley 6 1/4 1/8 bushels of wheat, 4 1/2 1/4 bushels of chersos, and of the previous year’s produce of Kastor, son of Nikolaos, 10 bushels of chersos, 3 1/4 bushels of embrochus, total 14."
+            },
+            {
+              "refs": [
+                "l0058"
+              ],
+              "text": "Askles, son of Philippus, from linen 7 1/2 bushels of embrochus, total 10 1/2 bushels of embrochus."
+            },
+            {
+              "refs": [
+                "l0059"
+              ],
+              "text": "Philippus, son of Timocrates, 4 1/2 bushels of chersos, 7 1/2 1/4 bushels of chersos, and from the Pla 2 1/4 bushels of chersos, total 10."
+            },
+            {
+              "refs": [
+                "l0060"
+              ],
+              "text": "Total for the whole 11 1/2 1/4 bushels of embrochus."
+            },
+            {
+              "refs": [
+                "l0061"
+              ],
+              "text": "I have received for my own account from Philippus, son of Philo, 10 1/2 bushels of chersos."
+            },
+            {
+              "refs": [
+                "l0062"
+              ],
+              "text": "Kalamos, son of Dekes, farmer, from barley 10 bushels of wheat, total 20."
+            },
+            {
+              "refs": [
+                "l0063"
+              ],
+              "text": "Total for my own account 57. Of which 16 1/4 bushels are from wheat."
+            },
+            {
+              "refs": [
                 "l0064",
                 "l0065",
-                "l0066",
-                "l0067",
+                "l0066"
+              ],
+              "text": "The former queen, Ameineus, from Asklepiades, 68 1/4 1/8 arourae, 3 1/4 bushels of wheat, from Petos, 3 1/4 1/8 bushels of wheat, from barley 38 1/4 bushels, from skolikobrotos 3 1/4 bushels, from watermelon 5, 5 1/2 1/8 bushels of chersos, 13 1/2 1/8 bushels of embrochus."
+            },
+            {
+              "refs": [
+                "l0067"
+              ],
+              "text": "Strat[on, son of] Demetrios, 39th, of which..."
+            },
+            {
+              "refs": [
                 "l0068",
-                "l0069",
+                "l0069"
+              ],
+              "text": "110 ... of the unharvested land, registered at S[enthis and] to Dinon, for which there are 2 baskets, total 10, of the unharvested land 10, of the harvested land 10, of the canal 9, total 39."
+            },
+            {
+              "refs": [
                 "l0070",
                 "l0071",
-                "l0072",
+                "l0072"
+              ],
+              "text": "Kleoxenos, 55 1/2 1/8, tenant of Kiales, son of Heraclius, 17 1/2 1/4 by wheat, and 14 by barley, total 28, of the unharvested land, for which there are 6 baskets, total 30, of the harvested land 6, of the canal 4 1/2 1/8, of the ditch 15."
+            },
+            {
+              "refs": [
                 "l0073",
-                "l0074",
+                "l0074"
+              ],
+              "text": "Strat[on, son of] Nikost[ras], 73 1/2 1/4, of which 40 by wheat, 6 by ... of the scol[ecobr]otum, 5 by wheat, total 55, of the harvested land 19, of the canal 13 1/2 1/4."
+            },
+            {
+              "refs": [
                 "l0075",
-                "l0076",
+                "l0076"
+              ],
+              "text": "Polemon, son of Dorion, 39th, of which 1 by wheat, 21 by fodder, total 22, from 4 by barley, 5 by barley, total 9, total 39."
+            },
+            {
+              "refs": [
                 "l0077",
                 "l0078",
-                "l0079",
+                "l0079"
+              ],
+              "text": "Total 79 1/2. Tenant of P[... and] his associates, 69 1/2 ... by wheat, 1 by flax, 2 by fodder, ... by wheat, ..."
+            },
+            {
+              "refs": [
                 "l0080",
                 "l0081",
                 "l0082",
@@ -1065,7 +1240,12 @@
                 "l0126",
                 "l0127",
                 "l0128",
-                "l0129",
+                "l0129"
+              ],
+              "text": "45 1/2 1/4 1/8 arouras of land, ... of Asklepiades, ... of Kelaon, ... of Apollon ... of Kastor, ... of Alexandros, son of Alexandros, ... of Timokrates, ... of Antilao, ... of Ptolemaios, son of Diodoros, ... of Philippos, son of Philippos, ... of Demetrios, ... of Patronos, son of Dorion, ... of Killeus, son of Nik ... of Dionysodorus, ... of ..."
+            },
+            {
+              "refs": [
                 "l0130",
                 "l0131",
                 "l0132",
@@ -1076,22 +1256,52 @@
                 "l0137",
                 "l0138",
                 "l0139",
-                "l0140",
+                "l0140"
+              ],
+              "text": "Hermippa’s share from the same canal of Philippus from the linen ditch, 2 pyra, 3 phaka, = 5;"
+            },
+            {
+              "refs": [
                 "l0141",
                 "l0142",
-                "l0143",
+                "l0143"
+              ],
+              "text": "Philonides son of Apollonius from Callistus ...;"
+            },
+            {
+              "refs": [
                 "l0144",
-                "l0145",
+                "l0145"
+              ],
+              "text": "Polemon from the same canal ...;"
+            },
+            {
+              "refs": [
                 "l0146",
                 "l0147",
                 "l0148",
                 "l0149",
                 "l0150",
-                "l0151",
-                "l0152",
+                "l0151"
+              ],
+              "text": "... from the canal of Philippus"
+            },
+            {
+              "refs": [
+                "l0152"
+              ],
+              "text": "... of Heraclides ..."
+            },
+            {
+              "refs": [
                 "l0153",
                 "l0154",
-                "l0155",
+                "l0155"
+              ],
+              "text": "... of Dionysios ... from the receipts:"
+            },
+            {
+              "refs": [
                 "l0156",
                 "l0157",
                 "l0158",
@@ -1104,11 +1314,11 @@
                 "l0165",
                 "l0166"
               ],
-              "text": "45 1/2 1/4 1/8 arouras of land, ... of Asklepiades, ... of Kelaon, ... of Apollon ... of Kastor, ... of Alexandros, son of Alexandros, ... of Timokrates, ... of Antilao, ... of Ptolemaios, son of Diodoros, ... of Philippos, son of Philippos, ... of Demetrios, ... of Patronos, son of Dorion, ... of Killeus, son of Nik ... of Dionysodorus, ... of ..."
+              "text": "Heraclides 6, Kephalon 6, Andronicus 6, Nikon, son of ... , Athenodorus ... , Ptolemaios, son of Niko ... , Zenon, son of Ptolemaios ... , Asclepiades, son of The ... , Polemon, son of ... , Nikolaos, 5 1/8 1/32, ... , total from the receipts 9 1/6 ..."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 8,
             "total": 8
           }
         }
@@ -1127,7 +1337,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "ca3f46be6ea901d6b863468e0b8183dffdd01561523c6b16796ca51beb4e3fca",
+      "sha256": "61495152eedb47da037c9c0b66508fc0aa43aebcb8afd004ecee709a09e38607",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

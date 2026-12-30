@@ -169,7 +169,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -182,27 +182,77 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "‘To King Ptolemy, greetings. I am Bithys, one of the elders of the Cardendite. I am from Sebennytus in the Arsinoite nome."
+            },
+            {
+              "refs": [
                 "l0002",
-                "l0003",
-                "l0004",
-                "l0005",
-                "l0006",
-                "l0007",
-                "l0008",
-                "l0009",
-                "l0010",
+                "l0003"
+              ],
+              "text": "I am being wronged by Hellanikus. For you, O King, have given us a measure of land with the allotment, so that we may be wronged by no one and may not pay rent, Hellanikus has forced his way into our house, and has demolished the wall of the courtyard and has made himself master of it."
+            },
+            {
+              "refs": [
+                "l0004"
+              ],
+              "text": "About which matter I have already made complaint to you, O King, which complaint was referred to Aphthonetus the strategus."
+            },
+            {
+              "refs": [
+                "l0005"
+              ],
+              "text": "But he is still unwilling to depart, and is even continually drunk with me."
+            },
+            {
+              "refs": [
+                "l0006"
+              ],
+              "text": "I therefore beg you, O King, if you think fit, to order Aphthonetus the strategus to write and send him to Aphthonetus, so that he may"
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "Agenor to Timoxenus, greeting."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "I have sent you a copy of the letter which I received from Aphthonetos."
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "If he has shown it to you in the stathmodosia, show the portions to them according to the king’s order."
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "Year 4, Panemos 23."
+            },
+            {
+              "refs": [
                 "l0011",
                 "l0012",
-                "l0013",
+                "l0013"
+              ],
+              "text": "Year 4, Daisios 23."
+            },
+            {
+              "refs": [
                 "l0014",
                 "l0015"
               ],
-              "text": "‘To King Ptolemy, greetings. I am Bithys, one of the elders of the Cardendite. I am from Sebennytus in the Arsinoite nome. I am being wronged by Hellanikus. For you, O King, have given us a measure of land with the allotment, so that we may be wronged by no one and may not pay rent, Hellanikus has forced his way into our house, and has demolished the wall of the courtyard and has made himself master of it. About which matter I have already made complaint to you, O King, which complaint was referred to Aphthonetus the strategus. But he is still unwilling to depart, and is even continually drunk with me. I therefore beg you, O King, if you think fit, to order Aphthonetus the strategus to write and send him to Aphthonetus, so that he may"
+              "text": "Bithys to Hellanicus."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -221,7 +271,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "25c5b78e1be0b23ba5ddf3330ebc2d32bc42bc4e3b3e48466eaece1464ba290f",
+      "sha256": "6333bc55e9f487dd1dc609e40165d283dd14ba72d51ecd4366a2e1a19156b4bf",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

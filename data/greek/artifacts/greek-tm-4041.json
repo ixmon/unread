@@ -314,7 +314,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -328,7 +328,12 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
@@ -343,7 +348,12 @@
                 "l0014",
                 "l0015",
                 "l0016",
-                "l0017",
+                "l0017"
+              ],
+              "text": "Stotoetis, son of Senthis, of the Pagkratos division, 6 1/2 1/4 arouras, tenant farmer ... from the ..."
+            },
+            {
+              "refs": [
                 "l0018",
                 "l0019",
                 "l0020",
@@ -351,32 +361,92 @@
                 "l0022",
                 "l0023",
                 "l0024",
-                "l0025",
+                "l0025"
+              ],
+              "text": "‘farmer … at 2 1/2 artabas of wheat, 5 artabas of barley … from Symmachus 10 artabas of barley … from Protogenes, daughter of Berenice, daughter of Ptolemaeus …, son of …, from Anicetus 20 artabas … from D … at 11 artabas of wheat, total 15 artabas … from Straton, daughter of Heraclias, daughter of Heraclides …, son of Seleucus 10 artabas, total 15 artabas of barley … through Lochus."
+            },
+            {
+              "refs": [
                 "l0026",
                 "l0027",
                 "l0028",
-                "l0029",
-                "l0030",
+                "l0029"
+              ],
+              "text": "Theon, son of Eubius, through the allotment of Isigd, daughter of Theon, from Antipater 5 artabas, farmer of Sisphes, from barley 5 artabas of wheat, total … and the phylakitai of the cleruchoi in the quarter of the half-olium, for the rent of the land."
+            },
+            {
+              "refs": [
+                "l0030"
+              ],
+              "text": "Harpaesis, son of Petosiris, from Dorieus 5 artabas, farmer himself, at 5 artabas of wheat"
+            },
+            {
+              "refs": [
                 "l0031",
-                "l0032",
-                "l0033",
-                "l0034",
-                "l0035",
-                "l0036",
-                "l0037",
+                "l0032"
+              ],
+              "text": "Senthis, son of Amenneus, from Eumelus 5 artabas, farmer himself, at 2 1/2 artabas of wheat"
+            },
+            {
+              "refs": [
+                "l0033"
+              ],
+              "text": "1st hand. On the 1st of the month of Phacoi, 1 1/2 ... of un-sown land, total 5. Neonus, farmer, himself, 5 by fire, total 10, of which 7 1/2 by fire, 1 1/2 by phacoi, 1 by un-sown land, total 10"
+            },
+            {
+              "refs": [
+                "l0034"
+              ],
+              "text": "of sown land, of which a part"
+            },
+            {
+              "refs": [
+                "l0035"
+              ],
+              "text": "2nd hand. Strat[on, son of Ptolemaeus, grandson of Pan]cratus, 10 by the sea."
+            },
+            {
+              "refs": [
+                "l0036"
+              ],
+              "text": "Ko[nos, son of Melanthi]us, grandson of Leonides, 2 by fire."
+            },
+            {
+              "refs": [
+                "l0037"
+              ],
+              "text": "Timokrates, 5 1/2 by fire. Proto[genes, son of ...], 2 1/2 by fire, total 10 by the sea."
+            },
+            {
+              "refs": [
                 "l0038",
-                "l0039",
+                "l0039"
+              ],
+              "text": "Apollonius, son of Rhodocl[es, grandson of Timokrates, 4 by the sea."
+            },
+            {
+              "refs": [
                 "l0040",
                 "l0041",
-                "l0042",
-                "l0043",
+                "l0042"
+              ],
+              "text": "Son]nomos, 1 by the sea, total 5 by the sea. Killeus, son of Killeus, grandson of Anike[tes, 2 1/2 by fire."
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "Parme, son of ...], 2 by fire. Proto[genes, son of ...], 5 1/2 by fire."
+            },
+            {
+              "refs": [
                 "l0044"
               ],
-              "text": "‘farmer … at 2 1/2 artabas of wheat, 5 artabas of barley … from Symmachus 10 artabas of barley … from Protogenes, daughter of Berenice, daughter of Ptolemaeus …, son of …, from Anicetus 20 artabas … from D … at 11 artabas of wheat, total 15 artabas … from Straton, daughter of Heraclias, daughter of Heraclides …, son of Seleucus 10 artabas, total 15 artabas of barley … through Lochus. Theon, son of Eubius, through the allotment of Isigd, daughter of Theon, from Antipater 5 artabas, farmer of Sisphes, from barley 5 artabas of wheat, total … and the phylakitai of the cleruchoi in the quarter of the half-olium, for the rent of the land. Harpaesis, son of Petosiris, from Dorieus 5 artabas, farmer himself, at 5 artabas of wheat … Senthis, son of Amenneus, from Eumelus 5 artabas, farmer himself, at 2 1/2 artabas of wheat …"
+              "text": "Neonus, farmer, ... from barley, 5 1/2 by fire. Ptolemaeus, son of Pleistarchus, whom the registrar Ammonius, grandson of Parmen[on, has registered, total 4 ... of which 5 1/2 by fire."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -395,7 +465,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "b8b711ce18fedd09dd5dfbbd1ec3739d412e7d153736cc9934524c338befa314",
+      "sha256": "9fe7e5e819a72b2ca71ec8eaba9e1e1d86bba6a27ce5477db8de51fa035c299b",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

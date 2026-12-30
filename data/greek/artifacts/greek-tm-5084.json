@@ -197,8 +197,18 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "The 32nd year, Pachon 11, 1661/2 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "The 32nd year, Pachon 11."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
@@ -216,7 +226,7 @@
                 "l0017",
                 "l0018"
               ],
-              "text": "The 32nd year, Pachon 11, 1661/2 artabae of wheat. The 32nd year, Pachon 11. Kephalon, shipowner of Eubulon, agrees that he has loaded on board the royal ship at the harbour of Kaisen for Alexandria from the produce of the 32nd year from Theon, sitologus, at the granary at Oxyrhynchus, 1206 1/2 artabae of wheat, total 1661 1/2 artabae, by the measure of the dochi, which has been weighed on the balance and with the scytale, in accordance with the law, and I make no complaint against you."
+              "text": "Kephalon, shipowner of Eubulon, agrees that he has loaded on board the royal ship at the harbour of Kaisen for Alexandria from the produce of the 32nd year from Theon, sitologus, at the granary at Oxyrhynchus, 1206 1/2 artabae of wheat, total 1661 1/2 artabae, by the measure of the dochi, which has been weighed on the balance and with the scytale, in accordance with the law, and I make no complaint against you."
             }
           ],
           "coverage": {

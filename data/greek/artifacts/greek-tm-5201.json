@@ -152,17 +152,32 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "To Apollonius ..."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
                 "l0004",
                 "l0005",
-                "l0006",
-                "l0007",
+                "l0006"
+              ],
+              "text": "I now see that the true ... do not know in what way the farmers have withdrawn to the Herakleopolite before your arrival. ... to the ... in all ways ..."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "I write you not to be too ..."
+            },
+            {
+              "refs": [
                 "l0008",
                 "l0009"
               ],
-              "text": "To Apollonius ... I now see that the true ... do not know in what way the farmers have withdrawn to the Herakleopolite before your arrival. ... to the ... in all ways ... I write you not to be too ... I have sent ..."
+              "text": "I have sent ..."
             }
           ],
           "coverage": {

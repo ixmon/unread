@@ -58,21 +58,18 @@
     });
   }
 
-  function chunkHtml(chunk, escapeHtml) {
-    const label = escapeHtml(chunk.label || LABEL);
-    const note = chunk.loop_flag
-      ? `<p class="greek-loop-note">${escapeHtml(chunk.note || LOOP_NOTE)}</p>`
-      : "";
-    const body = chunk.hidden || !chunk.text
-      ? `<p class="greek-chunk-hidden">${escapeHtml(chunk.note || "Machine English for this chunk is hidden.")}</p>`
-      : `<p class="en-text greek-chunk-text">${escapeHtml(chunk.text)}</p>`;
-    const idx = Number(chunk.chunk_idx);
-    const count = Number(chunk.chunk_count);
-    const where =
-      Number.isFinite(idx) && Number.isFinite(count) && count > 1
-        ? `<span class="greek-chunk-idx">Chunk ${idx + 1} of ${count}</span>`
-        : "";
-    return `<section class="greek-mt-chunk">${where}<p class="greek-mt-label">${label}</p>${note}${body}</section>`;
+  function englishHtml(text, escapeHtml) {
+    const segments = Array.isArray(text && text.english_segments) ? text.english_segments : [];
+    if (segments.length) {
+      const body = segments
+        .filter((seg) => seg && seg.text)
+        .map((seg) => `<span class="greek-en-seg" data-g="${escapeHtml(String(seg.align))}">${escapeHtml(seg.text)}</span>`)
+        .join(" ");
+      return `<div class="english-prose greek-text"><p class="en-text greek-aligned">${body}</p></div>`;
+    }
+    const plain = String((text && text.english) || "").trim();
+    if (!plain) return "";
+    return `<div class="english-prose greek-text"><p class="en-text">${escapeHtml(plain)}</p></div>`;
   }
 
   root.UnreadGreekCorpus = {
@@ -81,7 +78,7 @@
     loadSlice,
     loadText,
     searchSlice,
-    chunkHtml,
+    englishHtml,
     fileFor,
   };
 })(typeof window !== "undefined" ? window : globalThis);

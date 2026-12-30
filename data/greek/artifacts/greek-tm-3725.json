@@ -474,7 +474,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -488,18 +488,43 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "Year 4, from the village of Mechenis by Kerkeosiris, village scribe."
+            },
+            {
+              "refs": [
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "Estimate of the grain tax of the same year, for the period up to Mesore 30."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006",
                 "l0007",
                 "l0008",
-                "l0009",
-                "l0010",
+                "l0009"
+              ],
+              "text": "In the same year there were sown with the dues of the land 123 1/2 1/4 arouras, of which the rent is 460 1/2 1/3 1/12 artabas, and there will be added to the land of the dioiketes 7 1/2 artabas, so that there are 123 1/2 1/4 arouras, 460 1/2 1/3 1/12 artabas, of which wheat 129 1/2, barley 1/2 of the wheat 200 1/2 1/4, pulse 1/2 of the wheat 97 1/4, bronze 39 1/3 1/12."
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "And for the seed wheat 379 1/4, barley 156 1/2 1/2 1/4 of the wheat 30 1/4, pulse 1/2 of the wheat 97 1/4, bronze 39 1/3 1/12, phac 1/2."
+            },
+            {
+              "refs": [
                 "l0011",
                 "l0012",
-                "l0013",
+                "l0013"
+              ],
+              "text": "Which have been measured in the office of Ammonios and Herakleides, the sitologoi, to whom we also submit a copy."
+            },
+            {
+              "refs": [
                 "l0014",
                 "l0015",
                 "l0016",
@@ -514,7 +539,12 @@
                 "l0025",
                 "l0026",
                 "l0027",
-                "l0028",
+                "l0028"
+              ],
+              "text": "Pharmouthi from 1 to 10, for the rent of wheat 22 1/2,"
+            },
+            {
+              "refs": [
                 "l0029",
                 "l0030",
                 "l0031",
@@ -525,50 +555,105 @@
                 "l0036",
                 "l0037",
                 "l0038",
-                "l0039",
+                "l0039"
+              ],
+              "text": "And for the money, written in the account, 39 1/3 1/12 artabas of wheat."
+            },
+            {
+              "refs": [
                 "l0040",
                 "l0041",
                 "l0042",
                 "l0043",
-                "l0044",
-                "l0045",
+                "l0044"
+              ],
+              "text": "And for the expenses made … until Mesore 30 for 126"
+            },
+            {
+              "refs": [
+                "l0045"
+              ],
+              "text": "And of the half an artaba:"
+            },
+            {
+              "refs": [
                 "l0046",
                 "l0047",
                 "l0048",
                 "l0049",
                 "l0050",
                 "l0051",
-                "l0052",
+                "l0052"
+              ],
+              "text": "Pachon 1 to 10, for seven artabae 3 1/2, for twenty artabae 1 1/4, 11 to 20, for twenty artabae 1 1/4, 21 to 30, for seven artabae 78 1/2, for thirty artabae 2 1/2, for twenty artabae 31 1/2 1/12, for the revenues of the cleruchs 12 1/2 1/3 artabae of wheat, for the phylakitai 5 artabae of wheat, for the grammatikoi 1 artaba, total 6 artabae, for the less than a temple artaba 7 1/2, for the temple of Sokn[e]btynis 65."
+            },
+            {
+              "refs": [
                 "l0053",
                 "l0054",
                 "l0055",
                 "l0056",
-                "l0057",
+                "l0057"
+              ],
+              "text": "Payni 1 to 10, for seven artabae 21, for the revenues 12, for the phylakitai 5 artabae of wheat, for the grammatikoi 1 artaba, total 6 artabae, for the less than a temple artaba 2 1/2 1/3, from 11 to 20, for seven artabae 52 1/2,"
+            },
+            {
+              "refs": [
                 "l0058",
                 "l0059",
-                "l0060",
+                "l0060"
+              ],
+              "text": "Epeiph 1 to 10, seven-rou[ron] 7, for the 2nd year 1, totals 26, less 12 sacred loaves."
+            },
+            {
+              "refs": [
                 "l0061",
                 "l0062",
                 "l0063",
                 "l0064",
                 "l0065",
                 "l0066",
-                "l0067",
+                "l0067"
+              ],
+              "text": "Mesorei 1 to 10, seven-rou[ron] 3 1/2, less 12 sacred loaves, for the whole of the 2nd year 2, totals 22, for the guard-tax 10, for the 2nd year 2, totals 12, for thirty-rou[ron] 2 1/2 1/4, for twenty-rou[ron] 62 1/6, for seven-rou[ron] 177 1/6, for the sacred loaves of Sokn[e]btynis 65 1/6, for less 12 sacred loaves 20 1/6, for the whole of the 2nd year 2, totals 44, totals 734 1/2 1/4 for wheat."
+            },
+            {
+              "refs": [
                 "l0068",
-                "l0069",
+                "l0069"
+              ],
+              "text": "Therefore the total of the dues is 734 1/2 1/4."
+            },
+            {
+              "refs": [
                 "l0070",
-                "l0071",
+                "l0071"
+              ],
+              "text": "And for the area near Berenikis:"
+            },
+            {
+              "refs": [
                 "l0072",
-                "l0073",
+                "l0073"
+              ],
+              "text": "for the guards of the desert, whose share is for Payni 1 to 10, 5 (artabas) of wheat, 1 (artaba) of grammateus, total 6, for Epeiph 1 to 10, 5 (artabas) of wheat, 1 (artaba) of grammateus, total 6, for the tax on 15 artabas, total 21, for 11 to 20, for the tax on 15 artabas, for Mesore 1 to 10, 1 (artaba) of wheat, 1/3 (artaba) of grammateus, total 1, for the 1st year, total 2."
+            },
+            {
+              "refs": [
                 "l0074",
-                "l0075",
+                "l0075"
+              ],
+              "text": "Total 1/2 artaba, 4 (artabas) of grammateus, for the tax on 20 artabas, total 34."
+            },
+            {
+              "refs": [
                 "l0076"
               ],
-              "text": "Epeiph 1 to 10, seven-rou[ron] 7, for the 2nd year 1, totals 26, less 12 sacred loaves. Mesorei 1 to 10, seven-rou[ron] 3 1/2, less 12 sacred loaves, for the whole of the 2nd year 2, totals 22, for the guard-tax 10, for the 2nd year 2, totals 12, for thirty-rou[ron] 2 1/2 1/4, for twenty-rou[ron] 62 1/6, for seven-rou[ron] 177 1/6, for the sacred loaves of Sokn[e]btynis 65 1/6, for less 12 sacred loaves 20 1/6, for the whole of the 2nd year 2, totals 44, totals 734 1/2 1/4 for wheat. Therefore the total of the dues is 734 1/2 1/4."
+              "text": "Total 24 1/6 artabas."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 6,
             "total": 6
           }
         }
@@ -587,7 +672,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "9ca7ccc1cc9a92d06efe0f349a166b6dbcaf5f6eab594cd9e4e497b1982446dc",
+      "sha256": "691b8b553f300bde1e0627599595ad606724740c39c684e019cdb601c96e99ab",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

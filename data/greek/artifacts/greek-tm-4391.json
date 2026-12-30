@@ -132,13 +132,23 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "... if no royal objection arises."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "This contract shall be valid wherever it is presented."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005"
               ],
-              "text": "... if no royal objection arises. This contract shall be valid wherever it is presented. Witnesses: Ph... son of Perses, Theochrestos ... the six private individuals of Zoilos."
+              "text": "Witnesses: Ph... son of Perses, Theochrestos ... the six private individuals of Zoilos."
             }
           ],
           "coverage": {

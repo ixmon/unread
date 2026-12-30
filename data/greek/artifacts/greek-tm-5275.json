@@ -137,14 +137,19 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "Year 8, Pharmouthi 5."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
                 "l0004",
                 "l0005",
                 "l0006"
               ],
-              "text": "Year 8, Pharmouthi 5. Paid to the bank in Diospolis Magna for the third year of the pigeon years of the eighth year by Ptolemaios, son of Protarchos, three thousand six hundred drachmas, that is, 3600 drachmas."
+              "text": "Paid to the bank in Diospolis Magna for the third year of the pigeon years of the eighth year by Ptolemaios, son of Protarchos, three thousand six hundred drachmas, that is, 3600 drachmas."
             }
           ],
           "coverage": {

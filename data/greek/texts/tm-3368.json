@@ -53,37 +53,43 @@
       "type": "line",
       "n": "1",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "… Ὀνήσανδρος Ποσειδίωνι χαίρειν. ἐκόμισέν μοι ἔντευξιν …",
-      "translit": "… Ὀνήσανδρος Ποσειδίωνι χαίρειν. ἐκόμισέν μοι ἔντευξιν …"
+      "translit": "… Ὀνήσανδρος Ποσειδίωνι χαίρειν. ἐκόμισέν μοι ἔντευξιν …",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "…του. δανεισαμένου γὰρ αὐτοῦ χαλκοῦ …",
-      "translit": "…του. δανεισαμένου γὰρ αὐτοῦ χαλκοῦ …"
+      "translit": "…του. δανεισαμένου γὰρ αὐτοῦ χαλκοῦ …",
+      "align": 2
     },
     {
       "type": "line",
       "n": "4",
       "atf": "……… τοῦ χρόνου το ε………",
-      "translit": "……… τοῦ χρόνου το ε………"
+      "translit": "……… τοῦ χρόνου το ε………",
+      "align": 2
     },
     {
       "type": "line",
       "n": "5",
       "atf": "… τῆς ἐντεύξεως γραψα…",
-      "translit": "… τῆς ἐντεύξεως γραψα…"
+      "translit": "… τῆς ἐντεύξεως γραψα…",
+      "align": 2
     },
     {
       "type": "line",
       "n": "6",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 2
     }
   ],
   "content_lines": 6,
@@ -98,6 +104,45 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "...",
+      "lines": [
+        1
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "Onesandros to Poseidon, greetings.",
+      "lines": [
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "He has brought me a petition ... for he has borrowed ... bronze ... for the period of 15 ... of the petition ...",
+      "lines": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 2.0,
+    "lines_aligned": 6,
+    "line_count": 6
+  },
   "english": "... Onesandros to Poseidon, greetings. He has brought me a petition ... for he has borrowed ... bronze ... for the period of 15 ... of the petition ...",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

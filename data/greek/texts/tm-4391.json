@@ -53,31 +53,36 @@
       "type": "line",
       "n": "1",
       "atf": "…………… ἐὰν μή τι βασιλικὸν κώλυμα γέ",
-      "translit": "…………… ἐὰν μή τι βασιλικὸν κώλυμα γέ"
+      "translit": "…………… ἐὰν μή τι βασιλικὸν κώλυμα γέ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "νηται. ἡ δὲ συγγραφὴ ἥδε κυρία ἔστω οὗ ἂν ἐπιφέρηται.",
-      "translit": "νηται. ἡ δὲ συγγραφὴ ἥδε κυρία ἔστω οὗ ἂν ἐπιφέρηται."
+      "translit": "νηται. ἡ δὲ συγγραφὴ ἥδε κυρία ἔστω οὗ ἂν ἐπιφέρηται.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "μάρτυρες· Φ… Πέρ",
-      "translit": "μάρτυρες· Φ… Πέρ"
+      "translit": "μάρτυρες· Φ… Πέρ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "4",
       "atf": "σης ?, Θεόχρηστος …",
-      "translit": "σης ?, Θεόχρηστος …"
+      "translit": "σης ?, Θεόχρηστος …",
+      "align": 2
     },
     {
       "type": "line",
       "n": "5",
       "atf": "οἱ ἓξ τῶν Ζωίλου ἰδιῶται",
-      "translit": "οἱ ἓξ τῶν Ζωίλου ἰδιῶται"
+      "translit": "οἱ ἓξ τῶν Ζωίλου ἰδιῶται",
+      "align": 2
     }
   ],
   "content_lines": 5,
@@ -92,6 +97,44 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... if no royal objection arises.",
+      "lines": [
+        1
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "This contract shall be valid wherever it is presented.",
+      "lines": [
+        2
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "Witnesses: Ph... son of Perses, Theochrestos ... the six private individuals of Zoilos.",
+      "lines": [
+        3,
+        4,
+        5
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 1.67,
+    "lines_aligned": 5,
+    "line_count": 5
+  },
   "english": "... if no royal objection arises. This contract shall be valid wherever it is presented. Witnesses: Ph... son of Perses, Theochrestos ... the six private individuals of Zoilos.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

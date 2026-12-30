@@ -164,7 +164,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -180,23 +180,53 @@
                 "l0001",
                 "l0002",
                 "l0003",
-                "l0004",
-                "l0005",
-                "l0006",
-                "l0007",
-                "l0008",
+                "l0004"
+              ],
+              "text": "In the reign of Cleopatra, the mother goddess Epiphaneus, and Ptolemaios, son of Ptolemaios, the god Epiphaneus, third year, in the priestly office of Philo, son of Kastor, Alexander, and the gods Soter, and the gods Adelphoi, and the gods Euergetai, and the gods Philopatori, and the gods Epiphanei, and the king Ptolemaios Philometor, athlophoros of Berenike Euergetis, Simaristis, daughter of Euphranor, kanephoros of Arsinoe Philadelphos, Helene, daughter of Philoxenos, priestess of Arsinoe Philopator, Eirene, daughter of Ptolemaios, in the month Peritiou, eighteenth, Mesore, eighteenth, in Philadelphia of the Arsinoite nome."
+            },
+            {
+              "refs": [
+                "l0005"
+              ],
+              "text": "The son of the"
+            },
+            {
+              "refs": [
+                "l0006"
+              ],
+              "text": "To the censitor from his own aroura of the censitor's lot, which is"
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "4000 arouras, from the east and north ... fifteen arouras for three years from the sowing of the fourth year, three sowing, at the rent the aroura at the rate of six artabae of wheat per annum, free from all risk and liability to deduction for any loss except for the unwatered and unharvested land which may occur in this land."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "If the unharvested land occurs, Ptolemaeus shall not be liable for the deficiency."
+            },
+            {
+              "refs": [
                 "l0009",
                 "l0010",
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "Let the rent be paid to Ptolemaeus during the period of the lease ... and let the water for irrigation be supplied ... when the land is irrigated ... each year ... wheat and ... except for the oil-bearing trees ... let the rent be paid ..."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014"
               ],
-              "text": "To the censitor from his own ... aroura of the censitor's lot, which is ... 4000 arouras, from the east and north ... fifteen arouras for three years from the sowing of the fourth year, three sowing, at the rent the aroura at the rate of six artabae of wheat per annum, free from all risk and liability to deduction for any loss except for the unwatered and unharvested land which may occur in this land. If the unharvested land occurs, Ptolemaeus shall not be liable for the deficiency. Let the rent be paid to Ptolemaeus during the period of the lease ... and let the water for irrigation be supplied ... when the land is irrigated ... each year ... wheat and ... except for the oil-bearing trees ... let the rent be paid ..."
+              "text": "... reckon ..."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -215,7 +245,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "ed0686cf47348232d0c2d1114e42acc6e8d3dc119b8cc132ecb15198a6187b9c",
+      "sha256": "cd212b5160df1da1db613b65848897f4eb6f8386075c926af3f75e92cf92cc07",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

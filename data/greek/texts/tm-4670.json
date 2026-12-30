@@ -53,49 +53,57 @@
       "type": "line",
       "n": "1",
       "atf": "ιζ",
-      "translit": "ιζ"
+      "translit": "ιζ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἔτους γ Φαμενὼθ τέτακται ἐπὶ τὴν",
-      "translit": "ἔτους γ Φαμενὼθ τέτακται ἐπὶ τὴν"
+      "translit": "ἔτους γ Φαμενὼθ τέτακται ἐπὶ τὴν",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "ἐν Ἀπόλλωνος πόλει τῆι μεγάληι τράπεζαν",
-      "translit": "ἐν Ἀπόλλωνος πόλει τῆι μεγάληι τράπεζαν"
+      "translit": "ἐν Ἀπόλλωνος πόλει τῆι μεγάληι τράπεζαν",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "νιτρικῆς τοῦ αὐτοῦ ἔτους",
-      "translit": "νιτρικῆς τοῦ αὐτοῦ ἔτους"
+      "translit": "νιτρικῆς τοῦ αὐτοῦ ἔτους",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "Ποῆρις Ἁρθώτου Βωκ",
-      "translit": "Ποῆρις Ἁρθώτου Βωκ"
+      "translit": "Ποῆρις Ἁρθώτου Βωκ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "γίνονται Βωκ.",
-      "translit": "γίνονται Βωκ."
+      "translit": "γίνονται Βωκ.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "7",
       "atf": "Χαρμογένης τραπεζίτης.",
-      "translit": "Χαρμογένης τραπεζίτης."
+      "translit": "Χαρμογένης τραπεζίτης.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 1
     }
   ],
   "content_lines": 8,
@@ -110,6 +118,40 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 3, Phamenoth, has paid to the bank in the Great City of Apollonopolis for the same year, Poeris, son of Harthotes, 2000 (dr.).",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Total: 2000 (dr.). Char[mogenes], banker.",
+      "lines": [
+        6,
+        7,
+        8
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 4.0,
+    "lines_aligned": 8,
+    "line_count": 8
+  },
   "english": "Year 3, Phamenoth, has paid to the bank in the Great City of Apollonopolis for the same year, Poeris, son of Harthotes, 2000 (dr.). Total: 2000 (dr.). Char[mogenes], banker.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

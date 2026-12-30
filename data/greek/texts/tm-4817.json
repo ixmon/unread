@@ -53,127 +53,148 @@
       "type": "line",
       "n": "1",
       "atf": "Τρύφων καὶ ἄλλος …",
-      "translit": "Τρύφων καὶ ἄλλος …"
+      "translit": "Τρύφων καὶ ἄλλος …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἔτους ἑκκαιδεκάτου μηνὸς Ξανδικοῦ Μεχεὶρ ὀγδόῃ ἐν Ἡρακλέους πόλει …",
-      "translit": "ἔτους ἑκκαιδεκάτου μηνὸς Ξανδικοῦ Μεχεὶρ ὀγδόῃ ἐν Ἡρακλέους πόλει …"
+      "translit": "ἔτους ἑκκαιδεκάτου μηνὸς Ξανδικοῦ Μεχεὶρ ὀγδόῃ ἐν Ἡρακλέους πόλει …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "ὀμνύω βασιλέα Πτολεμαῖον τὸν καὶ Ἀλέξανδρον θεὸν Φιλομήτορα καὶ βασίλισσαν",
-      "translit": "ὀμνύω βασιλέα Πτολεμαῖον τὸν καὶ Ἀλέξανδρον θεὸν Φιλομήτορα καὶ βασίλισσαν"
+      "translit": "ὀμνύω βασιλέα Πτολεμαῖον τὸν καὶ Ἀλέξανδρον θεὸν Φιλομήτορα καὶ βασίλισσαν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "Βερενίκην τὴν ἀδελφὴν θεὰν Φιλάδελφον καὶ θεὰν Εὐέργετιν καὶ θεὸν Εὐεργέτην",
-      "translit": "Βερενίκην τὴν ἀδελφὴν θεὰν Φιλάδελφον καὶ θεὰν Εὐέργετιν καὶ θεὸν Εὐεργέτην"
+      "translit": "Βερενίκην τὴν ἀδελφὴν θεὰν Φιλάδελφον καὶ θεὰν Εὐέργετιν καὶ θεὸν Εὐεργέτην",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "καὶ θεὸν Νέον Φιλοπάτορα καὶ θεὸν Φιλομήτορα καὶ θεὸν Εὐπάτορα καὶ θεὸν Ἐπιφανῆ",
-      "translit": "καὶ θεὸν Νέον Φιλοπάτορα καὶ θεὸν Φιλομήτορα καὶ θεὸν Εὐπάτορα καὶ θεὸν Ἐπιφανῆ"
+      "translit": "καὶ θεὸν Νέον Φιλοπάτορα καὶ θεὸν Φιλομήτορα καὶ θεὸν Εὐπάτορα καὶ θεὸν Ἐπιφανῆ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "καὶ θεοὺς Φιλοπάτορας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς Σωτῆρας καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς",
-      "translit": "καὶ θεοὺς Φιλοπάτορας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς Σωτῆρας καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς"
+      "translit": "καὶ θεοὺς Φιλοπάτορας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς Σωτῆρας καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς",
+      "align": 1
     },
     {
       "type": "line",
       "n": "7",
       "atf": "ἄλλους θεοὺς πάντας καὶ πάσας.",
-      "translit": "ἄλλους θεοὺς πάντας καὶ πάσας."
+      "translit": "ἄλλους θεοὺς πάντας καὶ πάσας.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "Τρύφων …ατου Πέρσης τῶν τουα…τε…… κατοίκων ἱππέων ………",
-      "translit": "Τρύφων …ατου Πέρσης τῶν τουα…τε…… κατοίκων ἱππέων ………"
+      "translit": "Τρύφων …ατου Πέρσης τῶν τουα…τε…… κατοίκων ἱππέων ………",
+      "align": 1
     },
     {
       "type": "line",
       "n": "9",
       "atf": "Πέρσηι τῶν αὐτῶν κατοίκων ἱππέων καὶ συναριθμηθέντι …",
-      "translit": "Πέρσηι τῶν αὐτῶν κατοίκων ἱππέων καὶ συναριθμηθέντι …"
+      "translit": "Πέρσηι τῶν αὐτῶν κατοίκων ἱππέων καὶ συναριθμηθέντι …",
+      "align": 1
     },
     {
       "type": "line",
       "n": "10",
       "atf": "ἐνμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρὰ σοῦ πάντα τὰ κατὰ τὴν συγγραφήν,",
-      "translit": "ἐνμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρὰ σοῦ πάντα τὰ κατὰ τὴν συγγραφήν,"
+      "translit": "ἐνμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρὰ σοῦ πάντα τὰ κατὰ τὴν συγγραφήν,",
+      "align": 1
     },
     {
       "type": "line",
       "n": "11",
       "atf": "ἣν τέθειμαί σοι ἅμα τῆι χειρογραφίᾳ ταύτῃ, καθʼ ἣν ἀνωμολόγημαι εὐδοκεῖν τῆι",
-      "translit": "ἣν τέθειμαί σοι ἅμα τῆι χειρογραφίᾳ ταύτῃ, καθʼ ἣν ἀνωμολόγημαι εὐδοκεῖν τῆι"
+      "translit": "ἣν τέθειμαί σοι ἅμα τῆι χειρογραφίᾳ ταύτῃ, καθʼ ἣν ἀνωμολόγημαι εὐδοκεῖν τῆι",
+      "align": 2
     },
     {
       "type": "line",
       "n": "12",
       "atf": "γεγονυίαι σοι μετεπιγραφῇ ἀπὸ τοῦ κλήρου μου περὶ … ὧν παρακεχώρ",
-      "translit": "γεγονυίαι σοι μετεπιγραφῇ ἀπὸ τοῦ κλήρου μου περὶ … ὧν παρακεχώρ"
+      "translit": "γεγονυίαι σοι μετεπιγραφῇ ἀπὸ τοῦ κλήρου μου περὶ … ὧν παρακεχώρ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "13",
       "atf": "ημαί σοι ἀρουρῶν δέκα ὀκτὼ ὧν ὅ τε σχοινισμὸς καὶ οἱ γείτονες",
-      "translit": "ημαί σοι ἀρουρῶν δέκα ὀκτὼ ὧν ὅ τε σχοινισμὸς καὶ οἱ γείτονες"
+      "translit": "ημαί σοι ἀρουρῶν δέκα ὀκτὼ ὧν ὅ τε σχοινισμὸς καὶ οἱ γείτονες",
+      "align": 2
     },
     {
       "type": "line",
       "n": "14",
       "atf": "δηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας εἰς τὰ τοῦ κλήρου",
-      "translit": "δηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας εἰς τὰ τοῦ κλήρου"
+      "translit": "δηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας εἰς τὰ τοῦ κλήρου",
+      "align": 2
     },
     {
       "type": "line",
       "n": "15",
       "atf": "βασιλικὰ …… τεμ………ου……",
-      "translit": "βασιλικὰ …… τεμ………ου……"
+      "translit": "βασιλικὰ …… τεμ………ου……",
+      "align": 2
     },
     {
       "type": "line",
       "n": "16",
       "atf": "καὶ παρέξεσθαι καθαρὰς ἀπὸ βασιλικῶν πάντων καὶ ἰδιωτικῶν",
-      "translit": "καὶ παρέξεσθαι καθαρὰς ἀπὸ βασιλικῶν πάντων καὶ ἰδιωτικῶν"
+      "translit": "καὶ παρέξεσθαι καθαρὰς ἀπὸ βασιλικῶν πάντων καὶ ἰδιωτικῶν",
+      "align": 2
     },
     {
       "type": "line",
       "n": "17",
       "atf": "ὀφειλημάτων καὶ τῶν ἄλλων ἐκ τῶν ἐπάνω χρόνων μέχρι τῶν τῆς",
-      "translit": "ὀφειλημάτων καὶ τῶν ἄλλων ἐκ τῶν ἐπάνω χρόνων μέχρι τῶν τῆς"
+      "translit": "ὀφειλημάτων καὶ τῶν ἄλλων ἐκ τῶν ἐπάνω χρόνων μέχρι τῶν τῆς",
+      "align": 3
     },
     {
       "type": "line",
       "n": "18",
       "atf": "μετεπιγραφῆς χρόνων, ἀπὸ δὲ ἄλλων παραχωρήσεων ἐπὶ τὸν ἀεὶ",
-      "translit": "μετεπιγραφῆς χρόνων, ἀπὸ δὲ ἄλλων παραχωρήσεων ἐπὶ τὸν ἀεὶ"
+      "translit": "μετεπιγραφῆς χρόνων, ἀπὸ δὲ ἄλλων παραχωρήσεων ἐπὶ τὸν ἀεὶ",
+      "align": 3
     },
     {
       "type": "line",
       "n": "19",
       "atf": "χρόνον βεβαιῶν πάσῃ βεβαιώσει …",
-      "translit": "χρόνον βεβαιῶν πάσῃ βεβαιώσει …"
+      "translit": "χρόνον βεβαιῶν πάσῃ βεβαιώσει …",
+      "align": 3
     },
     {
       "type": "line",
       "n": "20",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 3
     },
     {
       "type": "line",
       "n": "21",
       "atf": "… ἔντευξιν",
-      "translit": "… ἔντευξιν"
+      "translit": "… ἔντευξιν",
+      "align": 3
     }
   ],
   "content_lines": 21,
@@ -186,14 +207,84 @@
       "text": "Tryphon and another ... in the 16th year, the month of Xandicus, the 8th of Mecheir, in the city of Heracleopolis ... I swear by the king Ptolemy also called Alexander, by the god Philometor, and by the queen Berenice, his sister, the goddess Philadelphus, and the goddess Euergetis, and the goddess Euergete, and the goddess Neon Philopator, and the goddess Philometor, and the goddess Eupator, and the goddess Epiphane, and the goddesses Philopatores, and the goddesses Adelphoi, and the goddesses Soterai, and by Sarapis, and by Isis, and by all the other gods and goddesses.",
       "note": "",
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "which I have given to you together with this contract, in which I have made a declaration of non-objection, it is agreeable to me that you have the right of succession from my estate concerning …, of which I have ceded to you 18 arouras, the boundary of which and the neighbors are shown in the contract, in return for which you have used for the royal dues … and you will pay clear from all royal and private debts and other debts from the past times up to the time of the succession, and from other cessions you will guarantee for ever with every guarantee …",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "Tryphon and another ... in the 16th year, the month of Xandicus, the 8th of Mecheir, in the city of Heracleopolis ... I swear by the king Ptolemy also called Alexander, by the god Philometor, and by the queen Berenice, his sister, the goddess Philadelphus, and the goddess Euergetis, and the goddess Euergete, and the goddess Neon Philopator, and the goddess Philometor, and the goddess Eupator, and the goddess Epiphane, and the goddesses Philopatores, and the goddesses Adelphoi, and the goddesses Soterai, and by Sarapis, and by Isis, and by all the other gods and goddesses.",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Tryphon and another ... in the 16th year, the month of Xandicus, the 8th of Mecheir, in the city of Heracleopolis ...",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "I swear by the king Ptolemy also called Alexander, by the god Philometor, and by the queen Berenice, his sister, the goddess Philadelphus, and the goddess Euergetis, and the goddess Euergete, and the goddess Neon Philopator, and the goddess Philometor, and the goddess Eupator, and the goddess Epiphane, and the goddesses Philopatores, and the goddesses Adelphoi, and the goddesses Soterai, and by Sarapis, and by Isis, and by all the other gods and goddesses.",
+      "lines": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "which I have given to you together with this contract, in which I have made a declaration of non-objection, it is agreeable to me that you have the right of succession from my estate concerning , of which I have ceded to you 18 arouras, the boundary of which and the neighbors are shown in the contract, in return for which you have used for the royal dues",
+      "lines": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "and you will pay clear from all royal and private debts and other debts from the past times up to the time of the succession, and from other cessions you will guarantee for ever with every guarantee",
+      "lines": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 2,
+    "chunk_count": 2,
+    "groups": 4,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 5.25,
+    "lines_aligned": 21,
+    "line_count": 21
+  },
+  "english": "Tryphon and another ... in the 16th year, the month of Xandicus, the 8th of Mecheir, in the city of Heracleopolis ... I swear by the king Ptolemy also called Alexander, by the god Philometor, and by the queen Berenice, his sister, the goddess Philadelphus, and the goddess Euergetis, and the goddess Euergete, and the goddess Neon Philopator, and the goddess Philometor, and the goddess Eupator, and the goddess Epiphane, and the goddesses Philopatores, and the goddesses Adelphoi, and the goddesses Soterai, and by Sarapis, and by Isis, and by all the other gods and goddesses. which I have given to you together with this contract, in which I have made a declaration of non-objection, it is agreeable to me that you have the right of succession from my estate concerning , of which I have ceded to you 18 arouras, the boundary of which and the neighbors are shown in the contract, in return for which you have used for the royal dues and you will pay clear from all royal and private debts and other debts from the past times up to the time of the succession, and from other cessions you will guarantee for ever with every guarantee",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-  "chunks_present": 1,
+  "chunks_present": 2,
   "chunk_count": 2,
-  "chunks_missing": 1,
+  "chunks_missing": 0,
   "has_machine_draft": true,
   "translation_meta": {
     "model": "Unread Atlas Greek LoRA v1",

@@ -132,13 +132,23 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "K[– – –]on, greetings."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "Give [– – –] to my brother one hundred and eighty bronze drachmas, that is, 180 dr."
+            },
+            {
+              "refs": [
                 "l0005"
               ],
-              "text": "K[– – –]on, greetings. Give [– – –] to my brother one hundred and eighty bronze drachmas, that is, 180 dr. Year 35, Pa[– – –] 22."
+              "text": "Year 35, Pa[– – –] 22."
             }
           ],
           "coverage": {

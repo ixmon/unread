@@ -53,89 +53,113 @@
       "type": "line",
       "n": "1",
       "atf": "ιη",
-      "translit": "ιη"
+      "translit": "ιη",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "βασιλευόντων Κλεοπάτρας τῆς μητρὸς θεᾶς Ἐπιφανοῦς καὶ Πτολεμαίου τοῦ Πτολεμαίου θεοῦ Ἐπιφανοῦς ἔτους τρίτου, ἐφʼ ἱερέως Φίλωνος τοῦ Κάστορος Ἀλεξάνδρου καὶ θεῶν Σωτήρων καὶ θεῶν",
-      "translit": "βασιλευόντων Κλεοπάτρας τῆς μητρὸς θεᾶς Ἐπιφανοῦς καὶ Πτολεμαίου τοῦ Πτολεμαίου θεοῦ Ἐπιφανοῦς ἔτους τρίτου, ἐφʼ ἱερέως Φίλωνος τοῦ Κάστορος Ἀλεξάνδρου καὶ θεῶν Σωτήρων καὶ θεῶν"
+      "translit": "βασιλευόντων Κλεοπάτρας τῆς μητρὸς θεᾶς Ἐπιφανοῦς καὶ Πτολεμαίου τοῦ Πτολεμαίου θεοῦ Ἐπιφανοῦς ἔτους τρίτου, ἐφʼ ἱερέως Φίλωνος τοῦ Κάστορος Ἀλεξάνδρου καὶ θεῶν Σωτήρων καὶ θεῶν",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως Πτολεμαίου Φιλομήτορος, ἀθλοφόρου Βερενίκης Εὐεργέτιδος Σιμαρίστης τῆς Εὐφράνορος,",
-      "translit": "Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως Πτολεμαίου Φιλομήτορος, ἀθλοφόρου Βερενίκης Εὐεργέτιδος Σιμαρίστης τῆς Εὐφράνορος,"
+      "translit": "Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλοπατόρων καὶ θεῶν Ἐπιφανῶν καὶ βασιλέως Πτολεμαίου Φιλομήτορος, ἀθλοφόρου Βερενίκης Εὐεργέτιδος Σιμαρίστης τῆς Εὐφράνορος,",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "κανηφόρου Ἀρσινόης Φιλαδέλφου Ἑλένης τῆς Φιλοξένου, ἱερείας Ἀρσινόης Φιλοπάτορος Εἰρήνης τῆς Πτολεμαίου μηνὸς Περιτίου ὀκτωκαιδεκάτηι Μεσορὴ ὀκτωκαιδεκάτηι, ἐν Φιλαδελ",
-      "translit": "κανηφόρου Ἀρσινόης Φιλαδέλφου Ἑλένης τῆς Φιλοξένου, ἱερείας Ἀρσινόης Φιλοπάτορος Εἰρήνης τῆς Πτολεμαίου μηνὸς Περιτίου ὀκτωκαιδεκάτηι Μεσορὴ ὀκτωκαιδεκάτηι, ἐν Φιλαδελ"
+      "translit": "κανηφόρου Ἀρσινόης Φιλαδέλφου Ἑλένης τῆς Φιλοξένου, ἱερείας Ἀρσινόης Φιλοπάτορος Εἰρήνης τῆς Πτολεμαίου μηνὸς Περιτίου ὀκτωκαιδεκάτηι Μεσορὴ ὀκτωκαιδεκάτηι, ἐν Φιλαδελ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "φείαι τοῦ Ἀρσινοίτου νομοῦ. ἐμίσθωσεν ὁ δεῖνα τοῦ δεῖνος … τριακοντάρουρος Πτολεμαίωι Μακεδόνι τῶν Γαλέστου τρια",
-      "translit": "φείαι τοῦ Ἀρσινοίτου νομοῦ. ἐμίσθωσεν ὁ δεῖνα τοῦ δεῖνος … τριακοντάρουρος Πτολεμαίωι Μακεδόνι τῶν Γαλέστου τρια"
+      "translit": "φείαι τοῦ Ἀρσινοίτου νομοῦ. ἐμίσθωσεν ὁ δεῖνα τοῦ δεῖνος … τριακοντάρουρος Πτολεμαίωι Μακεδόνι τῶν Γαλέστου τρια",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "κονταρούρωι ἀπὸ τοῦ ἑαυτοῦ …κονταρουρικοῦ κλήρου τοῦ ὄντος … υ ἀπὸ ἀπηλιώτου καὶ βορρᾶ … ἀρούρας",
-      "translit": "κονταρούρωι ἀπὸ τοῦ ἑαυτοῦ …κονταρουρικοῦ κλήρου τοῦ ὄντος … υ ἀπὸ ἀπηλιώτου καὶ βορρᾶ … ἀρούρας"
+      "translit": "κονταρούρωι ἀπὸ τοῦ ἑαυτοῦ …κονταρουρικοῦ κλήρου τοῦ ὄντος … υ ἀπὸ ἀπηλιώτου καὶ βορρᾶ … ἀρούρας",
+      "align": 2
     },
     {
       "type": "line",
       "n": "7",
       "atf": "δέκα πέντε εἰς ἔτη τρία ἀπὸ τοῦ κατὰ τὸ τέταρτον ἔτος σπόρου, σπόρους τρεῖς , ἐκφορίου τὴν ἄρουραν ἑκάστην πυρῶν ἀρταβῶν ἓξ ἄσπερμον καὶ ἀκίνδυνον παντὸς κινδύνου",
-      "translit": "δέκα πέντε εἰς ἔτη τρία ἀπὸ τοῦ κατὰ τὸ τέταρτον ἔτος σπόρου, σπόρους τρεῖς , ἐκφορίου τὴν ἄρουραν ἑκάστην πυρῶν ἀρταβῶν ἓξ ἄσπερμον καὶ ἀκίνδυνον παντὸς κινδύνου"
+      "translit": "δέκα πέντε εἰς ἔτη τρία ἀπὸ τοῦ κατὰ τὸ τέταρτον ἔτος σπόρου, σπόρους τρεῖς , ἐκφορίου τὴν ἄρουραν ἑκάστην πυρῶν ἀρταβῶν ἓξ ἄσπερμον καὶ ἀκίνδυνον παντὸς κινδύνου",
+      "align": 3
     },
     {
       "type": "line",
       "n": "8",
       "atf": "καὶ ἀνυπόλογον πάσης φθορᾶς πλὴν τῆς ἐμβρόχου καὶ ἀβρόχου, ἥτις ἂν γένηται ἐν τῆι γῆι ταύτηι. τῆς δὲ ἀβρόχου γῆς γενομένης μὴ ἀποτινέτω Πτολεμαῖος τὸ ἔλλειμμα … ἐξέστω μὲν",
-      "translit": "καὶ ἀνυπόλογον πάσης φθορᾶς πλὴν τῆς ἐμβρόχου καὶ ἀβρόχου, ἥτις ἂν γένηται ἐν τῆι γῆι ταύτηι. τῆς δὲ ἀβρόχου γῆς γενομένης μὴ ἀποτινέτω Πτολεμαῖος τὸ ἔλλειμμα … ἐξέστω μὲν"
+      "translit": "καὶ ἀνυπόλογον πάσης φθορᾶς πλὴν τῆς ἐμβρόχου καὶ ἀβρόχου, ἥτις ἂν γένηται ἐν τῆι γῆι ταύτηι. τῆς δὲ ἀβρόχου γῆς γενομένης μὴ ἀποτινέτω Πτολεμαῖος τὸ ἔλλειμμα … ἐξέστω μὲν",
+      "align": 4
     },
     {
       "type": "line",
       "n": "9",
       "atf": "Πτολεμαίωι διελθόντος τοῦ κατὰ τὴν μίσθωσιν χρόνου … ἐκφορίων, τὰ δὲ προ…",
-      "translit": "Πτολεμαίωι διελθόντος τοῦ κατὰ τὴν μίσθωσιν χρόνου … ἐκφορίων, τὰ δὲ προ…"
+      "translit": "Πτολεμαίωι διελθόντος τοῦ κατὰ τὴν μίσθωσιν χρόνου … ἐκφορίων, τὰ δὲ προ…",
+      "align": 5
     },
     {
       "type": "line",
       "n": "10",
       "atf": "… τὸ ἐπὶ ποτισμὸν ὕδωρ παρέχ … βρεχείσης τῆς γῆς …",
-      "translit": "… τὸ ἐπὶ ποτισμὸν ὕδωρ παρέχ … βρεχείσης τῆς γῆς …"
+      "translit": "… τὸ ἐπὶ ποτισμὸν ὕδωρ παρέχ … βρεχείσης τῆς γῆς …",
+      "align": 5
     },
     {
       "type": "line",
       "n": "11",
       "atf": "…α… καθʼ ἕκαστον ἔτος … πυρὸν καὶ ἐ…",
-      "translit": "…α… καθʼ ἕκαστον ἔτος … πυρὸν καὶ ἐ…"
+      "translit": "…α… καθʼ ἕκαστον ἔτος … πυρὸν καὶ ἐ…",
+      "align": 5
     },
     {
       "type": "line",
       "n": "12",
       "atf": "… πλὴν ἐλαικῶν φορτίων ἔτος … ἀποτεισάτω …",
-      "translit": "… πλὴν ἐλαικῶν φορτίων ἔτος … ἀποτεισάτω …"
+      "translit": "… πλὴν ἐλαικῶν φορτίων ἔτος … ἀποτεισάτω …",
+      "align": 5
     },
     {
       "type": "line",
       "n": "13",
       "atf": "… ὑπολογησα …",
-      "translit": "… ὑπολογησα …"
+      "translit": "… ὑπολογησα …",
+      "align": 6
     },
     {
       "type": "line",
       "n": "14",
       "atf": "… ὀφθαλμοφανοῦς",
-      "translit": "… ὀφθαλμοφανοῦς"
+      "translit": "… ὀφθαλμοφανοῦς",
+      "align": 6
     }
   ],
   "content_lines": 14,
   "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 3,
+      "loop_flag": true,
+      "hidden": false,
+      "text": "In the reign of Cleopatra, the mother goddess Epiphaneus, and Ptolemaios, son of Ptolemaios, the god Epiphaneus, third year, in the priestly office of Philo, son of Kastor, Alexander, and the gods Soter, and the gods Adelphoi, and the gods Euergetai, and the gods Philopatori, and the gods Epiphanei, and the king Ptolemaios Philometor, athlophoros of Berenike Euergetis, Simaristis, daughter of Euphranor, kanephoros of Arsinoe Philadelphos, Helene, daughter of Philoxenos, priestess of Arsinoe Philopator, Eirene, daughter of Ptolemaios, in the month Peritiou, eighteenth, Mesore, eighteenth, in Philadelphia of the Arsinoite nome. The son of the",
+      "note": "Machine output was cut at a repetition.",
+      "display_truncated": true,
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
     {
       "chunk_idx": 1,
       "chunk_count": 3,
@@ -144,14 +168,98 @@
       "text": "To the censitor from his own ... aroura of the censitor's lot, which is ... 4000 arouras, from the east and north ... fifteen arouras for three years from the sowing of the fourth year, three sowing, at the rent the aroura at the rate of six artabae of wheat per annum, free from all risk and liability to deduction for any loss except for the unwatered and unharvested land which may occur in this land. If the unharvested land occurs, Ptolemaeus shall not be liable for the deficiency. Let the rent be paid to Ptolemaeus during the period of the lease ... and let the water for irrigation be supplied ... when the land is irrigated ... each year ... wheat and ... except for the oil-bearing trees ... let the rent be paid ...",
       "note": "",
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 2,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... reckon ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "To the censitor from his own ... aroura of the censitor's lot, which is ... 4000 arouras, from the east and north ... fifteen arouras for three years from the sowing of the fourth year, three sowing, at the rent the aroura at the rate of six artabae of wheat per annum, free from all risk and liability to deduction for any loss except for the unwatered and unharvested land which may occur in this land. If the unharvested land occurs, Ptolemaeus shall not be liable for the deficiency. Let the rent be paid to Ptolemaeus during the period of the lease ... and let the water for irrigation be supplied ... when the land is irrigated ... each year ... wheat and ... except for the oil-bearing trees ... let the rent be paid ...",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "In the reign of Cleopatra, the mother goddess Epiphaneus, and Ptolemaios, son of Ptolemaios, the god Epiphaneus, third year, in the priestly office of Philo, son of Kastor, Alexander, and the gods Soter, and the gods Adelphoi, and the gods Euergetai, and the gods Philopatori, and the gods Epiphanei, and the king Ptolemaios Philometor, athlophoros of Berenike Euergetis, Simaristis, daughter of Euphranor, kanephoros of Arsinoe Philadelphos, Helene, daughter of Philoxenos, priestess of Arsinoe Philopator, Eirene, daughter of Ptolemaios, in the month Peritiou, eighteenth, Mesore, eighteenth, in Philadelphia of the Arsinoite nome.",
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "The son of the",
+      "lines": [
+        5
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "To the censitor from his own aroura of the censitor's lot, which is",
+      "lines": [
+        6
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "4000 arouras, from the east and north ... fifteen arouras for three years from the sowing of the fourth year, three sowing, at the rent the aroura at the rate of six artabae of wheat per annum, free from all risk and liability to deduction for any loss except for the unwatered and unharvested land which may occur in this land.",
+      "lines": [
+        7
+      ],
+      "cue": 0
+    },
+    {
+      "align": 4,
+      "text": "If the unharvested land occurs, Ptolemaeus shall not be liable for the deficiency.",
+      "lines": [
+        8
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "Let the rent be paid to Ptolemaeus during the period of the lease ... and let the water for irrigation be supplied ... when the land is irrigated ... each year ... wheat and ... except for the oil-bearing trees ... let the rent be paid ...",
+      "lines": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "cue": 2
+    },
+    {
+      "align": 6,
+      "text": "... reckon ...",
+      "lines": [
+        13,
+        14
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 3,
+    "chunk_count": 3,
+    "groups": 7,
+    "cue_groups": 3,
+    "mean_greek_lines_per_group": 2.0,
+    "lines_aligned": 14,
+    "line_count": 14
+  },
+  "english": "In the reign of Cleopatra, the mother goddess Epiphaneus, and Ptolemaios, son of Ptolemaios, the god Epiphaneus, third year, in the priestly office of Philo, son of Kastor, Alexander, and the gods Soter, and the gods Adelphoi, and the gods Euergetai, and the gods Philopatori, and the gods Epiphanei, and the king Ptolemaios Philometor, athlophoros of Berenike Euergetis, Simaristis, daughter of Euphranor, kanephoros of Arsinoe Philadelphos, Helene, daughter of Philoxenos, priestess of Arsinoe Philopator, Eirene, daughter of Ptolemaios, in the month Peritiou, eighteenth, Mesore, eighteenth, in Philadelphia of the Arsinoite nome. The son of the To the censitor from his own aroura of the censitor's lot, which is 4000 arouras, from the east and north ... fifteen arouras for three years from the sowing of the fourth year, three sowing, at the rent the aroura at the rate of six artabae of wheat per annum, free from all risk and liability to deduction for any loss except for the unwatered and unharvested land which may occur in this land. If the unharvested land occurs, Ptolemaeus shall not be liable for the deficiency. Let the rent be paid to Ptolemaeus during the period of the lease ... and let the water for irrigation be supplied ... when the land is irrigated ... each year ... wheat and ... except for the oil-bearing trees ... let the rent be paid ... ... reckon ...",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-  "chunks_present": 1,
+  "chunks_present": 3,
   "chunk_count": 3,
-  "chunks_missing": 2,
+  "chunks_missing": 0,
   "has_machine_draft": true,
   "translation_meta": {
     "model": "Unread Atlas Greek LoRA v1",

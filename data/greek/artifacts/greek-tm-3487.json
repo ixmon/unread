@@ -344,7 +344,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -358,7 +358,12 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "Year 23, Hathyr 17."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
@@ -367,7 +372,12 @@
                 "l0008",
                 "l0009",
                 "l0010",
-                "l0011",
+                "l0011"
+              ],
+              "text": "Year 23, the 20th of the 4th indiction of the 5th consulship of M."
+            },
+            {
+              "refs": [
                 "l0012",
                 "l0013",
                 "l0014",
@@ -383,36 +393,106 @@
                 "l0024",
                 "l0025",
                 "l0026",
-                "l0027",
+                "l0027"
+              ],
+              "text": "Aemilius Lepidus. ½ artabas of wheat, 15 drachmae for a throne, 25 drachmae for bread, 25 drachmae for salt, 30 drachmae for nitre, 1 artabas of wheat, 16 drachmae,"
+            },
+            {
+              "refs": [
                 "l0028",
-                "l0029",
-                "l0030",
-                "l0031",
+                "l0029"
+              ],
+              "text": "29th. Papyrus and thryas and loaves and salt, 4000 drachmae."
+            },
+            {
+              "refs": [
+                "l0030"
+              ],
+              "text": "Total for Choiach 30th, 1000 drachmae."
+            },
+            {
+              "refs": [
+                "l0031"
+              ],
+              "text": "Total for the 30th, 2,600 drachmae."
+            },
+            {
+              "refs": [
                 "l0032",
                 "l0033",
-                "l0034",
-                "l0035",
+                "l0034"
+              ],
+              "text": "The account of the cisterns: Theogiton, the great cisterns, 7; the small cisterns, 2; the medium cisterns, 5."
+            },
+            {
+              "refs": [
+                "l0035"
+              ],
+              "text": "Total for Tybi 5, 1,470 drachmae."
+            },
+            {
+              "refs": [
                 "l0036",
-                "l0037",
-                "l0038",
+                "l0037"
+              ],
+              "text": "Of this, papyrus, 500 drachmae; loaves, 1,000 drachmae; to Apollonius, 700 drachmae."
+            },
+            {
+              "refs": [
+                "l0038"
+              ],
+              "text": "Total, 2,200 drachmae."
+            },
+            {
+              "refs": [
                 "l0039",
                 "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
-                "l0045",
+                "l0041"
+              ],
+              "text": "For Tybi 1st, the account of the papyrus and loaves and salt, 500 drachmae;"
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "thryas, 100 drachmae; for Taous, 100 drachmae of wheat;"
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "60 drachmae of bronze; to Tagetes, 100 drachmae of loaves;"
+            },
+            {
+              "refs": [
+                "l0044"
+              ],
+              "text": "to Simminis, ... loaves, 200 drachmae."
+            },
+            {
+              "refs": [
+                "l0045"
+              ],
+              "text": "Total for Tybi 32nd, 3,200 drachmae."
+            },
+            {
+              "refs": [
                 "l0046",
                 "l0047",
                 "l0048",
-                "l0049",
+                "l0049"
+              ],
+              "text": "For Mecheir 1st to 10th, the account of the loaves, 100 drachmae; for Taous, 160 drachmae; for wheat, 200 drachmae."
+            },
+            {
+              "refs": [
                 "l0050"
               ],
-              "text": "Year 23, Hathyr 17. Year 23, the 20th of the 4th indiction of the 5th consulship of M. Aemilius Lepidus. ½ artabas of wheat, 15 drachmae for a throne, 25 drachmae for bread, 25 drachmae for salt, 30 drachmae for nitre, 1 artabas of wheat, 16 drachmae,\nMachine output was cut at a repetition."
+              "text": "Total, 460 drachmae."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -431,7 +511,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "4498c72a05f6710f5b543cb2a14dd371c633b26b4d2f179fe03a0b22cfcb3c49",
+      "sha256": "a39ca9342f7fe35e1b0c70555a0f60e6d71cbdfb6e30405f95aa7c38c478b3d0",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

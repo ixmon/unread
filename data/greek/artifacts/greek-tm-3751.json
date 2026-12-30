@@ -289,7 +289,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -307,7 +307,12 @@
                 "l0003",
                 "l0004",
                 "l0005",
-                "l0006",
+                "l0006"
+              ],
+              "text": "Year 2, for the account of the harvest."
+            },
+            {
+              "refs": [
                 "l0007",
                 "l0008",
                 "l0009",
@@ -318,18 +323,38 @@
                 "l0014",
                 "l0015",
                 "l0016",
-                "l0017",
-                "l0018",
+                "l0017"
+              ],
+              "text": "From 17 arouras, of which 8 are fallow, at the rate of 8 1/2, total 68 bushels of wheat; 5 epikelema"
+            },
+            {
+              "refs": [
+                "l0018"
+              ],
+              "text": "Pachon 23."
+            },
+            {
+              "refs": [
                 "l0019",
                 "l0020",
                 "l0021",
                 "l0022",
                 "l0023",
-                "l0024",
+                "l0024"
+              ],
+              "text": "To measure into the royal granary 54 art. of wheat, likewise 2 art. of wheat, total 56 art. of wheat."
+            },
+            {
+              "refs": [
                 "l0025",
                 "l0026",
                 "l0027",
-                "l0028",
+                "l0028"
+              ],
+              "text": "To the pastophoroi 3 art. of wheat."
+            },
+            {
+              "refs": [
                 "l0029",
                 "l0030",
                 "l0031",
@@ -337,16 +362,21 @@
                 "l0033",
                 "l0034",
                 "l0035",
-                "l0036",
+                "l0036"
+              ],
+              "text": "The priest Sucnebtynis 1/2 art. of wheat, Hermouthi 6, total 3"
+            },
+            {
+              "refs": [
                 "l0037",
                 "l0038",
                 "l0039"
               ],
-              "text": "Pachon 23. To measure into the royal granary 54 art. of wheat, likewise 2 art. of wheat, total 56 art. of wheat. To the pastophoroi 3 art. of wheat. The priest Sucnebtynis 1/2 art. of wheat, Hermouthi 6, total 3\nMachine output was cut at a repetition."
+              "text": "of 100 ar. of wheat 10 ph. of barley 20, total 122 1/2 ar. of wheat 10 ph. of barley 20, total 122 1/2."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -365,7 +395,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "03ceecb93191f5a55899ea7f0c7675a2c119647d3215e048570adce5f078179a",
+      "sha256": "e6de1897bd572ec855f443d2075bd82b254b13c8c3c9cddb4e5fa88b36360fe3",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

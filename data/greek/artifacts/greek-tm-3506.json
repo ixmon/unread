@@ -309,7 +309,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -323,22 +323,57 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "Year 31, Pharmouthi 6."
+            },
+            {
+              "refs": [
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "Paid in bronze, the exchange of which is 2 talents 4,000 dr. Year 31, Pharmouthi 6."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006",
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "Paid to my account at the royal bank in Memphis by Chairemon, son of Herakleides, banker, with Chrysi[p]pos present, from Zoïs, daughter of Herakleides, according to the aforesaid receipt,"
+            },
+            {
+              "refs": [
                 "l0009",
-                "l0010",
-                "l0011",
-                "l0012",
+                "l0010"
+              ],
+              "text": "and the hundred and sixty and if there is anything else that belongs to the royal (estate), Dorion the copyholder agreeing, nothing being unknown."
+            },
+            {
+              "refs": [
+                "l0011"
+              ],
+              "text": "Farewell. Year 31, Pharmouthi 3."
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "To the kings of the Herakleides for the price of a garden of 6 arouras, 1/2, 1/8, 1/4, neighbors:"
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
                 "l0015",
                 "l0016",
-                "l0017",
+                "l0017"
+              ],
+              "text": "to the south, Herakleides and his brothers, to the north, the road, to the west, the mountain, to the east, the canal of Phchet, which is in Memphis in the place of Asclepieion, of which it is shown through which Dorion the copyholder has submitted to us, according to the reckoning of the collector of taxes of the 30th year, that it belongs to the 18th of Pharmouthi of the same year, through Dorion the former overseer, for the tax on the nitric of the 29th year."
+            },
+            {
+              "refs": [
                 "l0018",
                 "l0019",
                 "l0020",
@@ -346,7 +381,12 @@
                 "l0022",
                 "l0023",
                 "l0024",
-                "l0025",
+                "l0025"
+              ],
+              "text": "Because Thanooubis, daughter of Ithorou, has given security for Dorianus, the man who has seized the same money order for the same year in bronze, which is worth 11 1/4 talents, and because the 4 drachmas which were paid to her by the above mentioned person have been repaid, and there remain 11 talents, which Dorianus cannot pay and Thanooubis cannot wait for, and she has presented a receipt to Dorianus, through whom she asked for other things, and since he is unable to pay the debt in her, which is 11 talents in bronze, she has agreed that Zoïdas, the above mentioned person, who is her daughter, should be seized and that she should be sold,"
+            },
+            {
+              "refs": [
                 "l0026",
                 "l0027",
                 "l0028",
@@ -355,22 +395,57 @@
                 "l0031",
                 "l0032",
                 "l0033",
-                "l0034",
-                "l0035",
-                "l0036",
+                "l0034"
+              ],
+              "text": "The remaining 1000 talents shall be paid in installments, and the sale shall be made in the 30th year of Pharmouthi, and the notice shall be published by Dorianus, together with the other landowners, in the presence of Dorianus, his agent, and the topographi and others, by the crier Demetrius, and no one shall be allowed to object, and the sale shall be confirmed to Zoïs for 4 years at the rate of 1000 talents, and the remaining 2000 shall be paid by Thanoûbis, and from the 1000 talents aforesaid Zoïs shall be required to make the first payment in the same year of Pharmouthi, and now she is required to make the second payment in the 31st year at the rate of 2000 talents."
+            },
+            {
+              "refs": [
+                "l0035"
+              ],
+              "text": "Theodorus, receive as aforesaid two and four thousand four hundred talents in bronze, 2440 talents, and bring also, if anything else is due, and let Dorian the copyist make no mistake."
+            },
+            {
+              "refs": [
+                "l0036"
+              ],
+              "text": "Date, signature of Dorian."
+            },
+            {
+              "refs": [
                 "l0037",
-                "l0038",
+                "l0038"
+              ],
+              "text": "Dorian, receive as aforesaid, if Petearendotes the topographer makes no mistake."
+            },
+            {
+              "refs": [
                 "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
+                "l0040"
+              ],
+              "text": "Make no mistake, the exchange of bronze for talents is two thousand four hundred and forty talents, 2440 talents."
+            },
+            {
+              "refs": [
+                "l0041"
+              ],
+              "text": "Date, signature of Petearendotes. I find no mistake."
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "Date, signature of Chrysippos. I have followed up the exchange of bronze for talents, two thousand four hundred and forty-two and a half talents, 2442½ talents, 4 dr."
+            },
+            {
+              "refs": [
                 "l0043"
               ],
-              "text": "Year 31, Pharmouthi 6. Paid in bronze, the exchange of which is 2 talents 4,000 dr. Year 31, Pharmouthi 6. Paid to my account at the royal bank in Memphis by Chairemon, son of Herakleides, banker, with Chrysi[p]pos present, from Zoïs, daughter of Herakleides, according to the aforesaid receipt,\nMachine output was cut at a repetition."
+              "text": "Date, signature of Chrysippos."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 5,
             "total": 5
           }
         }
@@ -389,7 +464,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "1abc6c23eb2f7ddfbc42083ec803910645674466bec21427594f29fab5d0cc07",
+      "sha256": "fb1d4625c449b4ff077021cc30d83f0f99827dddd6fe511bd3cfb6d0c8eface3",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

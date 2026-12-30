@@ -127,12 +127,17 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "(m."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
                 "l0004"
               ],
-              "text": "(m. 2) Paid to the tax on the passage dues of the 10th year, Patous, son of Harem[synis], 4 bronze drachmas, = 4 drachmas."
+              "text": "2) Paid to the tax on the passage dues of the 10th year, Patous, son of Harem[synis], 4 bronze drachmas, = 4 drachmas."
             }
           ],
           "coverage": {

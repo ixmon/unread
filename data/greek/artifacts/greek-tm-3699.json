@@ -1234,7 +1234,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -1247,12 +1247,22 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "Year 2, from the village scribe of the Kerkeosiris division."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
                 "l0004",
                 "l0005",
-                "l0006",
+                "l0006"
+              ],
+              "text": "By sheet of sacred and cleruchic and the rest of the land in the same year. Sacred land of the first priests, of Sokhous son of the great god, great great, 121 1/2 arouras, of which are:"
+            },
+            {
+              "refs": [
                 "l0007",
                 "l0008",
                 "l0009",
@@ -1264,141 +1274,511 @@
                 "l0015",
                 "l0016",
                 "l0017",
-                "l0018",
+                "l0018"
+              ],
+              "text": "Petenephiges, son of Petenephieus, 25, Horos, son of Harsegisius and his associates, 15, Apollonios, son of Poseidonios, 50, Sarapion, son of Sarapion, who has inherited from Chaeremon, son of Asclepiades, 30, Petimouthes, son of Petesouchos, 10, Petesouchos, son of Petesouchos, 6, Petermouthis, son of Petesios, 3, Marres, son of Psosnaus, from the land through Petesouchos 2 and from the land through Petimouthes 1/2, total 2 1/2, total 121 1/2 arouras."
+            },
+            {
+              "refs": [
                 "l0019",
                 "l0020",
-                "l0021",
-                "l0022",
+                "l0021"
+              ],
+              "text": "From the unhallowed land of the cavalry and seven-our men, who were seized in the 41st and 42nd years, 31 in all, of which 500 are sown with wheat, 900 with barley, 600 with beans, 2,500 with peas, the cultivators being Petosiris son of Harcoiphis, Petenoupis, and their associates."
+            },
+            {
+              "refs": [
+                "l0022"
+              ],
+              "text": "Total for first fruits 200 1/2."
+            },
+            {
+              "refs": [
                 "l0023",
                 "l0024",
                 "l0025",
-                "l0026",
-                "l0027",
-                "l0028",
-                "l0029",
-                "l0030",
+                "l0026"
+              ],
+              "text": "For the lesser fruits of the gods in the village, for Petesouchos, the crocodile-god of the village, through Marres and his associates, 500 unharvested."
+            },
+            {
+              "refs": [
+                "l0027"
+              ],
+              "text": "For Orsenouphis, the god, through Orsenouphis and his associates, 100 unharvested."
+            },
+            {
+              "refs": [
+                "l0028"
+              ],
+              "text": "For the ibis, the food of the dead, through Erges and his associates, 400 unharvested."
+            },
+            {
+              "refs": [
+                "l0029"
+              ],
+              "text": "For another, through Cheuris and his brothers, 500 unharvested."
+            },
+            {
+              "refs": [
+                "l0030"
+              ],
+              "text": "For another, through Pnepheros and his brothers, 500 unharvested."
+            },
+            {
+              "refs": [
                 "l0031",
                 "l0032",
-                "l0033",
-                "l0034",
+                "l0033"
+              ],
+              "text": "There belong 20 1/4 1/8 arouras less than 1000 arouras of sacred land, belonging to the cleruchy of the past year, in the time of the grandfather of the king, 70 arouras, of Aphthonetos, son of Hebdion, 10 arouras, of which 10 arouras have been distributed for sowing with wheat and barley, 20 arouras, of salt land, 10 arouras, of Petermouthis, son of Amenneus, a cultivator."
+            },
+            {
+              "refs": [
+                "l0034"
+              ],
+              "text": "There belong 30 arouras of cavalry land, of Pantauchos, son of Pantauchos, 34 1/16 1/32 arouras."
+            },
+            {
+              "refs": [
                 "l0035",
                 "l0036",
                 "l0037",
                 "l0038",
                 "l0039",
                 "l0040",
-                "l0041",
+                "l0041"
+              ],
+              "text": "There belong 100 arouras of the land of the grandfather of the king, of the land of the father of the king, of the land through Hermaphilus, 80 arouras, of Kallikratos, son of Philoxenos, 10 arouras, of which 10 arouras have been distributed for sowing with wheat and barley and 5 phaseloi and 5000 barley, 45 arouras, of salt land, 35 arouras, of cultivators Horus and Petermouthis."
+            },
+            {
+              "refs": [
                 "l0042",
                 "l0043",
                 "l0044",
                 "l0045",
-                "l0046",
-                "l0047",
+                "l0046"
+              ],
+              "text": "And of those who have moved to the village from the thirty arouras of Phyleos, Dionysios, son of Pyrrhichos, 18 1/4 1/8 arouras, whose seed is 6 1/6 artabas of wheat, 3 1/3 artabas of barley, 5 artabas of beans, total 13 artabas, tenant farmer, son of Anempheus."
+            },
+            {
+              "refs": [
+                "l0047"
+              ],
+              "text": "Total for the katoikoi 114 1/4 1/8 arouras."
+            },
+            {
+              "refs": [
                 "l0048",
-                "l0049",
-                "l0050",
+                "l0049"
+              ],
+              "text": "For the desert guards, Herakleides, son of Silanion, 10 arouras, seed 1 artaba of wheat, tenant farmer, son of Onnophris."
+            },
+            {
+              "refs": [
+                "l0050"
+              ],
+              "text": "Total for the desert guards 114 1/4 1/8 arouras."
+            },
+            {
+              "refs": [
                 "l0051",
                 "l0052",
-                "l0053",
+                "l0053"
+              ],
+              "text": "For the katoikoi of the kinship, Diodotos, son of Micion, whose remaining share of the inheritance is about Ibi[on] of the Twenty-five arouras, 5 1/4 1/8 arouras, unirrigated."
+            },
+            {
+              "refs": [
                 "l0054",
-                "l0055",
-                "l0056",
+                "l0055"
+              ],
+              "text": "Apollonios, son of Micion, whose remaining share of the inheritance is about Ibi[on] of the Twenty-five arouras, 4 1/4 1/8 arouras, unirrigated."
+            },
+            {
+              "refs": [
+                "l0056"
+              ],
+              "text": "Twenty-five arourae, unirrigated, 5 1/4 1/8 1/16 arourae."
+            },
+            {
+              "refs": [
                 "l0057",
-                "l0058",
-                "l0059",
-                "l0060",
+                "l0058"
+              ],
+              "text": "Lysimachus, son of Pyrrhus, the remainder of whose estate is in the hands of Ibius, 40 arourae of the Twenty-five arourae, of which the sown area is 15 arourae of wheat and 15 arourae of barley, total 30 arourae, irrigated 1 arourae, cultivator Marres."
+            },
+            {
+              "refs": [
+                "l0059"
+              ],
+              "text": "Total 3 men, 50 1/2 1/4 1/8 arourae."
+            },
+            {
+              "refs": [
+                "l0060"
+              ],
+              "text": "The 30 arourae in the 31st year through Dionysius for the katoikoi cavalry, 40 arourae of Diodotus, son of Apollonius, of which the sown area is 15 arourae of wheat and 5 arourae of barley, total 20 arourae, irrigated 20 arourae, cultivator Horus, son of Horus."
+            },
+            {
+              "refs": [
                 "l0061",
-                "l0062",
+                "l0062"
+              ],
+              "text": "40 arourae of Leon, son of Leoniscus, of which the sown area is 15 arourae of wheat and 1 arourae of barley, total 16 arourae, irrigated 15 arourae, cultivator himself."
+            },
+            {
+              "refs": [
                 "l0063",
                 "l0064",
                 "l0065",
-                "l0066",
-                "l0067",
+                "l0066"
+              ],
+              "text": "Himself, son of Ammonius, son of Apollonius, who has received the estate of Ammonius his son, 40 arourae, of which the sown area is 15 arourae of wheat and 5 arourae of barley and 5 arourae of barley, total 25 arourae, irrigated 15 arourae, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0067"
+              ],
+              "text": "Doro, son of Petalus, 40."
+            },
+            {
+              "refs": [
                 "l0068",
-                "l0069",
-                "l0070",
-                "l0071",
+                "l0069"
+              ],
+              "text": "Bromerus, son of Zenodorus, 40, whose seed-crop is 15 artabae of wheat, 5 of barley, 5 of beans, total 25, 10 artabae of emmer wheat, cultivator Phaesis, son of Petosiris."
+            },
+            {
+              "refs": [
+                "l0070"
+              ],
+              "text": "Total 5 men, 80 arourae."
+            },
+            {
+              "refs": [
+                "l0071"
+              ],
+              "text": "In the 34th year, Apollodorus, son of Ptolemaeus, 60, whose seed-crop is 25 artabae of wheat, 5 of barley, 10 of beans, total 40, 20 artabae of emmer wheat, cultivator Athemeus."
+            },
+            {
+              "refs": [
                 "l0072",
                 "l0073",
                 "l0074",
-                "l0075",
+                "l0075"
+              ],
+              "text": "Of those who have migrated to the village from the outlying districts, Apollonius, son of Ptolemaeus, whom Ptolemaeus, his son, has taken over, 24 artabae of unseeded land."
+            },
+            {
+              "refs": [
                 "l0076",
-                "l0077",
-                "l0078",
+                "l0077"
+              ],
+              "text": "Asclepiades, son of Ptolemaeus, 24 artabae of unseeded land."
+            },
+            {
+              "refs": [
+                "l0078"
+              ],
+              "text": "Total 2 men, 48 arourae."
+            },
+            {
+              "refs": [
                 "l0079",
-                "l0080",
+                "l0080"
+              ],
+              "text": "From the guards of the desert, Artabazas, son of Pantauchos, 10 artabae of unseeded land."
+            },
+            {
+              "refs": [
                 "l0081",
-                "l0082",
-                "l0083",
+                "l0082"
+              ],
+              "text": "Ptolemaeus, son of Apollonius, formerly Nectenibius, son of Horus, 10 artabae of unseeded land."
+            },
+            {
+              "refs": [
+                "l0083"
+              ],
+              "text": "Total for katoikoi 10 1/2 1/4 1/8 arouras."
+            },
+            {
+              "refs": [
                 "l0084",
-                "l0085",
-                "l0086",
-                "l0087",
+                "l0085"
+              ],
+              "text": "Eremophylakes of the 32nd year, Ptolemaios, son of Sarapion, embrochus."
+            },
+            {
+              "refs": [
+                "l0086"
+              ],
+              "text": "Lagos, son of Diodoros, asp[oros] 10."
+            },
+            {
+              "refs": [
+                "l0087"
+              ],
+              "text": "Total for men 2 arouras."
+            },
+            {
+              "refs": [
                 "l0088",
                 "l0089",
-                "l0090",
+                "l0090"
+              ],
+              "text": "Phylakitai of the 33rd year, Akousilaos, son of Apollonios, 10, of which the s[po]r is 3 pyr[ow]i 4 phaseloi, total 7, embrochus 3, cultivator himself."
+            },
+            {
+              "refs": [
                 "l0091",
-                "l0092",
-                "l0093",
-                "l0094",
+                "l0092"
+              ],
+              "text": "Herakleides, son of Etphemounis, 10, of which the s[po]r is 4 pyr[ow]i 3 arakoi, total 7, embrochus 3, cultivator Petesouchos."
+            },
+            {
+              "refs": [
+                "l0093"
+              ],
+              "text": "Total for men 2 arouras."
+            },
+            {
+              "refs": [
+                "l0094"
+              ],
+              "text": "Total for the land belonging to the brother of the father 72 1/2 1/4 1/8 arouras."
+            },
+            {
+              "refs": [
                 "l0095",
                 "l0096",
-                "l0097",
+                "l0097"
+              ],
+              "text": "And for the land belonging to the father of the king, assigned to the katoikoi through Kriton in the 37th year, Akousilaos, son of Asklepiades, embrochus 30."
+            },
+            {
+              "refs": [
                 "l0098",
-                "l0099",
+                "l0099"
+              ],
+              "text": "Bacchius son of Mousaios, 20 arouras, of which the sown area is 12 arouras of wheat and 3 of barley, total 15, 5 arouras of embrochus, cultivator Ilus son of Horos."
+            },
+            {
+              "refs": [
                 "l0100",
-                "l0101",
-                "l0102",
-                "l0103",
-                "l0104",
+                "l0101"
+              ],
+              "text": "Apollonius son of Dionysius, 50 arouras, un-sown."
+            },
+            {
+              "refs": [
+                "l0102"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
+                "l0103"
+              ],
+              "text": "Protarchus son of Dionysius, 50 arouras, of which the sown area is 20 arouras of wheat and 5 of barley and 5 of embrochus, total 30, 10 arouras of embrochus, cultivators Maramenis and his associates."
+            },
+            {
+              "refs": [
+                "l0104"
+              ],
+              "text": "Polemon son of Ammonius, 20 arouras, un-sown."
+            },
+            {
+              "refs": [
                 "l0105",
-                "l0106",
+                "l0106"
+              ],
+              "text": "Athenion son of Archias, 40 arouras, of which the sown area is 15 arouras of wheat and 10 of barley, total 25, 15 arouras of embrochus, cultivator Peteuris."
+            },
+            {
+              "refs": [
                 "l0107",
-                "l0108",
-                "l0109",
-                "l0110",
-                "l0111",
-                "l0112",
+                "l0108"
+              ],
+              "text": "Herodes son of Heliodorus, son of the former Heliodorus son of Menodorus, 40 arouras of marsh land."
+            },
+            {
+              "refs": [
+                "l0109"
+              ],
+              "text": "Hephaestion son of Stratonikus, 10 arouras of marsh land."
+            },
+            {
+              "refs": [
+                "l0110"
+              ],
+              "text": "Leptine daughter of Stratonikus, 25 arouras of marsh land."
+            },
+            {
+              "refs": [
+                "l0111"
+              ],
+              "text": "Melanippus son of Asklepiades, 10 arouras, of which the sown area is 10 arouras of wheat, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0112"
+              ],
+              "text": "Total 10 men, 150 arouras."
+            },
+            {
+              "refs": [
                 "l0113",
-                "l0114",
+                "l0114"
+              ],
+              "text": "and of those who have moved into the katoikia from the arourae of the 34th year, measured out, Demetrios, son of Herakleides, 12 arourae."
+            },
+            {
+              "refs": [
                 "l0115",
-                "l0116",
+                "l0116"
+              ],
+              "text": "Tauriskos, son of Apollonios, from the former Demetrios, son of Herakleides, 12 arourae."
+            },
+            {
+              "refs": [
                 "l0117",
-                "l0118",
+                "l0118"
+              ],
+              "text": "Asklepiades, son of Asklepiades, 24 arourae, and from the former Polemon, son of Ammonios, 10 1/4 arourae, 34 in total, of which 14 arourae are sown with wheat, 1 aroura with barley, total 24 arourae, cultivator himself."
+            },
+            {
+              "refs": [
                 "l0119",
                 "l0120",
-                "l0121",
-                "l0122",
+                "l0121"
+              ],
+              "text": "Akousilaos, son of Asklepiades, 10 arourae."
+            },
+            {
+              "refs": [
+                "l0122"
+              ],
+              "text": "Total 4 men, 68 arourae."
+            },
+            {
+              "refs": [
                 "l0123",
                 "l0124",
-                "l0125",
+                "l0125"
+              ],
+              "text": "Of those transferred to the 2nd year by the people from the hippikos logisterion, according to the reckoning of Onnophris, the topogrammateus, whose time is the 2nd year, Tybi 28, to Didymarchos, son of Apollonios, the former Petron, son of Theon, 10 arourae."
+            },
+            {
+              "refs": [
                 "l0126",
-                "l0127",
-                "l0128",
+                "l0127"
+              ],
+              "text": "And from the phylakitai of the 33rd year, Maron, son of Dionysios, 25 arouras of asporoi."
+            },
+            {
+              "refs": [
+                "l0128"
+              ],
+              "text": "Total of katoikoi 1,112 arouras."
+            },
+            {
+              "refs": [
                 "l0129",
-                "l0130",
+                "l0130"
+              ],
+              "text": "Ephodoi of the 34th year, Ptolemaios, son of Meniskos, 24 arouras of embrochoi."
+            },
+            {
+              "refs": [
                 "l0131",
                 "l0132",
-                "l0133",
-                "l0134",
+                "l0133"
+              ],
+              "text": "Apollonios, son of Ptolemaios, 24 arouras, of which the sowing is 12 arouras of wheat and 3 arouras of barley, total 15 arouras, 9 arouras of embrochoi, the cultivator is himself."
+            },
+            {
+              "refs": [
+                "l0134"
+              ],
+              "text": "Total of 2 men 48 arouras."
+            },
+            {
+              "refs": [
                 "l0135",
-                "l0136",
-                "l0137",
+                "l0136"
+              ],
+              "text": "And of the arouras measured out to the cavalry and seven arouras of warriors and thirty arouras of the men of Chomenis in the 41st year, Haryotes, son of Phaeus, of whom the remaining part of the inheritance is in Tebtunis 5 arouras, the sowing is 12 arouras of wheat, the cultivator is himself."
+            },
+            {
+              "refs": [
+                "l0137"
+              ],
+              "text": "Total of 20 arouras."
+            },
+            {
+              "refs": [
                 "l0138",
-                "l0139",
+                "l0139"
+              ],
+              "text": "Petesis, son of Pasis, 19 arouras, of which the sowing is 10 arouras of wheat and 6 arouras of barley and 3 arouras of beans, the cultivator is himself."
+            },
+            {
+              "refs": [
                 "l0140",
                 "l0141",
                 "l0142",
-                "l0143",
+                "l0143"
+              ],
+              "text": "Harminusis son of Ptolemaios, 19th asporos, to Acrisios son of Acrisios, whom he has received as a partner, his son Chomenis, 19th, 1000 artabas of wheat, 300 artabas of barley, 600 artabas of beans, farmer himself."
+            },
+            {
+              "refs": [
                 "l0144",
-                "l0145",
-                "l0146",
-                "l0147",
-                "l0148",
+                "l0145"
+              ],
+              "text": "Kephalas son of Petesouchos, 19th asporos, to Teos son of Teos, whose share of the inheritance is at Tebtunis 15, 7 1/2 artabas of wheat, 7 1/2 artabas of barley, farmer Marres."
+            },
+            {
+              "refs": [
+                "l0146"
+              ],
+              "text": "Phm[er]sis son of Horos, whose share of the inheritance is at Tebtunis 5, 1 artaba of wheat, farmer himself."
+            },
+            {
+              "refs": [
+                "l0147"
+              ],
+              "text": "Harminusis son of Phatres, 19th asporos."
+            },
+            {
+              "refs": [
+                "l0148"
+              ],
+              "text": "Total 8 men, 120 arouras."
+            },
+            {
+              "refs": [
                 "l0149",
-                "l0150",
-                "l0151",
-                "l0152",
+                "l0150"
+              ],
+              "text": "Seven arouras of fighting men, Poregebthis son of Apynchis, 6 1/2 artabas, 4 1/2 artabas of wheat, 2 artabas of barley, farmer himself."
+            },
+            {
+              "refs": [
+                "l0151"
+              ],
+              "text": "Horos son of Horos, 6 1/2 artabas, 3 1/2 artabas of wheat, 1 1/2 artabas of barley, 1 1/2 artabas of beans, farmer himself."
+            },
+            {
+              "refs": [
+                "l0152"
+              ],
+              "text": "Horos son of Thotor[tai]os, 6 1/2 artabas, 4 1/2 artabas of wheat, 2 artabas of barley, farmer himself."
+            },
+            {
+              "refs": [
                 "l0153",
                 "l0154",
                 "l0155",
@@ -1407,38 +1787,128 @@
                 "l0158",
                 "l0159",
                 "l0160",
-                "l0161",
+                "l0161"
+              ],
+              "text": "Archupsis son of Petosiris, 6 1/2 arouras, of which 4 1/2 arouras are for wheat, 2 for barley, cultivator himself."
+            },
+            {
+              "refs": [
                 "l0162",
-                "l0163",
+                "l0163"
+              ],
+              "text": "Harthonis son of Harphaesis,"
+            },
+            {
+              "refs": [
                 "l0164",
                 "l0165",
                 "l0166",
                 "l0167",
                 "l0168",
                 "l0169",
-                "l0170",
+                "l0170"
+              ],
+              "text": "Thoteus son of Pholemis, 6 1/2 arouras, of which 3 1/2 arouras are for firewood and 3 phaseloi, cultivator himself."
+            },
+            {
+              "refs": [
                 "l0171",
                 "l0172",
-                "l0173",
+                "l0173"
+              ],
+              "text": "Horus son of Harphaesis, 6 1/2 arouras, unproductive."
+            },
+            {
+              "refs": [
                 "l0174",
                 "l0175",
-                "l0176",
-                "l0177",
-                "l0178",
-                "l0179",
-                "l0180",
-                "l0181",
-                "l0182",
-                "l0183",
-                "l0184",
-                "l0185",
-                "l0186",
-                "l0187",
-                "l0188",
+                "l0176"
+              ],
+              "text": "Harmiusis son of Sokonopis,"
+            },
+            {
+              "refs": [
+                "l0177"
+              ],
+              "text": "Onnophris son of Petermouthis, 6 1/2 arouras, ..."
+            },
+            {
+              "refs": [
+                "l0178"
+              ],
+              "text": "Amounis son of Picamis, 6 1/2 arouras, ..."
+            },
+            {
+              "refs": [
+                "l0179"
+              ],
+              "text": "Amounis son of Nepnachtheis, 6 1/2 arouras, ..."
+            },
+            {
+              "refs": [
+                "l0180"
+              ],
+              "text": "Total 30 arouras of men."
+            },
+            {
+              "refs": [
+                "l0181"
+              ],
+              "text": "Total for the 41st year 15 arouras."
+            },
+            {
+              "refs": [
+                "l0182"
+              ],
+              "text": "And for the 42nd year, ..."
+            },
+            {
+              "refs": [
+                "l0183"
+              ],
+              "text": "Haryotes son of Haryotes, 6 1/2 arouras, sown with wheat, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0184"
+              ],
+              "text": "Cheuris son of Socotis, 6 1/2 arouras, of which ... 4 1/2 arouras, sown with beans, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0185"
+              ],
+              "text": "Horus son of Orsenouphis, 6 1/2 arouras, of which ... ..."
+            },
+            {
+              "refs": [
+                "l0186"
+              ],
+              "text": "1 1/2 arouras, sown with ... cultivator himself. Pasis son of Socnopis, 6 1/2 arouras, of which ..."
+            },
+            {
+              "refs": [
+                "l0187"
+              ],
+              "text": "3 1/2 arouras, ... cultivator himself. Total 4 men, 26 arouras."
+            },
+            {
+              "refs": [
+                "l0188"
+              ],
+              "text": "Total for the district of Chomenis 100 arouras."
+            },
+            {
+              "refs": [
                 "l0189",
                 "l0190",
                 "l0191",
-                "l0192",
+                "l0192"
+              ],
+              "text": "And for the 46th year, for the tenants from the Herakleides division, transferred from the former tenants through Horus and Pesus, who have been admitted to the list of the soldiers, whom he has also written about."
+            },
+            {
+              "refs": [
                 "l0193",
                 "l0194",
                 "l0195",
@@ -1447,10 +1917,20 @@
                 "l0198",
                 "l0199",
                 "l0200",
-                "l0201",
+                "l0201"
+              ],
+              "text": "Ptolemaeus and Xenon, scribes of the machimoi, to bring under the laearchy of Chomenis, seven machimoi, Onnophris son of Mestasymis, 6 1/2 arouras, of which 3 1/2 arouras are arable, 2 arouras are pasture, 1 aroura is for trees, he being himself a cultivator."
+            },
+            {
+              "refs": [
                 "l0202",
                 "l0203",
-                "l0204",
+                "l0204"
+              ],
+              "text": "Ptolemaeus son of Senthis, of the remaining part of the estate in the village of Areus, 3 arouras, sown with wheat,"
+            },
+            {
+              "refs": [
                 "l0205",
                 "l0206",
                 "l0207",
@@ -1458,29 +1938,59 @@
                 "l0209",
                 "l0210",
                 "l0211",
-                "l0212",
+                "l0212"
+              ],
+              "text": "Harmiysis son of Petesouchus, 6 1/2 arouras, of which the produce is wheat, cultivator himself."
+            },
+            {
+              "refs": [
                 "l0213",
                 "l0214",
-                "l0215",
+                "l0215"
+              ],
+              "text": "Pasus the Great son of Phanesis,"
+            },
+            {
+              "refs": [
                 "l0216",
                 "l0217",
                 "l0218",
                 "l0219",
                 "l0220",
-                "l0221",
+                "l0221"
+              ],
+              "text": "And for the arouras in the year 25, measured out to the farmers through Chomenis, in lieu of the arouras they have received near Ibios of the Eikosipenarous, Labois son of Phatres, who has received from his brother Kollouthes 6 1/2 arouras, Comon son of Pechysis 6 1/2 arouras, 3 1/2 arouras of wheat, 3 arouras of barley, cultivator himself."
+            },
+            {
+              "refs": [
                 "l0222",
                 "l0223",
-                "l0224",
+                "l0224"
+              ],
+              "text": "Paopis son of Petes 6 1/2 arouras, 2 1/2 arouras of wheat, 2 1/2 arouras of beans, 2 1/2 arouras of barley, cultivator himself."
+            },
+            {
+              "refs": [
                 "l0225",
-                "l0226",
-                "l0227",
+                "l0226"
+              ],
+              "text": "Harpsalis son of Stephanos 6 1/2 arouras, 3 1/2 arouras of wheat, 3 arouras of fodder, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0227"
+              ],
+              "text": "Psenesis son of Stephanos 6 1/2 arouras, 1/2 aroura of un-sown land."
+            },
+            {
+              "refs": [
                 "l0228"
               ],
-              "text": "And of those who have moved to the village from the thirty arouras of Phyleos, Dionysios, son of Pyrrhichos, 18 1/4 1/8 arouras, whose seed is 6 1/6 artabas of wheat, 3 1/3 artabas of barley, 5 artabas of beans, total 13 artabas, tenant farmer, son of Anempheus. Total for the katoikoi 114 1/4 1/8 arouras. For the desert guards, Herakleides, son of Silanion, 10 arouras, seed 1 artaba of wheat, tenant farmer, son of Onnophris. Total for the desert guards 114 1/4 1/8 arouras. For the katoikoi of the kinship, Diodotos, son of Micion, whose remaining share of the inheritance is about Ibi[on] of the Twenty-five arouras, 5 1/4 1/8 arouras, unirrigated. Apollonios, son of Micion, whose remaining share of the inheritance is about Ibi[on] of the Twenty-five arouras, 4 1/4 1/8 arouras, unirrigated."
+              "text": "Total 5 men, 32 1/2 arouras."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 17,
             "total": 17
           }
         }
@@ -1499,7 +2009,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "9ed991b947a72e9d769db53aeeff05f60cce71a642d8447f345f92d570b54f67",
+      "sha256": "81cbceb268697d0d4895534f5e9568527e0d3aa3bf9cc2f6712481f82d3cd32b",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

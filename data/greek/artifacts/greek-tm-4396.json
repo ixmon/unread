@@ -569,7 +569,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -586,7 +586,12 @@
                 "l0002",
                 "l0003",
                 "l0004",
-                "l0005",
+                "l0005"
+              ],
+              "text": "‘To Phaues, son of Nechthenibis …, Mendes …, of the 20th year, … and make a receipt for him."
+            },
+            {
+              "refs": [
                 "l0006",
                 "l0007",
                 "l0008",
@@ -596,7 +601,12 @@
                 "l0012",
                 "l0013",
                 "l0014",
-                "l0015",
+                "l0015"
+              ],
+              "text": "To the brewers in Aphrodite’s city …, to Alexon, son of …, for 2 months 2000 artabae of barley …, 52 artabae of choenices …, 2 months …, 166 1/2 1/4 artabae of choenices 4 …, total 795 1/2 1/4 1/8 artabae …, to Aristandrous."
+            },
+            {
+              "refs": [
                 "l0016",
                 "l0017",
                 "l0018",
@@ -604,16 +614,31 @@
                 "l0020",
                 "l0021",
                 "l0022",
-                "l0023",
+                "l0023"
+              ],
+              "text": "If the brewers in the brewery in Aphrodite’s city, under the sitometria of the 1st half-year …, from the 16th year,"
+            },
+            {
+              "refs": [
                 "l0024",
                 "l0025",
                 "l0026",
                 "l0027",
-                "l0028",
+                "l0028"
+              ],
+              "text": "To pay the maintenance of the ibis from the syntaxis of the olyra of the year ... If they are not present, make a contract and a receipt for them."
+            },
+            {
+              "refs": [
                 "l0029",
                 "l0030",
                 "l0031",
-                "l0032",
+                "l0032"
+              ],
+              "text": "... the 2 artabae from Dionysodorus the ... the 50 artabae and for ..."
+            },
+            {
+              "refs": [
                 "l0033",
                 "l0034",
                 "l0035",
@@ -622,17 +647,37 @@
                 "l0038",
                 "l0039",
                 "l0040",
-                "l0041",
-                "l0042",
+                "l0041"
+              ],
+              "text": "Meniskos ... and a receipt ... the 1 artaba from Dionysodorus the ... and Onnophris ... the syntaxis of the Tho[uth ...] from ... the royal scribe from the year 19 ... and the sum total of the payment and the ... contract and receipt make for them."
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
                 "l0043",
                 "l0044",
-                "l0045",
+                "l0045"
+              ],
+              "text": "If the ... of Dionysodorus the ... to the above mentioned zytopoioi for the syntaxis of the Phamenoth 4 from the ... of the year 19 ..."
+            },
+            {
+              "refs": [
                 "l0046",
                 "l0047",
                 "l0048",
                 "l0049",
                 "l0050",
-                "l0051",
+                "l0051"
+              ],
+              "text": "And make the aforesaid purification and the cleaning and the money-charging and the symbol to them."
+            },
+            {
+              "refs": [
                 "l0052",
                 "l0053",
                 "l0054",
@@ -663,7 +708,12 @@
                 "l0079",
                 "l0080",
                 "l0081",
-                "l0082",
+                "l0082"
+              ],
+              "text": "Inaros … Pha … Horos … Socho … Onnophris … Kel … Dionys … Psosnatis … Archebis … Phaues, son of Pelousios … Pathres, son of Apias … Horos … Horos … Polemon, son of Ch … Petous, son of A … Pet … … and … Pai, son of Aut … Petethymis, son of Se … Demetrios … Nekthpheros … …mes, son of Athe … …s … Teos, son of Psinachis … …sin, the sons of Dionysodoros, the …, son of the …,"
+            },
+            {
+              "refs": [
                 "l0083",
                 "l0084",
                 "l0085",
@@ -678,11 +728,11 @@
                 "l0094",
                 "l0095"
               ],
-              "text": "‘To Phaues, son of Nechthenibis …, Mendes …, of the 20th year, … and make a receipt for him. To the brewers in Aphrodite’s city …, to Alexon, son of …, for 2 months 2000 artabae of barley …, 52 artabae of choenices …, 2 months …, 166 1/2 1/4 artabae of choenices 4 …, total 795 1/2 1/4 1/8 artabae …, to Aristandrous. If the brewers in the brewery in Aphrodite’s city, under the sitometria of the 1st half-year …, from the 16th year,\nMachine output was cut at a repetition."
+              "text": "[...] to the above mentioned zytopoioi [...] to Petemous [...] to Dorianos for Samaria [...] to Dionysios for Ker [...] another [...] herself [...] to Pechysis, son of Pasis [...] to Haroeris for Aphrodite’s city [...] to Petesouchos for [...] to Pausis for Oxyrhynchus [...] to Tesenouphis, son of Pais [...] to Sisouchos [...]"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 4,
             "total": 4
           }
         }
@@ -701,7 +751,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "8fe28e4a916a727a89568c8825844c6087750ef6b027913a6b1dc7d245f91b55",
+      "sha256": "5df8ae6eb9da51a5c51c89ae9c75cdbeea3aab8121bf475c2aa6529210e3b0a9",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

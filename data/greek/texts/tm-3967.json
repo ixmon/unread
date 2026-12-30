@@ -53,61 +53,71 @@
       "type": "line",
       "n": "1",
       "atf": "………ου Σωτῆρος ………ρ……",
-      "translit": "………ου Σωτῆρος ………ρ……"
+      "translit": "………ου Σωτῆρος ………ρ……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἔτους … ἐφʼ ἱερέων καὶ ἱερειῶν καὶ κανηφόρου τῶν ὄντων καὶ οὐσῶν …",
-      "translit": "ἔτους … ἐφʼ ἱερέων καὶ ἱερειῶν καὶ κανηφόρου τῶν ὄντων καὶ οὐσῶν …"
+      "translit": "ἔτους … ἐφʼ ἱερέων καὶ ἱερειῶν καὶ κανηφόρου τῶν ὄντων καὶ οὐσῶν …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "… ἐν Πτολεμαίδι τῆς Θηβαίδος …ο… ἐν τῆι Πανὸς πόλει …",
-      "translit": "… ἐν Πτολεμαίδι τῆς Θηβαίδος …ο… ἐν τῆι Πανὸς πόλει …"
+      "translit": "… ἐν Πτολεμαίδι τῆς Θηβαίδος …ο… ἐν τῆι Πανὸς πόλει …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "… ἑκόντες συνεγράψαντο. ὁμολογεῖ Ψεν…",
-      "translit": "… ἑκόντες συνεγράψαντο. ὁμολογεῖ Ψεν…"
+      "translit": "… ἑκόντες συνεγράψαντο. ὁμολογεῖ Ψεν…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "… άρχου τῶν κατοικούντων ἐπὶ τ…",
-      "translit": "… άρχου τῶν κατοικούντων ἐπὶ τ…"
+      "translit": "… άρχου τῶν κατοικούντων ἐπὶ τ…",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "……ιου Τινᾶτι Πετε…ς οὐραγοῦ Πανοπολ …",
-      "translit": "……ιου Τινᾶτι Πετε…ς οὐραγοῦ Πανοπολ …"
+      "translit": "……ιου Τινᾶτι Πετε…ς οὐραγοῦ Πανοπολ …",
+      "align": 2
     },
     {
       "type": "line",
       "n": "7",
       "atf": "μετὰ κυρίου Πετοβάστιος τοῦ Ἀρενδώτου ἀδελφοῦ τῆς …",
-      "translit": "μετὰ κυρίου Πετοβάστιος τοῦ Ἀρενδώτου ἀδελφοῦ τῆς …"
+      "translit": "μετὰ κυρίου Πετοβάστιος τοῦ Ἀρενδώτου ἀδελφοῦ τῆς …",
+      "align": 2
     },
     {
       "type": "line",
       "n": "8",
       "atf": "……μένης τῆς συγγραφῆς ταύτης …",
-      "translit": "……μένης τῆς συγγραφῆς ταύτης …"
+      "translit": "……μένης τῆς συγγραφῆς ταύτης …",
+      "align": 2
     },
     {
       "type": "line",
       "n": "9",
       "atf": "… τιμὴν γλεύκους οἴνου … …",
-      "translit": "… τιμὴν γλεύκους οἴνου … …"
+      "translit": "… τιμὴν γλεύκους οἴνου … …",
+      "align": 2
     },
     {
       "type": "line",
       "n": "10",
       "atf": "……ε………",
-      "translit": "……ε………"
+      "translit": "……ε………",
+      "align": 2
     }
   ],
   "content_lines": 10,
@@ -122,6 +132,49 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... son of Soter ... year ... concerning the priests and priestesses and the canephori of the present and future ... in Ptolemais of the Thebaid ... in the city of Panopolis ... having consented, have jointly written.",
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Psen ... acknowledges to ... the archon of the inhabitants of ...",
+      "lines": [
+        5
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "... to Tinax daughter of Petes son of ... of the village of Panopolis ... with his guardian Petobastis son of Arendotus, brother of ... the validity of this contract ... the price of ... sweet wine ...",
+      "lines": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 3.33,
+    "lines_aligned": 10,
+    "line_count": 10
+  },
   "english": "... son of Soter ... year ... concerning the priests and priestesses and the canephori of the present and future ... in Ptolemais of the Thebaid ... in the city of Panopolis ... having consented, have jointly written. Psen ... acknowledges to ... the archon of the inhabitants of ... ... to Tinax daughter of Petes son of ... of the village of Panopolis ... with his guardian Petobastis son of Arendotus, brother of ... the validity of this contract ... the price of ... sweet wine ...",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

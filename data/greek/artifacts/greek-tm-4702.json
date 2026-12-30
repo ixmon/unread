@@ -122,11 +122,21 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "(m."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "2) For the dues on passage of the 8th year, Patous, son of Harem[synis], 1/2 bronze, that is, 1/2."
+            },
+            {
+              "refs": [
                 "l0003"
               ],
-              "text": "(m. 2) For the dues on passage of the 8th year, Patous, son of Harem[synis], 1/2 bronze, that is, 1/2. Year 8, Tybi 15."
+              "text": "Year 8, Tybi 15."
             }
           ],
           "coverage": {

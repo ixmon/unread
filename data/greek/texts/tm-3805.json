@@ -53,1049 +53,1241 @@
       "type": "line",
       "n": "1",
       "atf": "πγ 𐅵 ιβ",
-      "translit": "πγ 𐅵 ιβ"
+      "translit": "πγ 𐅵 ιβ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "… Φανήσιος β",
-      "translit": "… Φανήσιος β"
+      "translit": "… Φανήσιος β",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "… Ὥρου γ 𐅷",
-      "translit": "… Ὥρου γ 𐅷"
+      "translit": "… Ὥρου γ 𐅷",
+      "align": 2
     },
     {
       "type": "line",
       "n": "4",
       "atf": "… Τεῶτος κε 𐅵 γ",
-      "translit": "… Τεῶτος κε 𐅵 γ"
+      "translit": "… Τεῶτος κε 𐅵 γ",
+      "align": 3
     },
     {
       "type": "line",
       "n": "5",
       "atf": "… Πετεχῶντος κα 𐅵",
-      "translit": "… Πετεχῶντος κα 𐅵"
+      "translit": "… Πετεχῶντος κα 𐅵",
+      "align": 4
     },
     {
       "type": "line",
       "n": "6",
       "atf": "… Ἀμεννέως ε",
-      "translit": "… Ἀμεννέως ε"
+      "translit": "… Ἀμεννέως ε",
+      "align": 5
     },
     {
       "type": "line",
       "n": "7",
       "atf": "…τριος γ 𐅵",
-      "translit": "…τριος γ 𐅵"
+      "translit": "…τριος γ 𐅵",
+      "align": 6
     },
     {
       "type": "line",
       "n": "8",
       "atf": "…τριος δ ϛ",
-      "translit": "…τριος δ ϛ"
+      "translit": "…τριος δ ϛ",
+      "align": 7
     },
     {
       "type": "line",
       "n": "9",
       "atf": "…σίωνος β 𐅵 γ ιβ",
-      "translit": "…σίωνος β 𐅵 γ ιβ"
+      "translit": "…σίωνος β 𐅵 γ ιβ",
+      "align": 8
     },
     {
       "type": "line",
       "n": "10",
       "atf": "…δώρου α",
-      "translit": "…δώρου α"
+      "translit": "…δώρου α",
+      "align": 9
     },
     {
       "type": "line",
       "n": "11",
       "atf": "… καὶ Πετεσοῦχος γ",
-      "translit": "… καὶ Πετεσοῦχος γ"
+      "translit": "… καὶ Πετεσοῦχος γ",
+      "align": 9
     },
     {
       "type": "line",
       "n": "12",
       "atf": "… Πετεσούχου β 𐅵",
-      "translit": "… Πετεσούχου β 𐅵"
+      "translit": "… Πετεσούχου β 𐅵",
+      "align": 10
     },
     {
       "type": "line",
       "n": "13",
       "atf": "Μάρων Πετοσίριος κάτοικος γ",
-      "translit": "Μάρων Πετοσίριος κάτοικος γ"
+      "translit": "Μάρων Πετοσίριος κάτοικος γ",
+      "align": 11
     },
     {
       "type": "line",
       "n": "14",
       "atf": "Ἀμεννεὺς Ἀθεμμέως δ",
-      "translit": "Ἀμεννεὺς Ἀθεμμέως δ"
+      "translit": "Ἀμεννεὺς Ἀθεμμέως δ",
+      "align": 12
     },
     {
       "type": "line",
       "n": "15",
       "atf": "… Ἡρακλείδου ι",
-      "translit": "… Ἡρακλείδου ι"
+      "translit": "… Ἡρακλείδου ι",
+      "align": 13
     },
     {
       "type": "line",
       "n": "16",
       "atf": "… λοιπαὶ …λο ρμθ ϛ πλείω γ ιβ",
-      "translit": "… λοιπαὶ …λο ρμθ ϛ πλείω γ ιβ"
+      "translit": "… λοιπαὶ …λο ρμθ ϛ πλείω γ ιβ",
+      "align": 14
     },
     {
       "type": "line",
       "n": "17",
       "atf": "… 𐅵 δ",
-      "translit": "… 𐅵 δ"
+      "translit": "… 𐅵 δ",
+      "align": 14
     },
     {
       "type": "line",
       "n": "18",
       "atf": "…τος β ϛ",
-      "translit": "…τος β ϛ"
+      "translit": "…τος β ϛ",
+      "align": 14
     },
     {
       "type": "line",
       "n": "19",
       "atf": "……ήσιος β 𐅵 γ",
-      "translit": "……ήσιος β 𐅵 γ"
+      "translit": "……ήσιος β 𐅵 γ",
+      "align": 14
     },
     {
       "type": "line",
       "n": "20",
       "atf": "…ώτου ε",
-      "translit": "…ώτου ε"
+      "translit": "…ώτου ε",
+      "align": 15
     },
     {
       "type": "line",
       "n": "21",
       "atf": "Τοθοῆς Ἀγοννούφιος ζ 𐅵 ιβ",
-      "translit": "Τοθοῆς Ἀγοννούφιος ζ 𐅵 ιβ"
+      "translit": "Τοθοῆς Ἀγοννούφιος ζ 𐅵 ιβ",
+      "align": 15
     },
     {
       "type": "line",
       "n": "22",
       "atf": "Φαῆσις Φίβιος ϛ ϛ",
-      "translit": "Φαῆσις Φίβιος ϛ ϛ"
+      "translit": "Φαῆσις Φίβιος ϛ ϛ",
+      "align": 16
     },
     {
       "type": "line",
       "n": "23",
       "atf": "Θῶνις Ὀρσενούφιος ε 𐅵 ιβ",
-      "translit": "Θῶνις Ὀρσενούφιος ε 𐅵 ιβ"
+      "translit": "Θῶνις Ὀρσενούφιος ε 𐅵 ιβ",
+      "align": 17
     },
     {
       "type": "line",
       "n": "24",
       "atf": "Πετενοῦπις Πετοσίριος 𐅵 ιβ",
-      "translit": "Πετενοῦπις Πετοσίριος 𐅵 ιβ"
+      "translit": "Πετενοῦπις Πετοσίριος 𐅵 ιβ",
+      "align": 18
     },
     {
       "type": "line",
       "n": "25",
       "atf": "Θῶνις καὶ Φαῆσις 𐅵",
-      "translit": "Θῶνις καὶ Φαῆσις 𐅵"
+      "translit": "Θῶνις καὶ Φαῆσις 𐅵",
+      "align": 19
     },
     {
       "type": "line",
       "n": "26",
       "atf": "Πετεσοῦχος Σοκμήνιος δ",
-      "translit": "Πετεσοῦχος Σοκμήνιος δ"
+      "translit": "Πετεσοῦχος Σοκμήνιος δ",
+      "align": 20
     },
     {
       "type": "line",
       "n": "27",
       "atf": "Πετοσῖρις Ἀμεννέως ια γ",
-      "translit": "Πετοσῖρις Ἀμεννέως ια γ"
+      "translit": "Πετοσῖρις Ἀμεννέως ια γ",
+      "align": 21
     },
     {
       "type": "line",
       "n": "28",
       "atf": "Ὧρος Πετῶτος β 𐅷",
-      "translit": "Ὧρος Πετῶτος β 𐅷"
+      "translit": "Ὧρος Πετῶτος β 𐅷",
+      "align": 22
     },
     {
       "type": "line",
       "n": "29",
       "atf": "Θῶνις μέγας Κεντίσιος ϛ",
-      "translit": "Θῶνις μέγας Κεντίσιος ϛ"
+      "translit": "Θῶνις μέγας Κεντίσιος ϛ",
+      "align": 23
     },
     {
       "type": "line",
       "n": "30",
       "atf": "Πετεσοῦχος Πααλομούνιος γ 𐅵",
-      "translit": "Πετεσοῦχος Πααλομούνιος γ 𐅵"
+      "translit": "Πετεσοῦχος Πααλομούνιος γ 𐅵",
+      "align": 24
     },
     {
       "type": "line",
       "n": "31",
       "atf": "Τεῶς Ὥρου δ γ",
-      "translit": "Τεῶς Ὥρου δ γ"
+      "translit": "Τεῶς Ὥρου δ γ",
+      "align": 25
     },
     {
       "type": "line",
       "n": "32",
       "atf": "Πετεσοῦχος Ἰμούθου β 𐅵",
-      "translit": "Πετεσοῦχος Ἰμούθου β 𐅵"
+      "translit": "Πετεσοῦχος Ἰμούθου β 𐅵",
+      "align": 26
     },
     {
       "type": "line",
       "n": "33",
       "atf": "γίνονται ξδ 𐅵 δ…λο νθ δ, ἐλ ε 𐅵",
-      "translit": "γίνονται ξδ 𐅵 δ…λο νθ δ, ἐλ ε 𐅵"
+      "translit": "γίνονται ξδ 𐅵 δ…λο νθ δ, ἐλ ε 𐅵",
+      "align": 27
     },
     {
       "type": "line",
       "n": "34",
       "atf": "Διδύμαρχος Ἀπολλωνίου β",
-      "translit": "Διδύμαρχος Ἀπολλωνίου β"
+      "translit": "Διδύμαρχος Ἀπολλωνίου β",
+      "align": 28
     },
     {
       "type": "line",
       "n": "35",
       "atf": "Μελάνιππος α",
-      "translit": "Μελάνιππος α"
+      "translit": "Μελάνιππος α",
+      "align": 29
     },
     {
       "type": "line",
       "n": "36",
       "atf": "Ἀπολλώνιος Πτολεμαίου ἔφοδος β",
-      "translit": "Ἀπολλώνιος Πτολεμαίου ἔφοδος β"
+      "translit": "Ἀπολλώνιος Πτολεμαίου ἔφοδος β",
+      "align": 30
     },
     {
       "type": "line",
       "n": "37",
       "atf": "Σωσικλῆς Μεννείου β",
-      "translit": "Σωσικλῆς Μεννείου β"
+      "translit": "Σωσικλῆς Μεννείου β",
+      "align": 30
     },
     {
       "type": "line",
       "n": "38",
       "atf": "Δημήτριος Ἡρακλείδου β",
-      "translit": "Δημήτριος Ἡρακλείδου β"
+      "translit": "Δημήτριος Ἡρακλείδου β",
+      "align": 31
     },
     {
       "type": "line",
       "n": "39",
       "atf": "Πτολεμαίου τοῦ Πτολεμαίου β",
-      "translit": "Πτολεμαίου τοῦ Πτολεμαίου β"
+      "translit": "Πτολεμαίου τοῦ Πτολεμαίου β",
+      "align": 32
     },
     {
       "type": "line",
       "n": "40",
       "atf": "Νουμήνιος Μεννείου α",
-      "translit": "Νουμήνιος Μεννείου α"
+      "translit": "Νουμήνιος Μεννείου α",
+      "align": 32
     },
     {
       "type": "line",
       "n": "41",
       "atf": "γίνονται ια",
-      "translit": "γίνονται ια"
+      "translit": "γίνονται ια",
+      "align": 32
     },
     {
       "type": "line",
       "n": "42",
       "atf": "Ὧρος Πετεχῶντος α",
-      "translit": "Ὧρος Πετεχῶντος α"
+      "translit": "Ὧρος Πετεχῶντος α",
+      "align": 33
     },
     {
       "type": "line",
       "n": "43",
       "atf": "Λύκος Ζωπυρίωνος α",
-      "translit": "Λύκος Ζωπυρίωνος α"
+      "translit": "Λύκος Ζωπυρίωνος α",
+      "align": 34
     },
     {
       "type": "line",
       "n": "44",
       "atf": "Ἀμεννεὺς Μαρρείους 𐅵",
-      "translit": "Ἀμεννεὺς Μαρρείους 𐅵"
+      "translit": "Ἀμεννεὺς Μαρρείους 𐅵",
+      "align": 35
     },
     {
       "type": "line",
       "n": "45",
       "atf": "Κόττυος α",
-      "translit": "Κόττυος α"
+      "translit": "Κόττυος α",
+      "align": 35
     },
     {
       "type": "line",
       "n": "46",
       "atf": "Πετεσοῦχος Ἁρυώτου β",
-      "translit": "Πετεσοῦχος Ἁρυώτου β"
+      "translit": "Πετεσοῦχος Ἁρυώτου β",
+      "align": 36
     },
     {
       "type": "line",
       "n": "47",
       "atf": "Ἁρυώτης Ἀμεννέως 𐅵",
-      "translit": "Ἁρυώτης Ἀμεννέως 𐅵"
+      "translit": "Ἁρυώτης Ἀμεννέως 𐅵",
+      "align": 37
     },
     {
       "type": "line",
       "n": "48",
       "atf": "Θέων Δημητρίουδημη…ριου α",
-      "translit": "Θέων Δημητρίουδημη…ριου α"
+      "translit": "Θέων Δημητρίουδημη…ριου α",
+      "align": 37
     },
     {
       "type": "line",
       "n": "49",
       "atf": "Μαρρῆς Πετοσίριος 𐅵",
-      "translit": "Μαρρῆς Πετοσίριος 𐅵"
+      "translit": "Μαρρῆς Πετοσίριος 𐅵",
+      "align": 38
     },
     {
       "type": "line",
       "n": "50",
       "atf": "Τεῶς ἀδελφὸς α",
-      "translit": "Τεῶς ἀδελφὸς α"
+      "translit": "Τεῶς ἀδελφὸς α",
+      "align": 38
     },
     {
       "type": "line",
       "n": "51",
       "atf": "Πετεσοῦχος Πααλομούνιος 𐅵",
-      "translit": "Πετεσοῦχος Πααλομούνιος 𐅵"
+      "translit": "Πετεσοῦχος Πααλομούνιος 𐅵",
+      "align": 38
     },
     {
       "type": "line",
       "n": "52",
       "atf": "Νίκων Ἀμεννέως α",
-      "translit": "Νίκων Ἀμεννέως α"
+      "translit": "Νίκων Ἀμεννέως α",
+      "align": 39
     },
     {
       "type": "line",
       "n": "53",
       "atf": "Πετοσῖρις Ἀμεννέως α",
-      "translit": "Πετοσῖρις Ἀμεννέως α"
+      "translit": "Πετοσῖρις Ἀμεννέως α",
+      "align": 39
     },
     {
       "type": "line",
       "n": "54",
       "atf": "Πετοσῖρις Ἁρκοίφιος καὶ οἱ μέτοχοι α",
-      "translit": "Πετοσῖρις Ἁρκοίφιος καὶ οἱ μέτοχοι α"
+      "translit": "Πετοσῖρις Ἁρκοίφιος καὶ οἱ μέτοχοι α",
+      "align": 40
     },
     {
       "type": "line",
       "n": "55",
       "atf": "Πετεσοῦχος Πακύρριος 𐅵",
-      "translit": "Πετεσοῦχος Πακύρριος 𐅵"
+      "translit": "Πετεσοῦχος Πακύρριος 𐅵",
+      "align": 41
     },
     {
       "type": "line",
       "n": "56",
       "atf": "Πετῶς καὶ οἱ ἀδελφοὶ α",
-      "translit": "Πετῶς καὶ οἱ ἀδελφοὶ α"
+      "translit": "Πετῶς καὶ οἱ ἀδελφοὶ α",
+      "align": 41
     },
     {
       "type": "line",
       "n": "57",
       "atf": "Μαρρῆς Πακύρριος 𐅵",
-      "translit": "Μαρρῆς Πακύρριος 𐅵"
+      "translit": "Μαρρῆς Πακύρριος 𐅵",
+      "align": 42
     },
     {
       "type": "line",
       "n": "58",
       "atf": "Χολῶς Σισούχου 𐅵",
-      "translit": "Χολῶς Σισούχου 𐅵"
+      "translit": "Χολῶς Σισούχου 𐅵",
+      "align": 42
     },
     {
       "type": "line",
       "n": "59",
       "atf": "Διόδωρος Κοκκούλου α𐅵",
-      "translit": "Διόδωρος Κοκκούλου α𐅵"
+      "translit": "Διόδωρος Κοκκούλου α𐅵",
+      "align": 43
     },
     {
       "type": "line",
       "n": "60",
       "atf": "Πνεφερῶς Ὥρου α",
-      "translit": "Πνεφερῶς Ὥρου α"
+      "translit": "Πνεφερῶς Ὥρου α",
+      "align": 44
     },
     {
       "type": "line",
       "n": "61",
       "atf": "Πύρρος Σαραπίωνος 𐅵",
-      "translit": "Πύρρος Σαραπίωνος 𐅵"
+      "translit": "Πύρρος Σαραπίωνος 𐅵",
+      "align": 45
     },
     {
       "type": "line",
       "n": "62",
       "atf": "Δημήτριος Ἡρακλείδου α",
-      "translit": "Δημήτριος Ἡρακλείδου α"
+      "translit": "Δημήτριος Ἡρακλείδου α",
+      "align": 46
     },
     {
       "type": "line",
       "n": "63",
       "atf": "… α",
-      "translit": "… α"
+      "translit": "… α",
+      "align": 47
     },
     {
       "type": "line",
       "n": "64",
       "atf": "Νουμήνιος Μεννείου α",
-      "translit": "Νουμήνιος Μεννείου α"
+      "translit": "Νουμήνιος Μεννείου α",
+      "align": 48
     },
     {
       "type": "line",
       "n": "65",
       "atf": "Ἀπολλώνιος… α",
-      "translit": "Ἀπολλώνιος… α"
+      "translit": "Ἀπολλώνιος… α",
+      "align": 49
     },
     {
       "type": "line",
       "n": "66",
       "atf": "Ὧρος Κολλούθου 𐅵α",
-      "translit": "Ὧρος Κολλούθου 𐅵α"
+      "translit": "Ὧρος Κολλούθου 𐅵α",
+      "align": 50
     },
     {
       "type": "line",
       "n": "67",
       "atf": "Θέων Πτολεμαίου 𐅵",
-      "translit": "Θέων Πτολεμαίου 𐅵"
+      "translit": "Θέων Πτολεμαίου 𐅵",
+      "align": 51
     },
     {
       "type": "line",
       "n": "68",
       "atf": "Ἡλιόδωρος α",
-      "translit": "Ἡλιόδωρος α"
+      "translit": "Ἡλιόδωρος α",
+      "align": 51
     },
     {
       "type": "line",
       "n": "69",
       "atf": "Πτόλλις Ὀρσείους 𐅵",
-      "translit": "Πτόλλις Ὀρσείους 𐅵"
+      "translit": "Πτόλλις Ὀρσείους 𐅵",
+      "align": 52
     },
     {
       "type": "line",
       "n": "70",
       "atf": "Ἕρμων α",
-      "translit": "Ἕρμων α"
+      "translit": "Ἕρμων α",
+      "align": 52
     },
     {
       "type": "line",
       "n": "71",
       "atf": "Ὧρος Ὥρου ἑπτάρουρος α",
-      "translit": "Ὧρος Ὥρου ἑπτάρουρος α"
+      "translit": "Ὧρος Ὥρου ἑπτάρουρος α",
+      "align": 53
     },
     {
       "type": "line",
       "n": "72",
       "atf": "Ἁρσῦτμις 𐅵",
-      "translit": "Ἁρσῦτμις 𐅵"
+      "translit": "Ἁρσῦτμις 𐅵",
+      "align": 54
     },
     {
       "type": "line",
       "n": "73",
       "atf": "Μεστασῦτμις Σοκέως 𐅵",
-      "translit": "Μεστασῦτμις Σοκέως 𐅵"
+      "translit": "Μεστασῦτμις Σοκέως 𐅵",
+      "align": 55
     },
     {
       "type": "line",
       "n": "74",
       "atf": "Παπνεβτῦνις Σοκέως 𐅵",
-      "translit": "Παπνεβτῦνις Σοκέως 𐅵"
+      "translit": "Παπνεβτῦνις Σοκέως 𐅵",
+      "align": 56
     },
     {
       "type": "line",
       "n": "75",
       "atf": "Πευκέστης 𐅵",
-      "translit": "Πευκέστης 𐅵"
+      "translit": "Πευκέστης 𐅵",
+      "align": 57
     },
     {
       "type": "line",
       "n": "76",
       "atf": "Ἀπολλώνιος Διοκλείους 𐅵",
-      "translit": "Ἀπολλώνιος Διοκλείους 𐅵"
+      "translit": "Ἀπολλώνιος Διοκλείους 𐅵",
+      "align": 58
     },
     {
       "type": "line",
       "n": "77",
       "atf": "γεωργὸς Μέλας Πετεσούχου α",
-      "translit": "γεωργὸς Μέλας Πετεσούχου α"
+      "translit": "γεωργὸς Μέλας Πετεσούχου α",
+      "align": 59
     },
     {
       "type": "line",
       "n": "78",
       "atf": "Ὀρσενοῦφις θευ 𐅵",
-      "translit": "Ὀρσενοῦφις θευ 𐅵"
+      "translit": "Ὀρσενοῦφις θευ 𐅵",
+      "align": 60
     },
     {
       "type": "line",
       "n": "79",
       "atf": "Πετεσοκονοῦρις 𐅵",
-      "translit": "Πετεσοκονοῦρις 𐅵"
+      "translit": "Πετεσοκονοῦρις 𐅵",
+      "align": 61
     },
     {
       "type": "line",
       "n": "80",
       "atf": "γίνονται κε 𐅵",
-      "translit": "γίνονται κε 𐅵"
+      "translit": "γίνονται κε 𐅵",
+      "align": 62
     },
     {
       "type": "line",
       "n": "81",
       "atf": "Δῶρος 𐅵",
-      "translit": "Δῶρος 𐅵"
+      "translit": "Δῶρος 𐅵",
+      "align": 63
     },
     {
       "type": "line",
       "n": "82",
       "atf": "Θεαγένης α",
-      "translit": "Θεαγένης α"
+      "translit": "Θεαγένης α",
+      "align": 64
     },
     {
       "type": "line",
       "n": "83",
       "atf": "Πύρριχος α",
-      "translit": "Πύρριχος α"
+      "translit": "Πύρριχος α",
+      "align": 64
     },
     {
       "type": "line",
       "n": "84",
       "atf": "Πάτρων 𐅵",
-      "translit": "Πάτρων 𐅵"
+      "translit": "Πάτρων 𐅵",
+      "align": 65
     },
     {
       "type": "line",
       "n": "85",
       "atf": "Φαῆσις Φίβιος α",
-      "translit": "Φαῆσις Φίβιος α"
+      "translit": "Φαῆσις Φίβιος α",
+      "align": 66
     },
     {
       "type": "line",
       "n": "86",
       "atf": "Πετεσοῦχος Σοκμήνιος 𐅵",
-      "translit": "Πετεσοῦχος Σοκμήνιος 𐅵"
+      "translit": "Πετεσοῦχος Σοκμήνιος 𐅵",
+      "align": 67
     },
     {
       "type": "line",
       "n": "87",
       "atf": "Ἀθεμμεὺς α",
-      "translit": "Ἀθεμμεὺς α"
+      "translit": "Ἀθεμμεὺς α",
+      "align": 68
     },
     {
       "type": "line",
       "n": "88",
       "atf": "Πετεσοῦχος Μικίωνος 𐅵",
-      "translit": "Πετεσοῦχος Μικίωνος 𐅵"
+      "translit": "Πετεσοῦχος Μικίωνος 𐅵",
+      "align": 69
     },
     {
       "type": "line",
       "n": "89",
       "atf": "Κατῦτις α",
-      "translit": "Κατῦτις α"
+      "translit": "Κατῦτις α",
+      "align": 70
     },
     {
       "type": "line",
       "n": "90",
       "atf": "Ἁρμαχόρος Ἁρμαχόρου α",
-      "translit": "Ἁρμαχόρος Ἁρμαχόρου α"
+      "translit": "Ἁρμαχόρος Ἁρμαχόρου α",
+      "align": 70
     },
     {
       "type": "line",
       "n": "91",
       "atf": "Φμούεις Παθήβιος 𐅵α",
-      "translit": "Φμούεις Παθήβιος 𐅵α"
+      "translit": "Φμούεις Παθήβιος 𐅵α",
+      "align": 70
     },
     {
       "type": "line",
       "n": "92",
       "atf": "η 𐅵",
-      "translit": "η 𐅵"
+      "translit": "η 𐅵",
+      "align": 71
     },
     {
       "type": "line",
       "n": "93",
       "atf": "Πετεσοῦχος Σωτηρίδου 𐅵",
-      "translit": "Πετεσοῦχος Σωτηρίδου 𐅵"
+      "translit": "Πετεσοῦχος Σωτηρίδου 𐅵",
+      "align": 71
     },
     {
       "type": "line",
       "n": "94",
       "atf": "γίνονται θ, γίνονται λδ 𐅵",
-      "translit": "γίνονται θ, γίνονται λδ 𐅵"
+      "translit": "γίνονται θ, γίνονται λδ 𐅵",
+      "align": 72
     },
     {
       "type": "line",
       "n": "95",
       "atf": "Ἁρμιῦσις Πετοσίριος Φαρμοῦθι ιη πυροῦ …",
-      "translit": "Ἁρμιῦσις Πετοσίριος Φαρμοῦθι ιη πυροῦ …"
+      "translit": "Ἁρμιῦσις Πετοσίριος Φαρμοῦθι ιη πυροῦ …",
+      "align": 73
     },
     {
       "type": "line",
       "n": "96",
       "atf": "Ἁρυώτης Φαήσιος Φαρμοῦθι ιη πυροῦ …",
-      "translit": "Ἁρυώτης Φαήσιος Φαρμοῦθι ιη πυροῦ …"
+      "translit": "Ἁρυώτης Φαήσιος Φαρμοῦθι ιη πυροῦ …",
+      "align": 74
     },
     {
       "type": "line",
       "n": "97",
       "atf": "Ἁρμαχόρος Ἁρμαχόρου Φαρμοῦθι ιη πυροῦ β",
-      "translit": "Ἁρμαχόρος Ἁρμαχόρου Φαρμοῦθι ιη πυροῦ β"
+      "translit": "Ἁρμαχόρος Ἁρμαχόρου Φαρμοῦθι ιη πυροῦ β",
+      "align": 75
     },
     {
       "type": "line",
       "n": "98",
       "atf": "Ἁρμιῦσις Πετεσούχου ιη πυροῦ ϛ",
-      "translit": "Ἁρμιῦσις Πετεσούχου ιη πυροῦ ϛ"
+      "translit": "Ἁρμιῦσις Πετεσούχου ιη πυροῦ ϛ",
+      "align": 76
     },
     {
       "type": "line",
       "n": "99",
       "atf": "Ἁρφαῆσις Ὀννώφριος Φαρμοῦθι κζ κριθῆς 𐅵 γ ιβ",
-      "translit": "Ἁρφαῆσις Ὀννώφριος Φαρμοῦθι κζ κριθῆς 𐅵 γ ιβ"
+      "translit": "Ἁρφαῆσις Ὀννώφριος Φαρμοῦθι κζ κριθῆς 𐅵 γ ιβ",
+      "align": 77
     },
     {
       "type": "line",
       "n": "100",
       "atf": "Θῶνις Ὀρσενούφιος Φαρμοῦθι ιη πυροῦ ϛ",
-      "translit": "Θῶνις Ὀρσενούφιος Φαρμοῦθι ιη πυροῦ ϛ"
+      "translit": "Θῶνις Ὀρσενούφιος Φαρμοῦθι ιη πυροῦ ϛ",
+      "align": 78
     },
     {
       "type": "line",
       "n": "101",
       "atf": "Θῶνις καὶ Φαῆσις Φαρμοῦθι κζ κριθῆς α",
-      "translit": "Θῶνις καὶ Φαῆσις Φαρμοῦθι κζ κριθῆς α"
+      "translit": "Θῶνις καὶ Φαῆσις Φαρμοῦθι κζ κριθῆς α",
+      "align": 79
     },
     {
       "type": "line",
       "n": "102",
       "atf": "Θῶνις μικρὸς Κεντίσιος Παχὼν ιδ πυροῦ γ",
-      "translit": "Θῶνις μικρὸς Κεντίσιος Παχὼν ιδ πυροῦ γ"
+      "translit": "Θῶνις μικρὸς Κεντίσιος Παχὼν ιδ πυροῦ γ",
+      "align": 80
     },
     {
       "type": "line",
       "n": "103",
       "atf": "Κατῦτις Κατύτιος Φαρμοῦθι λ πυροῦ α 𐅵 κριθῆς α 𐅵",
-      "translit": "Κατῦτις Κατύτιος Φαρμοῦθι λ πυροῦ α 𐅵 κριθῆς α 𐅵"
+      "translit": "Κατῦτις Κατύτιος Φαρμοῦθι λ πυροῦ α 𐅵 κριθῆς α 𐅵",
+      "align": 81
     },
     {
       "type": "line",
       "n": "104",
       "atf": "Κατῦτις Σισούχου Παχὼν α κριθῆς 𐅵 γ",
-      "translit": "Κατῦτις Σισούχου Παχὼν α κριθῆς 𐅵 γ"
+      "translit": "Κατῦτις Σισούχου Παχὼν α κριθῆς 𐅵 γ",
+      "align": 82
     },
     {
       "type": "line",
       "n": "105",
       "atf": "… Ὥρου Φαρμοῦθι λ πυροῦ … κριθῆς γ ιβ",
-      "translit": "… Ὥρου Φαρμοῦθι λ πυροῦ … κριθῆς γ ιβ"
+      "translit": "… Ὥρου Φαρμοῦθι λ πυροῦ … κριθῆς γ ιβ",
+      "align": 83
     },
     {
       "type": "line",
       "n": "106",
       "atf": "Πετερμοῦθις Ὥρου Φαρμοῦθι ιη πυροῦ γ ιβ",
-      "translit": "Πετερμοῦθις Ὥρου Φαρμοῦθι ιη πυροῦ γ ιβ"
+      "translit": "Πετερμοῦθις Ὥρου Φαρμοῦθι ιη πυροῦ γ ιβ",
+      "align": 84
     },
     {
       "type": "line",
       "n": "107",
       "atf": "Παπνεβτῦνις Σοκέως Φαρμοῦθι ιγ πυροῦ γ ιβ",
-      "translit": "Παπνεβτῦνις Σοκέως Φαρμοῦθι ιγ πυροῦ γ ιβ"
+      "translit": "Παπνεβτῦνις Σοκέως Φαρμοῦθι ιγ πυροῦ γ ιβ",
+      "align": 85
     },
     {
       "type": "line",
       "n": "108",
       "atf": "Πετερμοῦθις Μαρρήους Παχὼν κγ πυροῦ 𐅷",
-      "translit": "Πετερμοῦθις Μαρρήους Παχὼν κγ πυροῦ 𐅷"
+      "translit": "Πετερμοῦθις Μαρρήους Παχὼν κγ πυροῦ 𐅷",
+      "align": 86
     },
     {
       "type": "line",
       "n": "109",
       "atf": "Πετοσῖρις Ἁρκοίφιος ιη πυροῦ 𐅵 γ ιβ",
-      "translit": "Πετοσῖρις Ἁρκοίφιος ιη πυροῦ 𐅵 γ ιβ"
+      "translit": "Πετοσῖρις Ἁρκοίφιος ιη πυροῦ 𐅵 γ ιβ",
+      "align": 87
     },
     {
       "type": "line",
       "n": "110",
       "atf": "Πετοσῖρις Ὥρου Φαρμοῦθι ιη πυροῦ ϛ λ κριθῆς 𐅵 γ ιβ",
-      "translit": "Πετοσῖρις Ὥρου Φαρμοῦθι ιη πυροῦ ϛ λ κριθῆς 𐅵 γ ιβ"
+      "translit": "Πετοσῖρις Ὥρου Φαρμοῦθι ιη πυροῦ ϛ λ κριθῆς 𐅵 γ ιβ",
+      "align": 88
     },
     {
       "type": "line",
       "n": "111",
       "atf": "Πετεσοῦχος Χεύριος λ πυροῦ 𐅵",
-      "translit": "Πετεσοῦχος Χεύριος λ πυροῦ 𐅵"
+      "translit": "Πετεσοῦχος Χεύριος λ πυροῦ 𐅵",
+      "align": 89
     },
     {
       "type": "line",
       "n": "112",
       "atf": "Παᾶπις Πετοσίριος Φαρμοῦθι κζ κριθῆς 𐅷",
-      "translit": "Παᾶπις Πετοσίριος Φαρμοῦθι κζ κριθῆς 𐅷"
+      "translit": "Παᾶπις Πετοσίριος Φαρμοῦθι κζ κριθῆς 𐅷",
+      "align": 90
     },
     {
       "type": "line",
       "n": "113",
       "atf": "Μαρρῆς Πακύρριος ιη πυροῦ 𐅵",
-      "translit": "Μαρρῆς Πακύρριος ιη πυροῦ 𐅵"
+      "translit": "Μαρρῆς Πακύρριος ιη πυροῦ 𐅵",
+      "align": 90
     },
     {
       "type": "line",
       "n": "114",
       "atf": "…ις Χεύριος λ πυροῦ 𐅵",
-      "translit": "…ις Χεύριος λ πυροῦ 𐅵"
+      "translit": "…ις Χεύριος λ πυροῦ 𐅵",
+      "align": 90
     },
     {
       "type": "line",
       "n": "115",
       "atf": "… Πετεήσιος Παχὼν ιδ πυροῦ 𐅵 δ",
-      "translit": "… Πετεήσιος Παχὼν ιδ πυροῦ 𐅵 δ"
+      "translit": "… Πετεήσιος Παχὼν ιδ πυροῦ 𐅵 δ",
+      "align": 90
     },
     {
       "type": "line",
       "n": "116",
       "atf": "Φαῆσις Νεκτενίβιος κζ πυροῦ 𐅵 ιβ",
-      "translit": "Φαῆσις Νεκτενίβιος κζ πυροῦ 𐅵 ιβ"
+      "translit": "Φαῆσις Νεκτενίβιος κζ πυροῦ 𐅵 ιβ",
+      "align": 90
     },
     {
       "type": "line",
       "n": "117",
       "atf": "… Πετεσούχου Παχὼν κε πυροῦ ϛ κριθῆς α γ",
-      "translit": "… Πετεσούχου Παχὼν κε πυροῦ ϛ κριθῆς α γ"
+      "translit": "… Πετεσούχου Παχὼν κε πυροῦ ϛ κριθῆς α γ",
+      "align": 90
     },
     {
       "type": "line",
       "n": "118",
       "atf": "… Χεύριος Φαρμοῦθι ιη πυροῦ γ ιβ",
-      "translit": "… Χεύριος Φαρμοῦθι ιη πυροῦ γ ιβ"
+      "translit": "… Χεύριος Φαρμοῦθι ιη πυροῦ γ ιβ",
+      "align": 90
     },
     {
       "type": "line",
       "n": "119",
       "atf": "Χεῦρις Τεῶτος κζ κριθῆς α 𐅵 γ",
-      "translit": "Χεῦρις Τεῶτος κζ κριθῆς α 𐅵 γ"
+      "translit": "Χεῦρις Τεῶτος κζ κριθῆς α 𐅵 γ",
+      "align": 90
     },
     {
       "type": "line",
       "n": "120",
       "atf": "Παχὼν α πυροῦ …",
-      "translit": "Παχὼν α πυροῦ …"
+      "translit": "Παχὼν α πυροῦ …",
+      "align": 90
     },
     {
       "type": "line",
       "n": "121",
       "atf": "Ὀννῶφρις Ὥρου Φαρμοῦθι λ πυροῦ 𐅷",
-      "translit": "Ὀννῶφρις Ὥρου Φαρμοῦθι λ πυροῦ 𐅷"
+      "translit": "Ὀννῶφρις Ὥρου Φαρμοῦθι λ πυροῦ 𐅷",
+      "align": 90
     },
     {
       "type": "line",
       "n": "122",
       "atf": "Ὧρος Ὀρσείους ιη πυροῦ 𐅷",
-      "translit": "Ὧρος Ὀρσείους ιη πυροῦ 𐅷"
+      "translit": "Ὧρος Ὀρσείους ιη πυροῦ 𐅷",
+      "align": 90
     },
     {
       "type": "line",
       "n": "123",
       "atf": "γίνονται πυροῦ ιβ 𐅵 δ κριθῆς θ γ ιβ",
-      "translit": "γίνονται πυροῦ ιβ 𐅵 δ κριθῆς θ γ ιβ"
+      "translit": "γίνονται πυροῦ ιβ 𐅵 δ κριθῆς θ γ ιβ",
+      "align": 90
     },
     {
       "type": "line",
       "n": "124",
       "atf": "Θοτορταῖος Περοσίριος πυροῦ γ ιβ",
-      "translit": "Θοτορταῖος Περοσίριος πυροῦ γ ιβ"
+      "translit": "Θοτορταῖος Περοσίριος πυροῦ γ ιβ",
+      "align": 90
     },
     {
       "type": "line",
       "n": "125",
       "atf": "Ἀπῦγχις Πετεσούχου λ κριθῆς α γ",
-      "translit": "Ἀπῦγχις Πετεσούχου λ κριθῆς α γ"
+      "translit": "Ἀπῦγχις Πετεσούχου λ κριθῆς α γ",
+      "align": 90
     },
     {
       "type": "line",
       "n": "126",
       "atf": "Ἁρμιῦσις Πετεύριος ιη πυροῦ 𐅵 ιβ",
-      "translit": "Ἁρμιῦσις Πετεύριος ιη πυροῦ 𐅵 ιβ"
+      "translit": "Ἁρμιῦσις Πετεύριος ιη πυροῦ 𐅵 ιβ",
+      "align": 90
     },
     {
       "type": "line",
       "n": "127",
       "atf": "Θοτορταῖος Πετοσίριος λ πυροῦ γ ιβ",
-      "translit": "Θοτορταῖος Πετοσίριος λ πυροῦ γ ιβ"
+      "translit": "Θοτορταῖος Πετοσίριος λ πυροῦ γ ιβ",
+      "align": 90
     },
     {
       "type": "line",
       "n": "128",
       "atf": "Πετεσοῦχος Ἰμούθου ιη πυροῦ γ ιβ",
-      "translit": "Πετεσοῦχος Ἰμούθου ιη πυροῦ γ ιβ"
+      "translit": "Πετεσοῦχος Ἰμούθου ιη πυροῦ γ ιβ",
+      "align": 90
     },
     {
       "type": "line",
       "n": "129",
       "atf": "Πετῶς Μαρρείους ιη πυροῦ 𐅷 λ α γ, γίνονται β",
-      "translit": "Πετῶς Μαρρείους ιη πυροῦ 𐅷 λ α γ, γίνονται β"
+      "translit": "Πετῶς Μαρρείους ιη πυροῦ 𐅷 λ α γ, γίνονται β",
+      "align": 90
     },
     {
       "type": "line",
       "n": "130",
       "atf": "Σοχώτης Παώπιος ιη πυροῦ 𐅵",
-      "translit": "Σοχώτης Παώπιος ιη πυροῦ 𐅵"
+      "translit": "Σοχώτης Παώπιος ιη πυροῦ 𐅵",
+      "align": 90
     },
     {
       "type": "line",
       "n": "131",
       "atf": "Φαῆσις Φίβιος ιη πυροῦ 𐅵 ιβ",
-      "translit": "Φαῆσις Φίβιος ιη πυροῦ 𐅵 ιβ"
+      "translit": "Φαῆσις Φίβιος ιη πυροῦ 𐅵 ιβ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "132",
       "atf": "Χαιρήμων Πετοσίριος κζ πυροῦ 𐅵",
-      "translit": "Χαιρήμων Πετοσίριος κζ πυροῦ 𐅵"
+      "translit": "Χαιρήμων Πετοσίριος κζ πυροῦ 𐅵",
+      "align": 91
     },
     {
       "type": "line",
       "n": "133",
       "atf": "Μαρρῆς Πετεχῶντος πυροῦ α γ",
-      "translit": "Μαρρῆς Πετεχῶντος πυροῦ α γ"
+      "translit": "Μαρρῆς Πετεχῶντος πυροῦ α γ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "134",
       "atf": "γίνονται πυροῦ ϛ γ β𐅵 𐅵 ιβ",
-      "translit": "γίνονται πυροῦ ϛ γ β𐅵 𐅵 ιβ"
+      "translit": "γίνονται πυροῦ ϛ γ β𐅵 𐅵 ιβ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "135",
       "atf": "γίνονται πυροῦ γ γ κριθῆς α γ",
-      "translit": "γίνονται πυροῦ γ γ κριθῆς α γ"
+      "translit": "γίνονται πυροῦ γ γ κριθῆς α γ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "136",
       "atf": "Ἁρμιῦσις Πετοσίριος Φαρμοῦθι ιη πυροῦ γ ιβ",
-      "translit": "Ἁρμιῦσις Πετοσίριος Φαρμοῦθι ιη πυροῦ γ ιβ"
+      "translit": "Ἁρμιῦσις Πετοσίριος Φαρμοῦθι ιη πυροῦ γ ιβ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "137",
       "atf": "Μαρρῆς Μαρρείους κζ πυροῦ ιβ",
-      "translit": "Μαρρῆς Μαρρείους κζ πυροῦ ιβ"
+      "translit": "Μαρρῆς Μαρρείους κζ πυροῦ ιβ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "138",
       "atf": "Ὀννῶφρις Πετεαρψενήσιος κζ πυροῦ 𐅷",
-      "translit": "Ὀννῶφρις Πετεαρψενήσιος κζ πυροῦ 𐅷"
+      "translit": "Ὀννῶφρις Πετεαρψενήσιος κζ πυροῦ 𐅷",
+      "align": 91
     },
     {
       "type": "line",
       "n": "139",
       "atf": "Ὀρσῆς Ὀρσείους κζ πυροῦ 𐅵 γ",
-      "translit": "Ὀρσῆς Ὀρσείους κζ πυροῦ 𐅵 γ"
+      "translit": "Ὀρσῆς Ὀρσείους κζ πυροῦ 𐅵 γ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "140",
       "atf": "Κέντις Ὥρου ιη πυροῦ 𐅷 κζ 𐅵 γ ιβ, γίνονται α 𐅵 ιβ",
-      "translit": "Κέντις Ὥρου ιη πυροῦ 𐅷 κζ 𐅵 γ ιβ, γίνονται α 𐅵 ιβ"
+      "translit": "Κέντις Ὥρου ιη πυροῦ 𐅷 κζ 𐅵 γ ιβ, γίνονται α 𐅵 ιβ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "141",
       "atf": "Πετεσοῦχος Σωτηρίδου Παχὼν ιδ πυροῦ 𐅷",
-      "translit": "Πετεσοῦχος Σωτηρίδου Παχὼν ιδ πυροῦ 𐅷"
+      "translit": "Πετεσοῦχος Σωτηρίδου Παχὼν ιδ πυροῦ 𐅷",
+      "align": 91
     },
     {
       "type": "line",
       "n": "142",
       "atf": "Πνεφερῶς Ὥρου ιη πυροῦ 𐅷 Παχὼν α κριθῆς γ ιβ",
-      "translit": "Πνεφερῶς Ὥρου ιη πυροῦ 𐅷 Παχὼν α κριθῆς γ ιβ"
+      "translit": "Πνεφερῶς Ὥρου ιη πυροῦ 𐅷 Παχὼν α κριθῆς γ ιβ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "143",
       "atf": "Τεῶς Ὥρου κζ πυροῦ 𐅵 γ ιβ",
-      "translit": "Τεῶς Ὥρου κζ πυροῦ 𐅵 γ ιβ"
+      "translit": "Τεῶς Ὥρου κζ πυροῦ 𐅵 γ ιβ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "144",
       "atf": "Φραμῆνις Πετοσίριος ιη πυροῦ γ",
-      "translit": "Φραμῆνις Πετοσίριος ιη πυροῦ γ"
+      "translit": "Φραμῆνις Πετοσίριος ιη πυροῦ γ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "145",
       "atf": "Φμέρσις Σαραπίωνος Παχὼν ιδ πυροῦ δ",
-      "translit": "Φμέρσις Σαραπίωνος Παχὼν ιδ πυροῦ δ"
+      "translit": "Φμέρσις Σαραπίωνος Παχὼν ιδ πυροῦ δ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "146",
       "atf": "Χολῶς Σισούχου κζ πυροῦ 𐅵",
-      "translit": "Χολῶς Σισούχου κζ πυροῦ 𐅵"
+      "translit": "Χολῶς Σισούχου κζ πυροῦ 𐅵",
+      "align": 91
     },
     {
       "type": "line",
       "n": "147",
       "atf": "Χῦψις Πετεσούχου κζ πυροῦ 𐅷",
-      "translit": "Χῦψις Πετεσούχου κζ πυροῦ 𐅷"
+      "translit": "Χῦψις Πετεσούχου κζ πυροῦ 𐅷",
+      "align": 91
     },
     {
       "type": "line",
       "n": "148",
       "atf": "Ὧρος Κεντίσιος κζ πυροῦ 𐅵 ιβ",
-      "translit": "Ὧρος Κεντίσιος κζ πυροῦ 𐅵 ιβ"
+      "translit": "Ὧρος Κεντίσιος κζ πυροῦ 𐅵 ιβ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "149",
       "atf": "γίνονται πυροῦ η ϛ κριθῆς γ ιβ",
-      "translit": "γίνονται πυροῦ η ϛ κριθῆς γ ιβ"
+      "translit": "γίνονται πυροῦ η ϛ κριθῆς γ ιβ",
+      "align": 91
     },
     {
       "type": "line",
       "n": "150",
       "atf": "δανείων πυροῦ ἑξαχοινίκωι Φαρμοῦθι ιη",
-      "translit": "δανείων πυροῦ ἑξαχοινίκωι Φαρμοῦθι ιη"
+      "translit": "δανείων πυροῦ ἑξαχοινίκωι Φαρμοῦθι ιη",
+      "align": 92
     },
     {
       "type": "line",
       "n": "151",
       "atf": "Φραμῆνις Πετοσίριος πυροῦ ε γ",
-      "translit": "Φραμῆνις Πετοσίριος πυροῦ ε γ"
+      "translit": "Φραμῆνις Πετοσίριος πυροῦ ε γ",
+      "align": 93
     },
     {
       "type": "line",
       "n": "152",
       "atf": "Ἁρμιῦσις Πετοσίριος πυροῦ β",
-      "translit": "Ἁρμιῦσις Πετοσίριος πυροῦ β"
+      "translit": "Ἁρμιῦσις Πετοσίριος πυροῦ β",
+      "align": 93
     },
     {
       "type": "line",
       "n": "153",
       "atf": "Ἁρυώτης Φαήσιος πυροῦ γ",
-      "translit": "Ἁρυώτης Φαήσιος πυροῦ γ"
+      "translit": "Ἁρυώτης Φαήσιος πυροῦ γ",
+      "align": 94
     },
     {
       "type": "line",
       "n": "154",
       "atf": "γίνονται πυροῦ ιγ",
-      "translit": "γίνονται πυροῦ ιγ"
+      "translit": "γίνονται πυροῦ ιγ",
+      "align": 94
     },
     {
       "type": "line",
       "n": "155",
       "atf": "κζ Μαρρῆς Μαρρείους …",
-      "translit": "κζ Μαρρῆς Μαρρείους …"
+      "translit": "κζ Μαρρῆς Μαρρείους …",
+      "align": 95
     },
     {
       "type": "line",
       "n": "156",
       "atf": "Ὀννωφρις Πετεαρψενήσιος …",
-      "translit": "Ὀννωφρις Πετεαρψενήσιος …"
+      "translit": "Ὀννωφρις Πετεαρψενήσιος …",
+      "align": 95
     },
     {
       "type": "line",
       "n": "157",
       "atf": "Φαῆσις Νεκτενίβιος …",
-      "translit": "Φαῆσις Νεκτενίβιος …"
+      "translit": "Φαῆσις Νεκτενίβιος …",
+      "align": 96
     },
     {
       "type": "line",
       "n": "158",
       "atf": "γίνονται η",
-      "translit": "γίνονται η"
+      "translit": "γίνονται η",
+      "align": 96
     },
     {
       "type": "line",
       "n": "159",
       "atf": "Παχὼν ιδ",
-      "translit": "Παχὼν ιδ"
+      "translit": "Παχὼν ιδ",
+      "align": 96
     },
     {
       "type": "line",
       "n": "160",
       "atf": "Ἡράκλειος Πετάλου …",
-      "translit": "Ἡράκλειος Πετάλου …"
+      "translit": "Ἡράκλειος Πετάλου …",
+      "align": 96
     },
     {
       "type": "line",
       "n": "161",
       "atf": "Πααλομούνιος Ὥρου …",
-      "translit": "Πααλομούνιος Ὥρου …"
+      "translit": "Πααλομούνιος Ὥρου …",
+      "align": 96
     },
     {
       "type": "line",
       "n": "162",
       "atf": "Φαῆσις Πετοσίριος …",
-      "translit": "Φαῆσις Πετοσίριος …"
+      "translit": "Φαῆσις Πετοσίριος …",
+      "align": 97
     },
     {
       "type": "line",
       "n": "163",
       "atf": "γίνονται κα",
-      "translit": "γίνονται κα"
+      "translit": "γίνονται κα",
+      "align": 97
     },
     {
       "type": "line",
       "n": "164",
       "atf": "κγ Μεστασῦτμις Πετεσούχου …",
-      "translit": "κγ Μεστασῦτμις Πετεσούχου …"
+      "translit": "κγ Μεστασῦτμις Πετεσούχου …",
+      "align": 98
     },
     {
       "type": "line",
       "n": "165",
       "atf": "κε Ἁρφαῆσις Πετεσούχου …",
-      "translit": "κε Ἁρφαῆσις Πετεσούχου …"
+      "translit": "κε Ἁρφαῆσις Πετεσούχου …",
+      "align": 99
     },
     {
       "type": "line",
       "n": "166",
       "atf": "Μεστασῦτμις Πετεσούχου …",
-      "translit": "Μεστασῦτμις Πετεσούχου …"
+      "translit": "Μεστασῦτμις Πετεσούχου …",
+      "align": 100
     },
     {
       "type": "line",
       "n": "167",
       "atf": "γίνονται ιβ 𐅵, γίνονται β… …",
-      "translit": "γίνονται ιβ 𐅵, γίνονται β… …"
+      "translit": "γίνονται ιβ 𐅵, γίνονται β… …",
+      "align": 100
     },
     {
       "type": "line",
       "n": "168",
       "atf": "κζ Πετοσῖρις Πετοσίριος …",
-      "translit": "κζ Πετοσῖρις Πετοσίριος …"
+      "translit": "κζ Πετοσῖρις Πετοσίριος …",
+      "align": 101
     },
     {
       "type": "line",
       "n": "169",
       "atf": "Μεστασῦτμις Πετεσούχου …",
-      "translit": "Μεστασῦτμις Πετεσούχου …"
+      "translit": "Μεστασῦτμις Πετεσούχου …",
+      "align": 101
     },
     {
       "type": "line",
       "n": "170",
       "atf": "γίνονται δ δ",
-      "translit": "γίνονται δ δ"
+      "translit": "γίνονται δ δ",
+      "align": 102
     },
     {
       "type": "line",
       "n": "171",
       "atf": "κθ Ἁρβῆχις Ἑργέως πυροῦ ε φακοῦ ι",
-      "translit": "κθ Ἁρβῆχις Ἑργέως πυροῦ ε φακοῦ ι"
+      "translit": "κθ Ἁρβῆχις Ἑργέως πυροῦ ε φακοῦ ι",
+      "align": 102
     },
     {
       "type": "line",
       "n": "172",
       "atf": "Ὀννῶφρις Πετεαρψενήσιος φακοῦ β",
-      "translit": "Ὀννῶφρις Πετεαρψενήσιος φακοῦ β"
+      "translit": "Ὀννῶφρις Πετεαρψενήσιος φακοῦ β",
+      "align": 103
     },
     {
       "type": "line",
       "n": "173",
       "atf": "γίνονται πυροῦ ε φακοῦ ιβ",
-      "translit": "γίνονται πυροῦ ε φακοῦ ιβ"
+      "translit": "γίνονται πυροῦ ε φακοῦ ιβ",
+      "align": 104
     },
     {
       "type": "line",
       "n": "174",
       "atf": "λ Ἁρφαῆσις Πετοσίρος 𐅵 ιβ",
-      "translit": "λ Ἁρφαῆσις Πετοσίρος 𐅵 ιβ"
+      "translit": "λ Ἁρφαῆσις Πετοσίρος 𐅵 ιβ",
+      "align": 104
     }
   ],
   "content_lines": 174,
   "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 7,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "73 1/2 12 ... Phanesis 2 ... Horos 3 1/2 ... Teos 25 1/2 3 ... Petechon 21 1/2 ... Amenneus 5 ... Trios 3 1/2 ... Trios 4 1/6 ... Sion 2 1/2 3 1/2 12 ... Doros 1 ... and Petesouchos 3 ... Petesouchos 2 1/2 ... Maron, son of Petosiris, katoikos 3 ... Amenneus, son of Athemmes 4 ... ... son of Herakleides 10 ... the remainder ... 33 1/3 1/6 more 3 1/2 ... 1/4 ... ... son of Hesis 2 1/2 3 ... son of Otos 5 ... Tothoes, son of Agonnouphis 7 1/2 12 ... Phaesis, son of Phibis 6 1/6 ... Thonis, son of Orsenouphis 5 1/2 12 ... Petenoupis, son of Petosiris 1/2 12 ... Thonis and Phaesis 1/2 ... Petesouchos, son of Sokmenis 4 ... Petosiris, son of Amenneus 11 1/3 ... Horos, son of Petos 2 1/2 ... Thonis, the great, son of Centis 6 ... Petesouchos, son of Paalomounis 3 1/2 ... Teos, son of Horos 4 ... Petesouchos, son of Imouthes 2 1/2 ... total 64 1/2 1/4 ... 33 1/3 1/6 ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 7,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Didymarchus, son of Apollonius, 2; Melanippus, 1; Apollonius, son of Ptolemaeus, 2; Sosicles, son of Mennius, 2; Demetrius, son of Heracleides, 2; Ptolemaeus, son of Ptolemaeus, 2; Numenius, son of Mennius, 1; total 11. Horus, son of Petechon, 1; Lycus, son of Zopyrion, 1; A[m]enn(eus, son of Marres), 1/2; Kottyus, 1; Petesouchus, son of Haryot, 2; Haryotes, son of A[m]enn(eus), 1/2; Theon, son of Demetrios, 1; Marres, son of Petosiris, 1/2; Teos, his brother, 1; Petesouchus, son of Paalomunis, 1/2; Nikon, son of A[m]enn(eus), 1; Petosiris, son of A[m]enn(eus), 1; Petosiris, son of Harcoiphis, and his associates, 1; Petesouchus, son of Pakyrrios, 1/2; Petos, and his brothers, 1; Marres, son of Pakyrrios, 1/2; Cholos, son of Sisouchus, 1/2; Diodorus, son of Kocculos, 1/2; Pnepheros, son of Horus, 1; Pyrrhus, son of Sarapion, 1/2; Demetrios, son of Heracleides, 1; ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
     {
       "chunk_idx": 2,
       "chunk_count": 7,
@@ -1104,14 +1296,973 @@
       "text": "Numenius son of Mennis, 1; Apollonius son of ..., 1; Horus son of Kollouthes, 1/2; Theon son of Ptolemaeus, 1/2; Heliodorus, 1; Ptollis son of Orseius, 1/2; Hermon, 1; Horus son of Horus, 1/2; Har(s)utmis, 1/2; Mestasutmis son of Soces, 1/2; Papnebtynis son of Soces, 1/2; Peukestes, 1/2; Apollonius son of Diocleius, 1/2; farmer Melas son of Petesouchos, 1; Orsenouphis, 1/2; Petesokonouris, 1/2; total, 25 1/2; Dorus, 1/2; Theagenes, 1; Pyrrichus, 1; Patron, 1/2; Phaesis son of Phibius, 1; Petesouchus son of Socmenis, 1/2; Athemmeus, 1; Petesouchus son of Micion, 1/2; Katysis, 1; Harmachoros son of Harmachoros, 1; Phmouesis son of Pathibis, 1/2; 8 1/2; Petesouchus son of Soterides, 1/2; total, 9; total, 34 1/2; Harmysis son of Petosiris, on Pharmouthi 18, for ... of wheat; Aryotes son of Phaesis, on Pharmouthi 18, for ... of wheat.",
       "note": "",
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 3,
+      "chunk_count": 7,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Harmachor, son of Harmachor, on Pharmouthi 18, 2 artabas of wheat. Harmiusis, son of Petesouchos, on Pharmouthi 18, 6 artabas of wheat. Harphaesis, son of Onnophris, on Pharmouthi 27, 1/2 1/3 1/12 artabas of barley. Thonis, son of Orsenouphis, on Pharmouthi 18, 6 artabas of wheat. Thonis and Phasis, on Pharmouthi 27, 1 artaba of barley. Thonis, the little one, son of Centisius, on Pachon 14, 3 artabas of wheat. Katysis, son of Katysis, on Pharmouthi 30, 1 1/2 artabas of wheat, 1 1/2 artabas of barley. Katysis, son of Sisouchos, on Pachon 1, 1/2 1/3 artabas of barley. [NN], son of Horos, on Pharmouthi 30, [?] artabas of wheat, 3 1/2 1/12 artabas of barley. Petermouthis, son of Horos, on Pharmouthi 18, 3 1/2 1/12 artabas of wheat. Papnebtynis, son of Soces, on Pharmouthi 13, 3 1/2 1/12 artabas of wheat. Petermouthis, son of Marres, on Pachon 23, 1/2 artaba of wheat. Petosiris, son of Harcoiphis, on Pharmouthi 18, 1/2 1/3 1/12 artabas of wheat. Petosiris, son of Horos, on Pharmouthi 18, 6 1/4 artabas of wheat, 1/2 1/3 1/12 artabas of barley. Petesouchos, son of Cheuris, on Pachon 30, 1/2 artaba of wheat.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 4,
+      "chunk_count": 7,
+      "loop_flag": true,
+      "hidden": false,
+      "text": "Paapis son of Petosiris, Pharmouthi 27, 1/2 1/8 1/32 1/64 of a kriton,",
+      "note": "Machine output was cut at a repetition.",
+      "display_truncated": true,
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 5,
+      "chunk_count": 7,
+      "loop_flag": true,
+      "hidden": false,
+      "text": "Phaesis son of Phibius, 18th, 1/2 1/12 of a bushel of wheat; Chairemon son of Petosiris, 27th, 1/2",
+      "note": "Machine output was cut at a repetition.",
+      "display_truncated": true,
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 6,
+      "chunk_count": 7,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "On Pharmouthi 18, Phramenis son of Petosiris, 5 1/3 artabae of wheat; Harmiusis son of Petosiris, 2 artabae of wheat; Aryotes son of Phaesis, 3 artabae of wheat, total 13 1/6 art. On Marrhes 24, Onnophris son of Petearpsenes, ...; Phaesis son of Nectenibis, ...; total 8 art. On Pachon 14, Heracleius son of Petalus, ...; Paalomoumis son of Horus, ...; Phaesis son of Petosiris, ...; total 21 1/3 art. On Mesetasutmis 29, Phramenis son of Petesouchos, ...; Harphaesis son of Petesouchos, ...; Mestasutmis son of Petesouchos, ...; total 12 1/2 art. On the 29th, Petosiris son of Petosiris, ...; Mestasutmis son of Petesouchos, ...; total 4 1/4 art. On the 29th, Harbêchis son of Hergeus, 5 art. of wheat, 10 phacoi; Onnophris son of Petearpsenes, 2 phacoi; total 5 art. of wheat, 12 phacoi. On the 30th, Harphaesis son of Petosiris, 1/2 art. of wheat, 12 phacoi.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "Numenius son of Mennis, 1; Apollonius son of ..., 1; Horus son of Kollouthes, 1/2; Theon son of Ptolemaeus, 1/2; Heliodorus, 1; Ptollis son of Orseius, 1/2; Hermon, 1; Horus son of Horus, 1/2; Har(s)utmis, 1/2; Mestasutmis son of Soces, 1/2; Papnebtynis son of Soces, 1/2; Peukestes, 1/2; Apollonius son of Diocleius, 1/2; farmer Melas son of Petesouchos, 1; Orsenouphis, 1/2; Petesokonouris, 1/2; total, 25 1/2; Dorus, 1/2; Theagenes, 1; Pyrrichus, 1; Patron, 1/2; Phaesis son of Phibius, 1; Petesouchus son of Socmenis, 1/2; Athemmeus, 1; Petesouchus son of Micion, 1/2; Katysis, 1; Harmachoros son of Harmachoros, 1; Phmouesis son of Pathibis, 1/2; 8 1/2; Petesouchus son of Soterides, 1/2; total, 9; total, 34 1/2; Harmysis son of Petosiris, on Pharmouthi 18, for ... of wheat; Aryotes son of Phaesis, on Pharmouthi 18, for ... of wheat.",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "73 1/2 12 ...",
+      "lines": [
+        1
+      ],
+      "cue": 3
+    },
+    {
+      "align": 1,
+      "text": "Phanesis 2 ...",
+      "lines": [
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "Horos 3 1/2 ...",
+      "lines": [
+        3
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "Teos 25 1/2 3 ...",
+      "lines": [
+        4
+      ],
+      "cue": 3
+    },
+    {
+      "align": 4,
+      "text": "Petechon 21 1/2 ...",
+      "lines": [
+        5
+      ],
+      "cue": 5
+    },
+    {
+      "align": 5,
+      "text": "Amenneus 5 ...",
+      "lines": [
+        6
+      ],
+      "cue": 2
+    },
+    {
+      "align": 6,
+      "text": "Trios 3 1/2 ...",
+      "lines": [
+        7
+      ],
+      "cue": 2
+    },
+    {
+      "align": 7,
+      "text": "Trios 4 1/6 ...",
+      "lines": [
+        8
+      ],
+      "cue": 2
+    },
+    {
+      "align": 8,
+      "text": "Sion 2 1/2 3 1/2 12 ...",
+      "lines": [
+        9
+      ],
+      "cue": 3
+    },
+    {
+      "align": 9,
+      "text": "Doros 1 ... and Petesouchos 3 ...",
+      "lines": [
+        10,
+        11
+      ],
+      "cue": 2
+    },
+    {
+      "align": 10,
+      "text": "Petesouchos 2 1/2 ...",
+      "lines": [
+        12
+      ],
+      "cue": 2
+    },
+    {
+      "align": 11,
+      "text": "Maron, son of Petosiris, katoikos 3 ...",
+      "lines": [
+        13
+      ],
+      "cue": 2
+    },
+    {
+      "align": 12,
+      "text": "Amenneus, son of Athemmes 4 ...",
+      "lines": [
+        14
+      ],
+      "cue": 2
+    },
+    {
+      "align": 13,
+      "text": "... son of Herakleides 10 ... the remainder ...",
+      "lines": [
+        15
+      ],
+      "cue": 3
+    },
+    {
+      "align": 14,
+      "text": "33 1/3 1/6 more 3 1/2 ... 1/4 ... ... son of Hesis 2 1/2 3 ... son of Otos 5 ...",
+      "lines": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "cue": 0
+    },
+    {
+      "align": 15,
+      "text": "Tothoes, son of Agonnouphis 7 1/2 12 ...",
+      "lines": [
+        20,
+        21
+      ],
+      "cue": 5
+    },
+    {
+      "align": 16,
+      "text": "Phaesis, son of Phibis 6 1/6 ...",
+      "lines": [
+        22
+      ],
+      "cue": 2
+    },
+    {
+      "align": 17,
+      "text": "Thonis, son of Orsenouphis 5 1/2 12 ...",
+      "lines": [
+        23
+      ],
+      "cue": 5
+    },
+    {
+      "align": 18,
+      "text": "Petenoupis, son of Petosiris 1/2 12 ...",
+      "lines": [
+        24
+      ],
+      "cue": 5
+    },
+    {
+      "align": 19,
+      "text": "Thonis and Phaesis 1/2 ...",
+      "lines": [
+        25
+      ],
+      "cue": 2
+    },
+    {
+      "align": 20,
+      "text": "Petesouchos, son of Sokmenis 4 ...",
+      "lines": [
+        26
+      ],
+      "cue": 2
+    },
+    {
+      "align": 21,
+      "text": "Petosiris, son of Amenneus 11 1/3 ...",
+      "lines": [
+        27
+      ],
+      "cue": 5
+    },
+    {
+      "align": 22,
+      "text": "Horos, son of Petos 2 1/2 ...",
+      "lines": [
+        28
+      ],
+      "cue": 0
+    },
+    {
+      "align": 23,
+      "text": "Thonis, the great, son of Centis 6 ...",
+      "lines": [
+        29
+      ],
+      "cue": 2
+    },
+    {
+      "align": 24,
+      "text": "Petesouchos, son of Paalomounis 3 1/2 ...",
+      "lines": [
+        30
+      ],
+      "cue": 2
+    },
+    {
+      "align": 25,
+      "text": "Teos, son of Horos 4 ...",
+      "lines": [
+        31
+      ],
+      "cue": 0
+    },
+    {
+      "align": 26,
+      "text": "Petesouchos, son of Imouthes 2 1/2 ... total 64 1/2 1/4 ...",
+      "lines": [
+        32
+      ],
+      "cue": 2
+    },
+    {
+      "align": 27,
+      "text": "33 1/3 1/6 ...",
+      "lines": [
+        33
+      ],
+      "cue": 0
+    },
+    {
+      "align": 28,
+      "text": "Didymarchus, son of Apollonius, 2;",
+      "lines": [
+        34
+      ],
+      "cue": 2
+    },
+    {
+      "align": 29,
+      "text": "Melanippus, 1; Apollonius, son of Ptolemaeus, 2;",
+      "lines": [
+        35
+      ],
+      "cue": 2
+    },
+    {
+      "align": 30,
+      "text": "Sosicles, son of Mennius, 2; Demetrius, son of Heracleides, 2; Ptolemaeus, son of Ptolemaeus, 2;",
+      "lines": [
+        36,
+        37
+      ],
+      "cue": 2
+    },
+    {
+      "align": 31,
+      "text": "Numenius, son of Mennius, 1;",
+      "lines": [
+        38
+      ],
+      "cue": 0
+    },
+    {
+      "align": 32,
+      "text": "total 11.",
+      "lines": [
+        39,
+        40,
+        41
+      ],
+      "cue": 3
+    },
+    {
+      "align": 33,
+      "text": "Horus, son of Petechon, 1;",
+      "lines": [
+        42
+      ],
+      "cue": 2
+    },
+    {
+      "align": 34,
+      "text": "Lycus, son of Zopyrion, 1; A[m]enn(eus, son of Marres), 1/2; Kottyus, 1; Petesouchus, son of Haryot, 2; Haryotes, son of A[m]enn(eus), 1/2; Theon, son of Demetrios, 1;",
+      "lines": [
+        43
+      ],
+      "cue": 2
+    },
+    {
+      "align": 35,
+      "text": "Marres, son of Petosiris, 1/2;",
+      "lines": [
+        44,
+        45
+      ],
+      "cue": 2
+    },
+    {
+      "align": 36,
+      "text": "Teos, his brother, 1;",
+      "lines": [
+        46
+      ],
+      "cue": 0
+    },
+    {
+      "align": 37,
+      "text": "Petesouchus, son of Paalomunis, 1/2;",
+      "lines": [
+        47,
+        48
+      ],
+      "cue": 0
+    },
+    {
+      "align": 38,
+      "text": "Nikon, son of A[m]enn(eus), 1; Petosiris, son of A[m]enn(eus), 1;",
+      "lines": [
+        49,
+        50,
+        51
+      ],
+      "cue": 2
+    },
+    {
+      "align": 39,
+      "text": "Petosiris, son of Harcoiphis, and his associates, 1;",
+      "lines": [
+        52,
+        53
+      ],
+      "cue": 2
+    },
+    {
+      "align": 40,
+      "text": "Petesouchus, son of Pakyrrios, 1/2; Petos, and his brothers, 1;",
+      "lines": [
+        54
+      ],
+      "cue": 2
+    },
+    {
+      "align": 41,
+      "text": "Marres, son of Pakyrrios, 1/2;",
+      "lines": [
+        55,
+        56
+      ],
+      "cue": 2
+    },
+    {
+      "align": 42,
+      "text": "Cholos, son of Sisouchus, 1/2;",
+      "lines": [
+        57,
+        58
+      ],
+      "cue": 2
+    },
+    {
+      "align": 43,
+      "text": "Diodorus, son of Kocculos, 1/2;",
+      "lines": [
+        59
+      ],
+      "cue": 2
+    },
+    {
+      "align": 44,
+      "text": "Pnepheros, son of Horus, 1;",
+      "lines": [
+        60
+      ],
+      "cue": 2
+    },
+    {
+      "align": 45,
+      "text": "Pyrrhus, son of Sarapion, 1/2;",
+      "lines": [
+        61
+      ],
+      "cue": 2
+    },
+    {
+      "align": 46,
+      "text": "Demetrios, son of Heracleides, 1;",
+      "lines": [
+        62
+      ],
+      "cue": 2
+    },
+    {
+      "align": 47,
+      "text": "...",
+      "lines": [
+        63
+      ],
+      "cue": 0
+    },
+    {
+      "align": 48,
+      "text": "Numenius son of Mennis, 1;",
+      "lines": [
+        64
+      ],
+      "cue": 0
+    },
+    {
+      "align": 49,
+      "text": "Apollonius son of ..., 1;",
+      "lines": [
+        65
+      ],
+      "cue": 2
+    },
+    {
+      "align": 50,
+      "text": "Horus son of Kollouthes, 1/2;",
+      "lines": [
+        66
+      ],
+      "cue": 2
+    },
+    {
+      "align": 51,
+      "text": "Theon son of Ptolemaeus, 1/2;",
+      "lines": [
+        67,
+        68
+      ],
+      "cue": 2
+    },
+    {
+      "align": 52,
+      "text": "Heliodorus, 1; Ptollis son of Orseius, 1/2;",
+      "lines": [
+        69,
+        70
+      ],
+      "cue": 2
+    },
+    {
+      "align": 53,
+      "text": "Hermon, 1; Horus son of Horus, 1/2;",
+      "lines": [
+        71
+      ],
+      "cue": 0
+    },
+    {
+      "align": 54,
+      "text": "Har(s)utmis, 1/2;",
+      "lines": [
+        72
+      ],
+      "cue": 0
+    },
+    {
+      "align": 55,
+      "text": "Mestasutmis son of Soces, 1/2;",
+      "lines": [
+        73
+      ],
+      "cue": 2
+    },
+    {
+      "align": 56,
+      "text": "Papnebtynis son of Soces, 1/2;",
+      "lines": [
+        74
+      ],
+      "cue": 2
+    },
+    {
+      "align": 57,
+      "text": "Peukestes, 1/2;",
+      "lines": [
+        75
+      ],
+      "cue": 0
+    },
+    {
+      "align": 58,
+      "text": "Apollonius son of Diocleius, 1/2;",
+      "lines": [
+        76
+      ],
+      "cue": 2
+    },
+    {
+      "align": 59,
+      "text": "farmer Melas son of Petesouchos, 1;",
+      "lines": [
+        77
+      ],
+      "cue": 2
+    },
+    {
+      "align": 60,
+      "text": "Orsenouphis, 1/2;",
+      "lines": [
+        78
+      ],
+      "cue": 2
+    },
+    {
+      "align": 61,
+      "text": "Petesokonouris, 1/2;",
+      "lines": [
+        79
+      ],
+      "cue": 2
+    },
+    {
+      "align": 62,
+      "text": "total, 25 1/2; Dorus, 1/2;",
+      "lines": [
+        80
+      ],
+      "cue": 3
+    },
+    {
+      "align": 63,
+      "text": "Theagenes, 1;",
+      "lines": [
+        81
+      ],
+      "cue": 0
+    },
+    {
+      "align": 64,
+      "text": "Pyrrichus, 1;",
+      "lines": [
+        82,
+        83
+      ],
+      "cue": 2
+    },
+    {
+      "align": 65,
+      "text": "Patron, 1/2;",
+      "lines": [
+        84
+      ],
+      "cue": 2
+    },
+    {
+      "align": 66,
+      "text": "Phaesis son of Phibius, 1;",
+      "lines": [
+        85
+      ],
+      "cue": 2
+    },
+    {
+      "align": 67,
+      "text": "Petesouchus son of Socmenis, 1/2;",
+      "lines": [
+        86
+      ],
+      "cue": 2
+    },
+    {
+      "align": 68,
+      "text": "Athemmeus, 1;",
+      "lines": [
+        87
+      ],
+      "cue": 2
+    },
+    {
+      "align": 69,
+      "text": "Petesouchus son of Micion, 1/2; Katysis, 1;",
+      "lines": [
+        88
+      ],
+      "cue": 2
+    },
+    {
+      "align": 70,
+      "text": "Harmachoros son of Harmachoros, 1; Phmouesis son of Pathibis, 1/2; 8 1/2;",
+      "lines": [
+        89,
+        90,
+        91
+      ],
+      "cue": 0
+    },
+    {
+      "align": 71,
+      "text": "Petesouchus son of Soterides, 1/2;",
+      "lines": [
+        92,
+        93
+      ],
+      "cue": 2
+    },
+    {
+      "align": 72,
+      "text": "total, 9; total, 34 1/2;",
+      "lines": [
+        94
+      ],
+      "cue": 3
+    },
+    {
+      "align": 73,
+      "text": "Harmysis son of Petosiris, on Pharmouthi 18, for ... of wheat;",
+      "lines": [
+        95
+      ],
+      "cue": 5
+    },
+    {
+      "align": 74,
+      "text": "Aryotes son of Phaesis, on Pharmouthi 18, for ... of wheat.",
+      "lines": [
+        96
+      ],
+      "cue": 5
+    },
+    {
+      "align": 75,
+      "text": "Harmachor, son of Harmachor, on Pharmouthi 18, 2 artabas of wheat.",
+      "lines": [
+        97
+      ],
+      "cue": 5
+    },
+    {
+      "align": 76,
+      "text": "Harmiusis, son of Petesouchos, on Pharmouthi 18, 6 artabas of wheat.",
+      "lines": [
+        98
+      ],
+      "cue": 5
+    },
+    {
+      "align": 77,
+      "text": "Harphaesis, son of Onnophris, on Pharmouthi 27, 1/2 1/3 1/12 artabas of barley.",
+      "lines": [
+        99
+      ],
+      "cue": 5
+    },
+    {
+      "align": 78,
+      "text": "Thonis, son of Orsenouphis, on Pharmouthi 18, 6 artabas of wheat.",
+      "lines": [
+        100
+      ],
+      "cue": 5
+    },
+    {
+      "align": 79,
+      "text": "Thonis and Phasis, on Pharmouthi 27, 1 artaba of barley.",
+      "lines": [
+        101
+      ],
+      "cue": 5
+    },
+    {
+      "align": 80,
+      "text": "Thonis, the little one, son of Centisius, on Pachon 14, 3 artabas of wheat.",
+      "lines": [
+        102
+      ],
+      "cue": 5
+    },
+    {
+      "align": 81,
+      "text": "Katysis, son of Katysis, on Pharmouthi 30, 1 1/2 artabas of wheat, 1 1/2 artabas of barley.",
+      "lines": [
+        103
+      ],
+      "cue": 5
+    },
+    {
+      "align": 82,
+      "text": "Katysis, son of Sisouchos, on Pachon 1, 1/2 1/3 artabas of barley.",
+      "lines": [
+        104
+      ],
+      "cue": 2
+    },
+    {
+      "align": 83,
+      "text": "[NN], son of Horos, on Pharmouthi 30, [?] artabas of wheat, 3 1/2 1/12 artabas of barley.",
+      "lines": [
+        105
+      ],
+      "cue": 5
+    },
+    {
+      "align": 84,
+      "text": "Petermouthis, son of Horos, on Pharmouthi 18, 3 1/2 1/12 artabas of wheat.",
+      "lines": [
+        106
+      ],
+      "cue": 5
+    },
+    {
+      "align": 85,
+      "text": "Papnebtynis, son of Soces, on Pharmouthi 13, 3 1/2 1/12 artabas of wheat.",
+      "lines": [
+        107
+      ],
+      "cue": 5
+    },
+    {
+      "align": 86,
+      "text": "Petermouthis, son of Marres, on Pachon 23, 1/2 artaba of wheat.",
+      "lines": [
+        108
+      ],
+      "cue": 5
+    },
+    {
+      "align": 87,
+      "text": "Petosiris, son of Harcoiphis, on Pharmouthi 18, 1/2 1/3 1/12 artabas of wheat.",
+      "lines": [
+        109
+      ],
+      "cue": 5
+    },
+    {
+      "align": 88,
+      "text": "Petosiris, son of Horos, on Pharmouthi 18, 6 1/4 artabas of wheat, 1/2 1/3 1/12 artabas of barley.",
+      "lines": [
+        110
+      ],
+      "cue": 5
+    },
+    {
+      "align": 89,
+      "text": "Petesouchos, son of Cheuris, on Pachon 30, 1/2 artaba of wheat.",
+      "lines": [
+        111
+      ],
+      "cue": 5
+    },
+    {
+      "align": 90,
+      "text": "Paapis son of Petosiris, Pharmouthi 27, 1/2 1/8 1/32 1/64 of a kriton,",
+      "lines": [
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "cue": 5
+    },
+    {
+      "align": 91,
+      "text": "Phaesis son of Phibius, 18th, 1/2 1/12 of a bushel of wheat; Chairemon son of Petosiris, 27th, 1/2",
+      "lines": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "cue": 5
+    },
+    {
+      "align": 92,
+      "text": "On Pharmouthi 18, Phramenis son of Petosiris, 5 1/3 artabae of wheat;",
+      "lines": [
+        150
+      ],
+      "cue": 5
+    },
+    {
+      "align": 93,
+      "text": "Harmiusis son of Petosiris, 2 artabae of wheat;",
+      "lines": [
+        151,
+        152
+      ],
+      "cue": 2
+    },
+    {
+      "align": 94,
+      "text": "Aryotes son of Phaesis, 3 artabae of wheat, total 13 1/6 art.",
+      "lines": [
+        153,
+        154
+      ],
+      "cue": 5
+    },
+    {
+      "align": 95,
+      "text": "On Marrhes 24, Onnophris son of Petearpsenes, ...; Phaesis son of Nectenibis, ...; total 8 art.",
+      "lines": [
+        155,
+        156
+      ],
+      "cue": 2
+    },
+    {
+      "align": 96,
+      "text": "On Pachon 14, Heracleius son of Petalus, ...; Paalomoumis son of Horus, ...; Phaesis son of Petosiris, ...; total 21 1/3 art.",
+      "lines": [
+        157,
+        158,
+        159,
+        160,
+        161
+      ],
+      "cue": 5
+    },
+    {
+      "align": 97,
+      "text": "On Mesetasutmis 29, Phramenis son of Petesouchos, ...;",
+      "lines": [
+        162,
+        163
+      ],
+      "cue": 0
+    },
+    {
+      "align": 98,
+      "text": "Harphaesis son of Petesouchos, ...;",
+      "lines": [
+        164
+      ],
+      "cue": 2
+    },
+    {
+      "align": 99,
+      "text": "Mestasutmis son of Petesouchos, ...;",
+      "lines": [
+        165
+      ],
+      "cue": 2
+    },
+    {
+      "align": 100,
+      "text": "total 12 1/2 art.",
+      "lines": [
+        166,
+        167
+      ],
+      "cue": 3
+    },
+    {
+      "align": 101,
+      "text": "On the 29th, Petosiris son of Petosiris, ...; Mestasutmis son of Petesouchos, ...; total 4 1/4 art.",
+      "lines": [
+        168,
+        169
+      ],
+      "cue": 2
+    },
+    {
+      "align": 102,
+      "text": "On the 29th, Harbêchis son of Hergeus, 5 art. of wheat, 10 phacoi;",
+      "lines": [
+        170,
+        171
+      ],
+      "cue": 3
+    },
+    {
+      "align": 103,
+      "text": "Onnophris son of Petearpsenes, 2 phacoi; total 5 art. of wheat, 12 phacoi.",
+      "lines": [
+        172
+      ],
+      "cue": 2
+    },
+    {
+      "align": 104,
+      "text": "On the 30th, Harphaesis son of Petosiris, 1/2 art. of wheat, 12 phacoi.",
+      "lines": [
+        173,
+        174
+      ],
+      "cue": 5
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 7,
+    "chunk_count": 7,
+    "groups": 105,
+    "cue_groups": 89,
+    "mean_greek_lines_per_group": 1.66,
+    "lines_aligned": 174,
+    "line_count": 174
+  },
+  "english": "73 1/2 12 ... Phanesis 2 ... Horos 3 1/2 ... Teos 25 1/2 3 ... Petechon 21 1/2 ... Amenneus 5 ... Trios 3 1/2 ... Trios 4 1/6 ... Sion 2 1/2 3 1/2 12 ... Doros 1 ... and Petesouchos 3 ... Petesouchos 2 1/2 ... Maron, son of Petosiris, katoikos 3 ... Amenneus, son of Athemmes 4 ... ... son of Herakleides 10 ... the remainder ... 33 1/3 1/6 more 3 1/2 ... 1/4 ... ... son of Hesis 2 1/2 3 ... son of Otos 5 ... Tothoes, son of Agonnouphis 7 1/2 12 ... Phaesis, son of Phibis 6 1/6 ... Thonis, son of Orsenouphis 5 1/2 12 ... Petenoupis, son of Petosiris 1/2 12 ... Thonis and Phaesis 1/2 ... Petesouchos, son of Sokmenis 4 ... Petosiris, son of Amenneus 11 1/3 ... Horos, son of Petos 2 1/2 ... Thonis, the great, son of Centis 6 ... Petesouchos, son of Paalomounis 3 1/2 ... Teos, son of Horos 4 ... Petesouchos, son of Imouthes 2 1/2 ... total 64 1/2 1/4 ... 33 1/3 1/6 ... Didymarchus, son of Apollonius, 2; Melanippus, 1; Apollonius, son of Ptolemaeus, 2; Sosicles, son of Mennius, 2; Demetrius, son of Heracleides, 2; Ptolemaeus, son of Ptolemaeus, 2; Numenius, son of Mennius, 1; total 11. Horus, son of Petechon, 1; Lycus, son of Zopyrion, 1; A[m]enn(eus, son of Marres), 1/2; Kottyus, 1; Petesouchus, son of Haryot, 2; Haryotes, son of A[m]enn(eus), 1/2; Theon, son of Demetrios, 1; Marres, son of Petosiris, 1/2; Teos, his brother, 1; Petesouchus, son of Paalomunis, 1/2; Nikon, son of A[m]enn(eus), 1; Petosiris, son of A[m]enn(eus), 1; Petosiris, son of Harcoiphis, and his associates, 1; Petesouchus, son of Pakyrrios, 1/2; Petos, and his brothers, 1; Marres, son of Pakyrrios, 1/2; Cholos, son of Sisouchus, 1/2; Diodorus, son of Kocculos, 1/2; Pnepheros, son of Horus, 1; Pyrrhus, son of Sarapion, 1/2; Demetrios, son of Heracleides, 1; ... Numenius son of Mennis, 1; Apollonius son of ..., 1; Horus son of Kollouthes, 1/2; Theon son of Ptolemaeus, 1/2; Heliodorus, 1; Ptollis son of Orseius, 1/2; Hermon, 1; Horus son of Horus, 1/2; Har(s)utmis, 1/2; Mestasutmis son of Soces, 1/2; Papnebtynis son of Soces, 1/2; Peukestes, 1/2; Apollonius son of Diocleius, 1/2; farmer Melas son of Petesouchos, 1; Orsenouphis, 1/2; Petesokonouris, 1/2; total, 25 1/2; Dorus, 1/2; Theagenes, 1; Pyrrichus, 1; Patron, 1/2; Phaesis son of Phibius, 1; Petesouchus son of Socmenis, 1/2; Athemmeus, 1; Petesouchus son of Micion, 1/2; Katysis, 1; Harmachoros son of Harmachoros, 1; Phmouesis son of Pathibis, 1/2; 8 1/2; Petesouchus son of Soterides, 1/2; total, 9; total, 34 1/2; Harmysis son of Petosiris, on Pharmouthi 18, for ... of wheat; Aryotes son of Phaesis, on Pharmouthi 18, for ... of wheat. Harmachor, son of Harmachor, on Pharmouthi 18, 2 artabas of wheat. Harmiusis, son of Petesouchos, on Pharmouthi 18, 6 artabas of wheat. Harphaesis, son of Onnophris, on Pharmouthi 27, 1/2 1/3 1/12 artabas of barley. Thonis, son of Orsenouphis, on Pharmouthi 18, 6 artabas of wheat. Thonis and Phasis, on Pharmouthi 27, 1 artaba of barley. Thonis, the little one, son of Centisius, on Pachon 14, 3 artabas of wheat. Katysis, son of Katysis, on Pharmouthi 30, 1 1/2 artabas of wheat, 1 1/2 artabas of barley. Katysis, son of Sisouchos, on Pachon 1, 1/2 1/3 artabas of barley. [NN], son of Horos, on Pharmouthi 30, [?] artabas of wheat, 3 1/2 1/12 artabas of barley. Petermouthis, son of Horos, on Pharmouthi 18, 3 1/2 1/12 artabas of wheat. Papnebtynis, son of Soces, on Pharmouthi 13, 3 1/2 1/12 artabas of wheat. Petermouthis, son of Marres, on Pachon 23, 1/2 artaba of wheat. Petosiris, son of Harcoiphis, on Pharmouthi 18, 1/2 1/3 1/12 artabas of wheat. Petosiris, son of Horos, on Pharmouthi 18, 6 1/4 artabas of wheat, 1/2 1/3 1/12 artabas of barley. Petesouchos, son of Cheuris, on Pachon 30, 1/2 artaba of wheat. Paapis son of Petosiris, Pharmouthi 27, 1/2 1/8 1/32 1/64 of a kriton, Phaesis son of Phibius, 18th, 1/2 1/12 of a bushel of wheat; Chairemon son of Petosiris, 27th, 1/2 On Pharmouthi 18, Phramenis son of Petosiris, 5 1/3 artabae of wheat; Harmiusis son of Petosiris, 2 artabae of wheat; Aryotes son of Phaesis, 3 artabae of wheat, total 13 1/6 art. On Marrhes 24, Onnophris son of Petearpsenes, ...; Phaesis son of Nectenibis, ...; total 8 art. On Pachon 14, Heracleius son of Petalus, ...; Paalomoumis son of Horus, ...; Phaesis son of Petosiris, ...; total 21 1/3 art. On Mesetasutmis 29, Phramenis son of Petesouchos, ...; Harphaesis son of Petesouchos, ...; Mestasutmis son of Petesouchos, ...; total 12 1/2 art. On the 29th, Petosiris son of Petosiris, ...; Mestasutmis son of Petesouchos, ...; total 4 1/4 art. On the 29th, Harbêchis son of Hergeus, 5 art. of wheat, 10 phacoi; Onnophris son of Petearpsenes, 2 phacoi; total 5 art. of wheat, 12 phacoi. On the 30th, Harphaesis son of Petosiris, 1/2 art. of wheat, 12 phacoi.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-  "chunks_present": 1,
+  "chunks_present": 7,
   "chunk_count": 7,
-  "chunks_missing": 6,
+  "chunks_missing": 0,
   "has_machine_draft": true,
   "translation_meta": {
     "model": "Unread Atlas Greek LoRA v1",

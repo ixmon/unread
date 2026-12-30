@@ -53,49 +53,57 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους ιε Φαμενὼθ",
-      "translit": "ἔτους ιε Φαμενὼθ"
+      "translit": "ἔτους ιε Φαμενὼθ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "τέτακται ἐπὶ τὴν ἐν",
-      "translit": "τέτακται ἐπὶ τὴν ἐν"
+      "translit": "τέτακται ἐπὶ τὴν ἐν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "Συήνῃ τράπεζαν ἐφʼ ἧς Ἀμμώνιος",
-      "translit": "Συήνῃ τράπεζαν ἐφʼ ἧς Ἀμμώνιος"
+      "translit": "Συήνῃ τράπεζαν ἐφʼ ἧς Ἀμμώνιος",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "εἰς τὸ αὐτὸ ἔτος τετάρτης ἁλιέων Ἐλεφαντίνης",
-      "translit": "εἰς τὸ αὐτὸ ἔτος τετάρτης ἁλιέων Ἐλεφαντίνης"
+      "translit": "εἰς τὸ αὐτὸ ἔτος τετάρτης ἁλιέων Ἐλεφαντίνης",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "Ψενποῆρις Βιήγχιος",
-      "translit": "Ψενποῆρις Βιήγχιος"
+      "translit": "Ψενποῆρις Βιήγχιος",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "χαλκοῦ οὗ ἀλλαγὴ δισχίλιας τιε",
-      "translit": "χαλκοῦ οὗ ἀλλαγὴ δισχίλιας τιε"
+      "translit": "χαλκοῦ οὗ ἀλλαγὴ δισχίλιας τιε",
+      "align": 1
     },
     {
       "type": "line",
       "n": "7",
       "atf": "γίνονται Βτιε. Ἀμμώνιος τραπεζίτης",
-      "translit": "γίνονται Βτιε. Ἀμμώνιος τραπεζίτης"
+      "translit": "γίνονται Βτιε. Ἀμμώνιος τραπεζίτης",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "Βψπ.",
-      "translit": "Βψπ."
+      "translit": "Βψπ.",
+      "align": 2
     }
   ],
   "content_lines": 8,
@@ -110,6 +118,47 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 15, Phamenoth.",
+      "lines": [
+        1
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Paid to the bank at Syene, on which Ammonius has a deposit for the same year, for the fourth fishing tax of Elephantine, Psenpoeris, son of Biechchis, two thousand one hundred and five bronze drachmas, total 2105.",
+      "lines": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "Ammonius, banker, Bpsp.",
+      "lines": [
+        8
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 2.67,
+    "lines_aligned": 8,
+    "line_count": 8
+  },
   "english": "Year 15, Phamenoth. Paid to the bank at Syene, on which Ammonius has a deposit for the same year, for the fourth fishing tax of Elephantine, Psenpoeris, son of Biechchis, two thousand one hundred and five bronze drachmas, total 2105. Ammonius, banker, Bpsp.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

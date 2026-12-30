@@ -53,73 +53,85 @@
       "type": "line",
       "n": "1",
       "atf": "…ς Θοτέως ιδ ἀρτάβαι πϛ 𐅵, ὑποθήκης πυροῦ",
-      "translit": "…ς Θοτέως ιδ ἀρτάβαι πϛ 𐅵, ὑποθήκης πυροῦ"
+      "translit": "…ς Θοτέως ιδ ἀρτάβαι πϛ 𐅵, ὑποθήκης πυροῦ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "νϛ 𐅵 γ κριθῆς κ αἳ πυροῦ ιβ σησάμου γ β γ χαλκοῦ τ ἀρτάβαι ιε, σπόρου πυροῦ ια ξζ ϛ",
-      "translit": "νϛ 𐅵 γ κριθῆς κ αἳ πυροῦ ιβ σησάμου γ β γ χαλκοῦ τ ἀρτάβαι ιε, σπόρου πυροῦ ια ξζ ϛ"
+      "translit": "νϛ 𐅵 γ κριθῆς κ αἳ πυροῦ ιβ σησάμου γ β γ χαλκοῦ τ ἀρτάβαι ιε, σπόρου πυροῦ ια ξζ ϛ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "…γ ιθ 𐅵, σπέρμα πυροῦ ιδ. ὧν μετρεῖ Φαρμοῦθι β λθ 𐅵 γ ιβ,",
-      "translit": "…γ ιθ 𐅵, σπέρμα πυροῦ ιδ. ὧν μετρεῖ Φαρμοῦθι β λθ 𐅵 γ ιβ,"
+      "translit": "…γ ιθ 𐅵, σπέρμα πυροῦ ιδ. ὧν μετρεῖ Φαρμοῦθι β λθ 𐅵 γ ιβ,",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "…… ιβ γ κδ χαλκοῦ ι, Ἐπεὶφ κ φ… κδ 𐅷, γίνονται πϛ 𐅵.",
-      "translit": "…… ιβ γ κδ χαλκοῦ ι, Ἐπεὶφ κ φ… κδ 𐅷, γίνονται πϛ 𐅵."
+      "translit": "…… ιβ γ κδ χαλκοῦ ι, Ἐπεὶφ κ φ… κδ 𐅷, γίνονται πϛ 𐅵.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "… σπέρμα μετρεῖ ιδ πλείω.",
-      "translit": "… σπέρμα μετρεῖ ιδ πλείω."
+      "translit": "… σπέρμα μετρεῖ ιδ πλείω.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "……ς Πετοσίριος η δ νγ 𐅷, ὑποθήκης πυροῦ",
-      "translit": "……ς Πετοσίριος η δ νγ 𐅷, ὑποθήκης πυροῦ"
+      "translit": "……ς Πετοσίριος η δ νγ 𐅷, ὑποθήκης πυροῦ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "7",
       "atf": "μβ 𐅵 γ ιβ κριθῆς ιε αἳ πυροῦ θ σησάμου δ α 𐅵 δ, σπόρου πυροῦ ϛ πυροῦ κα…",
-      "translit": "μβ 𐅵 γ ιβ κριθῆς ιε αἳ πυροῦ θ σησάμου δ α 𐅵 δ, σπόρου πυροῦ ϛ πυροῦ κα…"
+      "translit": "μβ 𐅵 γ ιβ κριθῆς ιε αἳ πυροῦ θ σησάμου δ α 𐅵 δ, σπόρου πυροῦ ϛ πυροῦ κα…",
+      "align": 3
     },
     {
       "type": "line",
       "n": "8",
       "atf": "ὧν μετρεῖ Φαρμοῦθι … νγ 𐅷 πλείω ἔλασσον μετρεῖ Ἐπεὶφ κα η δ πλείω.",
-      "translit": "ὧν μετρεῖ Φαρμοῦθι … νγ 𐅷 πλείω ἔλασσον μετρεῖ Ἐπεὶφ κα η δ πλείω."
+      "translit": "ὧν μετρεῖ Φαρμοῦθι … νγ 𐅷 πλείω ἔλασσον μετρεῖ Ἐπεὶφ κα η δ πλείω.",
+      "align": 4
     },
     {
       "type": "line",
       "n": "9",
       "atf": "… Πύθωνος ιβ 𐅵 ἀρτάβαι νγ 𐅷, ὑποθήκης πυροῦ",
-      "translit": "… Πύθωνος ιβ 𐅵 ἀρτάβαι νγ 𐅷, ὑποθήκης πυροῦ"
+      "translit": "… Πύθωνος ιβ 𐅵 ἀρτάβαι νγ 𐅷, ὑποθήκης πυροῦ",
+      "align": 5
     },
     {
       "type": "line",
       "n": "10",
       "atf": "… λβ 𐅷 κριθῆς κ αἳ πυροῦ ιβ σησάμου 𐅵 γ 𐅵 χαλκοῦ ρ ἀρτάβαι ε,",
-      "translit": "… λβ 𐅷 κριθῆς κ αἳ πυροῦ ιβ σησάμου 𐅵 γ 𐅵 χαλκοῦ ρ ἀρτάβαι ε,"
+      "translit": "… λβ 𐅷 κριθῆς κ αἳ πυροῦ ιβ σησάμου 𐅵 γ 𐅵 χαλκοῦ ρ ἀρτάβαι ε,",
+      "align": 6
     },
     {
       "type": "line",
       "n": "11",
       "atf": "σπόρου πυροῦ … σπέρμα πυροῦ ιβ 𐅵. ὧν μετρεῖ Παχὼν … …",
-      "translit": "σπόρου πυροῦ … σπέρμα πυροῦ ιβ 𐅵. ὧν μετρεῖ Παχὼν … …"
+      "translit": "σπόρου πυροῦ … σπέρμα πυροῦ ιβ 𐅵. ὧν μετρεῖ Παχὼν … …",
+      "align": 6
     },
     {
       "type": "line",
       "n": "12",
       "atf": "… γ ιβ, Παῦνι ιε θ χαλκοῦ ε, γίνονται νγ 𐅷, σπέρμα πυροῦ κα ιβ 𐅵 πλείω.",
-      "translit": "… γ ιβ, Παῦνι ιε θ χαλκοῦ ε, γίνονται νγ 𐅷, σπέρμα πυροῦ κα ιβ 𐅵 πλείω."
+      "translit": "… γ ιβ, Παῦνι ιε θ χαλκοῦ ε, γίνονται νγ 𐅷, σπέρμα πυροῦ κα ιβ 𐅵 πλείω.",
+      "align": 6
     }
   ],
   "content_lines": 12,
@@ -135,7 +147,80 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "... son of Thoteus, 14 artabae, 1/2 artaba of wheat, 26 1/2 artabae of wheat, 3 artabae of barley, 21 artabae of wheat, 3 artabae of sesame, 1/2 artaba of copper, 15 artabae, 11 1/6 artabae of seed of wheat, ... 19 1/2 artabae, seed of wheat 14 artabae. Of which he measures on Pharmouthi 2 1/3 1/4 1/12 artaba, ... 1/12 1/24 artaba of copper 1 artaba, on Epeiph 5 ... 1/24 1/48 artaba, total 1/4 artaba. ... measures seed 14 artabae more. ... son of Petosiris, 8 1/4 1/24 1/48 artaba, 42 1/2 artabae of wheat, 3 1/12 artaba of barley, 15 artabae of wheat, 4 1/2 artabae of sesame, 1/2 1/4 1/48 artaba of copper, 5 artabae, 6",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "son of Thoteus, 14 artabae, 1/2 artaba of wheat, 26 1/2 artabae of wheat, 3 artabae of barley, 21 artabae of wheat, 3 artabae of sesame, 1/2 artaba of copper, 15 artabae, 11 1/6 artabae of seed of wheat,",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "19 1/2 artabae, seed of wheat 14 artabae.",
+      "lines": [
+        3,
+        4,
+        5
+      ],
+      "cue": 3
+    },
+    {
+      "align": 2,
+      "text": "Of which he measures on Pharmouthi 2 1/3 1/4 1/12 artaba, ...",
+      "lines": [
+        6
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "1/12 1/24 artaba of copper 1 artaba, on Epeiph 5 ...",
+      "lines": [
+        7
+      ],
+      "cue": 3
+    },
+    {
+      "align": 4,
+      "text": "1/24 1/48 artaba, total 1/4 artaba.",
+      "lines": [
+        8
+      ],
+      "cue": 0
+    },
+    {
+      "align": 5,
+      "text": "... measures seed 14 artabae more.",
+      "lines": [
+        9
+      ],
+      "cue": 0
+    },
+    {
+      "align": 6,
+      "text": "... son of Petosiris, 8 1/4 1/24 1/48 artaba, 42 1/2 artabae of wheat, 3 1/12 artaba of barley, 15 artabae of wheat, 4 1/2 artabae of sesame, 1/2 1/4 1/48 artaba of copper, 5 artabae, 6",
+      "lines": [
+        10,
+        11,
+        12
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 7,
+    "cue_groups": 4,
+    "mean_greek_lines_per_group": 1.71,
+    "lines_aligned": 12,
+    "line_count": 12
+  },
+  "english": "son of Thoteus, 14 artabae, 1/2 artaba of wheat, 26 1/2 artabae of wheat, 3 artabae of barley, 21 artabae of wheat, 3 artabae of sesame, 1/2 artaba of copper, 15 artabae, 11 1/6 artabae of seed of wheat, 19 1/2 artabae, seed of wheat 14 artabae. Of which he measures on Pharmouthi 2 1/3 1/4 1/12 artaba, ... 1/12 1/24 artaba of copper 1 artaba, on Epeiph 5 ... 1/24 1/48 artaba, total 1/4 artaba. ... measures seed 14 artabae more. ... son of Petosiris, 8 1/4 1/24 1/48 artaba, 42 1/2 artabae of wheat, 3 1/12 artaba of barley, 15 artabae of wheat, 4 1/2 artabae of sesame, 1/2 1/4 1/48 artaba of copper, 5 artabae, 6",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
   "chunks_present": 1,

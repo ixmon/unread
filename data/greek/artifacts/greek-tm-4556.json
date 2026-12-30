@@ -629,7 +629,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -661,34 +661,119 @@
                 "l0017",
                 "l0018",
                 "l0019",
-                "l0020",
+                "l0020"
+              ],
+              "text": "Account of Onesimus for the 33rd year, for the account of Diogenes for wheat, 45 artabae for Nikon through Petesouchus for Saras, son of Methrotas, for the ... artabae of wheat, 45 artabae, and for the half artaba, 51 1/2 artabae, through Petesouchus to Leucos in the 34th year for Diogenes, so that Antiphanes for wheat, 1 artaba, likewise in the 35th year through Petesouchus for Diogenes, 254 artabae of wheat, from this time Diogenes owes 10 1/2 artabae, the third of the 10 artabae, 3 1/2 artabae, of the village of Ennikon, 276 1/2 artabae of wheat, likewise in the 1st year for the 36th year through Theos, son of Panaus, in the granary of Maron, son of Pachiris, 113 artabae, and through Petesouchus to Leucos, 1 artaba, likewise through Petesouchus, 8 artabae."
+            },
+            {
+              "refs": [
                 "l0021",
-                "l0022",
-                "l0023",
-                "l0024",
+                "l0022"
+              ],
+              "text": "Likewise through Theus son of Panas in the granary of the Prophet 32 1/2 art."
+            },
+            {
+              "refs": [
+                "l0023"
+              ],
+              "text": "From these Theus son of Panas has left 1 1/6 art."
+            },
+            {
+              "refs": [
+                "l0024"
+              ],
+              "text": "Total 31 1/2 art."
+            },
+            {
+              "refs": [
                 "l0025",
                 "l0026",
-                "l0027",
+                "l0027"
+              ],
+              "text": "Likewise through Diogenes in the granary of the village through Horianis on behalf of Horus son of Melas 5 1/2 art."
+            },
+            {
+              "refs": [
                 "l0028",
-                "l0029",
-                "l0030",
+                "l0029"
+              ],
+              "text": "Likewise on behalf of Horus son of Pelepos ... 3 1/2 art."
+            },
+            {
+              "refs": [
+                "l0030"
+              ],
+              "text": "Total for the past year 207 3 1/2 art."
+            },
+            {
+              "refs": [
                 "l0031",
                 "l0032",
-                "l0033",
-                "l0034",
+                "l0033"
+              ],
+              "text": "The third of 10 art. is 3 1/2 art. which Diogenes owes to the village of Ennicus for wheat 207 1/2 art."
+            },
+            {
+              "refs": [
+                "l0034"
+              ],
+              "text": "Total 2000 1/2 art. and 1000 dr. of bronze."
+            },
+            {
+              "refs": [
                 "l0035",
                 "l0036",
-                "l0037",
-                "l0038",
+                "l0037"
+              ],
+              "text": "Therefore Diogenes on behalf of Onesimus for the 35th year Phaophi 10 8 dr. of Diogenes 1000 dr. of silver Total 1000 1/2 Eus 12 Pnepheros son of Petesouchos 2000 dr."
+            },
+            {
+              "refs": [
+                "l0038"
+              ],
+              "text": "Pnepheros son of At 1000 dr."
+            },
+            {
+              "refs": [
                 "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
+                "l0040"
+              ],
+              "text": "Pnepheros son of A 1000 dr."
+            },
+            {
+              "refs": [
+                "l0041"
+              ],
+              "text": "16th. Pnepherus, 1."
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "17th. Pnepherus, 1."
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "18th. Petesouchus, 2."
+            },
+            {
+              "refs": [
+                "l0044"
+              ],
+              "text": "23rd. Petesouchus, 2."
+            },
+            {
+              "refs": [
                 "l0045",
                 "l0046",
-                "l0047",
+                "l0047"
+              ],
+              "text": "30th. Diogenes, so that Euphranor, 2.500."
+            },
+            {
+              "refs": [
                 "l0048",
                 "l0049",
                 "l0050",
@@ -699,62 +784,227 @@
                 "l0055",
                 "l0056",
                 "l0057",
-                "l0058",
+                "l0058"
+              ],
+              "text": "Tybi 21st. Panis, on behalf of Onesimus, 24 drachmae of silver, = 1 talent 1,260. Phamenoth 2nd."
+            },
+            {
+              "refs": [
                 "l0059",
-                "l0060",
+                "l0060"
+              ],
+              "text": "Thibron, 2."
+            },
+            {
+              "refs": [
                 "l0061",
                 "l0062",
                 "l0063",
                 "l0064",
-                "l0065",
-                "l0066",
-                "l0067",
-                "l0068",
-                "l0069",
-                "l0070",
-                "l0071",
-                "l0072",
-                "l0073",
-                "l0074",
-                "l0075",
-                "l0076",
-                "l0077",
-                "l0078",
+                "l0065"
+              ],
+              "text": "6th. For the price of pigs, 6."
+            },
+            {
+              "refs": [
+                "l0066"
+              ],
+              "text": "11th."
+            },
+            {
+              "refs": [
+                "l0067"
+              ],
+              "text": "28th. Pantitos, 1,000."
+            },
+            {
+              "refs": [
+                "l0068"
+              ],
+              "text": "29th. Pantitos, 1 talent."
+            },
+            {
+              "refs": [
+                "l0069"
+              ],
+              "text": "30th. Pantitos, 300."
+            },
+            {
+              "refs": [
+                "l0070"
+              ],
+              "text": "Mesore 7th."
+            },
+            {
+              "refs": [
+                "l0071"
+              ],
+              "text": "Thibron, for the price of a pig, 2."
+            },
+            {
+              "refs": [
+                "l0072"
+              ],
+              "text": "28th. Pantitos, 500."
+            },
+            {
+              "refs": [
+                "l0073"
+              ],
+              "text": "Likewise 10th."
+            },
+            {
+              "refs": [
+                "l0074"
+              ],
+              "text": "Erpeis. 11th. Pantitos, 100."
+            },
+            {
+              "refs": [
+                "l0075"
+              ],
+              "text": "12th. Pantitos, 200."
+            },
+            {
+              "refs": [
+                "l0076"
+              ],
+              "text": "13th. Pantitos, 800 drachmae of silver."
+            },
+            {
+              "refs": [
+                "l0077"
+              ],
+              "text": "23rd. Pantitos, ...χμ."
+            },
+            {
+              "refs": [
+                "l0078"
+              ],
+              "text": "Year 1, Thoth 5th."
+            },
+            {
+              "refs": [
                 "l0079",
                 "l0080",
-                "l0081",
-                "l0082",
-                "l0083",
-                "l0084",
-                "l0085",
-                "l0086",
+                "l0081"
+              ],
+              "text": "Pantitos, 1,000 drachmae of silver, 200 drachmae, total ...α. Nicias, son of ...mius, ..."
+            },
+            {
+              "refs": [
+                "l0082"
+              ],
+              "text": "Petosiris, son of Nicias, ..."
+            },
+            {
+              "refs": [
+                "l0083"
+              ],
+              "text": "23rd. Pantitos, 800 drachmae of silver."
+            },
+            {
+              "refs": [
+                "l0084"
+              ],
+              "text": "Phaophi 10th. Pantitos, ..."
+            },
+            {
+              "refs": [
+                "l0085"
+              ],
+              "text": "Petesouchos, so that ... Choiak 21st."
+            },
+            {
+              "refs": [
+                "l0086"
+              ],
+              "text": "Onnophris, ..."
+            },
+            {
+              "refs": [
                 "l0087",
-                "l0088",
-                "l0089",
-                "l0090",
+                "l0088"
+              ],
+              "text": "22nd. Onnophris, ... Pachon 1st."
+            },
+            {
+              "refs": [
+                "l0089"
+              ],
+              "text": "Asclepiades, ..."
+            },
+            {
+              "refs": [
+                "l0090"
+              ],
+              "text": "Year 2, Phamenoth, ..."
+            },
+            {
+              "refs": [
                 "l0091",
                 "l0092",
                 "l0093",
                 "l0094",
                 "l0095",
                 "l0096",
-                "l0097",
+                "l0097"
+              ],
+              "text": "18th. Onnophris, ... 22nd. Onnophris, ... 25th, ... 29th, ..."
+            },
+            {
+              "refs": [
                 "l0098",
-                "l0099",
-                "l0100",
-                "l0101",
-                "l0102",
-                "l0103",
-                "l0104",
-                "l0105",
+                "l0099"
+              ],
+              "text": "30th, ... 1st. Thoth, ... Choiak 1st, ..."
+            },
+            {
+              "refs": [
+                "l0100"
+              ],
+              "text": "Tybi 5th. Innar, ... 11th. Diogenes, for the thallus, ..."
+            },
+            {
+              "refs": [
+                "l0101"
+              ],
+              "text": "18th. Innar, ..."
+            },
+            {
+              "refs": [
+                "l0102"
+              ],
+              "text": "28th. Onnophris, ..."
+            },
+            {
+              "refs": [
+                "l0103"
+              ],
+              "text": "800 drachmae of silver."
+            },
+            {
+              "refs": [
+                "l0104"
+              ],
+              "text": "30th. Onnophris, ..."
+            },
+            {
+              "refs": [
+                "l0105"
+              ],
+              "text": "5th. Onnophris 6 [...] 6th."
+            },
+            {
+              "refs": [
                 "l0106",
                 "l0107"
               ],
-              "text": "5th. Onnophris 6 [...] 6th. Onnophris [...] Total: 1000 talents [...]"
+              "text": "Onnophris [...] Total: 1000 talents [...]"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 5,
             "total": 5
           }
         }
@@ -773,7 +1023,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "4cbceb61a0cbe5dcec5e5c26562af4c0b5b978727050c9687016141bd16dfb28",
+      "sha256": "34ceff54b9f0b5fcbe1a06b5b246fa3bf1f858167b016a9c2286eba8f94344db",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

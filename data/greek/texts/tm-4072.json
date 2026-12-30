@@ -53,31 +53,36 @@
       "type": "line",
       "n": "1",
       "atf": "……α",
-      "translit": "……α"
+      "translit": "……α",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "…ονωτατης απ……λλησου ἀλλὰ καὶ …",
-      "translit": "…ονωτατης απ……λλησου ἀλλὰ καὶ …"
+      "translit": "…ονωτατης απ……λλησου ἀλλὰ καὶ …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "…οικουν καθάπερ τ………ν… πάντων ἀντι…",
-      "translit": "…οικουν καθάπερ τ………ν… πάντων ἀντι…"
+      "translit": "…οικουν καθάπερ τ………ν… πάντων ἀντι…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "… περὶ τῆς τῶν παιδίων πρὸς ἡμᾶς ἀποκατας…",
-      "translit": "… περὶ τῆς τῶν παιδίων πρὸς ἡμᾶς ἀποκατας…"
+      "translit": "… περὶ τῆς τῶν παιδίων πρὸς ἡμᾶς ἀποκατας…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "…ι τὸν πατέρα ἀπαρακλήτως συναντιλ…",
-      "translit": "…ι τὸν πατέρα ἀπαρακλήτως συναντιλ…"
+      "translit": "…ι τὸν πατέρα ἀπαρακλήτως συναντιλ…",
+      "align": 0
     }
   ],
   "content_lines": 5,
@@ -92,6 +97,30 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... the most ... and ... in all ... concerning the children against us ... the father ...",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 5.0,
+    "lines_aligned": 5,
+    "line_count": 5
+  },
   "english": "... the most ... and ... in all ... concerning the children against us ... the father ...",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

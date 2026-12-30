@@ -224,7 +224,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -242,33 +242,68 @@
                 "l0003",
                 "l0004",
                 "l0005",
-                "l0006",
-                "l0007",
+                "l0006"
+              ],
+              "text": "Copy of a letter from Apollonius to Sarapion, the successors and assistant, from Ptolemaios, the former overseer of the twin sisters in the Great Sarapieion, concerning the amount of oil of sesame and garlic which they are entitled to from the royal treasury annually, and having the signature of Mennides."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "Having examined the amount which they are entitled to pay, and from you, the clerks."
+            },
+            {
+              "refs": [
                 "l0008",
                 "l0009",
                 "l0010",
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "Having examined, they presented it, and through this, having been given permission, they submitted an application to the king concerning this, and having attached the copy with the formalities which have been made to it, Dorian, the copyist, having taken it, presented the copy to the royal scribe."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
                 "l0015",
                 "l0016",
                 "l0017",
                 "l0018",
-                "l0019",
-                "l0020",
+                "l0019"
+              ],
+              "text": "The contract has been made for Sarapion, in reference to which it is stated that in the 6th year from Phamenoth, the month in which the mourning took place, up to Mesore, the tax-payers have paid 6 choas of oil and 6 choas of cicis, and that in the 8th year the tax-payers are to pay 1 metretes of oil and 1 metretes of cicis, the sum to be paid in full, and that in the 19th year they shall not be liable to any further payment, because the contract has been made for ever."
+            },
+            {
+              "refs": [
+                "l0020"
+              ],
+              "text": "Those who are to examine the 19th year are found to have been paid."
+            },
+            {
+              "refs": [
                 "l0021",
-                "l0022",
+                "l0022"
+              ],
+              "text": "The dioiketes has therefore made a written statement, and the king, in accordance with the formal question put to him, has given his assent."
+            },
+            {
+              "refs": [
                 "l0023",
                 "l0024",
-                "l0025",
+                "l0025"
+              ],
+              "text": "If they have received it before and are willing to give it now, and Sarapion, the assistant, has sent us through the above memorandum, we submit (this petition) after having considered what is due to be given."
+            },
+            {
+              "refs": [
                 "l0026"
               ],
-              "text": "If they have received it before and are willing to give it now, and Sarapion, the assistant, has sent us through the above memorandum, we submit (this petition) after having considered what is due to be given. Year 20, Hathyr 13. Write (this petition) in a row."
+              "text": "Year 20, Hathyr 13. Write (this petition) in a row."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -287,7 +322,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "985810ea6cbb99b7fb2cc8a83d95ae23c69217bc3a519601b2f80990542ac64f",
+      "sha256": "8c57a8e524bd77bf62a497846e1ec51e40c3b4e375c27cd3f3f24ba474ee23c9",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

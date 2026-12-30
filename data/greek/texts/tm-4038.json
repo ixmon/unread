@@ -53,143 +53,175 @@
       "type": "line",
       "n": "1",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "……",
-      "translit": "……"
+      "translit": "……",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "…ρα…· Ἡρακλείδου Ὀρύντου πυρῷ γ γεωργὸς αὐτὸς β γίνονται ε χέρσου κδ 𐅵 δ,",
-      "translit": "…ρα…· Ἡρακλείδου Ὀρύντου πυρῷ γ γεωργὸς αὐτὸς β γίνονται ε χέρσου κδ 𐅵 δ,"
+      "translit": "…ρα…· Ἡρακλείδου Ὀρύντου πυρῷ γ γεωργὸς αὐτὸς β γίνονται ε χέρσου κδ 𐅵 δ,",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "Πρωτογείνου ξγ 𐅵 δ η, ἐκ τοῦ ἐπιγεγραμμένου Θοτεῖ",
-      "translit": "Πρωτογείνου ξγ 𐅵 δ η, ἐκ τοῦ ἐπιγεγραμμένου Θοτεῖ"
+      "translit": "Πρωτογείνου ξγ 𐅵 δ η, ἐκ τοῦ ἐπιγεγραμμένου Θοτεῖ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "καὶ τοῖς μετόχοις δ…νη αν… ἐξ ἐπιγενημάτων ὧν γεωργοῦσι",
-      "translit": "καὶ τοῖς μετόχοις δ…νη αν… ἐξ ἐπιγενημάτων ὧν γεωργοῦσι"
+      "translit": "καὶ τοῖς μετόχοις δ…νη αν… ἐξ ἐπιγενημάτων ὧν γεωργοῦσι",
+      "align": 1
     },
     {
       "type": "line",
       "n": "7",
       "atf": "τόπου ἱππικοῦ ἀρουρῶν ι ἀρούρας ε, χέρσου νη 𐅵 δ η, Ἡγησίνου μα 𐅵 χέρσου",
-      "translit": "τόπου ἱππικοῦ ἀρουρῶν ι ἀρούρας ε, χέρσου νη 𐅵 δ η, Ἡγησίνου μα 𐅵 χέρσου"
+      "translit": "τόπου ἱππικοῦ ἀρουρῶν ι ἀρούρας ε, χέρσου νη 𐅵 δ η, Ἡγησίνου μα 𐅵 χέρσου",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "γίνονται δ… 𐅵 δ η … γεωργὸς Ἥρων καὶ οἱ μέτοχοι πυρῷ ρϙε 𐅵",
-      "translit": "γίνονται δ… 𐅵 δ η … γεωργὸς Ἥρων καὶ οἱ μέτοχοι πυρῷ ρϙε 𐅵"
+      "translit": "γίνονται δ… 𐅵 δ η … γεωργὸς Ἥρων καὶ οἱ μέτοχοι πυρῷ ρϙε 𐅵",
+      "align": 1
     },
     {
       "type": "line",
       "n": "9",
       "atf": "ἀπὸ χέρσου ξγ δ η σκωληκοβρώτου β γίνονται ξε δ η γίνονται σξ 𐅵 δ η",
-      "translit": "ἀπὸ χέρσου ξγ δ η σκωληκοβρώτου β γίνονται ξε δ η γίνονται σξ 𐅵 δ η"
+      "translit": "ἀπὸ χέρσου ξγ δ η σκωληκοβρώτου β γίνονται ξε δ η γίνονται σξ 𐅵 δ η",
+      "align": 1
     },
     {
       "type": "line",
       "n": "10",
       "atf": "ἀσπόρου ἐπιγεγραμμένου Θοτεῖ καὶ τοῖς μετόχοις ε γίνονται σξε 𐅵 δ η",
-      "translit": "ἀσπόρου ἐπιγεγραμμένου Θοτεῖ καὶ τοῖς μετόχοις ε γίνονται σξε 𐅵 δ η"
+      "translit": "ἀσπόρου ἐπιγεγραμμένου Θοτεῖ καὶ τοῖς μετόχοις ε γίνονται σξε 𐅵 δ η",
+      "align": 1
     },
     {
       "type": "line",
       "n": "11",
       "atf": "χέρσου ρκε 𐅵 δ η γίνονται α… 𐅵 δ η γίνονται δ… 𐅵 δ η ὧν σκωληκοβρώτου β",
-      "translit": "χέρσου ρκε 𐅵 δ η γίνονται α… 𐅵 δ η γίνονται δ… 𐅵 δ η ὧν σκωληκοβρώτου β"
+      "translit": "χέρσου ρκε 𐅵 δ η γίνονται α… 𐅵 δ η γίνονται δ… 𐅵 δ η ὧν σκωληκοβρώτου β",
+      "align": 1
     },
     {
       "type": "line",
       "n": "12",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 1
     },
     {
       "type": "line",
       "n": "13",
       "atf": "… γίνονται ……",
-      "translit": "… γίνονται ……"
+      "translit": "… γίνονται ……",
+      "align": 1
     },
     {
       "type": "line",
       "n": "14",
       "atf": "ὧν σκωληκοβρώτου α 𐅵 δ … φακῷ πυρῷ κδ",
-      "translit": "ὧν σκωληκοβρώτου α 𐅵 δ … φακῷ πυρῷ κδ"
+      "translit": "ὧν σκωληκοβρώτου α 𐅵 δ … φακῷ πυρῷ κδ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "15",
       "atf": "κριθῇ γ φακῷ γ, Δαλίσκου κδ … γεωργὸς Ἡρακ πυρῷ κ σκωληκοβρώτου β",
-      "translit": "κριθῇ γ φακῷ γ, Δαλίσκου κδ … γεωργὸς Ἡρακ πυρῷ κ σκωληκοβρώτου β"
+      "translit": "κριθῇ γ φακῷ γ, Δαλίσκου κδ … γεωργὸς Ἡρακ πυρῷ κ σκωληκοβρώτου β",
+      "align": 1
     },
     {
       "type": "line",
       "n": "16",
       "atf": "ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ γίνονται μγ ὧν πυρῷ λζ δ η κριθῇ γ φακῷ γ γίνονται μγ 𐅵 δ σκωληκοβρώτου γ 𐅵 δ η",
-      "translit": "ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ γίνονται μγ ὧν πυρῷ λζ δ η κριθῇ γ φακῷ γ γίνονται μγ 𐅵 δ σκωληκοβρώτου γ 𐅵 δ η"
+      "translit": "ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ γίνονται μγ ὧν πυρῷ λζ δ η κριθῇ γ φακῷ γ γίνονται μγ 𐅵 δ σκωληκοβρώτου γ 𐅵 δ η",
+      "align": 2
     },
     {
       "type": "line",
       "n": "17",
       "atf": "γίνονται μζ ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ ὧν σκωληκοβρώτου γ 𐅵 δ η",
-      "translit": "γίνονται μζ ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ ὧν σκωληκοβρώτου γ 𐅵 δ η"
+      "translit": "γίνονται μζ ἀσπόρου ἀπὸ ἀράκου κβ 𐅵 β 𐅵 δ ὧν σκωληκοβρώτου γ 𐅵 δ η",
+      "align": 3
     },
     {
       "type": "line",
       "n": "18",
       "atf": "ἰδίου λόγου πρότερον Α……",
-      "translit": "ἰδίου λόγου πρότερον Α……"
+      "translit": "ἰδίου λόγου πρότερον Α……",
+      "align": 4
     },
     {
       "type": "line",
       "n": "19",
       "atf": "Νικαίου α 𐅵 γίνονται γ 𐅵 χέρσου",
-      "translit": "Νικαίου α 𐅵 γίνονται γ 𐅵 χέρσου"
+      "translit": "Νικαίου α 𐅵 γίνονται γ 𐅵 χέρσου",
+      "align": 4
     },
     {
       "type": "line",
       "n": "20",
       "atf": "γίνονται …… ιγ 𐅵",
-      "translit": "γίνονται …… ιγ 𐅵"
+      "translit": "γίνονται …… ιγ 𐅵",
+      "align": 5
     },
     {
       "type": "line",
       "n": "21",
       "atf": "περὶ αὐτὸν φερομεν εἰς τ… …",
-      "translit": "περὶ αὐτὸν φερομεν εἰς τ… …"
+      "translit": "περὶ αὐτὸν φερομεν εἰς τ… …",
+      "align": 6
     },
     {
       "type": "line",
       "n": "22",
       "atf": "Ἡρακλείδου τοῦ Διονυσίου ὃ ἦν Δημητρίου",
-      "translit": "Ἡρακλείδου τοῦ Διονυσίου ὃ ἦν Δημητρίου"
+      "translit": "Ἡρακλείδου τοῦ Διονυσίου ὃ ἦν Δημητρίου",
+      "align": 7
     },
     {
       "type": "line",
       "n": "23",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 7
     }
   ],
   "content_lines": 23,
   "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... Herakleides son of Oryntes, farmer, 3 1/2 arouras of land, 21 1/4 1/8 arouras of marsh, Protogenes 63 1/4 1/8 arouras, from the above mentioned Thoteis and his associates, 1/2 aroura from the allotments of the cultivators, 10 arouras of land, 50 1/4 1/8 arouras of marsh, Hegesinus 41 1/4 arouras of marsh, total 120 1/4 1/8 arouras, Heron the farmer and his associates, 175 1/2 arouras of land, 63 1/4 1/8 arouras of marsh, 2 arouras of scolobrotous land, total 238 1/2 1/8 arouras, from the above mentioned Thoteis and his associates, 5 arouras, total 243 1/2 1/8 arouras, 125 1/4 1/8 arouras of marsh, total 368 1/2 1/8 arouras, of which 2 arouras of scolobrotous land, ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
     {
       "chunk_idx": 1,
       "chunk_count": 2,
@@ -200,12 +232,103 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "From the asporos from the arakos: 22 1/2 1/8 1/32, total 43. Of which: 27 1/4 1/8 by wheat, 6 1/4 1/8 by barley, 3 1/4 1/8 by beans, total 43 1/2 1/4 1/8. From the asporos from the arakos: 22 1/2 1/8 1/4, of which: 3 1/2 1/4 1/8 by beans. From his own account: previously: 1 of Nikaios, total 1 1/2. By land: total 13 1/2. We are bringing to [NN] about him. From Herakleides, son of Dionysios, who was son of Demetrios.",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "...",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "Herakleides son of Oryntes, farmer, 3 1/2 arouras of land, 21 1/4 1/8 arouras of marsh, Protogenes 63 1/4 1/8 arouras, from the above mentioned Thoteis and his associates, 1/2 aroura from the allotments of the cultivators, 10 arouras of land, 50 1/4 1/8 arouras of marsh, Hegesinus 41 1/4 arouras of marsh, total 120 1/4 1/8 arouras, Heron the farmer and his associates, 175 1/2 arouras of land, 63 1/4 1/8 arouras of marsh, 2 arouras of scolobrotous land, total 238 1/2 1/8 arouras, from the above mentioned Thoteis and his associates, 5 arouras, total 243 1/2 1/8 arouras, 125 1/4 1/8 arouras of marsh, total 368 1/2 1/8 arouras, of which 2 arouras of scolobrotous land, ...",
+      "lines": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cue": 5
+    },
+    {
+      "align": 2,
+      "text": "From the asporos from the arakos: 22 1/2 1/8 1/32, total 43. Of which: 27 1/4 1/8 by wheat, 6 1/4 1/8 by barley, 3 1/4 1/8 by beans, total 43 1/2 1/4 1/8.",
+      "lines": [
+        16
+      ],
+      "cue": 3
+    },
+    {
+      "align": 3,
+      "text": "From the asporos from the arakos: 22 1/2 1/8 1/4, of which: 3 1/2 1/4 1/8 by beans.",
+      "lines": [
+        17
+      ],
+      "cue": 3
+    },
+    {
+      "align": 4,
+      "text": "From his own account: previously: 1 of Nikaios, total 1 1/2.",
+      "lines": [
+        18,
+        19
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "By land: total 13 1/2.",
+      "lines": [
+        20
+      ],
+      "cue": 3
+    },
+    {
+      "align": 6,
+      "text": "We are bringing to [NN] about him.",
+      "lines": [
+        21
+      ],
+      "cue": 0
+    },
+    {
+      "align": 7,
+      "text": "From Herakleides, son of Dionysios, who was son of Demetrios.",
+      "lines": [
+        22,
+        23
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 2,
+    "chunk_count": 2,
+    "groups": 8,
+    "cue_groups": 6,
+    "mean_greek_lines_per_group": 2.88,
+    "lines_aligned": 23,
+    "line_count": 23
+  },
+  "english": "... Herakleides son of Oryntes, farmer, 3 1/2 arouras of land, 21 1/4 1/8 arouras of marsh, Protogenes 63 1/4 1/8 arouras, from the above mentioned Thoteis and his associates, 1/2 aroura from the allotments of the cultivators, 10 arouras of land, 50 1/4 1/8 arouras of marsh, Hegesinus 41 1/4 arouras of marsh, total 120 1/4 1/8 arouras, Heron the farmer and his associates, 175 1/2 arouras of land, 63 1/4 1/8 arouras of marsh, 2 arouras of scolobrotous land, total 238 1/2 1/8 arouras, from the above mentioned Thoteis and his associates, 5 arouras, total 243 1/2 1/8 arouras, 125 1/4 1/8 arouras of marsh, total 368 1/2 1/8 arouras, of which 2 arouras of scolobrotous land, ... From the asporos from the arakos: 22 1/2 1/8 1/32, total 43. Of which: 27 1/4 1/8 by wheat, 6 1/4 1/8 by barley, 3 1/4 1/8 by beans, total 43 1/2 1/4 1/8. From the asporos from the arakos: 22 1/2 1/8 1/4, of which: 3 1/2 1/4 1/8 by beans. From his own account: previously: 1 of Nikaios, total 1 1/2. By land: total 13 1/2. We are bringing to [NN] about him. From Herakleides, son of Dionysios, who was son of Demetrios.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-  "chunks_present": 1,
+  "chunks_present": 2,
   "chunk_count": 2,
-  "chunks_missing": 1,
+  "chunks_missing": 0,
   "has_machine_draft": true,
   "translation_meta": {
     "model": "Unread Atlas Greek LoRA v1",

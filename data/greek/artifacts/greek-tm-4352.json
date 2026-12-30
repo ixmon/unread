@@ -177,14 +177,39 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
-                "l0003",
+                "l0001"
+              ],
+              "text": "Zephyrus to Nectenibis, greeting."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "The copy of the letter to Asclepiades the toparch is enclosed for your information."
+            },
+            {
+              "refs": [
+                "l0003"
+              ],
+              "text": "Please, therefore, on the occasion of the sowing of the land of the cultivators, give the land to those who have performed the duties of the royal tax-gatherers, in accordance with the instructions which we have sent."
+            },
+            {
+              "refs": [
                 "l0004",
-                "l0005",
+                "l0005"
+              ],
+              "text": "Farewell, year 1, Mesore, to Asclepiades."
+            },
+            {
+              "refs": [
                 "l0006",
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "I have received the letter which you wrote about the cultivators in the Arsinoite nome and the fact that they are already being led to the irrigation works."
+            },
+            {
+              "refs": [
                 "l0009",
                 "l0010",
                 "l0011",
@@ -192,7 +217,7 @@
                 "l0013",
                 "l0014"
               ],
-              "text": "Zephyrus to Nectenibis, greeting. The copy of the letter to Asclepiades the toparch is enclosed for your information. Please, therefore, on the occasion of the sowing of the land of the cultivators, give the land to those who have performed the duties of the royal tax-gatherers, in accordance with the instructions which we have sent. Farewell, year 1, Mesore, to Asclepiades. I have received the letter which you wrote about the cultivators in the Arsinoite nome and the fact that they are already being led to the irrigation works. Please, therefore, give the whole of the land of this kind to the cultivators, and register the cultivators in the list of the sowing of the land in their own names, in accordance with the letter sent to the bodies in Ptolemais and the other supplies for the assistance of the cultivators."
+              "text": "Please, therefore, give the whole of the land of this kind to the cultivators, and register the cultivators in the list of the sowing of the land in their own names, in accordance with the letter sent to the bodies in Ptolemais and the other supplies for the assistance of the cultivators."
             }
           ],
           "coverage": {

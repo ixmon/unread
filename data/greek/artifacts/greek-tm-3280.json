@@ -174,7 +174,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -187,28 +187,68 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "To Ptolemy, king, greeting. I am Harmesis, weaver, of those who live in the city of the Crocodiles."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "I am being wronged by Seos, a Jew, of those who live in Alabanthis."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
-                "l0006",
-                "l0007",
+                "l0006"
+              ],
+              "text": "For when he was selling me the wool of the she-goats at 18 drachmae 4 obols 2 carats, which I bought from Amyntas, he took from me as a deposit 6 drachmae, on condition that I should pay him the balance when I cut the wool, but Seos came to the place where I was cutting the wool and cut it up and carried it off to himself, and when I demanded the wool from him he refused to give it to me."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "I therefore pray you, king, if you think fit, to order Diophanes the strategus to write to ..."
+            },
+            {
+              "refs": [
                 "l0008",
-                "l0009",
-                "l0010",
+                "l0009"
+              ],
+              "text": "To Seon, to Diophanes the strategus, that if it appears... that the wool has been taken and a deposit received, he may compel him to restore the wool to me."
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "For if this is done, I shall not be wronged, and the taxes which I owe at Alexandria..."
+            },
+            {
+              "refs": [
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "Amyntas, whom I represented, and a greater burden, but, having taken refuge with you, O king, we shall obtain the right, the common saviour of all."
+            },
+            {
+              "refs": [
                 "l0013",
-                "l0014",
+                "l0014"
+              ],
+              "text": "The 4th year, Diou 3, Phamenoth 27."
+            },
+            {
+              "refs": [
                 "l0015",
                 "l0016"
               ],
-              "text": "To Ptolemy, king, greeting. I am Harmesis, weaver, of those who live in the city of the Crocodiles. I am being wronged by Seos, a Jew, of those who live in Alabanthis. For when he was selling me the wool of the she-goats at 18 drachmae 4 obols 2 carats, which I bought from Amyntas, he took from me as a deposit 6 drachmae, on condition that I should pay him the balance when I cut the wool, but Seos came to the place where I was cutting the wool and cut it up and carried it off to himself, and when I demanded the wool from him he refused to give it to me. I therefore pray you, king, if you think fit, to order Diophanes the strategus to write to ..."
+              "text": "Harmiysis, wool merchant, to Seon about wool."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -227,7 +267,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "9d94f45fb976a4047dd775f8d041e86e9b99a5244f531983ce1a92d99fa70567",
+      "sha256": "60b005172e421d6552600dcd49402b4e33dba71f4df86850a939249f8bb84b53",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

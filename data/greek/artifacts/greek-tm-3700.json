@@ -1079,7 +1079,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -1094,54 +1094,174 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "The sacred land. The great great-grandson of Souchos, son of the great god, has 1/2 ar. of desert land, 1/4 ar. of wheat-bearing irrigated land, of which ..."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
                 "l0006",
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "Horos, son of Harsegis, and his associates, 15, have 21 ar. of wheat-bearing irrigated land, the Petenephieans, 21 ar. of wheat-bearing irrigated land, ... through Marres and his associates."
+            },
+            {
+              "refs": [
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "Orsenouphis, son of the great god, through Orsenouphis, 1 ar. of unproductive land."
+            },
+            {
+              "refs": [
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "The ibion, through Erges, 1/4 ar. of irrigated land. Another ibion, through Pnepheros and his brothers, 1/2 ar. of unproductive land."
+            },
+            {
+              "refs": [
                 "l0013",
-                "l0014",
-                "l0015",
+                "l0014"
+              ],
+              "text": "Another ibion, through Cheuris, 1/2 ar. of unproductive land. Total 20 1/4 1/8 ar."
+            },
+            {
+              "refs": [
+                "l0015"
+              ],
+              "text": "The arourae of the existing ... 1,254 1/2 1/4 1/6 1/32."
+            },
+            {
+              "refs": [
                 "l0016",
-                "l0017",
-                "l0018",
-                "l0019",
-                "l0020",
+                "l0017"
+              ],
+              "text": "Of which in the present and the first year ... of the seventy arourae of the land of the propappos, son of the king, 80 ar. of which 20 ar. are sown with wheat."
+            },
+            {
+              "refs": [
+                "l0018"
+              ],
+              "text": "Arakos, distributed 30, = 30, of salt-land 20, cultivator Petermouthis, son of Amenneus, small."
+            },
+            {
+              "refs": [
+                "l0019"
+              ],
+              "text": "Thirty arourae of cavalry land of Pantauchos, son of Pantauchos, 34 1/16 1/32 arourae."
+            },
+            {
+              "refs": [
+                "l0020"
+              ],
+              "text": "Total for the land of the grandfather 14 1/16 1/32 arourae."
+            },
+            {
+              "refs": [
                 "l0021",
                 "l0022",
                 "l0023",
-                "l0024",
-                "l0025",
+                "l0024"
+              ],
+              "text": "... of the guards of the desert, Demetrios, son of Seilanion, who has received from Silenus his son and from him Herakleides his son 20 arourae, for sowing with wheat, cultivator Onnophris."
+            },
+            {
+              "refs": [
+                "l0025"
+              ],
+              "text": "Total for the land of the great-grandfather 124 1/4 1/8 1/16 arourae."
+            },
+            {
+              "refs": [
                 "l0026",
-                "l0027",
+                "l0027"
+              ],
+              "text": "And for the land of the brother of the father of the king, kinsmen of the same village, cavalry land, of Diodotos, son of Micion, the remainder of the inheritance in other villages 5 1/4 1/8 1/16 arourae."
+            },
+            {
+              "refs": [
                 "l0028",
-                "l0029",
+                "l0029"
+              ],
+              "text": "Of which ... of Apollonius, son of Micion, the remainder of the inheritance in other villages 5 1/4 1/8 1/16 arourae."
+            },
+            {
+              "refs": [
                 "l0030",
                 "l0031",
                 "l0032",
-                "l0033",
-                "l0034",
+                "l0033"
+              ],
+              "text": "To Pyrrhos son of Ptolemaeus, the remainder of whose estate at Ibiou of the Twenty-five Arourae, which he has inherited, is Lysimachus his son, 40 arourae, 15 of wheat, 15 of barley, total 30, 10 of embrochus, cultivator of Marres."
+            },
+            {
+              "refs": [
+                "l0034"
+              ],
+              "text": "of the 31st year through Dionysius to the katoikoi cavalry"
+            },
+            {
+              "refs": [
                 "l0035",
-                "l0036",
+                "l0036"
+              ],
+              "text": "and from the guards of the desert,"
+            },
+            {
+              "refs": [
                 "l0037",
-                "l0038",
-                "l0039",
+                "l0038"
+              ],
+              "text": "of Artabazus son of Pantauchos, 10 arourae unseeded"
+            },
+            {
+              "refs": [
+                "l0039"
+              ],
+              "text": "Total 220 1/2 1/4 1/8 arourae of katoikoi."
+            },
+            {
+              "refs": [
                 "l0040",
                 "l0041",
-                "l0042",
+                "l0042"
+              ],
+              "text": "... of the 32nd year, ... of Sarapion son of Dionysius, which he has inherited, Ptolemaeus his son, 10 arourae of embrochus."
+            },
+            {
+              "refs": [
                 "l0043",
-                "l0044",
-                "l0045",
-                "l0046",
+                "l0044"
+              ],
+              "text": "... of Diodorus son of Euctemon, which he has inherited, Lagos his son, 10 arourae unseeded."
+            },
+            {
+              "refs": [
+                "l0045"
+              ],
+              "text": "Total for the whole 2 arourae."
+            },
+            {
+              "refs": [
+                "l0046"
+              ],
+              "text": "... of the 33rd year, ... of ..."
+            },
+            {
+              "refs": [
                 "l0047",
                 "l0048",
                 "l0049",
-                "l0050",
+                "l0050"
+              ],
+              "text": "The produce of the 13th year of Apollonius son of Achilleus, who has transferred to Acusilaus his son 1/48, 3 bushels of wheat and 4 phaseloi, total 7, 1/24, of which 1/48 is for the brother of the father, 218 1/48 1/8."
+            },
+            {
+              "refs": [
                 "l0051",
                 "l0052",
                 "l0053",
@@ -1149,112 +1269,332 @@
                 "l0055",
                 "l0056",
                 "l0057",
-                "l0058",
+                "l0058"
+              ],
+              "text": "And of the produce of the 37th year of the father of the king, for those who have been admitted to the katoikia through Criton, Bacchius son of Mousaeus 20, 12 bushels of wheat and 3 phaseloi, total 15, 1/24, the cultivator being Ilus son of ..."
+            },
+            {
+              "refs": [
                 "l0059",
                 "l0060",
-                "l0061",
-                "l0062",
+                "l0061"
+              ],
+              "text": "And of the 54th year of Apollonius son of Dionysius 25, and of Dionysius son of Apollonius"
+            },
+            {
+              "refs": [
+                "l0062"
+              ],
+              "text": "Translation: from P.Oxy."
+            },
+            {
+              "refs": [
                 "l0063",
-                "l0064",
-                "l0065",
+                "l0064"
+              ],
+              "text": "1 To Protarchus, son of Dionysius, formerly of Chaeremon, son of Theon, of the Critoan deme, 50 ar. of wheat, 5 ar. of barley, 5 ar. of beans, total 60 ar. of wheat, 5 ar. of barley, 5 ar. of beans, reckoned in full."
+            },
+            {
+              "refs": [
+                "l0065"
+              ],
+              "text": "Total 164 ar. of Critoan land."
+            },
+            {
+              "refs": [
                 "l0066",
                 "l0067",
                 "l0068",
                 "l0069",
                 "l0070",
-                "l0071",
-                "l0072",
+                "l0071"
+              ],
+              "text": "And of the land transferred in the 54th year according to the contract, to Acusilaus, son of Asclepiades, by Theon, son of Theon, of the Critoan deme, 37 ar. of wheat, 11 ar. of beans, sown by himself."
+            },
+            {
+              "refs": [
+                "l0072"
+              ],
+              "text": "Total 48 ar. of land in the 54th year."
+            },
+            {
+              "refs": [
                 "l0073",
-                "l0074",
+                "l0074"
+              ],
+              "text": "And of the 34th year, the land measured out to those who have come over to the katoikia from the ephodai,"
+            },
+            {
+              "refs": [
                 "l0075",
                 "l0076",
                 "l0077",
                 "l0078",
                 "l0079",
-                "l0080",
+                "l0080"
+              ],
+              "text": "Demetrios, son of Herakleides, 24 arouras, of which the village scribe has received a transfer to the 53rd year, from ... of Taursis, son of Apollonius, 12 arouras, of which the remaining 12 arouras are unclaimed."
+            },
+            {
+              "refs": [
                 "l0081",
                 "l0082",
                 "l0083",
                 "l0084",
                 "l0085",
                 "l0086",
-                "l0087",
+                "l0087"
+              ],
+              "text": "... of Didymarchus, son of Apollonius, formerly Petron, son of Theon, 24 arouras, of which the remaining 24 arouras are unclaimed."
+            },
+            {
+              "refs": [
                 "l0088",
                 "l0089",
                 "l0090",
                 "l0091",
-                "l0092",
+                "l0092"
+              ],
+              "text": "of Zenodorus, son of Bromerus, who has been transferred to his son Bromerus, the son of those who were enrolled in the katoikoi cavalry in the 35th year, because he has been disabled through"
+            },
+            {
+              "refs": [
                 "l0093",
-                "l0094",
-                "l0095",
-                "l0096",
+                "l0094"
+              ],
+              "text": "The 10th year. The 11th year. The 12th year. The 13th year. The 14th year. The 15th year. The 16th year. The 17th year. The 18th year. The 19th year. The 20th year. The 21st year. The 22nd year. The 23rd year. The 24th year. The 25th year. The 26th year. The 27th year."
+            },
+            {
+              "refs": [
+                "l0095"
+              ],
+              "text": "The 28th year. The 29th year. The 30th year. The 31st year. The 32nd year. The 33rd year. The 34th year. The 35th year. The 36th year. The 37th year."
+            },
+            {
+              "refs": [
+                "l0096"
+              ],
+              "text": "The 38th year. The 39th year."
+            },
+            {
+              "refs": [
                 "l0097",
                 "l0098",
                 "l0099",
-                "l0100",
+                "l0100"
+              ],
+              "text": "The 40th year. The 41st year. The 42nd year. The 43rd year. The 44th year. The 45th year. The 46th year. The 47th year. The 48th year. The 49th year. The 50th year. The 51st year."
+            },
+            {
+              "refs": [
                 "l0101",
-                "l0102",
-                "l0103",
+                "l0102"
+              ],
+              "text": "The 52nd year. The 53rd year. The 54th year. The 55th year. The 56th year. The 57th year. The 58th year. The 59th year. The 60th year. The 61st year. The 62nd year. The 63rd year. The 64th year. The 65th year. The 66th year. The 67th year. The 68th year. The 69th year. The 70th year. The 71st year. The 72nd year."
+            },
+            {
+              "refs": [
+                "l0103"
+              ],
+              "text": "The 73rd year. The 74th year. The 75th year. The 76th year. The 77th year. The 78th year. The 79th year. The 80th year. The 81st year. The 82nd year. The 83rd year. The 84th year. The 85th year. The 86th year. The 87th year."
+            },
+            {
+              "refs": [
                 "l0104",
-                "l0105",
-                "l0106",
-                "l0107",
+                "l0105"
+              ],
+              "text": "The 88th year. The 89th year. The 90th year. The 91st year. The 92nd year. The 93rd year. The 94th year. The 95th year. The 96th year. The 97th year. The 98th year. The 99th year. The 100th year. The 101st year. The 102nd year. The 103rd year. The 104th year. The 105th year. The 106th year. The 107th year. The 108th year. The 109th year."
+            },
+            {
+              "refs": [
+                "l0106"
+              ],
+              "text": "The 110th year. The 111st year. The 112nd year. The 113rd year. The 114th year. The 115th year. The 116th year. The 117th year. The 118th year. The 119th year. The 120th year. The 121st year. The 122nd year. The 123rd year. The 124th year."
+            },
+            {
+              "refs": [
+                "l0107"
+              ],
+              "text": "The 125th year. The 126th year. The 127th year. The 128th year. The 129th year. The 130th year. The 131st year."
+            },
+            {
+              "refs": [
                 "l0108",
-                "l0109",
+                "l0109"
+              ],
+              "text": "The 132nd year. The 133rd year. The 134th year. The 135th year. The 136th year. The 137th year. The 138th year. The 139th year. The 140th year. The 141st year. The 142nd year. The 143rd year. The 144th year. The 145th year. The 146th year. The 147th year"
+            },
+            {
+              "refs": [
                 "l0110",
                 "l0111",
-                "l0112",
-                "l0113",
+                "l0112"
+              ],
+              "text": "‘To Leptine daughter of Stratonikus, formerly Heliodorus son of Menodorus, of the quarter of the Chersoi, 25."
+            },
+            {
+              "refs": [
+                "l0113"
+              ],
+              "text": ". . ."
+            },
+            {
+              "refs": [
                 "l0114",
                 "l0115",
                 "l0116",
-                "l0117",
+                "l0117"
+              ],
+              "text": "To Hephaestion son of Stratonikus the remaining 25 of Heliodorus son of Dionysius of the same quarter."
+            },
+            {
+              "refs": [
                 "l0118",
-                "l0119",
-                "l0120",
-                "l0121",
+                "l0119"
+              ],
+              "text": ". . . To Maron son of Petosiris alias Dionysius son of Neksa[ph]this, 10."
+            },
+            {
+              "refs": [
+                "l0120"
+              ],
+              "text": "."
+            },
+            {
+              "refs": [
+                "l0121"
+              ],
+              "text": ". ."
+            },
+            {
+              "refs": [
                 "l0122",
                 "l0123",
                 "l0124",
                 "l0125",
                 "l0126",
                 "l0127",
-                "l0128",
-                "l0129",
+                "l0128"
+              ],
+              "text": "And what has been added in accordance with the will of Aniketos and his associates, through Kriton, the katoikic cavalrymen, the reckoning from the former Heliodorus son of Menodorus ."
+            },
+            {
+              "refs": [
+                "l0129"
+              ],
+              "text": "."
+            },
+            {
+              "refs": [
                 "l0130",
-                "l0131",
+                "l0131"
+              ],
+              "text": ". because he has not made a proper adjustment in the correction of the crown ."
+            },
+            {
+              "refs": [
                 "l0132",
-                "l0133",
-                "l0134",
+                "l0133"
+              ],
+              "text": "Apollonius son of Ptolemaeus, 22nd year, 3 phaseloi, 9 embrochi, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0134"
+              ],
+              "text": "Total 2 men, 48 arourae. ..."
+            },
+            {
+              "refs": [
                 "l0135",
                 "l0136",
                 "l0137",
                 "l0138",
                 "l0139",
                 "l0140",
-                "l0141",
+                "l0141"
+              ],
+              "text": "Phylakitai of the 51st year, having been measured for the purpose of reporting that they have been measured for the purpose of being sown instead of being cultivated, which they have also been measured for the rent of the 1st year, ... and the measured land assigned to the men of Chomenis in the 41st year for the cavalry, ... thirty arourae."
+            },
+            {
+              "refs": [
                 "l0142",
-                "l0143",
+                "l0143"
+              ],
+              "text": "Haryotes son of Phaeus, the remainder of the estate being at Tebtunis 5, sown with wheat, cultivator himself."
+            },
+            {
+              "refs": [
                 "l0144",
-                "l0145",
+                "l0145"
+              ],
+              "text": "Twenty arourae, Petesis son of Pasis, 19, of whom 10 are sown with wheat, 10 with barley, 6 with beans, cultivator himself."
+            },
+            {
+              "refs": [
                 "l0146",
-                "l0147",
-                "l0148",
+                "l0147"
+              ],
+              "text": "To Acrisius son of Acrisius, who has received from Chomenis his son 19, of whom 10 are sown with wheat, 3 with beans, 6 with barley, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0148"
+              ],
+              "text": "To Phmersis, son of Horos, whose share of the land is about Tebtunis 5 arouras, sown with wheat, himself a cultivator."
+            },
+            {
+              "refs": [
                 "l0149",
-                "l0150",
+                "l0150"
+              ],
+              "text": "To Cephalas, son of Petesouchos, 19 arouras unsown."
+            },
+            {
+              "refs": [
                 "l0151",
-                "l0152",
-                "l0153",
+                "l0152"
+              ],
+              "text": "The toparchy shall be assigned. To Harmiusis, son of Ptolemaios, 19 arouras unsown."
+            },
+            {
+              "refs": [
+                "l0153"
+              ],
+              "text": "If he does not complete the 1/2 artaba, he shall be liable to seizure."
+            },
+            {
+              "refs": [
                 "l0154",
                 "l0155",
                 "l0156",
-                "l0157",
-                "l0158",
+                "l0157"
+              ],
+              "text": "To Teos, son of Teos, whose share of the land is about Tebtunis 15 arouras, of which 7 1/2 arouras are sown with wheat 7 1/2 phaseloi, himself a cultivator."
+            },
+            {
+              "refs": [
+                "l0158"
+              ],
+              "text": "To Harmiusis, son of Phatres, 19 arouras unsown."
+            },
+            {
+              "refs": [
                 "l0159",
                 "l0160",
                 "l0161",
-                "l0162",
-                "l0163",
+                "l0162"
+              ],
+              "text": "In the laarchema let 7 men be assigned 115 arouras."
+            },
+            {
+              "refs": [
+                "l0163"
+              ],
+              "text": "Total for 200 men 7 arouras, for 300 horsemen and 200 1/2"
+            },
+            {
+              "refs": [
                 "l0164",
                 "l0165",
                 "l0166",
@@ -1268,21 +1608,61 @@
                 "l0174",
                 "l0175",
                 "l0176",
-                "l0177",
-                "l0178",
+                "l0177"
+              ],
+              "text": "The 1/6 of the 1/3 of the 1/4 of the 1/60 of the 1/120 of the 1/240 of the 1/480 of the 1/960 of the 1/1920 of the 1/3840 of the 1/7680 of the 1/15360 of the 1/30720 of the 1/61440 of the 1/122880 of the 1/245760 of the 1/491520 of the 1/983040 of the 1/1966080 of the 1/3932160 of the 1/7864320 of the 1/15728640 of the 1/31457280 of the 1/62914560 of the 1/125829120 of the 1/251658240 of the 1/503316480 of the 1/1006632960 of the 1/2013265920 of the 1/4026531840 of the 1/8053063680 of the 1/16106127360 of the 1/32212254720 of the 1/64424509440 of the 1/128849018880 of the 1/257698037760 of the 1/515396075520 of the 1/1030792151040 of the 1/2061584302080 of the 1/4123168604160 of the 1/8246337208320 of the 1/16492674416640 of the 1/32985348833280 of the 1/65970697666560 of the 1/131941395333120 of the 1/263882790666240 of the 1/527765581332480 of the 1/1055531162664960 of the 1/2111062325329920 of the 1/4222124650659840 of the 1/8444249301319680 of the 1/16888498602639360 of the 1/33776997205278720 of the 1/67553994410557440 of the 1/135107988821114880 of the 1/270215977642229760 of the 1/540431955284459520 of the 1/1080863910568919040 of the 1/2161727821137838080 of the 1/4323455642275676160 of the 1/8646911284551352320 of the 1/17293822569102704640 of the 1/34587645138205409280 of the 1/69175290276410818560 of the 1/1383505"
+            },
+            {
+              "refs": [
+                "l0178"
+              ],
+              "text": "From the revenue of Tebtunis for the difference of the revenue sheep"
+            },
+            {
+              "refs": [
                 "l0179",
                 "l0180",
                 "l0181",
-                "l0182",
+                "l0182"
+              ],
+              "text": ", on which it has been decided that the 200 artabae, which are attached to the revenue, shall be assigned to Eirenaios, his kinsman and strategos"
+            },
+            {
+              "refs": [
                 "l0183",
                 "l0184",
-                "l0185",
-                "l0186",
-                "l0187",
+                "l0185"
+              ],
+              "text": ", 200 artabae, Harmiysis, son of Ptolemaios, registered at Harmiysis, Phatreae 19 artabae 9, measured in year 54, Epeiph 1 of the harvest, unproductive"
+            },
+            {
+              "refs": [
+                "l0186"
+              ],
+              "text": "19 artabae 9."
+            },
+            {
+              "refs": [
+                "l0187"
+              ],
+              "text": "7 artabae, Paopis, son of Petesouchos 6 1/2 artabae 32 1/2, measured in year 54, Pauni, unproductive."
+            },
+            {
+              "refs": [
                 "l0188",
-                "l0189",
+                "l0189"
+              ],
+              "text": "Orseios, son of Haronnesis 6 1/2 artabae 32 1/2, of which he measured in year 54, unproductive."
+            },
+            {
+              "refs": [
                 "l0190",
-                "l0191",
+                "l0191"
+              ],
+              "text": "Pasis, son of Sokonopis 6 1/2 artabae 32 1/2, of which he measured in year 54, Pauni, unproductive."
+            },
+            {
+              "refs": [
                 "l0192",
                 "l0193",
                 "l0194",
@@ -1290,11 +1670,11 @@
                 "l0196",
                 "l0197"
               ],
-              "text": "To Pyrrhos son of Ptolemaeus, the remainder of whose estate at Ibiou of the Twenty-five Arourae, which he has inherited, is Lysimachus his son, 40 arourae, 15 of wheat, 15 of barley, total 30, 10 of embrochus, cultivator of Marres. ... of the 31st year through Dionysius to the katoikoi cavalry ... and from the guards of the desert, ... of Artabazus son of Pantauchos, 10 arourae unseeded. Total 220 1/2 1/4 1/8 arourae of katoikoi. ... of the 32nd year, ... of Sarapion son of Dionysius, which he has inherited, Ptolemaeus his son, 10 arourae of embrochus. ... of Diodorus son of Euctemon, which he has inherited, Lagos his son, 10 arourae unseeded. Total for the whole 2 arourae. ... of the 33rd year, ... of ..."
+              "text": "And of the rent due for the past year, those who have moved into the house through K[– – –] Dionysios, son of Pyrrhichos,"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 13,
             "total": 13
           }
         }
@@ -1313,7 +1693,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "cd55e3df01108228789d02a173980054b8c98cca80812a296a209d32b20f16c7",
+      "sha256": "dea01003bddbc73ae77d7d5e40ac303fc7cb2f5ea4f1dc9a51c8459a1ca11db6",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

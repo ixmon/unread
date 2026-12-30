@@ -53,37 +53,43 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους να Ἐπεὶφ τέτάκται ἐπὶ τὴν ἐν Ἀ",
-      "translit": "ἔτους να Ἐπεὶφ τέτάκται ἐπὶ τὴν ἐν Ἀ"
+      "translit": "ἔτους να Ἐπεὶφ τέτάκται ἐπὶ τὴν ἐν Ἀ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "πόλλωνος πόλει τῆι μεγάληι τράπεζαν",
-      "translit": "πόλλωνος πόλει τῆι μεγάληι τράπεζαν"
+      "translit": "πόλλωνος πόλει τῆι μεγάληι τράπεζαν",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "ἀπομοίρας τοῦ αὐτοῦ ἔτους",
-      "translit": "ἀπομοίρας τοῦ αὐτοῦ ἔτους"
+      "translit": "ἀπομοίρας τοῦ αὐτοῦ ἔτους",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "Ἀπολλώνιος Δωσιθείου",
-      "translit": "Ἀπολλώνιος Δωσιθείου"
+      "translit": "Ἀπολλώνιος Δωσιθείου",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "διακοσίας ο γίνονται σο.",
-      "translit": "διακοσίας ο γίνονται σο."
+      "translit": "διακοσίας ο γίνονται σο.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "Χαρμογένης τραπεζίτης.",
-      "translit": "Χαρμογένης τραπεζίτης."
+      "translit": "Χαρμογένης τραπεζίτης.",
+      "align": 1
     }
   ],
   "content_lines": 6,
@@ -98,6 +104,38 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 51, Epeiph, has paid to the bank in the great city of Apollonopolis for the receipts of the same year, Apollonius, son of Dosithieus, two hundred drachmas, that is, 200 drachmas.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "(Docketed) Char(moge)nes, banker.",
+      "lines": [
+        6
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 3.0,
+    "lines_aligned": 6,
+    "line_count": 6
+  },
   "english": "Year 51, Epeiph, has paid to the bank in the great city of Apollonopolis for the receipts of the same year, Apollonius, son of Dosithieus, two hundred drachmas, that is, 200 drachmas. (Docketed) Char(moge)nes, banker.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

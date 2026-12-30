@@ -53,121 +53,141 @@
       "type": "line",
       "n": "1",
       "atf": "ἐσκάφασι ἐν τῶι παραδείσωι …",
-      "translit": "ἐσκάφασι ἐν τῶι παραδείσωι …"
+      "translit": "ἐσκάφασι ἐν τῶι παραδείσωι …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἐργάται γίνονται κθ κγ τ…",
-      "translit": "ἐργάται γίνονται κθ κγ τ…"
+      "translit": "ἐργάται γίνονται κθ κγ τ…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "παιδάρια κ,",
-      "translit": "παιδάρια κ,"
+      "translit": "παιδάρια κ,",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "ἔχει σκαφεῖον Πατροῦις τὸ παιδάριον, …",
-      "translit": "ἔχει σκαφεῖον Πατροῦις τὸ παιδάριον, …"
+      "translit": "ἔχει σκαφεῖον Πατροῦις τὸ παιδάριον, …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "ἀνάλωκα εἰς τὴν νῦν μεταβολὴν …",
-      "translit": "ἀνάλωκα εἰς τὴν νῦν μεταβολὴν …"
+      "translit": "ἀνάλωκα εἰς τὴν νῦν μεταβολὴν …",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "ἔχουσι οἱ ἐκ τοῦ Ψεῖ δραχμὰς ξ,",
-      "translit": "ἔχουσι οἱ ἐκ τοῦ Ψεῖ δραχμὰς ξ,"
+      "translit": "ἔχουσι οἱ ἐκ τοῦ Ψεῖ δραχμὰς ξ,",
+      "align": 2
     },
     {
       "type": "line",
       "n": "7",
       "atf": "ἔχει ὁ ἐκ Τάνεως καταμήνιος χωρὶς",
-      "translit": "ἔχει ὁ ἐκ Τάνεως καταμήνιος χωρὶς"
+      "translit": "ἔχει ὁ ἐκ Τάνεως καταμήνιος χωρὶς",
+      "align": 3
     },
     {
       "type": "line",
       "n": "8",
       "atf": "τῆς δικέλλης ἄμιον.",
-      "translit": "τῆς δικέλλης ἄμιον."
+      "translit": "τῆς δικέλλης ἄμιον.",
+      "align": 3
     },
     {
       "type": "line",
       "n": "9",
       "atf": "ἔχει Μένανδρος ἀξείνην",
-      "translit": "ἔχει Μένανδρος ἀξείνην"
+      "translit": "ἔχει Μένανδρος ἀξείνην",
+      "align": 4
     },
     {
       "type": "line",
       "n": "10",
       "atf": "ἔχει Ἀξεῖς τὴν Κελείβιος ἄμην",
-      "translit": "ἔχει Ἀξεῖς τὴν Κελείβιος ἄμην"
+      "translit": "ἔχει Ἀξεῖς τὴν Κελείβιος ἄμην",
+      "align": 4
     },
     {
       "type": "line",
       "n": "11",
       "atf": "καὶ δίκελλαν.",
-      "translit": "καὶ δίκελλαν."
+      "translit": "καὶ δίκελλαν.",
+      "align": 5
     },
     {
       "type": "line",
       "n": "12",
       "atf": "ἔχει Ἀξεῖς πρασόκουρον.",
-      "translit": "ἔχει Ἀξεῖς πρασόκουρον."
+      "translit": "ἔχει Ἀξεῖς πρασόκουρον.",
+      "align": 5
     },
     {
       "type": "line",
       "n": "13",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 5
     },
     {
       "type": "line",
       "n": "14",
       "atf": "χερσοκοπ… κε ϛ",
-      "translit": "χερσοκοπ… κε ϛ"
+      "translit": "χερσοκοπ… κε ϛ",
+      "align": 6
     },
     {
       "type": "line",
       "n": "15",
       "atf": "παιδάρια γ κϛ γ παιδά",
-      "translit": "παιδάρια γ κϛ γ παιδά"
+      "translit": "παιδάρια γ κϛ γ παιδά",
+      "align": 6
     },
     {
       "type": "line",
       "n": "16",
       "atf": "ρια γ.",
-      "translit": "ρια γ."
+      "translit": "ρια γ.",
+      "align": 6
     },
     {
       "type": "line",
       "n": "17",
       "atf": "ηρ …",
-      "translit": "ηρ …"
+      "translit": "ηρ …",
+      "align": 6
     },
     {
       "type": "line",
       "n": "18",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 6
     },
     {
       "type": "line",
       "n": "19",
       "atf": "ἤργασται κλειβάνους ἡμέρ",
-      "translit": "ἤργασται κλειβάνους ἡμέρ"
+      "translit": "ἤργασται κλειβάνους ἡμέρ",
+      "align": 6
     },
     {
       "type": "line",
       "n": "20",
       "atf": "ας β γίνονται κλείβανοι νϛ.",
-      "translit": "ας β γίνονται κλείβανοι νϛ."
+      "translit": "ας β γίνονται κλείβανοι νϛ.",
+      "align": 7
     }
   ],
   "content_lines": 20,
@@ -182,7 +202,95 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "The diggers in the garden ... the workmen are 29 2/3 1/24 ... boys 20, Patroüs has the boy's place ... I have spent for the present change ... those from Psis have 60 drachmae ... the man from Taneus has a monthly allowance without the two drachmae ... Menander has a donkey ... Axies has the donkey of Celebios and the two drachmae ... Axies has a mule ... ... the chersokop ... 25 1/6 ... boys 3 1/6 1/24 ... boys 3. ... ...",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "The diggers in the garden ... the workmen are 29 2/3 1/24 ... boys 20, Patroüs has the boy's place ...",
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cue": 3
+    },
+    {
+      "align": 1,
+      "text": "I have spent for the present change",
+      "lines": [
+        5
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "those from Psis have 60 drachmae",
+      "lines": [
+        6
+      ],
+      "cue": 3
+    },
+    {
+      "align": 3,
+      "text": "the man from Taneus has a monthly allowance without the two drachmae",
+      "lines": [
+        7,
+        8
+      ],
+      "cue": 0
+    },
+    {
+      "align": 4,
+      "text": "Menander has a donkey ...",
+      "lines": [
+        9,
+        10
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "Axies has the donkey of Celebios and the two drachmae ...",
+      "lines": [
+        11,
+        12,
+        13
+      ],
+      "cue": 0
+    },
+    {
+      "align": 6,
+      "text": "Axies has a mule ... ... the chersokop ... 25 1/6 ... boys 3 1/6 1/24 ... boys 3.",
+      "lines": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "cue": 3
+    },
+    {
+      "align": 7,
+      "text": "... ...",
+      "lines": [
+        20
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 8,
+    "cue_groups": 4,
+    "mean_greek_lines_per_group": 2.5,
+    "lines_aligned": 20,
+    "line_count": 20
+  },
+  "english": "The diggers in the garden ... the workmen are 29 2/3 1/24 ... boys 20, Patroüs has the boy's place ... I have spent for the present change those from Psis have 60 drachmae the man from Taneus has a monthly allowance without the two drachmae Menander has a donkey ... Axies has the donkey of Celebios and the two drachmae ... Axies has a mule ... ... the chersokop ... 25 1/6 ... boys 3 1/6 1/24 ... boys 3. ... ...",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
   "chunks_present": 1,

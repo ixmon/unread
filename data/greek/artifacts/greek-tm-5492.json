@@ -139,12 +139,22 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "Dionysios, the sitopoion of the fourth, to Aphres, greetings."
+            },
+            {
+              "refs": [
                 "l0004",
-                "l0005",
+                "l0005"
+              ],
+              "text": "I have received from you the tax for Phaophi."
+            },
+            {
+              "refs": [
                 "l0006"
               ],
-              "text": "Dionysios, the sitopoion of the fourth, to Aphres, greetings. I have received from you the tax for Phaophi. Year 4 Phaophi …"
+              "text": "Year 4 Phaophi …"
             }
           ],
           "coverage": {

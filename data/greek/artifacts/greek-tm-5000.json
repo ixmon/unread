@@ -204,7 +204,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -221,30 +221,55 @@
                 "l0002",
                 "l0003",
                 "l0004",
-                "l0005",
+                "l0005"
+              ],
+              "text": "In the fifth year of the reign of Ptolemy son of Ptolemy and Cleopatra, the gods Epiphani, in the month Artemisios, on the seventh day Hathyr, in the Arsinoite nome."
+            },
+            {
+              "refs": [
                 "l0006",
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "Demetrios son of Nikanor, guard of the decurion of the guard of the island of Phylakitikos, leased to me,"
+            },
+            {
+              "refs": [
                 "l0009",
                 "l0010",
                 "l0011",
                 "l0012",
                 "l0013",
                 "l0014",
-                "l0015",
+                "l0015"
+              ],
+              "text": "The 5th year of the present priest in Alexandria, Alexandros, and the gods of the Brothers, and the gods of the Benefactors, and the gods of the Philopatori, and the gods of the Epiphani, and the King Ptolemy, son of Philometor, athlaphoros, Berenike, daughter of Euergetis, kanephoros, Arsinoe, daughter of Philadelphus, priestess of Arsinoe, daughter of Philopator, of the properties in Alexandria, in the month Artemisius, the 7th, Hathyr, the 7th, in the Arsinoite nome."
+            },
+            {
+              "refs": [
                 "l0016",
                 "l0017",
                 "l0018",
                 "l0019",
-                "l0020",
-                "l0021",
+                "l0020"
+              ],
+              "text": "Demetrios, son of Nikanor, guard of the Decurion, of the guard of the island, near the Pterophorus quarter, has leased to Ptolemaios, son of Aristocles, ... of a bronze solidus ..."
+            },
+            {
+              "refs": [
+                "l0021"
+              ],
+              "text": "Demetrios, son of Nikolaos, ..."
+            },
+            {
+              "refs": [
                 "l0022"
               ],
-              "text": "In the fifth year of the reign of Ptolemy son of Ptolemy and Cleopatra, the gods Epiphani, in the month Artemisios, on the seventh day Hathyr, in the Arsinoite nome. Demetrios son of Nikanor, guard of the decurion of the guard of the island of Phylakitikos, leased to me,"
+              "text": "Ptolemaios, son of ..."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -263,7 +288,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "1012f2e1db9261b3786fbb7699e2a82b4e0e7aefb75ca8e3c0a3b29b878714d6",
+      "sha256": "9d790655150174592aed9030b5e032c648d284f516a377681e50fbe897e7fc32",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

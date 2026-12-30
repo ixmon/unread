@@ -158,17 +158,37 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
-                "l0003",
+                "l0002"
+              ],
+              "text": "Year 37, Hathyr 10."
+            },
+            {
+              "refs": [
+                "l0003"
+              ],
+              "text": "Contract concerning the debts of Ptolemaios."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
-                "l0006",
+                "l0006"
+              ],
+              "text": "Ophis, son of Theos, son of Psennes, son of Apollodorus, son of Potamon, 25 artabas of wheat, eight drachmas."
+            },
+            {
+              "refs": [
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "Security: Demetrios, son of Chalkideus."
+            },
+            {
+              "refs": [
                 "l0009",
                 "l0010"
               ],
-              "text": "Year 37, Hathyr 10. Contract concerning the debts of Ptolemaios. Ophis, son of Theos, son of Psennes, son of Apollodorus, son of Potamon, 25 artabas of wheat, eight drachmas. Security: Demetrios, son of Chalkideus. I owe a further 100 drachmas from Mecheir to Mesore."
+              "text": "I owe a further 100 drachmas from Mecheir to Mesore."
             }
           ],
           "coverage": {

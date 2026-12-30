@@ -359,7 +359,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -375,7 +375,12 @@
                 "l0001",
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "To Herakleides, one of the archisomatophylakes, and to the cavalry commander in charge of men and the epistates of the Peri Thebas, from Hermios, son of Ptolemaios, one of the hegema from Ombos."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006",
                 "l0007",
@@ -388,7 +393,12 @@
                 "l0014",
                 "l0015",
                 "l0016",
-                "l0017",
+                "l0017"
+              ],
+              "text": "I have been wronged in no slight degree and am in danger of losing my own property, by Horos, son of Horos, and Chonnopreus, son of Harseisios, sons of Psenchonsis, son of Teephibis, and Panas, son of Pechytis, and their associates, for I have ancestral houses in Diospolis, which my ancestors owned for as long as they lived, and the men who are accused of having the house in the Memnonian district, from the beginning, because they were not allowed to live in Diospolis, and in the present state of affairs"
+            },
+            {
+              "refs": [
                 "l0018",
                 "l0019",
                 "l0020",
@@ -398,13 +408,28 @@
                 "l0024",
                 "l0025",
                 "l0026",
-                "l0027",
+                "l0027"
+              ],
+              "text": "having come to me, they have come to one of the houses which I have mentioned, which is in the southern and eastern part of Diospolis, from the north of the road of the greatest goddess Hera, which leads to the river, whose walls were built, having built the walls which were set up, they are living in it, making unjust claims."
+            },
+            {
+              "refs": [
                 "l0028",
                 "l0029",
                 "l0030",
                 "l0031",
-                "l0032",
-                "l0033",
+                "l0032"
+              ],
+              "text": "For which reason I, having taken up the case in the 46th year, came to Diospolis and presented a petition to the strategos, and he ordered them to come to the tribunal, and they came, but they gave no satisfactory answer."
+            },
+            {
+              "refs": [
+                "l0033"
+              ],
+              "text": "Likewise in the 49th year of the same"
+            },
+            {
+              "refs": [
                 "l0034",
                 "l0035",
                 "l0036",
@@ -415,7 +440,12 @@
                 "l0041",
                 "l0042",
                 "l0043",
-                "l0044",
+                "l0044"
+              ],
+              "text": "Hermiou having put in a claim against Diospolis and having been involved in the same business with me, and having been evicted from it, ordered Hermogenes, the then archiphylakitês, to deliver the house to me. When I had been removed to Ombites, they came back and took up residence in this house."
+            },
+            {
+              "refs": [
                 "l0045",
                 "l0046",
                 "l0047",
@@ -426,11 +456,11 @@
                 "l0052",
                 "l0053"
               ],
-              "text": "having come to me, they have come to one of the houses which I have mentioned, which is in the southern and eastern part of Diospolis, from the north of the road of the greatest goddess Hera, which leads to the river, whose walls were built, having built the walls which were set up, they are living in it, making unjust claims. For which reason I, having taken up the case in the 46th year, came to Diospolis and presented a petition to the strategos, and he ordered them to come to the tribunal, and they came, but they gave no satisfactory answer. Likewise in the 49th year of the same"
+              "text": "I therefore request that, if it seems right, a decree be made to bring the persons accused before a court of justice, in order that, if I show..."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -449,7 +479,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "c87ed66368eb8fd0b9af0a1367d4d5de369391fdba554e820d7bbf0a8811e8d2",
+      "sha256": "bfdaf2f957b59261c6348b61b8a0efee240c4382a20e98cdb6f0f2a4335a34c3",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

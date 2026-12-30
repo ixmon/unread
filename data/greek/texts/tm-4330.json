@@ -53,31 +53,36 @@
       "type": "line",
       "n": "1",
       "atf": "Ἀμμώνιος Νικάνορι χαίρειν. δὸς Τελέστηι τῶι παρʼ ἡμῶν εἰς τὸ ἐπιστολο",
-      "translit": "Ἀμμώνιος Νικάνορι χαίρειν. δὸς Τελέστηι τῶι παρʼ ἡμῶν εἰς τὸ ἐπιστολο"
+      "translit": "Ἀμμώνιος Νικάνορι χαίρειν. δὸς Τελέστηι τῶι παρʼ ἡμῶν εἰς τὸ ἐπιστολο",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "γραφῖον χάρτας δέκα πέντε . ἔρρωσο. ἔτους ϛ Χοιὰχ κζ.",
-      "translit": "γραφῖον χάρτας δέκα πέντε . ἔρρωσο. ἔτους ϛ Χοιὰχ κζ."
+      "translit": "γραφῖον χάρτας δέκα πέντε . ἔρρωσο. ἔτους ϛ Χοιὰχ κζ.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "Χοιὰχ λ Ἀμμώνιος",
-      "translit": "Χοιὰχ λ Ἀμμώνιος"
+      "translit": "Χοιὰχ λ Ἀμμώνιος",
+      "align": 2
     },
     {
       "type": "line",
       "n": "4",
       "atf": "Νικάνορι.",
-      "translit": "Νικάνορι."
+      "translit": "Νικάνορι.",
+      "align": 3
     },
     {
       "type": "line",
       "n": "5",
       "atf": "Τελέστης περὶ χαρτῶν ιε.",
-      "translit": "Τελέστης περὶ χαρτῶν ιε."
+      "translit": "Τελέστης περὶ χαρτῶν ιε.",
+      "align": 4
     }
   ],
   "content_lines": 5,
@@ -92,6 +97,58 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Ammonius to Nikanor, greeting. Give Telesetes, our agent, for the postal office fifteen tablets.",
+      "lines": [
+        1
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Farewell. The 6th year, Choiach 27.",
+      "lines": [
+        2
+      ],
+      "cue": 5
+    },
+    {
+      "align": 2,
+      "text": "Choiach 30.",
+      "lines": [
+        3
+      ],
+      "cue": 5
+    },
+    {
+      "align": 3,
+      "text": "Ammonius to Nikanor.",
+      "lines": [
+        4
+      ],
+      "cue": 2
+    },
+    {
+      "align": 4,
+      "text": "Telesetes about 15 tablets.",
+      "lines": [
+        5
+      ],
+      "cue": 5
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 5,
+    "cue_groups": 5,
+    "mean_greek_lines_per_group": 1.0,
+    "lines_aligned": 5,
+    "line_count": 5
+  },
   "english": "Ammonius to Nikanor, greeting. Give Telesetes, our agent, for the postal office fifteen tablets. Farewell. The 6th year, Choiach 27. Choiach 30. Ammonius to Nikanor. Telesetes about 15 tablets.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

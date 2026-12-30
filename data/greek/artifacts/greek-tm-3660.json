@@ -599,7 +599,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -630,9 +630,19 @@
                 "l0016",
                 "l0017",
                 "l0018",
-                "l0019",
+                "l0019"
+              ],
+              "text": "The less burdensome taxes from the ... of the nome, on which also sufficient capital ... of the vineyard in the siticene lease ... to be ... of such a kind not being ... and not in any way ... of the Aphroditopolite ... and of the waters ... we are sending ... and"
+            },
+            {
+              "refs": [
                 "l0020",
-                "l0021",
+                "l0021"
+              ],
+              "text": "... in the nome ..."
+            },
+            {
+              "refs": [
                 "l0022",
                 "l0023",
                 "l0024",
@@ -642,16 +652,36 @@
                 "l0028",
                 "l0029",
                 "l0030",
-                "l0031",
+                "l0031"
+              ],
+              "text": "... of the work ... ready for no delay ... another ... and ... of Choiach to a village ... distant from the metropolis two stadia, so that he may inspect it, and not so that they may have submitted to him, thinking that they would submit in the ... of"
+            },
+            {
+              "refs": [
                 "l0032",
                 "l0033",
-                "l0034",
+                "l0034"
+              ],
+              "text": "and they thought that the things which they had prepared would be destroyed, so that they ended their ignorance and took us for their accomplices, and when they began, they went back to the Herakleopolite (nome)."
+            },
+            {
+              "refs": [
                 "l0035",
                 "l0036",
-                "l0037",
+                "l0037"
+              ],
+              "text": "And because we were in debt to others, we were barely able to pay through the strategos and the money-changers and the others, and when Mecheir 10 began, they were released, having been accused in the ... of the ... which is not ... and they have been released."
+            },
+            {
+              "refs": [
                 "l0038",
                 "l0039",
-                "l0040",
+                "l0040"
+              ],
+              "text": "And on the 11th of the same month they were brought before the logistes, having already been in the most important office, and they were accused of the villages which we have been assigned, not a few,"
+            },
+            {
+              "refs": [
                 "l0041",
                 "l0042",
                 "l0043",
@@ -661,16 +691,31 @@
                 "l0047",
                 "l0048",
                 "l0049",
-                "l0050",
+                "l0050"
+              ],
+              "text": "In the meantime Theon, the man entrusted with the survey of the vineyards and gardens, has sent us a letter … we have taken care of the things entrusted to us in accordance with the instructions given us by them … we have summoned … and have shown them all that was appropriate concerning each of them and have invited them … we have released them to do as they please … we will prepare Theon … and … of the things sent … in the introduction and in these matters it is appropriate for us to take care of ourselves …"
+            },
+            {
+              "refs": [
                 "l0051",
                 "l0052",
                 "l0053",
                 "l0054",
                 "l0055",
-                "l0056",
+                "l0056"
+              ],
+              "text": "We, the above mentioned, being aware of the number of those who are accused, that the seed of the chief crop has been taken away on the 12th, having given the seed, and not having produced the written returns for each man, in order that they may also at the same time hinder the other people who are selling according to the agreement, by scattering the tax, and so that they may hinder the collection of the tax at the most opportune time of the collection of the produce."
+            },
+            {
+              "refs": [
                 "l0057",
                 "l0058",
-                "l0059",
+                "l0059"
+              ],
+              "text": "It is possible to see the still earlier miserable collection of them from the 12th, 3rd, 12th, and how it is different from the one which is being made by you, according to the written agreement, concerning the kind of produce."
+            },
+            {
+              "refs": [
                 "l0060",
                 "l0061",
                 "l0062",
@@ -680,7 +725,12 @@
                 "l0066",
                 "l0067",
                 "l0068",
-                "l0069",
+                "l0069"
+              ],
+              "text": "so that they may be on the spot and be present, for most of them are not present, as the diocesan business is settled, and some of them have taken up their own administration of the toparchy, sitologoi, comarchies, and other duties which are contrary to their own business, and others have sent their sons, who are completely younger, and when they are bound and lucky, they send to other names the duties which are transferred... and others are in charge of the topographical records and are in the power of the comogrammateis, at least two in each division, who are in charge of the subordinate administrations, and who are in charge of the duties which have been assigned to them, and some of the brothers are in charge of the duties which have been assigned to them."
+            },
+            {
+              "refs": [
                 "l0070",
                 "l0071",
                 "l0072",
@@ -689,36 +739,101 @@
                 "l0075",
                 "l0076",
                 "l0077",
-                "l0078",
+                "l0078"
+              ],
+              "text": "... having ... and ... for the sake of ... and ... to the appearance of ... coming ... because of ... the advantageous ... putting ... in every way ... than the ... imposed ... on the village scribes ... and ... having been ... from the beginning ... they wish ... to be done ... according to the present ... not having dared ... to stand ... so that from what they subscribe ... they may ... and not to think of any ... of the ... that they may be ... about them ... whatever you may decide ..."
+            },
+            {
+              "refs": [
                 "l0079",
                 "l0080",
-                "l0081",
-                "l0082",
-                "l0083",
+                "l0081"
+              ],
+              "text": "Year 23, Phamenoth 26."
+            },
+            {
+              "refs": [
+                "l0082"
+              ],
+              "text": "Psenureus, another, son of Ptolemaeus, son of Asclepiades."
+            },
+            {
+              "refs": [
+                "l0083"
+              ],
+              "text": "Tanes, son of Ptolemaeus, son of Theos."
+            },
+            {
+              "refs": [
                 "l0084",
-                "l0085",
-                "l0086",
-                "l0087",
-                "l0088",
+                "l0085"
+              ],
+              "text": "Nilopolis, Imouthes also called Asclepiades."
+            },
+            {
+              "refs": [
+                "l0086"
+              ],
+              "text": "Total 4. Themistos division."
+            },
+            {
+              "refs": [
+                "l0087"
+              ],
+              "text": "Arsinoe, 111, to Haryotes."
+            },
+            {
+              "refs": [
+                "l0088"
+              ],
+              "text": "Magaeus, Ammonius also called Ateis. Andromachis, son of Craton."
+            },
+            {
+              "refs": [
                 "l0089",
-                "l0090",
-                "l0091",
-                "l0092",
+                "l0090"
+              ],
+              "text": "Hermopolis, another Craton. Philagris, son of Paapis."
+            },
+            {
+              "refs": [
+                "l0091"
+              ],
+              "text": "Total 4. Polemon division. Petermouthis, son of Petermouthis, priest."
+            },
+            {
+              "refs": [
+                "l0092"
+              ],
+              "text": "Aristarchus, son of Pharates, son of Petesouchus. Dicaeus, son of Nesus, son of Panther, son of Phramenius."
+            },
+            {
+              "refs": [
                 "l0093",
-                "l0094",
+                "l0094"
+              ],
+              "text": "Memphis, Alexander, son of Sokas."
+            },
+            {
+              "refs": [
                 "l0095",
                 "l0096",
                 "l0097",
-                "l0098",
+                "l0098"
+              ],
+              "text": "Total 4. Let the above mentioned persons be allowed to sell what they possess, and let a copy of this be made for the above mentioned persons."
+            },
+            {
+              "refs": [
                 "l0099",
                 "l0100",
                 "l0101"
               ],
-              "text": "... having ... and ... for the sake of ... and ... to the appearance of ... coming ... because of ... the advantageous ... putting ... in every way ... than the ... imposed ... on the village scribes ... and ... having been ... from the beginning ... they wish ... to be done ... according to the present ... not having dared ... to stand ... so that from what they subscribe ... they may ... and not to think of any ... of the ... that they may be ... about them ... whatever you may decide ... Year 23, Phamenoth 26."
+              "text": "[...] so that they receive the [...] disgraceful [...]"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 9,
             "total": 9
           }
         }
@@ -737,7 +852,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "db403b1c7b0f660232aa27056df9b32c937e238793bb697b0b97395840cf5b16",
+      "sha256": "b47bf037c7a9378bd86bf118df78fb9c3aff9a21fcc64ce54af482ed775b2dfd",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

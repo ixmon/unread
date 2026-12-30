@@ -634,7 +634,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -671,25 +671,110 @@
                 "l0022",
                 "l0023",
                 "l0024",
-                "l0025",
-                "l0026",
-                "l0027",
+                "l0025"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
+                "l0026"
+              ],
+              "text": "The 56th. For the 4th."
+            },
+            {
+              "refs": [
+                "l0027"
+              ],
+              "text": "8 1/8 artabae less 8 1/16 artabae, the difference of the rent 3 artabae, total 20 artabae."
+            },
+            {
+              "refs": [
                 "l0028",
-                "l0029",
-                "l0030",
-                "l0031",
+                "l0029"
+              ],
+              "text": "The difference of the assessment of the land allotted to the lots of Ambilaus 1 1/4 artaba."
+            },
+            {
+              "refs": [
+                "l0030"
+              ],
+              "text": "Ptolemaeus, son of Asclepiades, 1/2 1/4 1/8 artaba."
+            },
+            {
+              "refs": [
+                "l0031"
+              ],
+              "text": "Aristius, 1/2 1/4 1/8 artaba."
+            },
+            {
+              "refs": [
                 "l0032",
-                "l0033",
-                "l0034",
-                "l0035",
-                "l0036",
-                "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
+                "l0033"
+              ],
+              "text": "... 1/4 1/8 1/16 artaba, total 3 1/4 1/8 1/16 artabae, 12 1/6 artabae."
+            },
+            {
+              "refs": [
+                "l0034"
+              ],
+              "text": "Peebenbendetis, to whom less ... 5 1/2 arourae, 15 phacoi."
+            },
+            {
+              "refs": [
+                "l0035"
+              ],
+              "text": "Peebpykeus. The difference of the assessment of the land of Dabreus ... 1 1/2 1/16 artabae, 4 1/2 1/4 artabae."
+            },
+            {
+              "refs": [
+                "l0036"
+              ],
+              "text": "... of ... his own account, for the 60th artabae sown, 115 arourae, the difference 20 artabae."
+            },
+            {
+              "refs": [
+                "l0037"
+              ],
+              "text": "... of ..."
+            },
+            {
+              "refs": [
+                "l0038"
+              ],
+              "text": "The difference of the assessment of the land of Eudaemon, son of Neilus, 1 1/4 1/16 1/3 artaba."
+            },
+            {
+              "refs": [
+                "l0039"
+              ],
+              "text": "... of ... son of Kleitodoros."
+            },
+            {
+              "refs": [
+                "l0040"
+              ],
+              "text": "Philo, son of Neoptolemus, for the 36th 1/2 1/3 artabae sown, less 3 1/2 artabae, ... artabae."
+            },
+            {
+              "refs": [
+                "l0041"
+              ],
+              "text": "Physis."
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "... assessment of the land of Amyntas, 3 1/4 1/17 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "In his own right."
+            },
+            {
+              "refs": [
                 "l0044",
                 "l0045",
                 "l0046",
@@ -702,53 +787,168 @@
                 "l0053",
                 "l0054",
                 "l0055",
-                "l0056",
-                "l0057",
-                "l0058",
-                "l0059",
+                "l0056"
+              ],
+              "text": "For sown land 2,535 1/2 1/6 1/8 1/12 1/24 1/36 1/48 1/60 1/72 1/96 1/120 1/144 1/192 1/288 1/384 1/576 1/768 1/1,152 1/1,536 1/1,728 1/2,304 1/2,592 1/3,456 1/4,176 1/4,352 1/4,608 1/4,752 1/4,896 1/5,184 1/5,376 1/5,760 1/6,144 1/6,336 1/6,720 1/7,104 1/7,584 1/7,968 1/8,352 1/8,736 1/9,120 1/9,504 1/9,888 1/10,272 1/10,656 1/11,040 1/11,424 1/11,808 1/12,192 1/12,576 1/12,960 1/13,344 1/13,728 1/14,112 1/14,496 1/14,880 1/15,264 1/15,648 1/16,032 1/16,416 1/16,800 1/17,184 1/17,568 1/17,952 1/18,336 1/18,720 1/19,104 1/19,488 1/19,872 1/20,256 1/20,640 1/21,024 1/21,408 1/21,792 1/22,176 1/22,560 1/22,944 1/23,328 1/23,712 1/24,096 1/24,480 1/24,864 1/25,248 1/25,632 1/26,016 1/26,400 1/26,784 1/27,168 1/27,552 1/27,936 1/28,320 1/28,704 1/29,088 1/29,472 1/29,856 1/30,240 1/30,624 1/31,008 1/31,392 1/31,776 1/32,160 1/32,544 1/32,928 1/33,312 1/33,696 1/34,080 1/34,464 1/34,848 1/35,232 1/35,616 1/36,000 1/36,384 1/36,768 1/37,152 1/37,536 1/37,920 1/38,304 1/38,688 1/39,072 1/39,456 1/39,840 1/40,2"
+            },
+            {
+              "refs": [
+                "l0057"
+              ],
+              "text": "Tilothes. ... artab. 2 1/2 ... of 1200 artab. of wheat at 1 artab."
+            },
+            {
+              "refs": [
+                "l0058"
+              ],
+              "text": "1/2 ... for the rent of ... 10 arouras and 10 artab. of wheat ..."
+            },
+            {
+              "refs": [
+                "l0059"
+              ],
+              "text": "... of his own account ..."
+            },
+            {
+              "refs": [
                 "l0060",
-                "l0061",
-                "l0062",
-                "l0063",
-                "l0064",
-                "l0065",
+                "l0061"
+              ],
+              "text": "4 1/2 artab. of wheat ... of the difference of the measurement"
+            },
+            {
+              "refs": [
+                "l0062"
+              ],
+              "text": "5 arouras ... of which the balance is ..."
+            },
+            {
+              "refs": [
+                "l0063"
+              ],
+              "text": "Echno."
+            },
+            {
+              "refs": [
+                "l0064"
+              ],
+              "text": "Rent from ... of which the rent of the produce is 43 ..."
+            },
+            {
+              "refs": [
+                "l0065"
+              ],
+              "text": "Peenpasbuteus."
+            },
+            {
+              "refs": [
                 "l0066",
-                "l0067",
-                "l0068",
-                "l0069",
-                "l0070",
-                "l0071",
-                "l0072",
-                "l0073",
-                "l0074",
+                "l0067"
+              ],
+              "text": "... of the royal land ... less the produce of the sown land up to the 1st year ... from the assessment ... 1 1/2 1/3 artab."
+            },
+            {
+              "refs": [
+                "l0068"
+              ],
+              "text": "... from Andronicus ..."
+            },
+            {
+              "refs": [
+                "l0069"
+              ],
+              "text": "18 arouras and 63 artab. of which the produce is more than ... in the 2nd year ..."
+            },
+            {
+              "refs": [
+                "l0070"
+              ],
+              "text": "14 artab. and less ..."
+            },
+            {
+              "refs": [
+                "l0071"
+              ],
+              "text": "4 arouras and 14 artab."
+            },
+            {
+              "refs": [
+                "l0072"
+              ],
+              "text": "and the difference of the produce 14 ..."
+            },
+            {
+              "refs": [
+                "l0073"
+              ],
+              "text": "Total 28 ... of the produce of wheat 26 ... Peri Koma."
+            },
+            {
+              "refs": [
+                "l0074"
+              ],
+              "text": "... of the produce of wheat ..."
+            },
+            {
+              "refs": [
                 "l0075",
-                "l0076",
+                "l0076"
+              ],
+              "text": "The 44th."
+            },
+            {
+              "refs": [
                 "l0077",
-                "l0078",
+                "l0078"
+              ],
+              "text": "The 10th."
+            },
+            {
+              "refs": [
                 "l0079",
                 "l0080",
                 "l0081",
                 "l0082",
                 "l0083",
                 "l0084",
-                "l0085",
+                "l0085"
+              ],
+              "text": "The 2nd. The 11th."
+            },
+            {
+              "refs": [
                 "l0086",
                 "l0087",
                 "l0088",
                 "l0089",
-                "l0090",
+                "l0090"
+              ],
+              "text": "The 2nd."
+            },
+            {
+              "refs": [
                 "l0091",
                 "l0092",
                 "l0093",
                 "l0094",
                 "l0095",
-                "l0096",
+                "l0096"
+              ],
+              "text": "The 1st. The 10th."
+            },
+            {
+              "refs": [
                 "l0097",
                 "l0098",
                 "l0099",
                 "l0100",
                 "l0101",
-                "l0102",
+                "l0102"
+              ],
+              "text": "The 4th."
+            },
+            {
+              "refs": [
                 "l0103",
                 "l0104",
                 "l0105",
@@ -756,11 +956,11 @@
                 "l0107",
                 "l0108"
               ],
-              "text": "...\nMachine output was cut at a repetition."
+              "text": "The 6th."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 5,
             "total": 5
           }
         }
@@ -779,7 +979,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "f9800e2baca3411c6f1b41144a1a3d3bc8c1395758ea02d478e4d0da34d8164f",
+      "sha256": "34cdc9bc0e629bcc8f769e650112354993bceedfa08e63d877116ad710e25e9b",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

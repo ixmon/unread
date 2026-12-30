@@ -168,19 +168,49 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "son of Thoteus, 14 artabae, 1/2 artaba of wheat, 26 1/2 artabae of wheat, 3 artabae of barley, 21 artabae of wheat, 3 artabae of sesame, 1/2 artaba of copper, 15 artabae, 11 1/6 artabae of seed of wheat,"
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
-                "l0005",
-                "l0006",
-                "l0007",
-                "l0008",
-                "l0009",
+                "l0005"
+              ],
+              "text": "19 1/2 artabae, seed of wheat 14 artabae."
+            },
+            {
+              "refs": [
+                "l0006"
+              ],
+              "text": "Of which he measures on Pharmouthi 2 1/3 1/4 1/12 artaba, ..."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "1/12 1/24 artaba of copper 1 artaba, on Epeiph 5 ..."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "1/24 1/48 artaba, total 1/4 artaba."
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "... measures seed 14 artabae more."
+            },
+            {
+              "refs": [
                 "l0010",
                 "l0011",
                 "l0012"
               ],
-              "text": "... son of Thoteus, 14 artabae, 1/2 artaba of wheat, 26 1/2 artabae of wheat, 3 artabae of barley, 21 artabae of wheat, 3 artabae of sesame, 1/2 artaba of copper, 15 artabae, 11 1/6 artabae of seed of wheat, ... 19 1/2 artabae, seed of wheat 14 artabae. Of which he measures on Pharmouthi 2 1/3 1/4 1/12 artaba, ... 1/12 1/24 artaba of copper 1 artaba, on Epeiph 5 ... 1/24 1/48 artaba, total 1/4 artaba. ... measures seed 14 artabae more. ... son of Petosiris, 8 1/4 1/24 1/48 artaba, 42 1/2 artabae of wheat, 3 1/12 artaba of barley, 15 artabae of wheat, 4 1/2 artabae of sesame, 1/2 1/4 1/48 artaba of copper, 5 artabae, 6\nMachine output was cut at a repetition."
+              "text": "... son of Petosiris, 8 1/4 1/24 1/48 artaba, 42 1/2 artabae of wheat, 3 1/12 artaba of barley, 15 artabae of wheat, 4 1/2 artabae of sesame, 1/2 1/4 1/48 artaba of copper, 5 artabae, 6"
             }
           ],
           "coverage": {

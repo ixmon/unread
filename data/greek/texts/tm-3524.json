@@ -53,7 +53,8 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους θ Τῦβι κα, ἀναγέγραπται ἐν τῶι Ἀνουβιείωι διʼ Ἡρκαλείδου",
-      "translit": "ἔτους θ Τῦβι κα, ἀναγέγραπται ἐν τῶι Ἀνουβιείωι διʼ Ἡρκαλείδου"
+      "translit": "ἔτους θ Τῦβι κα, ἀναγέγραπται ἐν τῶι Ἀνουβιείωι διʼ Ἡρκαλείδου",
+      "align": 0
     }
   ],
   "content_lines": 1,
@@ -68,6 +69,26 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Registered in the Anoubion office through Herkalis, son of Herkalis.",
+      "lines": [
+        1
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 1.0,
+    "lines_aligned": 1,
+    "line_count": 1
+  },
   "english": "Registered in the Anoubion office through Herkalis, son of Herkalis.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

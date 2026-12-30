@@ -53,91 +53,106 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους ιϛ",
-      "translit": "ἔτους ιϛ"
+      "translit": "ἔτους ιϛ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "Παμμένῃ κεράμιον α,",
-      "translit": "Παμμένῃ κεράμιον α,"
+      "translit": "Παμμένῃ κεράμιον α,",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "Πτολεμαῖος δωρεακὸς διὰ τοῦ",
-      "translit": "Πτολεμαῖος δωρεακὸς διὰ τοῦ"
+      "translit": "Πτολεμαῖος δωρεακὸς διὰ τοῦ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "4",
       "atf": "ἀδελφοῦ κεράμια ε,",
-      "translit": "ἀδελφοῦ κεράμια ε,"
+      "translit": "ἀδελφοῦ κεράμια ε,",
+      "align": 2
     },
     {
       "type": "line",
       "n": "5",
       "atf": "ὁ σκορδευτὴς κεράμιον α, ἀπέχω",
-      "translit": "ὁ σκορδευτὴς κεράμιον α, ἀπέχω"
+      "translit": "ὁ σκορδευτὴς κεράμιον α, ἀπέχω",
+      "align": 3
     },
     {
       "type": "line",
       "n": "6",
       "atf": "Στοτοήτει κεραμεῖ κεράμιον α,",
-      "translit": "Στοτοήτει κεραμεῖ κεράμιον α,"
+      "translit": "Στοτοήτει κεραμεῖ κεράμιον α,",
+      "align": 4
     },
     {
       "type": "line",
       "n": "7",
       "atf": "Πετ …",
-      "translit": "Πετ …"
+      "translit": "Πετ …",
+      "align": 4
     },
     {
       "type": "line",
       "n": "8",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 4
     },
     {
       "type": "line",
       "n": "9",
       "atf": "ἔχει Ὁρπαὰτ κεράμιον α,",
-      "translit": "ἔχει Ὁρπαὰτ κεράμιον α,"
+      "translit": "ἔχει Ὁρπαὰτ κεράμιον α,",
+      "align": 5
     },
     {
       "type": "line",
       "n": "10",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 5
     },
     {
       "type": "line",
       "n": "11",
       "atf": "Πετοσεῖρις χειριστὴς κεράμιον α,",
-      "translit": "Πετοσεῖρις χειριστὴς κεράμιον α,"
+      "translit": "Πετοσεῖρις χειριστὴς κεράμιον α,",
+      "align": 6
     },
     {
       "type": "line",
       "n": "12",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 6
     },
     {
       "type": "line",
       "n": "13",
       "atf": "…… κεράμια …",
-      "translit": "…… κεράμια …"
+      "translit": "…… κεράμια …",
+      "align": 6
     },
     {
       "type": "line",
       "n": "14",
       "atf": "ἔχει Μαρρῆς κεράμια ……",
-      "translit": "ἔχει Μαρρῆς κεράμια ……"
+      "translit": "ἔχει Μαρρῆς κεράμια ……",
+      "align": 7
     },
     {
       "type": "line",
       "n": "15",
       "atf": "Τεῦθ κεράμιον α.",
-      "translit": "Τεῦθ κεράμιον α."
+      "translit": "Τεῦθ κεράμιον α.",
+      "align": 8
     }
   ],
   "content_lines": 15,
@@ -152,6 +167,96 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 16.",
+      "lines": [
+        1
+      ],
+      "cue": 3
+    },
+    {
+      "align": 1,
+      "text": "To Pammene, 1 keramion.",
+      "lines": [
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "Ptolemaios, son of a freedman, through his brother, 5 keramia.",
+      "lines": [
+        3,
+        4
+      ],
+      "cue": 2
+    },
+    {
+      "align": 3,
+      "text": "The scordytês, 1 keramion.",
+      "lines": [
+        5
+      ],
+      "cue": 0
+    },
+    {
+      "align": 4,
+      "text": "I have received from Stotoetis, 1 keramion.",
+      "lines": [
+        6,
+        7,
+        8
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "Pet ... Horpaas, 1 keramion.",
+      "lines": [
+        9,
+        10
+      ],
+      "cue": 0
+    },
+    {
+      "align": 6,
+      "text": "Petosiris, the assistant, 1 keramion.",
+      "lines": [
+        11,
+        12,
+        13
+      ],
+      "cue": 2
+    },
+    {
+      "align": 7,
+      "text": "... keramia. Marres, keramia.",
+      "lines": [
+        14
+      ],
+      "cue": 2
+    },
+    {
+      "align": 8,
+      "text": "Teuth, 1 keramion.",
+      "lines": [
+        15
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 9,
+    "cue_groups": 6,
+    "mean_greek_lines_per_group": 1.67,
+    "lines_aligned": 15,
+    "line_count": 15
+  },
   "english": "Year 16. To Pammene, 1 keramion. Ptolemaios, son of a freedman, through his brother, 5 keramia. The scordytês, 1 keramion. I have received from Stotoetis, 1 keramion. Pet ... Horpaas, 1 keramion. Petosiris, the assistant, 1 keramion. ... keramia. Marres, keramia. Teuth, 1 keramion.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

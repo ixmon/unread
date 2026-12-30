@@ -259,7 +259,12 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "Year 30, Payni 20, 440 art. of wheat."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
                 "l0006",
@@ -278,9 +283,19 @@
                 "l0019",
                 "l0020",
                 "l0021",
-                "l0022",
+                "l0022"
+              ],
+              "text": "I, Imouthes, shipowner of the royal granary at the harbour of Kaisen, acknowledge that I have loaded on board at the royal granary at the harbour of Kaisen, for Alexandria, at the office of Dionysius, sitologus, at the mill at Oxyrhynchus, 440 art. of wheat from the produce of the same year, by the measure of the vessel, the bronze measure and the scytale being the standard, and I make no claim against you."
+            },
+            {
+              "refs": [
                 "l0023",
-                "l0024",
+                "l0024"
+              ],
+              "text": "The passage of the vessel is to be made by Sarapion."
+            },
+            {
+              "refs": [
                 "l0025",
                 "l0026",
                 "l0027",
@@ -288,7 +303,7 @@
                 "l0029",
                 "l0030"
               ],
-              "text": "Year 30, Payni 20, 440 art. of wheat. I, Imouthes, shipowner of the royal granary at the harbour of Kaisen, acknowledge that I have loaded on board at the royal granary at the harbour of Kaisen, for Alexandria, at the office of Dionysius, sitologus, at the mill at Oxyrhynchus, 440 art. of wheat from the produce of the same year, by the measure of the vessel, the bronze measure and the scytale being the standard, and I make no claim against you. The passage of the vessel is to be made by Sarapion. Ammonius wrote on behalf of Imouthes because he said that he did not know letters."
+              "text": "Ammonius wrote on behalf of Imouthes because he said that he did not know letters."
             }
           ],
           "coverage": {

@@ -122,11 +122,21 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "Phanias, son of Ptolemaios, to Protarchos, banker, greetings."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "Give … three thousand bronze drachmas, 3,000 bronze drachmas."
+            },
+            {
+              "refs": [
                 "l0003"
               ],
-              "text": "Phanias, son of Ptolemaios, to Protarchos, banker, greetings. Give … three thousand bronze drachmas, 3,000 bronze drachmas. Year 31 …"
+              "text": "Year 31 …"
             }
           ],
           "coverage": {

@@ -2249,7 +2249,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -2262,551 +2262,515 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
-                "l0003",
-                "l0004",
-                "l0005",
-                "l0006",
-                "l0007",
-                "l0008",
-                "l0009",
-                "l0010",
-                "l0011",
-                "l0012",
-                "l0013",
-                "l0014",
-                "l0015",
-                "l0016",
-                "l0017",
-                "l0018",
-                "l0019",
-                "l0020",
-                "l0021",
-                "l0022",
-                "l0023",
-                "l0024",
-                "l0025",
-                "l0026",
-                "l0027",
-                "l0028",
-                "l0029",
-                "l0030",
-                "l0031",
-                "l0032",
-                "l0033",
-                "l0034",
-                "l0035",
-                "l0036",
-                "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
-                "l0045",
-                "l0046",
-                "l0047",
-                "l0048",
-                "l0049",
-                "l0050",
-                "l0051",
-                "l0052",
-                "l0053",
-                "l0054",
-                "l0055",
-                "l0056",
-                "l0057",
-                "l0058",
-                "l0059",
-                "l0060",
-                "l0061",
-                "l0062",
-                "l0063",
-                "l0064",
-                "l0065",
-                "l0066",
-                "l0067",
-                "l0068",
-                "l0069",
-                "l0070",
-                "l0071",
-                "l0072",
-                "l0073",
-                "l0074",
-                "l0075",
-                "l0076",
-                "l0077",
-                "l0078",
-                "l0079",
-                "l0080",
-                "l0081",
-                "l0082",
-                "l0083",
-                "l0084",
-                "l0085",
-                "l0086",
-                "l0087",
-                "l0088",
-                "l0089",
-                "l0090",
-                "l0091",
-                "l0092",
-                "l0093",
-                "l0094",
-                "l0095",
-                "l0096",
-                "l0097",
-                "l0098",
-                "l0099",
-                "l0100",
-                "l0101",
-                "l0102",
-                "l0103",
-                "l0104",
-                "l0105",
-                "l0106",
-                "l0107",
-                "l0108",
-                "l0109",
-                "l0110",
-                "l0111",
-                "l0112",
-                "l0113",
-                "l0114",
-                "l0115",
-                "l0116",
-                "l0117",
-                "l0118",
-                "l0119",
-                "l0120",
-                "l0121",
-                "l0122",
-                "l0123",
-                "l0124",
-                "l0125",
-                "l0126",
-                "l0127",
-                "l0128",
-                "l0129",
-                "l0130",
-                "l0131",
-                "l0132",
-                "l0133",
-                "l0134",
-                "l0135",
-                "l0136",
-                "l0137",
-                "l0138",
-                "l0139",
-                "l0140",
-                "l0141",
-                "l0142",
-                "l0143",
-                "l0144",
-                "l0145",
-                "l0146",
-                "l0147",
-                "l0148",
-                "l0149",
-                "l0150",
-                "l0151",
-                "l0152",
-                "l0153",
-                "l0154",
-                "l0155",
-                "l0156",
-                "l0157",
-                "l0158",
-                "l0159",
-                "l0160",
-                "l0161",
-                "l0162",
-                "l0163",
-                "l0164",
-                "l0165",
-                "l0166",
-                "l0167",
-                "l0168",
-                "l0169",
-                "l0170",
-                "l0171",
-                "l0172",
-                "l0173",
-                "l0174",
-                "l0175",
-                "l0176",
-                "l0177",
-                "l0178",
-                "l0179",
-                "l0180",
-                "l0181",
-                "l0182",
-                "l0183",
-                "l0184",
-                "l0185",
-                "l0186",
-                "l0187",
-                "l0188",
-                "l0189",
-                "l0190",
-                "l0191",
-                "l0192",
-                "l0193",
-                "l0194",
-                "l0195",
-                "l0196",
-                "l0197",
-                "l0198",
-                "l0199",
-                "l0200",
-                "l0201",
-                "l0202",
-                "l0203",
-                "l0204",
-                "l0205",
-                "l0206",
-                "l0207",
-                "l0208",
-                "l0209",
-                "l0210",
-                "l0211",
-                "l0212",
-                "l0213",
-                "l0214",
-                "l0215",
-                "l0216",
-                "l0217",
-                "l0218",
-                "l0219",
-                "l0220",
-                "l0221",
-                "l0222",
-                "l0223",
-                "l0224",
-                "l0225",
-                "l0226",
-                "l0227",
-                "l0228",
-                "l0229",
-                "l0230",
-                "l0231",
-                "l0232",
-                "l0233",
-                "l0234",
-                "l0235",
-                "l0236",
-                "l0237",
-                "l0238",
-                "l0239",
-                "l0240",
-                "l0241",
-                "l0242",
-                "l0243",
-                "l0244",
-                "l0245",
-                "l0246",
-                "l0247",
-                "l0248",
-                "l0249",
-                "l0250",
-                "l0251",
-                "l0252",
-                "l0253",
-                "l0254",
-                "l0255",
-                "l0256",
-                "l0257",
-                "l0258",
-                "l0259",
-                "l0260",
-                "l0261",
-                "l0262",
-                "l0263",
-                "l0264",
-                "l0265",
-                "l0266",
-                "l0267",
-                "l0268",
-                "l0269",
-                "l0270",
-                "l0271",
-                "l0272",
-                "l0273",
-                "l0274",
-                "l0275",
-                "l0276",
-                "l0277",
-                "l0278",
-                "l0279",
-                "l0280",
-                "l0281",
-                "l0282",
-                "l0283",
-                "l0284",
-                "l0285",
-                "l0286",
-                "l0287",
-                "l0288",
-                "l0289",
-                "l0290",
-                "l0291",
-                "l0292",
-                "l0293",
-                "l0294",
-                "l0295",
-                "l0296",
-                "l0297",
-                "l0298",
-                "l0299",
-                "l0300",
-                "l0301",
-                "l0302",
-                "l0303",
-                "l0304",
-                "l0305",
-                "l0306",
-                "l0307",
-                "l0308",
-                "l0309",
-                "l0310",
-                "l0311",
-                "l0312",
-                "l0313",
-                "l0314",
-                "l0315",
-                "l0316",
-                "l0317",
-                "l0318",
-                "l0319",
-                "l0320",
-                "l0321",
-                "l0322",
-                "l0323",
-                "l0324",
-                "l0325",
-                "l0326",
-                "l0327",
-                "l0328",
-                "l0329",
-                "l0330",
-                "l0331",
-                "l0332",
-                "l0333",
-                "l0334",
-                "l0335",
-                "l0336",
-                "l0337",
-                "l0338",
-                "l0339",
-                "l0340",
-                "l0341",
-                "l0342",
-                "l0343",
-                "l0344",
-                "l0345",
-                "l0346",
-                "l0347",
-                "l0348",
-                "l0349",
-                "l0350",
-                "l0351",
-                "l0352",
-                "l0353",
-                "l0354",
-                "l0355",
-                "l0356",
-                "l0357",
-                "l0358",
-                "l0359",
-                "l0360",
-                "l0361",
-                "l0362",
-                "l0363",
-                "l0364",
-                "l0365",
-                "l0366",
-                "l0367",
-                "l0368",
-                "l0369",
-                "l0370",
-                "l0371",
-                "l0372",
-                "l0373",
-                "l0374",
-                "l0375",
-                "l0376",
-                "l0377",
-                "l0378",
-                "l0379",
-                "l0380",
-                "l0381",
-                "l0382",
-                "l0383",
-                "l0384",
-                "l0385",
-                "l0386",
-                "l0387",
-                "l0388",
-                "l0389",
-                "l0390",
-                "l0391",
-                "l0392",
-                "l0393",
-                "l0394",
-                "l0395",
-                "l0396",
-                "l0397",
-                "l0398",
-                "l0399",
-                "l0400",
-                "l0401",
-                "l0402",
-                "l0403",
-                "l0404",
-                "l0405",
-                "l0406",
-                "l0407",
-                "l0408",
-                "l0409",
-                "l0410",
-                "l0411",
-                "l0412",
-                "l0413",
-                "l0414",
-                "l0415",
-                "l0416",
-                "l0417",
-                "l0418",
-                "l0419",
-                "l0420",
-                "l0421",
-                "l0422",
-                "l0423",
-                "l0424",
-                "l0425",
-                "l0426",
-                "l0427",
-                "l0428",
-                "l0429",
-                "l0430",
-                "l0431"
+                "l0001"
               ],
-              "text": "Archypsis son of Peteesis in the first year from 6 1/2 art. 81 1/4 art. 4 1/2 art. and having received from the previous year from Tothoeus son of Phagates 1/2 art. 3 art. totals 2 1/2 art. 7 1/2 of which 1 1/2 art. at 4 and 1 art. at 3. Total for wheat 1 1/2 art. 44 1/4 art. and for barley 4 art. and for beans 2 art. totals 16 1/2 art. 56 1/4 art."
+              "text": "..."
             },
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "Year 2, for the man and the leaf, Harmiysis ..."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
-                "l0005",
-                "l0006",
-                "l0007",
-                "l0008",
-                "l0009",
-                "l0010",
-                "l0011",
+                "l0005"
+              ],
+              "text": "14 artabae, and from the previous year, Marrheus, son of Marrheus, 6 artabae 21/2, and from the previous year, Demetrios, son of Senthis, 4 artabae 19 1/2, total 10 artabae 43 1/6, total 14 artabae 63 1/6."
+            },
+            {
+              "refs": [
+                "l0006"
+              ],
+              "text": "For seed, wheat 8 artabae 33 1/3, barley 1 artabae, chickpeas 3 artabae 14 1/4, beans 2 artabae 6, total 14 artabae 63 1/2."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "Harmotes, son of Phaesius, 10 artabae 40. For seed, wheat 6 artabae 24, chickpeas 2 artabae 8..."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "Total 10 artabae 40. ..."
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "16 1/2 artabae 81 1/2."
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "For seed, wheat 11 1/2 artabae 56 1/2 1/3 1/2, beans 2 artabae 9 1/2 1/3, chickpeas 3 artabae 14 1/2 1/4, total 16 1/2 artabae 81 1/2."
+            },
+            {
+              "refs": [
+                "l0011"
+              ],
+              "text": "Athemmes, son of Petesouchos ..."
+            },
+            {
+              "refs": [
                 "l0012",
-                "l0013",
-                "l0014",
+                "l0013"
+              ],
+              "text": "Harphaesis, son of Onnophris, 1 1/2 artabas, 7 1/3 1/12 artabas and from the previous year Petosiris, son of Harcoepis, 1/2 artabas, 2 1/2 artabas, total 2 1/3 1/2 artabas."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "Harbechis, son of Hergeus, 13 artabas."
+            },
+            {
+              "refs": [
                 "l0015",
-                "l0016",
-                "l0017",
-                "l0018",
-                "l0019",
-                "l0020",
-                "l0021",
-                "l0022",
-                "l0023",
-                "l0024",
-                "l0025",
-                "l0026",
+                "l0016"
+              ],
+              "text": "Seed: 10 artabas of wheat, 2 artabas of barley. . ."
+            },
+            {
+              "refs": [
+                "l0017"
+              ],
+              "text": "Seed: 4 artabas of wheat, 11 1/2 artabas, 4 artabas of barley, 8 1/2 artabas, 5 artabas of fodder, total 13 artabas, 25."
+            },
+            {
+              "refs": [
+                "l0018"
+              ],
+              "text": "Harmachoros, son of Harmachoros, 4 artabas, 15 artabas. Seed: 2 artabas of wheat, 8 artabas, 2 artabas of barley, 7 artabas, total 15 artabas."
+            },
+            {
+              "refs": [
+                "l0019"
+              ],
+              "text": "Harmachoros, son of Harmachoros, 1 1/2 artabas, 1 1/2 artabas, 7 1/3 1/12 artabas and from the previous year Petosiris, son of Harcoepis, 1/2 artabas, 2 1/2 artabas, total 2 1/3 1/2 artabas."
+            },
+            {
+              "refs": [
+                "l0020"
+              ],
+              "text": "Harcoephius 1/2 art. 2 1/2, total 2 art. 9 1/2 1/3."
+            },
+            {
+              "refs": [
+                "l0021"
+              ],
+              "text": "Sowing of wheat. Thonis, son of Orsenouphis, and Orsenouphis, 1st year 7 1/2 1/4 art."
+            },
+            {
+              "refs": [
+                "l0022"
+              ],
+              "text": "31, 2nd year equal. 4th year 4 1/2 1/3 art. 19 1/2, 3rd year 3 1/2 1/4 art. 11 1/4, total 7 1/2 1/4 art. 31. Sowing of wheat 4 1/2 art. 19 1/2 6 art."
+            },
+            {
+              "refs": [
+                "l0023"
+              ],
+              "text": "25 1/2, sowing of barley 1 1/2 1/4 art. 5 1/3, total 7 1/2 1/4 art. 31. Petermouthis, son of Horus, from the former property of Petesouchus, son of Sokmenis, 8 1/2 1/4 art. 42 1/2, and from the former property of Archypsius, son of Petesis, 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0024"
+              ],
+              "text": "25 1/2 1/3, total 14 art. 68 1/2 1/6 1/7. Sowing of wheat 8 art."
+            },
+            {
+              "refs": [
+                "l0025"
+              ],
+              "text": "32 ..."
+            },
+            {
+              "refs": [
+                "l0026"
+              ],
+              "text": "Total ... art. 4300 1/2"
+            },
+            {
+              "refs": [
                 "l0027",
                 "l0028",
-                "l0029",
-                "l0030",
-                "l0031",
-                "l0032",
-                "l0033",
+                "l0029"
+              ],
+              "text": "Catytis son of Catytis, 1st year 23 1/2 artabae 12, 2nd year the same."
+            },
+            {
+              "refs": [
+                "l0030"
+              ],
+              "text": "18 1/2 artabae at 4 1/2 artabae 3 1/2 artabae 12, 91 1/2 1/8 artabae, 24 1/2 artabae, 5 artabae at 3 1/2 artabae, total 23 1/2 artabae 12. Sowing with wheat 15 1/2 artabae 65 1/2 1/6, with barley 5 artabae, with beans 3 artabae 14 1/2 1/4, total 23 1/2 artabae 12."
+            },
+            {
+              "refs": [
+                "l0031"
+              ],
+              "text": "Harmachoros son of Harmachoros and his partners, Catytis son of Sisouchos and the former Catytis son of Sisouchos, 8 artabae 24, of which with wheat 15 artabae, with barley 3 artabae 9, total 8 artabae 24."
+            },
+            {
+              "refs": [
+                "l0032"
+              ],
+              "text": "Kentis son of Catytis, 1st year 5 1/4 artabae 23 1/2, 2nd year the same. Sowing with wheat 3 artabae 14 1/2 1/4, with barley 2 1/4 artabae 11 1/2, total 5 1/4 artabae 23 1/2."
+            },
+            {
+              "refs": [
+                "l0033"
+              ],
+              "text": "Papnepytynis son of Soces and Collouthes, 1st year 10 1/2 1/2 artabae 47 1/2, 2nd year the same."
+            },
+            {
+              "refs": [
                 "l0034",
-                "l0035",
+                "l0035"
+              ],
+              "text": "Archypsis son of Peteesis in the first year from 6 1/2 art. 81 1/4 art."
+            },
+            {
+              "refs": [
                 "l0036",
-                "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
-                "l0045",
-                "l0046",
-                "l0047",
-                "l0048",
-                "l0049",
+                "l0037"
+              ],
+              "text": "4 1/2 art. and having received from the previous year from Tothoeus son of Phagates 1/2 art."
+            },
+            {
+              "refs": [
+                "l0038"
+              ],
+              "text": "3 art. totals 2 1/2 art. 7 1/2 of which 1 1/2 art. at 4 and 1 art. at 3."
+            },
+            {
+              "refs": [
+                "l0039"
+              ],
+              "text": "Total for wheat 1 1/2 art. 44 1/4 art. and for barley 4 art. and for beans 2 art. totals 16 1/2 art. 56 1/4 art."
+            },
+            {
+              "refs": [
+                "l0040"
+              ],
+              "text": "Mestasutmis son of Petesouchos and his associates for the 1st year 26th, 35th, 61/2 1/6 artabae, for the 2nd year the same."
+            },
+            {
+              "refs": [
+                "l0041"
+              ],
+              "text": "Sowing with wheat, Marris son of Petesouchos for the 1st year 4th, 19 1/7 artabae, for the 2nd year the same."
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "Sowing with wheat, all the land of Onnophris son of Phatres for the 1st year 6 1/2 artabae, for the 2nd year the same."
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "Sowing with wheat 3 artabae, with barley 1/2 1/4 1/24 artabae, with barley 3 artabae, 14 1/2 1/4 artabae, total 6 1/2 1/4 artabae 32 1/4 artabae, and from the land of the former Petosiris son of Horos 1 1/4 1/2 artabae, total 6 1/2 1/4 artabae 33 1/4 artabae."
+            },
+            {
+              "refs": [
+                "l0044"
+              ],
+              "text": "Onnophris son of Horos and his associates for the 1st year 3 1/2 artabae 1 1/2 artabae, for the 2nd year the same."
+            },
+            {
+              "refs": [
+                "l0045"
+              ],
+              "text": "Sowing with wheat 2 artabae, with barley 1 1/2 artabae 4 1/2 artabae, total 3 1/2 artabae 1 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0046"
+              ],
+              "text": "Petermouthis son of Marres, year 12, 2 1/2 artabae, year 13 equal."
+            },
+            {
+              "refs": [
+                "l0047"
+              ],
+              "text": "Sowing with wheat 6 artabae 15, with barley 6 artabae 15, total 12 artabae 30."
+            },
+            {
+              "refs": [
+                "l0048"
+              ],
+              "text": "Petesouchus son of Nectenibius, year 20, 40 artabae, year 21 equal."
+            },
+            {
+              "refs": [
+                "l0049"
+              ],
+              "text": "Sowing with phacoi all the land."
+            },
+            {
+              "refs": [
                 "l0050",
-                "l0051",
-                "l0052",
-                "l0053",
-                "l0054",
-                "l0055",
-                "l0056",
+                "l0051"
+              ],
+              "text": "Teos son of Thotoris and Anempes, from the former property of Senthis son of Harcoepis, 5 1/2 artabae 27 1/2 1/12, total 124 1/2 1/4 artabae 175 1/6."
+            },
+            {
+              "refs": [
+                "l0052"
+              ],
+              "text": "Petosiris son of Harcoepis, year 1, 10 1/2 1/4 artabae 4, year 2 7, total 114 1/2 1/12 artabae."
+            },
+            {
+              "refs": [
+                "l0053"
+              ],
+              "text": "Sowing with wheat 7 artabae 4 1/2 1/12, with fodder 3 artabae."
+            },
+            {
+              "refs": [
+                "l0054"
+              ],
+              "text": "Portis the Great son of Teos, year 6, 16 1/2 artabae, year 7 equal."
+            },
+            {
+              "refs": [
+                "l0055"
+              ],
+              "text": "Petosiris son of Horos, year 1, ..."
+            },
+            {
+              "refs": [
+                "l0056"
+              ],
+              "text": "5 1/2 artabae, 25 1/4 1/2 artabae, year 2, equal."
+            },
+            {
+              "refs": [
                 "l0057",
-                "l0058",
+                "l0058"
+              ],
+              "text": "2 1/2 1/4 artabae, 4 1/2 1/2 artabae, 3 1/2 artabae, 11 1/2 artabae, 3 1/4 artabae, total 6 1/2 artabae 22 1/4 1/2 artabae."
+            },
+            {
+              "refs": [
                 "l0059",
                 "l0060",
-                "l0061",
-                "l0062",
+                "l0061"
+              ],
+              "text": "Petosiris son of Phasis, year 1, 7 artabae, year 2, equal."
+            },
+            {
+              "refs": [
+                "l0062"
+              ],
+              "text": "For wheat 3 artabae 1/4, for barley 1 artabae 1/2, total 6 1/2 artabae."
+            },
+            {
+              "refs": [
                 "l0063",
-                "l0064",
-                "l0065",
-                "l0066",
-                "l0067",
-                "l0068",
+                "l0064"
+              ],
+              "text": "Petesouchos son of Petosiris, year 13, [x] artabas, year 2, [x] artabas, for seed, wheat 7 1/2 artabas, 31 1/2 artabas, [x] artabas, for fodder, 1 artaba, [x] artabas, for fodder, 2 1/2 artabas, 2 1/2 artabas, for fodder, 8 artabas, total 12 1/2 artabas."
+            },
+            {
+              "refs": [
+                "l0065"
+              ],
+              "text": "Petermouthis son of Amenno, year 1, 14 1/2 1/4 artabas, year 2, the same. For seed, all wheat 14 1/2 1/4 artabas."
+            },
+            {
+              "refs": [
+                "l0066"
+              ],
+              "text": "Dionysios through him."
+            },
+            {
+              "refs": [
+                "l0067"
+              ],
+              "text": "Pnepheros son of Petemouthis, year 1, 34 1/2 1/12 artabas, year 2, 1 artaba."
+            },
+            {
+              "refs": [
+                "l0068"
+              ],
+              "text": "Tothoes son of Agonnouphis, year 1, 22 1/6 artabas, and from the previous year, Pallamounis, 4 1/2 1/12 artabas, total 5 1/2 artabas, 27 1/12 artabas."
+            },
+            {
+              "refs": [
                 "l0069",
                 "l0070",
-                "l0071",
-                "l0072",
-                "l0073",
-                "l0074",
-                "l0075",
-                "l0076",
-                "l0077",
-                "l0078",
-                "l0079",
-                "l0080",
+                "l0071"
+              ],
+              "text": "For seed, all wheat 14 1/2 1/4 artabas, for fodder, 1 1/2 artabas, for unseeded land, 4 1/2 1/12 artabas, total 6 1/4 artabas, 43 1/12 artabas."
+            },
+            {
+              "refs": [
+                "l0072"
+              ],
+              "text": "Phaesis, son of Peteesis, Year 1, 6 1/2 artabas, 32; Year 2, the same."
+            },
+            {
+              "refs": [
+                "l0073"
+              ],
+              "text": "For seed, wheat 3 1/2 1/2 artabas, 17 1/2 1/4 artabas, barley 3 artabas, 14 1/2 1/4 artabas, chickpeas 2 artabas, total 32 artabas."
+            },
+            {
+              "refs": [
+                "l0074"
+              ],
+              "text": "Tothoes, son of Phagates, Year 1, 1 1/2 1/4 artabas, 6 1/2 1/4 artabas; Year 2, 3 artabas."
+            },
+            {
+              "refs": [
+                "l0075"
+              ],
+              "text": "For seed, wheat 2 1/2 artabas, chickpeas 2 artabas, total 5 artabas. Total ..."
+            },
+            {
+              "refs": [
+                "l0076"
+              ],
+              "text": "1/2 1/4 artabas ... 1/2 1/4 1/3 artabas."
+            },
+            {
+              "refs": [
+                "l0077"
+              ],
+              "text": "Phagates, son of Micion, Year 1, 8 artabas, 31 1/3; Year 2, the same."
+            },
+            {
+              "refs": [
+                "l0078"
+              ],
+              "text": "For seed, wheat 6 artabas, 29 1/2 artabas, chickpeas 2 artabas, 9 1/2 1/3 artabas, total 8 artabas, 31 1/3."
+            },
+            {
+              "refs": [
+                "l0079"
+              ],
+              "text": "Phaesis, son of Haryotes, Year 1, 7 artabas, 2 1/3; Year 2, the same."
+            },
+            {
+              "refs": [
+                "l0080"
+              ],
+              "text": "For seed, wheat 8 artabas, 4 1/2 1/2 artabas, chickpeas 2 artabas, 12 1/2 1/2 artabas, total 7 artabas, 2 1/3."
+            },
+            {
+              "refs": [
                 "l0081",
-                "l0082",
+                "l0082"
+              ],
+              "text": "Horus, son of Petesouchos, in the 17th year 10 artabae, in the 10th year 2 1/2 artabae 25."
+            },
+            {
+              "refs": [
                 "l0083",
-                "l0084",
+                "l0084"
+              ],
+              "text": "Horus, son of Orsenouphis, in the 4th year 1/2 artaba 22 1/6, in the 2nd year the same."
+            },
+            {
+              "refs": [
                 "l0085",
                 "l0086",
-                "l0087",
-                "l0088",
+                "l0087"
+              ],
+              "text": "Horus, son of Petechon, in the 1st year ... in the 5th year 4 1/2 artabae 3 1/2 12 1/2 artabae 1/2 1/2, in the 1st year ... in the 9th year ..."
+            },
+            {
+              "refs": [
+                "l0088"
+              ],
+              "text": "Horus and Thonis, sons of Kentisius, and Horus, son of Petechon, from the former ... in the 9th year 4 1/2 artabae 3 1/2 12 1/2 artabae 4."
+            },
+            {
+              "refs": [
                 "l0089",
-                "l0090",
+                "l0090"
+              ],
+              "text": "Horus, son of Petenephieus, in the 1st year 10 1/4 artabae 3 1/2 16 1/2 artabae 1/2 1/2, in the 2nd year the same."
+            },
+            {
+              "refs": [
                 "l0091",
                 "l0092",
                 "l0093",
                 "l0094",
                 "l0095",
-                "l0096",
+                "l0096"
+              ],
+              "text": "Horus son of Micion in the 10th year 34 1/2 1/12 artabae, in the 2nd year the same."
+            },
+            {
+              "refs": [
                 "l0097",
-                "l0098",
+                "l0098"
+              ],
+              "text": "In the 6th year 22 1/4"
+            },
+            {
+              "refs": [
                 "l0099",
-                "l0100",
-                "l0101",
-                "l0102",
-                "l0103",
-                "l0104",
+                "l0100"
+              ],
+              "text": "The reaping of Tothoeus, 3 artabae at 4 1/2 artabae per aroura, 12 1/2 artabae;"
+            },
+            {
+              "refs": [
+                "l0101"
+              ],
+              "text": "of Petesouchus, 3 artabae at 4 1/2 artabae per aroura, 12 1/2 artabae, 3 artabae at 4 artabae per aroura, total 26 1/2 artabae. Cheuris the little, 4 artabae at 16 artabae per aroura, 64 artabae;"
+            },
+            {
+              "refs": [
+                "l0102"
+              ],
+              "text": "Cheuris, 5 artabae at 15 artabae per aroura, 75 artabae;"
+            },
+            {
+              "refs": [
+                "l0103"
+              ],
+              "text": "Teephibis, 4 artabae at 3 artabae per aroura, 12 artabae, total 86 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0104"
+              ],
+              "text": "Pasis son of Panetbeuis and his associates, 1 1/4 artaba at 5 1/2 artabae per aroura, 5 1/2 artabae."
+            },
+            {
+              "refs": [
                 "l0105",
                 "l0106",
-                "l0107",
-                "l0108",
-                "l0109",
+                "l0107"
+              ],
+              "text": "Seed of wheat, Paapis son of Petosiris, 2 1/4 artabae at 9 artabae per aroura, 18 artabae, of which 1/4 artaba at 3 artabae per aroura, 3 artabae, 2 artabae at 6 artabae per aroura, 12 artabae, of which 1/4 artaba at 3 artabae per aroura, 3 artabae, total 2 1/4 artabae at 9 artabae per aroura, 18 artabae."
+            },
+            {
+              "refs": [
+                "l0108"
+              ],
+              "text": "... son of Petosiris, 1st year, 13 1/4 artabae ... and from the previous ... of Petesouchus, 5 artabae at 4 artabae per aroura, 20 artabae, total 7 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0109"
+              ],
+              "text": "Seed of wheat, 6 artabae ... ... 2 artabae ... 1/2 artaba of seed ..."
+            },
+            {
+              "refs": [
                 "l0110",
                 "l0111",
                 "l0112",
@@ -2819,59 +2783,204 @@
                 "l0119",
                 "l0120",
                 "l0121",
-                "l0122",
+                "l0122"
+              ],
+              "text": "The cultivators in common for 60 ar. of land pay 60 ar."
+            },
+            {
+              "refs": [
                 "l0123",
-                "l0124",
+                "l0124"
+              ],
+              "text": "Harminusis, son of Petesuchus, 4 1/2 artabae, minus 1/12, 31 1/2 1/4 artabae of wheat, 2 artabae of barley, 9 1/2 1/3 artabae, total 4 1/2 artabae, 31 1/2 1/4 artabae."
+            },
+            {
+              "refs": [
                 "l0125",
-                "l0126",
+                "l0126"
+              ],
+              "text": "Harminusis, son of Petesuchus, son of Lagus, 4 1/2 artabae, minus 1/12, 22 1/6 artabae, of which 3 artabae of wheat, 14 1/2 1/4 artabae, 1 1/2 1/3 artabae of barley, total 4 1/2 artabae, 22 1/6 artabae."
+            },
+            {
+              "refs": [
                 "l0127",
-                "l0128",
+                "l0128"
+              ],
+              "text": "Haryotes, son of Amenneus, 4 artabae, minus 1/12, 19 1/2 1/4 artabae, of which 2 artabae of wheat, 1 1/2 1/3 artabae, 1 1/4 1/2 1/3 artabae of barley, 1 1/4 1/2 1/3 artabae of beans, total 4 artabae, 19 1/2 1/4 artabae."
+            },
+            {
+              "refs": [
                 "l0129",
-                "l0130",
-                "l0131",
-                "l0132",
-                "l0133",
-                "l0134",
-                "l0135",
+                "l0130"
+              ],
+              "text": "Demetrios, son of Senthis, 1st year 8 artabae, 2nd year 16 artabae, and 1 artaba, minus 1/2 1/3 1/12, from the previous year, total 5 artabae, 21 1/4 1/3 1/12."
+            },
+            {
+              "refs": [
+                "l0131"
+              ],
+              "text": "All the wheat is sown."
+            },
+            {
+              "refs": [
+                "l0132"
+              ],
+              "text": "A. Amenneus, son of Athemmes, in the 1st year 3 1/2 artabae 17 1/3 1/12, in the 2nd year the same."
+            },
+            {
+              "refs": [
+                "l0133"
+              ],
+              "text": "The whole of the seed is wheat. B. Petesouchus, son of Orsenouphis, in the 5th year 4 1/4 artabae 20, in the 2nd year the same."
+            },
+            {
+              "refs": [
+                "l0134"
+              ],
+              "text": "The seed is 3 artabae 12, barley 2 artabae 8, total 5 artabae 20."
+            },
+            {
+              "refs": [
+                "l0135"
+              ],
+              "text": "C. Thotoris, son of Petosiris, in the 1st year 5 1/2 artabae 27 1/3 1/12, in the 2nd year the same."
+            },
+            {
+              "refs": [
                 "l0136",
-                "l0137",
-                "l0138",
-                "l0139",
-                "l0140",
+                "l0137"
+              ],
+              "text": "The seed is 3 1/2 artabae 17 1/3 1/12 wheat, 1 artabae 4 1/2 1/3 1/12 phacola, 1 artabae 4 1/2 1/3 1/12 phaseloi, total 5 1/2 artabae 27 1/3 1/12."
+            },
+            {
+              "refs": [
+                "l0138"
+              ],
+              "text": "D."
+            },
+            {
+              "refs": [
+                "l0139"
+              ],
+              "text": "Marres, son of Imouthes, and Amenneus, in the 1st year 11 1/2 artabae 3, in the 2nd year the same, of which 2 artabae 4 1/2 1/3 1/12 wheat, 9 artabae 1/2 1/3 barley, total 11 1/2 artabae 3."
+            },
+            {
+              "refs": [
+                "l0140"
+              ],
+              "text": "The sowing of wheat 4 artabae, of barley 5 art."
+            },
+            {
+              "refs": [
                 "l0141",
-                "l0142",
+                "l0142"
+              ],
+              "text": "12 1/2, of beans 2 art."
+            },
+            {
+              "refs": [
                 "l0143",
                 "l0144",
-                "l0145",
+                "l0145"
+              ],
+              "text": "9 1/2 1/3, total 111 art. 31 1/3."
+            },
+            {
+              "refs": [
                 "l0146",
                 "l0147",
-                "l0148",
-                "l0149",
+                "l0148"
+              ],
+              "text": "Mestasusymis, son of Soces, in the 1st year 8 art."
+            },
+            {
+              "refs": [
+                "l0149"
+              ],
+              "text": "33 1/3, in the 2nd year the same."
+            },
+            {
+              "refs": [
                 "l0150",
-                "l0151",
-                "l0152",
-                "l0153",
-                "l0154",
+                "l0151"
+              ],
+              "text": "Petesouchos, son of Imouthos, 4 1/2 1/4 artabas, 23 1/2 1/4 artabas."
+            },
+            {
+              "refs": [
+                "l0152"
+              ],
+              "text": "Seed: 2 1/2 artabas of wheat, 1 1/2 1/2 artabas of barley, 1 1/4 artabas of rye, total 4 1/2 1/4 artabas."
+            },
+            {
+              "refs": [
+                "l0153"
+              ],
+              "text": "Petos, son of Marreius, and Petermouthis, 1st year 25 1/2 1/2 artabas, 2nd year 21 1/2 1/3 artabas."
+            },
+            {
+              "refs": [
+                "l0154"
+              ],
+              "text": "Seed: 15 artabas of wheat, 3 artabas of barley, 3 1/4 1/4 artabas of rye."
+            },
+            {
+              "refs": [
                 "l0155",
-                "l0156",
-                "l0157",
+                "l0156"
+              ],
+              "text": "Petesouchos, son of Sokmenis, 1st year from 10 1/2 1/8 1/16 artabas, 2nd year 2 1/4 1/2 1/2 artabas, and from the former Pnepheros, son of Petemouthis, 24 1/2 1/2 artabas, total 7 artabas 31 1/2 1/2 artabas."
+            },
+            {
+              "refs": [
+                "l0157"
+              ],
+              "text": "Seed: 15 artabas of wheat,"
+            },
+            {
+              "refs": [
                 "l0158",
                 "l0159",
                 "l0160",
-                "l0161",
+                "l0161"
+              ],
+              "text": "Phagates son of Petesouchus, year 6, 1/2, and water-carrier 1/2, total 6 1/2 artabae 32, year 2 from the canal through Centeisius and Haryotes son of Amenneus ... the water-carrier 1 1/2 artabae 7 1/2, total 8 artabae 33 1/2."
+            },
+            {
+              "refs": [
                 "l0162",
-                "l0163",
+                "l0163"
+              ],
+              "text": "Sowing with wheat 6 artabae 29 1/2, with barley 2 artabae 9 1/2 1/3, total 8 artabae 33 1/2. Phatres son of Pasis, and Horus son of Thotor"
+            },
+            {
+              "refs": [
                 "l0164",
                 "l0165",
                 "l0166",
                 "l0167",
                 "l0168",
-                "l0169",
-                "l0170",
+                "l0169"
+              ],
+              "text": "year 2, divided from the previous Sowing with wheat 7 artabae ... total 11 1/4 artabae 5 ... with barley 2 artabae 9 1/2 1/3 ..."
+            },
+            {
+              "refs": [
+                "l0170"
+              ],
+              "text": "... 5 1/2 artabae 27 1/2 ... ... the previous ..."
+            },
+            {
+              "refs": [
                 "l0171",
                 "l0172",
                 "l0173",
-                "l0174",
+                "l0174"
+              ],
+              "text": "2 1/4 artabae 6 1/4 ... total 2 1/4 artabae 6 1/4 ... ... ... 15 artabae 50."
+            },
+            {
+              "refs": [
                 "l0175",
                 "l0176",
                 "l0177",
@@ -2881,94 +2990,434 @@
                 "l0181",
                 "l0182",
                 "l0183",
-                "l0184",
-                "l0185",
+                "l0184"
+              ],
+              "text": "Petesouchus son of God through Harphaesis and his associates 15 artabae."
+            },
+            {
+              "refs": [
+                "l0185"
+              ],
+              "text": "The sowing of ... totals 5 24 1/2 1/12 artabae ..."
+            },
+            {
+              "refs": [
                 "l0186",
-                "l0187",
+                "l0187"
+              ],
+              "text": "98 1/2 1/12 1/64 artabae ..."
+            },
+            {
+              "refs": [
                 "l0188",
-                "l0189",
-                "l0190",
+                "l0189"
+              ],
+              "text": "24 1/4 artabae ..."
+            },
+            {
+              "refs": [
+                "l0190"
+              ],
+              "text": "... 2 artabae ..."
+            },
+            {
+              "refs": [
                 "l0191",
-                "l0192",
-                "l0193",
-                "l0194",
-                "l0195",
-                "l0196",
-                "l0197",
+                "l0192"
+              ],
+              "text": "Harmiysis, son of Harmiysis, 6 artabae 29 1/2 ..."
+            },
+            {
+              "refs": [
+                "l0193"
+              ],
+              "text": "The sowing of wheat totals 4 artabae 14 1/2 1/4 1/19 1/57 artabae ..."
+            },
+            {
+              "refs": [
+                "l0194"
+              ],
+              "text": "... 9 1/2 1/3 artabae ... ... 6 artabae 29 1/2 ..."
+            },
+            {
+              "refs": [
+                "l0195"
+              ],
+              "text": "... 4 artabae 19 1/57 ... The sowing of wheat totals 2 artabae 9 1/2 1/3, of barley 2 artabae 9 1/2 1/3 ..."
+            },
+            {
+              "refs": [
+                "l0196"
+              ],
+              "text": "... 1 1/2 artabae ... ... 7 1/2 artabae ..."
+            },
+            {
+              "refs": [
+                "l0197"
+              ],
+              "text": "... 2 artabae 9 1/2 1/3, of barley 2 artabae 9 1/2 1/3 ... ... 4 artabae 19 1/57 ..."
+            },
+            {
+              "refs": [
                 "l0198",
-                "l0199",
-                "l0200",
+                "l0199"
+              ],
+              "text": "The sowing of wheat totals 2 artabae 8, of beans 2 artabae 8 ..."
+            },
+            {
+              "refs": [
+                "l0200"
+              ],
+              "text": "... 2 artabae 6 1/2 1/4 ... The sowing of all the wheat totals ..."
+            },
+            {
+              "refs": [
                 "l0201",
-                "l0202",
+                "l0202"
+              ],
+              "text": "Harmiysis, son of Petosiris, 4 1/2 artabae, at 4 artabae 18 ..."
+            },
+            {
+              "refs": [
                 "l0203",
                 "l0204",
-                "l0205",
-                "l0206",
+                "l0205"
+              ],
+              "text": "Harmiysis son of Petousis, 12 1/2 artabae, 56 1/2 artabae of seed, 7 1/2 artabae of wheat, 3 1/2 artabae of barley, 2 1/2 artabae of beans, total 12 1/2 artabae, 56 1/2 artabae of seed."
+            },
+            {
+              "refs": [
+                "l0206"
+              ],
+              "text": "Apollonius son of Dioclides, 5 artabae, 15 artabae of seed."
+            },
+            {
+              "refs": [
                 "l0207",
-                "l0208",
+                "l0208"
+              ],
+              "text": "Horus son of Neoptolemus, 5 artabae, 15 artabae of seed."
+            },
+            {
+              "refs": [
                 "l0209",
-                "l0210",
+                "l0210"
+              ],
+              "text": "Demetrius son of Herakleides, 10 artabae, 1 artaba of seed."
+            },
+            {
+              "refs": [
                 "l0211",
                 "l0212",
-                "l0213",
-                "l0214",
+                "l0213"
+              ],
+              "text": "Thonis the Great son of Centisius, 13 artabae, 63 1/2 artabae of seed, 2nd year, divided from the seed of the previous year, 2 artabae, 9 1/2 artabae of seed, total 15 artabae, 73 1/2 artabae of seed."
+            },
+            {
+              "refs": [
+                "l0214"
+              ],
+              "text": "Sowing with wheat ... 19 2/3 artabae of barley, 2 artabae of beans 9 1/2 1/3, 4 artabae of barley 19 2/3, total 15 artabae 33 1/2 1/4."
+            },
+            {
+              "refs": [
                 "l0215",
-                "l0216",
-                "l0217",
-                "l0218",
-                "l0219",
-                "l0220",
-                "l0221",
-                "l0222",
-                "l0223",
-                "l0224",
-                "l0225",
-                "l0226",
-                "l0227",
-                "l0228",
-                "l0229",
-                "l0230",
-                "l0231",
-                "l0232",
-                "l0233",
-                "l0234",
-                "l0235",
-                "l0236",
-                "l0237",
-                "l0238",
-                "l0239",
-                "l0240",
-                "l0241",
+                "l0216"
+              ],
+              "text": "Thonis, son of Centisius, 5 artabae 24 1/2 1/12, 2nd year 4 1/2 artabae 22 1/6, having received from the previous year Phramenius, son of Petosiris, 1 1/2 artabae 7 1/3 1/12, total 6 artabae 29 1/2."
+            },
+            {
+              "refs": [
+                "l0217"
+              ],
+              "text": "Sowing with wheat 5 artabae 24 1/2 1/12, with beans 1 artabae 4 1/2 1/12, total 6 artabae 24."
+            },
+            {
+              "refs": [
+                "l0218"
+              ],
+              "text": "Thotes, son of Diodorus, ... 4 artabae ..."
+            },
+            {
+              "refs": [
+                "l0219"
+              ],
+              "text": "Ilus, son of Horus, ... 10 artabae, total ..."
+            },
+            {
+              "refs": [
+                "l0220"
+              ],
+              "text": "With barley 3 1/2 artabae ... 2 artabae ..."
+            },
+            {
+              "refs": [
+                "l0221"
+              ],
+              "text": "Marres, son of Marres, ... 2nd year 3 artabae 14 1/2 1/4."
+            },
+            {
+              "refs": [
+                "l0222"
+              ],
+              "text": "Sowing with wheat all the artabae."
+            },
+            {
+              "refs": [
+                "l0223"
+              ],
+              "text": "Onnophris, son of Petechon, 13 artabae 63 1/2 1/3 1/12."
+            },
+            {
+              "refs": [
+                "l0224"
+              ],
+              "text": "The sowing of wheat 44 1/4 artabae, of barley 2 1/3 1/2 1/3 art., of beans 2 1/3 1/2 1/3 art., total 13 1/3 1/2 1/3 art."
+            },
+            {
+              "refs": [
+                "l0225"
+              ],
+              "text": "Orses son of Orseius 5 1/2 1/4 1/2 1/3 1/2 art."
+            },
+            {
+              "refs": [
+                "l0226"
+              ],
+              "text": "The total sowing of wheat 44 1/4 art."
+            },
+            {
+              "refs": [
+                "l0227"
+              ],
+              "text": "Onnophris son of Horos 9 1/4 1/4 1/2 1/3 1/2 art."
+            },
+            {
+              "refs": [
+                "l0228"
+              ],
+              "text": "The sowing of wheat 4 1/4 art., of beans 3 1/14 art., of peas 2 1/14 art., total 9 1/4 art."
+            },
+            {
+              "refs": [
+                "l0229"
+              ],
+              "text": "Petenoupis son of Petosiris 5 1/4 1/4 1/2 1/3 1/2 art. The sowing of wheat 3 art. 14 1/2 art."
+            },
+            {
+              "refs": [
+                "l0230"
+              ],
+              "text": "... 4 1/11 art., total 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0231"
+              ],
+              "text": "Pasis son of Petesouchos 15 1/4 1/4 1/2 1/3 1/2 1/3 1/4 1/2 art. The sowing of wheat 10 art."
+            },
+            {
+              "refs": [
+                "l0232"
+              ],
+              "text": "1/32 art., of beans 5 art., total 15 art."
+            },
+            {
+              "refs": [
+                "l0233"
+              ],
+              "text": "Porégebthis son of Apynchis, 9 1/2 artabae, of which 3 1/4 art. at 1/2 art. = 12 1/4 1/8 1/16 art., 6 1/3 art. at 1/3 art. = 18 art., total 9 art."
+            },
+            {
+              "refs": [
+                "l0234"
+              ],
+              "text": "32 1/4 1/2 art. Sowing with wheat 3 art. 4 1/2 1/4 art., ... 9 art., with barley 3 art."
+            },
+            {
+              "refs": [
+                "l0235"
+              ],
+              "text": "9 art., total 9 art. 32 1/4 1/2 art. Petesouchus son of Soteris, 9 1/2 art., of which 3 1/2 art. at 1/4 art. = 12 1/4 1/8 1/16 art., 6 art. at 1/4 art. = 24 art., total 9 1/2 art."
+            },
+            {
+              "refs": [
+                "l0236"
+              ],
+              "text": "41 1/4 art. Sowing ... 24 art., with peas 3 1/2 art. 17 1/2 art., total 9 1/2 art. 41 1/4 art."
+            },
+            {
+              "refs": [
+                "l0237"
+              ],
+              "text": "Nikon son of Amenneus, 10 art. at 1/4 art. = 25 1/6 art."
+            },
+            {
+              "refs": [
+                "l0238"
+              ],
+              "text": "Sowing all with wheat 2 art. at 1/3 art. = 6 art."
+            },
+            {
+              "refs": [
+                "l0239"
+              ],
+              "text": "Sowing with wheat all 4 1/2 art. at 1/4 art. = 18 art. Sowing with wheat 2 1/2 art. 10 art., ..."
+            },
+            {
+              "refs": [
+                "l0240"
+              ],
+              "text": "4 art., with barley 1 art."
+            },
+            {
+              "refs": [
+                "l0241"
+              ],
+              "text": "4 art., total 4 1/2 art. 18 art."
+            },
+            {
+              "refs": [
                 "l0242",
-                "l0243",
+                "l0243"
+              ],
+              "text": "Pnepheros ..."
+            },
+            {
+              "refs": [
                 "l0244",
-                "l0245",
+                "l0245"
+              ],
+              "text": "93 art."
+            },
+            {
+              "refs": [
                 "l0246",
                 "l0247",
                 "l0248",
                 "l0249",
-                "l0250",
-                "l0251",
-                "l0252",
-                "l0253",
-                "l0254",
-                "l0255",
-                "l0256",
-                "l0257",
-                "l0258",
-                "l0259",
-                "l0260",
-                "l0261",
-                "l0262",
-                "l0263",
+                "l0250"
+              ],
+              "text": "41 1/2 1/4 of which 5 1/2 1/4 art."
+            },
+            {
+              "refs": [
+                "l0251"
+              ],
+              "text": "12 1/2 1/4 art. 21"
+            },
+            {
+              "refs": [
+                "l0252"
+              ],
+              "text": "Sowing ... 1/2 art. 7 1/3 1/12 ... 1/2 art. 34 1/2 1/12, total 8 1/2 art. 38 ..."
+            },
+            {
+              "refs": [
+                "l0253"
+              ],
+              "text": "5 1/2 1/8 art. 27 1/12 1/2 1/12 ..."
+            },
+            {
+              "refs": [
+                "l0254"
+              ],
+              "text": "... art. 32 1/2 ..."
+            },
+            {
+              "refs": [
+                "l0255"
+              ],
+              "text": "2 art."
+            },
+            {
+              "refs": [
+                "l0256"
+              ],
+              "text": "9 1/2 1/3 Psenesis, son of Thonis, 4 1/2 1/4 art. 4 1/2 1/3 1/12 art."
+            },
+            {
+              "refs": [
+                "l0257"
+              ],
+              "text": "23 1/3. Sowing with wheat 2 1/2 1/4 art. 13 1/2 1/2, with barley 2 art. 9 1/2 1/3, total 4 1/2 1/4 art. 23 1/3."
+            },
+            {
+              "refs": [
+                "l0258"
+              ],
+              "text": "Chupsis, son of Petesouchos, 7 1/2 art. 4 1/2 1/3 1/12 art."
+            },
+            {
+              "refs": [
+                "l0259"
+              ],
+              "text": "36 1/2 1/2 1/12. Sowing with wheat 3 1/2 art. 17 1/4, with barley 4 art. 19 1/2, total 7 1/2 art. 36 1/2 1/2 1/12."
+            },
+            {
+              "refs": [
+                "l0260"
+              ],
+              "text": "Horus, son of Centeisius, 5 1/8 art."
+            },
+            {
+              "refs": [
+                "l0261"
+              ],
+              "text": "25 1/4. Sowing with wheat 3 1/8 art."
+            },
+            {
+              "refs": [
+                "l0262"
+              ],
+              "text": "15 1/3 1/12, with barley 2 art. 9 1/2 1/3, total 5 1/8 art. 25 1/4. Horus the Great, son of Centeisius, 15 1/2 art. 71 1/3 1/12, 13 1/2 art. 4 1/2 1/3 1/12 art. 63 1/2 1/2 1/12,"
+            },
+            {
+              "refs": [
+                "l0263"
+              ],
+              "text": "2nd year, divided from the previous year, Pet... 2 1/2 artabae, total 16 1/2 artabae 1/3 1/12. 2nd year, 13th division, 16 1/2 artabae 1/3 1/12."
+            },
+            {
+              "refs": [
                 "l0264",
-                "l0265",
-                "l0266",
-                "l0267",
-                "l0268",
+                "l0265"
+              ],
+              "text": "Sowing with wheat 10 1/2 artabae 4 1/2 artabae 1/3, with barley 3 artabae 14 1/2 artabae 1/4, with beans 2 1/2 artabae 18 1/2 artabae 1/3."
+            },
+            {
+              "refs": [
+                "l0266"
+              ],
+              "text": "Horus son of Orseius, 13th division, 4 1/2 artabae 1/3 1/12, total 66 artabae. 2nd year, 13th division, 63 1/2 artabae 1/3 1/12."
+            },
+            {
+              "refs": [
+                "l0267"
+              ],
+              "text": "Sowing with wheat 22 1/2 artabae, with barley 3 artabae 14 1/2 artabae 1/4, with beans 2 artabae 9 1/2 artabae 1/3, with peas 2 artabae 9 1/2 artabae 1/3, total 63 1/2 artabae 1/3 1/12."
+            },
+            {
+              "refs": [
+                "l0268"
+              ],
+              "text": "Thoteus son of Pholemis, 1 artaba 5 1/3. Sowing with ..."
+            },
+            {
+              "refs": [
                 "l0269",
-                "l0270",
-                "l0271",
+                "l0270"
+              ],
+              "text": "Haronnophris son of Horus, 1 artaba 5 1/3. Sowing with ... Amounis son of Picamis, 1 1/2 artabae 7 1/2 artabae. Sowing with wheat ..."
+            },
+            {
+              "refs": [
+                "l0271"
+              ],
+              "text": "Harmiysis son of Phatres, 1 artaba 5 1/3. Sowing with wheat ..."
+            },
+            {
+              "refs": [
                 "l0272",
                 "l0273",
                 "l0274",
@@ -2982,7 +3431,12 @@
                 "l0282",
                 "l0283",
                 "l0284",
-                "l0285",
+                "l0285"
+              ],
+              "text": "Harýotes, son of Harýotes, 1 artaba, 5 1/3 (artabas of wheat). Seed of wheat. Harýotes, son of Phaëus, 2 artabas, 10 2/3"
+            },
+            {
+              "refs": [
                 "l0286",
                 "l0287",
                 "l0288",
@@ -3012,7 +3466,12 @@
                 "l0312",
                 "l0313",
                 "l0314",
-                "l0315",
+                "l0315"
+              ],
+              "text": "Harpsalis, son of Stephanos, 2 1/2 artabas."
+            },
+            {
+              "refs": [
                 "l0316",
                 "l0317",
                 "l0318",
@@ -3030,12 +3489,22 @@
                 "l0330",
                 "l0331",
                 "l0332",
-                "l0333",
+                "l0333"
+              ],
+              "text": "Sowing with wheat ..."
+            },
+            {
+              "refs": [
                 "l0334",
                 "l0335",
                 "l0336",
                 "l0337",
-                "l0338",
+                "l0338"
+              ],
+              "text": "3 1/2 17 3 12 total 66 1/2 ..."
+            },
+            {
+              "refs": [
                 "l0339",
                 "l0340",
                 "l0341",
@@ -3094,7 +3563,12 @@
                 "l0394",
                 "l0395",
                 "l0396",
-                "l0397",
+                "l0397"
+              ],
+              "text": "3 12 5 5 1/2 27 3 12 11 1/2 12 3 8 1/3 19 3 3 1/2 4 18 11 1/4 54 3 4 1/2 22 1/6 12 1/2 61 1/2 4 1/2 22 1/6 1 1/2 4 1/8 1/2 5 1/2 23 3 2 1/4 1/6 1/2 7 1/2 7 1/2 6 23 1/2 15 15 6 23 1/2 total 94 1/2 4 1/2 923 1/2 3 5 16 1/2 4 17 1/2 1/2 5 24 1/2 12 21 1/2 1/2 24 1/6 24 1/6"
+            },
+            {
+              "refs": [
                 "l0398",
                 "l0399",
                 "l0400",
@@ -3130,11 +3604,11 @@
                 "l0430",
                 "l0431"
               ],
-              "text": "Pnepheros ... 93 art. 41 1/2 1/4 of which 5 1/2 1/4 art. 12 1/2 1/4 art. 21\nMachine output was cut at a repetition."
+              "text": "11 1/2 1/4 1/12 3 1/4 1/2 1/4 1/12 2 1/3 1/2 1/4 8 1/2 1/8 5 1/2 1/8 21/2 1/12 4 1/2 1/4 2/3 7 1/2 1/6 1/2 1/3 1/2 1/12 17 1/2 1/4 1/12 11 1/2 1/4 1/12"
             }
           ],
           "coverage": {
-            "translated": 2,
+            "translated": 32,
             "total": 32
           }
         }
@@ -3153,7 +3627,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "d7170e673d68d409f7b12ad7889275715181ac7c41eee443d22ea12d41323a8d",
+      "sha256": "cab334067236ae19be549142a791b9130562396fe78025b42d9cf708cf9954b9",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

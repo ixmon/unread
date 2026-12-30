@@ -1614,7 +1614,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -1628,663 +1628,130 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
-                "l0003",
-                "l0004",
-                "l0005",
-                "l0006",
-                "l0007",
-                "l0008",
-                "l0009",
-                "l0010",
-                "l0011",
-                "l0012",
-                "l0013",
-                "l0014",
-                "l0015",
-                "l0016",
-                "l0017",
-                "l0018",
-                "l0019",
-                "l0020",
-                "l0021",
-                "l0022",
-                "l0023",
-                "l0024",
-                "l0025",
-                "l0026",
-                "l0027",
-                "l0028",
-                "l0029",
-                "l0030",
-                "l0031",
-                "l0032",
-                "l0033",
-                "l0034",
-                "l0035",
-                "l0036",
-                "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
-                "l0045",
-                "l0046",
-                "l0047",
-                "l0048",
-                "l0049",
-                "l0050",
-                "l0051",
-                "l0052",
-                "l0053",
-                "l0054",
-                "l0055",
-                "l0056",
-                "l0057",
-                "l0058",
-                "l0059",
-                "l0060",
-                "l0061",
-                "l0062",
-                "l0063",
-                "l0064",
-                "l0065",
-                "l0066",
-                "l0067",
-                "l0068",
-                "l0069",
-                "l0070",
-                "l0071",
-                "l0072",
-                "l0073",
-                "l0074",
-                "l0075",
-                "l0076",
-                "l0077",
-                "l0078",
-                "l0079",
-                "l0080",
-                "l0081",
-                "l0082",
-                "l0083",
-                "l0084",
-                "l0085",
-                "l0086",
-                "l0087",
-                "l0088",
-                "l0089",
-                "l0090",
-                "l0091",
-                "l0092",
-                "l0093",
-                "l0094",
-                "l0095",
-                "l0096",
-                "l0097",
-                "l0098",
-                "l0099",
-                "l0100",
-                "l0101",
-                "l0102",
-                "l0103",
-                "l0104",
-                "l0105",
-                "l0106",
-                "l0107",
-                "l0108",
-                "l0109",
-                "l0110",
-                "l0111",
-                "l0112",
-                "l0113",
-                "l0114",
-                "l0115",
-                "l0116",
-                "l0117",
-                "l0118",
-                "l0119",
-                "l0120",
-                "l0121",
-                "l0122",
-                "l0123",
-                "l0124",
-                "l0125",
-                "l0126",
-                "l0127",
-                "l0128",
-                "l0129",
-                "l0130",
-                "l0131",
-                "l0132",
-                "l0133",
-                "l0134",
-                "l0135",
-                "l0136",
-                "l0137",
-                "l0138",
-                "l0139",
-                "l0140",
-                "l0141",
-                "l0142",
-                "l0143",
-                "l0144",
-                "l0145",
-                "l0146",
-                "l0147",
-                "l0148",
-                "l0149",
-                "l0150",
-                "l0151",
-                "l0152",
-                "l0153",
-                "l0154",
-                "l0155",
-                "l0156",
-                "l0157",
-                "l0158",
-                "l0159",
-                "l0160",
-                "l0161",
-                "l0162",
-                "l0163",
-                "l0164",
-                "l0165",
-                "l0166",
-                "l0167",
-                "l0168",
-                "l0169",
-                "l0170",
-                "l0171",
-                "l0172",
-                "l0173",
-                "l0174",
-                "l0175",
-                "l0176",
-                "l0177",
-                "l0178",
-                "l0179",
-                "l0180",
-                "l0181",
-                "l0182",
-                "l0183",
-                "l0184",
-                "l0185",
-                "l0186",
-                "l0187",
-                "l0188",
-                "l0189",
-                "l0190",
-                "l0191",
-                "l0192",
-                "l0193",
-                "l0194",
-                "l0195",
-                "l0196",
-                "l0197",
-                "l0198",
-                "l0199",
-                "l0200",
-                "l0201",
-                "l0202",
-                "l0203",
-                "l0204",
-                "l0205",
-                "l0206",
-                "l0207",
-                "l0208",
-                "l0209",
-                "l0210",
-                "l0211",
-                "l0212",
-                "l0213",
-                "l0214",
-                "l0215",
-                "l0216",
-                "l0217",
-                "l0218",
-                "l0219",
-                "l0220",
-                "l0221",
-                "l0222",
-                "l0223",
-                "l0224",
-                "l0225",
-                "l0226",
-                "l0227",
-                "l0228",
-                "l0229",
-                "l0230",
-                "l0231",
-                "l0232",
-                "l0233",
-                "l0234",
-                "l0235",
-                "l0236",
-                "l0237",
-                "l0238",
-                "l0239",
-                "l0240",
-                "l0241",
-                "l0242",
-                "l0243",
-                "l0244",
-                "l0245",
-                "l0246",
-                "l0247",
-                "l0248",
-                "l0249",
-                "l0250",
-                "l0251",
-                "l0252",
-                "l0253",
-                "l0254",
-                "l0255",
-                "l0256",
-                "l0257",
-                "l0258",
-                "l0259",
-                "l0260",
-                "l0261",
-                "l0262",
-                "l0263",
-                "l0264",
-                "l0265",
-                "l0266",
-                "l0267",
-                "l0268",
-                "l0269",
-                "l0270",
-                "l0271",
-                "l0272",
-                "l0273",
-                "l0274",
-                "l0275",
-                "l0276",
-                "l0277",
-                "l0278",
-                "l0279",
-                "l0280",
-                "l0281",
-                "l0282",
-                "l0283",
-                "l0284",
-                "l0285",
-                "l0286",
-                "l0287",
-                "l0288",
-                "l0289",
-                "l0290",
-                "l0291",
-                "l0292",
-                "l0293",
-                "l0294",
-                "l0295",
-                "l0296",
-                "l0297",
-                "l0298",
-                "l0299",
-                "l0300",
-                "l0301",
-                "l0302",
-                "l0303",
-                "l0304"
+                "l0002"
               ],
-              "text": "1. There belong from Petosiris 400, total 1.250. Of which 250 have been spent on bread, 50 on water, 20 on oil, 5 on wood, 15 on vegetables, 15 on eggs, 55 on oil, 125 on Herakles, 10 on salt, 5 on spices, total 500. 700 of fodder, 20 on the doctor, total 900. Total of sheets 10 at 100, 100. Total of the contract 2.000, total 2.000. Of which he had 1.250 in account and has paid 200 from the money bag, total 1.250, remaining 1.050. 30. There belong from the same money bag from the remaining 1.000 talents 100, total 1.100. Of which 200 on bread, 10 on oil, total 210."
+              "text": "23rd. Year 5, Mecheir 6. Account of the cost of the threshing on a leaf by leaf basis."
             },
             {
               "refs": [
-                "l0001",
-                "l0002",
                 "l0003",
                 "l0004",
-                "l0005",
-                "l0006",
-                "l0007",
-                "l0008",
-                "l0009",
-                "l0010",
-                "l0011",
-                "l0012",
-                "l0013",
-                "l0014",
-                "l0015",
-                "l0016",
-                "l0017",
-                "l0018",
-                "l0019",
-                "l0020",
-                "l0021",
-                "l0022",
-                "l0023",
-                "l0024",
-                "l0025",
-                "l0026",
-                "l0027",
-                "l0028",
-                "l0029",
-                "l0030",
-                "l0031",
-                "l0032",
-                "l0033",
-                "l0034",
-                "l0035",
-                "l0036",
-                "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
-                "l0045",
-                "l0046",
-                "l0047",
-                "l0048",
-                "l0049",
-                "l0050",
-                "l0051",
-                "l0052",
-                "l0053",
-                "l0054",
-                "l0055",
-                "l0056",
-                "l0057",
-                "l0058",
-                "l0059",
-                "l0060",
-                "l0061",
-                "l0062",
-                "l0063",
-                "l0064",
-                "l0065",
-                "l0066",
-                "l0067",
-                "l0068",
-                "l0069",
-                "l0070",
-                "l0071",
-                "l0072",
-                "l0073",
-                "l0074",
-                "l0075",
-                "l0076",
-                "l0077",
-                "l0078",
-                "l0079",
-                "l0080",
-                "l0081",
-                "l0082",
-                "l0083",
-                "l0084",
-                "l0085",
-                "l0086",
-                "l0087",
-                "l0088",
-                "l0089",
-                "l0090",
-                "l0091",
-                "l0092",
-                "l0093",
-                "l0094",
-                "l0095",
-                "l0096",
-                "l0097",
-                "l0098",
-                "l0099",
-                "l0100",
-                "l0101",
-                "l0102",
-                "l0103",
-                "l0104",
-                "l0105",
-                "l0106",
-                "l0107",
-                "l0108",
-                "l0109",
-                "l0110",
-                "l0111",
-                "l0112",
-                "l0113",
-                "l0114",
-                "l0115",
-                "l0116",
-                "l0117",
-                "l0118",
-                "l0119",
-                "l0120",
-                "l0121",
-                "l0122",
-                "l0123",
-                "l0124",
-                "l0125",
-                "l0126",
-                "l0127",
-                "l0128",
-                "l0129",
-                "l0130",
-                "l0131",
-                "l0132",
-                "l0133",
-                "l0134",
-                "l0135",
-                "l0136",
-                "l0137",
-                "l0138",
-                "l0139",
-                "l0140",
-                "l0141",
-                "l0142",
-                "l0143",
-                "l0144",
-                "l0145",
-                "l0146",
-                "l0147",
-                "l0148",
-                "l0149",
-                "l0150",
-                "l0151",
-                "l0152",
-                "l0153",
-                "l0154",
-                "l0155",
-                "l0156",
-                "l0157",
-                "l0158",
-                "l0159",
-                "l0160",
-                "l0161",
-                "l0162",
-                "l0163",
-                "l0164",
-                "l0165",
-                "l0166",
-                "l0167",
-                "l0168",
-                "l0169",
-                "l0170",
-                "l0171",
-                "l0172",
-                "l0173",
-                "l0174",
-                "l0175",
-                "l0176",
-                "l0177",
-                "l0178",
-                "l0179",
-                "l0180",
-                "l0181",
-                "l0182",
-                "l0183",
-                "l0184",
-                "l0185",
-                "l0186",
-                "l0187",
-                "l0188",
-                "l0189",
-                "l0190",
-                "l0191",
-                "l0192",
-                "l0193",
-                "l0194",
-                "l0195",
-                "l0196",
-                "l0197",
-                "l0198",
-                "l0199",
-                "l0200",
-                "l0201",
-                "l0202",
-                "l0203",
-                "l0204",
-                "l0205",
-                "l0206",
-                "l0207",
-                "l0208",
-                "l0209",
-                "l0210",
-                "l0211",
-                "l0212",
-                "l0213",
-                "l0214",
-                "l0215",
-                "l0216",
-                "l0217",
-                "l0218",
-                "l0219",
-                "l0220",
-                "l0221",
-                "l0222",
-                "l0223",
-                "l0224",
-                "l0225",
-                "l0226",
-                "l0227",
-                "l0228",
-                "l0229",
-                "l0230",
-                "l0231",
-                "l0232",
-                "l0233",
-                "l0234",
-                "l0235",
-                "l0236",
-                "l0237",
-                "l0238",
-                "l0239",
-                "l0240",
-                "l0241",
-                "l0242",
-                "l0243",
-                "l0244",
-                "l0245",
-                "l0246",
-                "l0247",
-                "l0248",
-                "l0249",
-                "l0250",
-                "l0251",
-                "l0252",
-                "l0253",
-                "l0254",
-                "l0255",
-                "l0256",
-                "l0257",
-                "l0258",
-                "l0259",
-                "l0260",
-                "l0261",
-                "l0262",
-                "l0263",
-                "l0264",
-                "l0265",
-                "l0266",
-                "l0267",
-                "l0268",
-                "l0269",
-                "l0270",
-                "l0271",
-                "l0272",
-                "l0273",
-                "l0274",
-                "l0275",
-                "l0276",
-                "l0277",
-                "l0278",
-                "l0279",
-                "l0280",
-                "l0281",
-                "l0282",
-                "l0283",
-                "l0284",
-                "l0285",
-                "l0286",
-                "l0287",
-                "l0288",
-                "l0289",
-                "l0290",
-                "l0291",
-                "l0292",
-                "l0293",
-                "l0294",
-                "l0295",
-                "l0296",
-                "l0297",
-                "l0298",
-                "l0299",
-                "l0300",
-                "l0301",
-                "l0302",
-                "l0303",
-                "l0304"
+                "l0005"
               ],
-              "text": "... for the payment of the account from ... 21st. Krambes 10, for thryones 15, ... for cloths 5, for a window-tax 1000 drachmae, ... 22nd. To be paid by Horus, son of Petechon ... by Hermos 4 silver drachmae, and by Ariston the 5 bronze drachmae which are still owing from Horus, total 4 silver drachmae 5 bronze drachmae, total 4 silver drachmae 165 bronze drachmae and the 3000 which have been set apart, total 3165, to Horus and the 5000 for the entrance-tax, and the ... 23rd. For Artos 25, for water 5, for cloths ... for oil 10, for salt 5, ... for ... for a crown 50, total ... To Cephalas ... of Apollonius, the chief ... from ..."
+              "text": "At the threshing 10 loaves, 55 oil, 5 water, 60 fodder, 10 wood, 5 Heron, 5 jars, total 115."
             },
             {
               "refs": [
-                "l0001",
-                "l0002",
-                "l0003",
-                "l0004",
-                "l0005",
                 "l0006",
-                "l0007",
+                "l0007"
+              ],
+              "text": "For the dispatch to Mousaios 115, and for the price 23 1/3 artabae, 1000 ope, total 215."
+            },
+            {
+              "refs": [
                 "l0008",
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "7th. 10 crambes, 10 wood, 55 oil, 1000 enochia, 10 ope, total 110, 1000 balani, 5 water, 5 thridaci, total 115, total 225."
+            },
+            {
+              "refs": [
                 "l0011",
                 "l0012",
-                "l0013",
-                "l0014",
+                "l0013"
+              ],
+              "text": "8th. 10 crambes, 5 throeoi, 1/2 1/4 jar, to the secretary of Acusilaus 25, 5 cumini, 55 oil, 1000 balani, 20 ope, 10 iatro, 15 thridaci, 20 white oil, total 55."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "Total 285, remainder 15."
+            },
+            {
+              "refs": [
                 "l0015",
                 "l0016",
-                "l0017",
+                "l0017"
+              ],
+              "text": "9th. 2 artabae of bread, 40 oil, 500 balani, 10 iatro, 10 cheeses, 500 radishes, to Horos 20, total 200."
+            },
+            {
+              "refs": [
                 "l0018",
-                "l0019",
+                "l0019"
+              ],
+              "text": "1. There belong from Petosiris 400, total 1.250."
+            },
+            {
+              "refs": [
                 "l0020",
                 "l0021",
                 "l0022",
                 "l0023",
                 "l0024",
-                "l0025",
-                "l0026",
-                "l0027",
-                "l0028",
+                "l0025"
+              ],
+              "text": "Of which 250 have been spent on bread, 50 on water, 20 on oil, 5 on wood, 15 on vegetables, 15 on eggs, 55 on oil, 125 on Herakles, 10 on salt, 5 on spices, total 500."
+            },
+            {
+              "refs": [
+                "l0026"
+              ],
+              "text": "700 of fodder, 20 on the doctor, total 900."
+            },
+            {
+              "refs": [
+                "l0027"
+              ],
+              "text": "Total of sheets 10 at 100, 100."
+            },
+            {
+              "refs": [
+                "l0028"
+              ],
+              "text": "Total of the contract 2.000, total 2.000."
+            },
+            {
+              "refs": [
                 "l0029",
                 "l0030",
-                "l0031",
+                "l0031"
+              ],
+              "text": "Of which he had 1.250 in account and has paid 200 from the money bag, total 1.250, remaining 1.050."
+            },
+            {
+              "refs": [
                 "l0032",
                 "l0033",
-                "l0034",
-                "l0035",
+                "l0034"
+              ],
+              "text": "30. There belong from the same money bag from the remaining 1.000 talents 100, total 1.100."
+            },
+            {
+              "refs": [
+                "l0035"
+              ],
+              "text": "Of which 200 on bread, 10 on oil, total 210."
+            },
+            {
+              "refs": [
                 "l0036",
                 "l0037",
                 "l0038",
-                "l0039",
-                "l0040",
+                "l0039"
+              ],
+              "text": "To Maron, son of Sarapion, up to account 1, are 160."
+            },
+            {
+              "refs": [
+                "l0040"
+              ],
+              "text": "The remaining 11 are: 12."
+            },
+            {
+              "refs": [
                 "l0041",
                 "l0042",
                 "l0043",
@@ -2293,14 +1760,39 @@
                 "l0046",
                 "l0047",
                 "l0048",
-                "l0049",
-                "l0050",
-                "l0051",
+                "l0049"
+              ],
+              "text": "There are added from the same (land) 200, which belong to Akousilaos, village scribe of Apollonopolis, 110, 100, ... up to account 51, and 100 which he has used for Heliodorus, are 200."
+            },
+            {
+              "refs": [
+                "l0050"
+              ],
+              "text": "... 100, ..."
+            },
+            {
+              "refs": [
+                "l0051"
+              ],
+              "text": "100, ... 5, ... 15, ..."
+            },
+            {
+              "refs": [
                 "l0052",
-                "l0053",
+                "l0053"
+              ],
+              "text": "1, ... 1, ... 5, ... 11,"
+            },
+            {
+              "refs": [
                 "l0054",
                 "l0055",
-                "l0056",
+                "l0056"
+              ],
+              "text": "... in the marsh-land from 1 1/12 1/24 talents, total 2 1/4 1/24; and from the same cistern 1 1/12 talents, total 1 1/4 1/24 talents, of which in the marsh-land 5, Hermia 3 1/4 1/24."
+            },
+            {
+              "refs": [
                 "l0057",
                 "l0058",
                 "l0059",
@@ -2314,69 +1806,189 @@
                 "l0067",
                 "l0068",
                 "l0069",
-                "l0070",
-                "l0071",
+                "l0070"
+              ],
+              "text": "Of which to Akousilaos for the village scribe at the rate of 1 1/4 1/24 artabae of wheat per year, 20 artabae of bread, to the woman at the rate of 4 1/4 1/24 talents of silver, to the scribe of the Marrhesi at the rate of 1/24 talent per sheet, 200 sheets, to Harphaesis the machimos at the same rate of 1/24 talent per sheet for the completion of the written documents to the scribe 3 1/2, total 3 1/4, likewise to the same woman so that she may have ... for the village scribe’s fee 1/24 ... of oil, ... total 2 1/4, remaining 1 ... from ... remaining 1 1/2 ... total the 2 1/4 of ..."
+            },
+            {
+              "refs": [
+                "l0071"
+              ],
+              "text": "The total is 2,310."
+            },
+            {
+              "refs": [
                 "l0072",
                 "l0073",
-                "l0074",
-                "l0075",
-                "l0076",
-                "l0077",
-                "l0078",
-                "l0079",
-                "l0080",
+                "l0074"
+              ],
+              "text": "Of this 14 have been paid: for the passage of the Nauloi 800, for the physician 50, for the thryones 5, for ..."
+            },
+            {
+              "refs": [
+                "l0075"
+              ],
+              "text": "10, total 865. The balance written off is 1,445."
+            },
+            {
+              "refs": [
+                "l0076"
+              ],
+              "text": "Of this 100 have been paid for oil, 5 for soap, 10 for wine, 1 for a bowl, total 126."
+            },
+            {
+              "refs": [
+                "l0077"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
+                "l0078"
+              ],
+              "text": "To Nanos, total 1,571, balance 1,429."
+            },
+            {
+              "refs": [
+                "l0079"
+              ],
+              "text": "15. The total of the 5000 in the marsh is 5, and from Condus 1, total 1,000."
+            },
+            {
+              "refs": [
+                "l0080"
+              ],
+              "text": "Total 1,000."
+            },
+            {
+              "refs": [
                 "l0081",
                 "l0082",
                 "l0083",
                 "l0084",
-                "l0085",
+                "l0085"
+              ],
+              "text": "Of this Harphaesis, machim, topogrammateus, for the payment of the cost of writing papers, so that the sum of 1,000 talents may be paid in bronze, to the office of Marresius, by the sheet 40, to Theon and Ptolemaeus, for the superintendence, by the sheet 40, ... to the sword-bearer, royal scribe, by the sheet 50."
+            },
+            {
+              "refs": [
                 "l0086",
                 "l0087",
                 "l0088",
                 "l0089",
                 "l0090",
                 "l0091",
-                "l0092",
-                "l0093",
-                "l0094",
-                "l0095",
+                "l0092"
+              ],
+              "text": "and for Petesouchos, archimachimos, likewise 40, and for the secretary and letter writer likewise 40, to the woman for the payment of 1,250 bronze drachmas at the price of 4 silver drachmas, to Akousilaos, village scribe of the village of Apollonopolis, for the receipt of the royal scribe, from 16 to 1,250, Artemidoros, village scribe of the village of Ibiou, for the receipt of 200, …, 100, total up to the reckoning 2,000."
+            },
+            {
+              "refs": [
+                "l0093"
+              ],
+              "text": "…, 5, water 5, total 2,005, remaining 50."
+            },
+            {
+              "refs": [
+                "l0094"
+              ],
+              "text": ", 5, for gravel 5, for grass 5, to Asklepiades, son of Bakchis, 200,"
+            },
+            {
+              "refs": [
+                "l0095"
+              ],
+              "text": ", 10, for straw 10, for hay 10, total 200"
+            },
+            {
+              "refs": [
                 "l0096",
                 "l0097",
                 "l0098",
                 "l0099",
-                "l0100",
+                "l0100"
+              ],
+              "text": "… from 3 talents … Melas, scribe of the topographic scribe, 3, to Maron, son of Sarapion, scribe, for the price of 1,000 unrecorded (drachmas),"
+            },
+            {
+              "refs": [
                 "l0101",
                 "l0102",
                 "l0103",
                 "l0104",
-                "l0105",
+                "l0105"
+              ],
+              "text": "The wife for the completion of the price of 4 1/400 silver drachmae, 15 of oil, 5 of salt, total 75, total 4 1/400, Tharmouthi 5, remainder 80."
+            },
+            {
+              "refs": [
                 "l0106",
                 "l0107",
                 "l0108",
                 "l0109",
                 "l0110",
                 "l0111",
-                "l0112",
+                "l0112"
+              ],
+              "text": "17. To be paid to Poregebthis, agent for the seven-are plot, from 20 silver drachmae, 12 silver drachmae, and for the price of other things 8 1/300, and to Demetrios, son of Herminus, the price of 10 artabae of wheat from 2 talents, 1 1/200, total 2 1/300, total in all 2 1/400 talents."
+            },
+            {
+              "refs": [
                 "l0113",
                 "l0114",
-                "l0115",
+                "l0115"
+              ],
+              "text": "Of which have been paid to Theon, royal scribe, 20, to Dionysios, son of Acusilaus, soldier, 14 1/200, to Maron, son of Sarapion, for the price of 1 charta, to himself, Sarapion, scribe, for the price of 5 artabae of wheat for a year, 4 1/400, total 4 1/400."
+            },
+            {
+              "refs": [
                 "l0116",
                 "l0117",
                 "l0118",
                 "l0119",
                 "l0120",
-                "l0121",
+                "l0121"
+              ],
+              "text": "To Akousilaus for the tax on village scribes at the rate of 3 drachmae, total 2000; to Melas, scribe, at the rate of 2000 for topographical scribes, total 2000;"
+            },
+            {
+              "refs": [
                 "l0122",
                 "l0123",
                 "l0124",
                 "l0125",
-                "l0126",
+                "l0126"
+              ],
+              "text": "to Herakleides, son of Talis, at the rate of 4 drachmae of silver, total 1000;"
+            },
+            {
+              "refs": [
                 "l0127",
-                "l0128",
-                "l0129",
-                "l0130",
+                "l0128"
+              ],
+              "text": "and for loans made to a doctor, 1000;"
+            },
+            {
+              "refs": [
+                "l0129"
+              ],
+              "text": "for oil, 1000;"
+            },
+            {
+              "refs": [
+                "l0130"
+              ],
+              "text": "Translation: from P.Oxy. 1 To Ischyrion, the agent of Apollonius, the overseer, for the cistern, from"
+            },
+            {
+              "refs": [
                 "l0131",
-                "l0132",
+                "l0132"
+              ],
+              "text": "son of Herminus, through Theon, the doorkeeper, total 2,800; and on loan"
+            },
+            {
+              "refs": [
                 "l0133",
                 "l0134",
                 "l0135",
@@ -2397,13 +2009,38 @@
                 "l0150",
                 "l0151",
                 "l0152",
-                "l0153",
+                "l0153"
+              ],
+              "text": "65, 100, 200, 500, 1,000, 2,000, 4,000, 8,000, 16,000, 32,000, 64,000, 128,000, 256,000, 512,000, 1,024,000, 2,048,000, 4,096,000, 8,192,000, 16,384,000, 32,768,000, 65,536,000, 131,072,000, 262,144,000, 524,288,000, 1,048,576,000, 2,097,152,000, 4,194,304,000, 8,388,608,000, 16,777,216,000, 33,554,432,000, 67,108,864,000, 134,217,728,000, 268,435,456,000, 536,870,912,000, 1,073,741,824,000, 2,147,483,648,000, 4,294,967,296,000, 8,589,934,592,000, 17,179,869,184,000, 34,359,738,368,000, 68,719,476,736,000, 137,438,953,472,000, 274,877,906,944,000, 549,755,813,888,000, 1,099,511,627,776,000, 2,199,023,255,552,000, 4,398,046,511,104,000, 8,796,093,022,208,000, 17,592,186,044,416,000, 35,184,372,088,832,000, 70,368,744,177,664,000, 140,737,488,355,328,000, 281,474,976,710,656,000, 562,949,953,421,312,000, 1,125,899,906,842,624,000, 2,251,799,813,685,248,000, 4,503,599,627,370,496,000, 9,007,199,254,740,992,000, 18,014,398,509,481,984,000, 36,028,797,01"
+            },
+            {
+              "refs": [
                 "l0154",
-                "l0155",
-                "l0156",
+                "l0155"
+              ],
+              "text": "for the payment of the account from"
+            },
+            {
+              "refs": [
+                "l0156"
+              ],
+              "text": "21st. Krambes 10, for thryones 15,"
+            },
+            {
+              "refs": [
                 "l0157",
-                "l0158",
-                "l0159",
+                "l0158"
+              ],
+              "text": "for cloths 5, for a window-tax 1000 drachmae,"
+            },
+            {
+              "refs": [
+                "l0159"
+              ],
+              "text": "22nd. To be paid by Horus, son of Petechon"
+            },
+            {
+              "refs": [
                 "l0160",
                 "l0161",
                 "l0162",
@@ -2413,39 +2050,84 @@
                 "l0166",
                 "l0167",
                 "l0168",
-                "l0169",
+                "l0169"
+              ],
+              "text": "by Hermos 4 silver drachmae, and by Ariston the 5 bronze drachmae which are still owing from Horus, total 4 silver drachmae 5 bronze drachmae, total 4 silver drachmae 165 bronze drachmae and the 3000 which have been set apart, total 3165, to Horus and the 5000 for the entrance-tax, and the"
+            },
+            {
+              "refs": [
                 "l0170",
                 "l0171",
                 "l0172",
                 "l0173",
                 "l0174",
                 "l0175",
-                "l0176",
-                "l0177",
+                "l0176"
+              ],
+              "text": "23rd. For Artos 25, for water 5, for cloths ... for oil 10, for salt 5, ... for ... for a crown 50, total ..."
+            },
+            {
+              "refs": [
+                "l0177"
+              ],
+              "text": "To Cephalas ... of Apollonius, the chief ... from ..."
+            },
+            {
+              "refs": [
                 "l0178",
                 "l0179",
                 "l0180",
                 "l0181",
                 "l0182",
-                "l0183",
+                "l0183"
+              ],
+              "text": "... for the tax on the sale of grain at the rate of 1/50 per bushel, ... to Asclepiades ... 4 drachmae, and ..."
+            },
+            {
+              "refs": [
                 "l0184",
                 "l0185",
                 "l0186",
-                "l0187",
+                "l0187"
+              ],
+              "text": "8 drachmae, total 8 drachmae, and with the account 20 loaves, 1/2 an artabas of oil, 5 threis, total 125, remainder 175, total 200, remainder 15, of which 25."
+            },
+            {
+              "refs": [
                 "l0188",
                 "l0189",
                 "l0190",
-                "l0191",
+                "l0191"
+              ],
+              "text": "100 artabas of wheat, 3 1/2 artabas of barley, 10 artabas of pulse, 6 1/2 artabas of oil, 5 artabas of beans, 10 artabas of lentils, 10 artabas of onions, 25 artabas of leeks, total 150."
+            },
+            {
+              "refs": [
                 "l0192",
                 "l0193",
-                "l0194",
+                "l0194"
+              ],
+              "text": "To Maron from Sarapion 4 drachmae, remainder ... paid, and ... the tax collector ... from the 175, remainder 26."
+            },
+            {
+              "refs": [
                 "l0195",
-                "l0196",
+                "l0196"
+              ],
+              "text": "From the 1000 artabas of wheat, 100 artabas have been paid."
+            },
+            {
+              "refs": [
                 "l0197",
                 "l0198",
                 "l0199",
                 "l0200",
-                "l0201",
+                "l0201"
+              ],
+              "text": "To Melas, secretary, for the payment of the taxes in kind, 1 talent 1/2 artabas of wheat, and ..."
+            },
+            {
+              "refs": [
                 "l0202",
                 "l0203",
                 "l0204",
@@ -2476,41 +2158,126 @@
                 "l0229",
                 "l0230",
                 "l0231",
-                "l0232",
-                "l0233",
+                "l0232"
+              ],
+              "text": "[...]"
+            },
+            {
+              "refs": [
+                "l0233"
+              ],
+              "text": "To Musaeus ... have been paid ..."
+            },
+            {
+              "refs": [
                 "l0234",
-                "l0235",
+                "l0235"
+              ],
+              "text": "20 drachmae of silver, ... from 1 talent ..."
+            },
+            {
+              "refs": [
                 "l0236",
                 "l0237",
                 "l0238",
                 "l0239",
-                "l0240",
-                "l0241",
+                "l0240"
+              ],
+              "text": "1000 ... and 4 loaves of bread, 60 ope, 5 artumata, 10 throei, 5 water, 10 oil, 5 balani, total 255, total 1 1/2000 talent."
+            },
+            {
+              "refs": [
+                "l0241"
+              ],
+              "text": "The balance of 4 drachmae of silver, 2000 drachmae of bronze."
+            },
+            {
+              "refs": [
                 "l0242",
                 "l0243",
-                "l0244",
-                "l0245",
+                "l0244"
+              ],
+              "text": "To Ptolemaeus, son of Sarapion, for the 20th sheet and for Sarapion, 20, total 40."
+            },
+            {
+              "refs": [
+                "l0245"
+              ],
+              "text": "For the signature of Apollonius, ex-leader, 60."
+            },
+            {
+              "refs": [
                 "l0246",
                 "l0247",
-                "l0248",
+                "l0248"
+              ],
+              "text": "To Akousilaus, scribe, 250. Total 1,200."
+            },
+            {
+              "refs": [
                 "l0249",
-                "l0250",
+                "l0250"
+              ],
+              "text": "And for the expenses: 50 wine, 5 eribintha, ..."
+            },
+            {
+              "refs": [
                 "l0251",
                 "l0252",
-                "l0253",
-                "l0254",
-                "l0255",
-                "l0256",
-                "l0257",
+                "l0253"
+              ],
+              "text": "5 throei, 10 oil, total ... The balance for the ... is ... of which there are ..."
+            },
+            {
+              "refs": [
+                "l0254"
+              ],
+              "text": "10 cythrae."
+            },
+            {
+              "refs": [
+                "l0255"
+              ],
+              "text": "Total from the vessel 1 1/3 1/1000 talent."
+            },
+            {
+              "refs": [
+                "l0256"
+              ],
+              "text": "Total of the expenses ..."
+            },
+            {
+              "refs": [
+                "l0257"
+              ],
+              "text": "The 10th."
+            },
+            {
+              "refs": [
                 "l0258",
                 "l0259",
                 "l0260",
-                "l0261",
-                "l0262",
+                "l0261"
+              ],
+              "text": "5 leeks, 5 dates, 3 1/2 loaves, 21 1/2 wine, and 5 1/6 for the servants, 20 for Mecheir, 5 water, 10 oil, a further account of 60 for the village scribe, total 1250, remainder 650."
+            },
+            {
+              "refs": [
+                "l0262"
+              ],
+              "text": "The 30th."
+            },
+            {
+              "refs": [
                 "l0263",
                 "l0264",
                 "l0265",
-                "l0266",
+                "l0266"
+              ],
+              "text": "20 loaves, 5 scord, 5 clover, 60 opus, 5 ... , 5 origanum, 10 myrrh, 20 honey, total 110, remainder 90."
+            },
+            {
+              "refs": [
                 "l0267",
                 "l0268",
                 "l0269",
@@ -2521,40 +2288,75 @@
                 "l0274",
                 "l0275",
                 "l0276",
-                "l0277",
+                "l0277"
+              ],
+              "text": "2nd. He receives from the same vessel from 1 talent 1 1/2 1/16, total 1250, and the 4 drachmae of silver from Horos, and the 1000 drachmae of silver from the price of the 1000 drachmae of silver, and with Heliodorus 20 leeks, 3 1/2 loaves, 10 oil, 5 water, total 1200, remainder 100, 4 1/2 wine, total 125, total 1375, remainder 30."
+            },
+            {
+              "refs": [
                 "l0278",
-                "l0279",
+                "l0279"
+              ],
+              "text": "3. ... takes from the same vessel 1 1/16 talents, total 1,000 talents."
+            },
+            {
+              "refs": [
                 "l0280",
-                "l0281",
+                "l0281"
+              ],
+              "text": "The account of Melas, scribe, and of Maron, the scribe of Sarapion, is as follows:"
+            },
+            {
+              "refs": [
                 "l0282",
                 "l0283",
                 "l0284",
                 "l0285",
                 "l0286",
-                "l0287",
+                "l0287"
+              ],
+              "text": "8 1/2 artabae of wheat, ... of oil, 120 crowns, 20 of myrrh, 40 of dates, 100 bronze plates, 100 of oil, 2 1/3 tables, 10 of vinegar, 5 of salt, 5 of barley, total 1,000, remainder 310."
+            },
+            {
+              "refs": [
                 "l0288",
                 "l0289",
                 "l0290",
-                "l0291",
+                "l0291"
+              ],
+              "text": "4. For the preparation of pickles 5 of radishes, 5 of barley, 20 for the physician, 20 of bread, 5 of water, 100 of oil, 30 of oil, 5 of salt, total 120, remainder 80."
+            },
+            {
+              "refs": [
                 "l0292",
                 "l0293",
                 "l0294",
-                "l0295",
+                "l0295"
+              ],
+              "text": "On the same 4th he takes from the same vessel 5 1/16 talents, remainder 4, of which 100 is for the rent, remainder 300."
+            },
+            {
+              "refs": [
                 "l0296",
                 "l0297",
                 "l0298",
-                "l0299",
+                "l0299"
+              ],
+              "text": "5. For the rent for the month of Mecheir 255 1/2 drachmae, 5 of barley, 20 of dates, 10 of vinegar, 120 of a hide of donkey, 360 of oil, 55 of bread, total 1,000, remainder 20."
+            },
+            {
+              "refs": [
                 "l0300",
                 "l0301",
                 "l0302",
                 "l0303",
                 "l0304"
               ],
-              "text": "3. ... takes from the same vessel 1 1/16 talents, total 1,000 talents. The account of Melas, scribe, and of Maron, the scribe of Sarapion, is as follows: 8 1/2 artabae of wheat, ... of oil, 120 crowns, 20 of myrrh, 40 of dates, 100 bronze plates, 100 of oil, 2 1/3 tables, 10 of vinegar, 5 of salt, 5 of barley, total 1,000, remainder 310. 4. For the preparation of pickles 5 of radishes, 5 of barley, 20 for the physician, 20 of bread, 5 of water, 100 of oil, 30 of oil, 5 of salt, total 120, remainder 80. On the same 4th he takes from the same vessel 5 1/16 talents, remainder 4, of which 100 is for the rent, remainder 300. 5. For the rent for the month of Mecheir 255 1/2 drachmae, 5 of barley, 20 of dates, 10 of vinegar, 120 of a hide of donkey, 360 of oil, 55 of bread, total 1,000, remainder 20."
+              "text": "6th. 150 artabas of wheat, 20 of barley, 40 of dates, 100 of oil, 120 of wine, 100 of figs, 5 of raisins, total 500, remainder 900, of which 550, surplus 150."
             }
           ],
           "coverage": {
-            "translated": 3,
+            "translated": 16,
             "total": 16
           }
         }
@@ -2573,7 +2375,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "3d1d5b91bca4891c94db92afcbbcc35b252e61e8a1e39040d170ad65bf65fc3b",
+      "sha256": "cbba5eb0e0e7b953835fc4db5ff6c3f134571805d9856a1c2f62572b330298bc",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

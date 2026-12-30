@@ -234,7 +234,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -251,7 +251,12 @@
                 "l0002",
                 "l0003",
                 "l0004",
-                "l0005",
+                "l0005"
+              ],
+              "text": "To King Ptolemaios, greetings, Patron."
+            },
+            {
+              "refs": [
                 "l0006",
                 "l0007",
                 "l0008",
@@ -260,27 +265,47 @@
                 "l0011",
                 "l0012",
                 "l0013",
-                "l0014",
+                "l0014"
+              ],
+              "text": "I am being wronged by Nikosthras, who has been second to Antisthenes in the past"
+            },
+            {
+              "refs": [
                 "l0015",
                 "l0016",
                 "l0017",
                 "l0018",
-                "l0019",
+                "l0019"
+              ],
+              "text": "I have received from me the Syrian sheep which I have bought from the shepherds, and I have been compelled to sell them to Nicostratus, who has promised to pay me the price, and he has been sold."
+            },
+            {
+              "refs": [
                 "l0020",
                 "l0021",
                 "l0022",
                 "l0023",
-                "l0024",
-                "l0025",
+                "l0024"
+              ],
+              "text": "For he has been hired by N... for the hirelings, who are the oikonomoi, who come to the Lake, and therefore I cannot get the price from him."
+            },
+            {
+              "refs": [
+                "l0025"
+              ],
+              "text": "The 27th year."
+            },
+            {
+              "refs": [
                 "l0026",
                 "l0027",
                 "l0028"
               ],
-              "text": "To King Ptolemaios, greetings, Patron. I am being wronged by Nikosthras, who has been second to Antisthenes in the past\nMachine output was cut at a repetition."
+              "text": "(Addressed) to Loios. Farewell. The 27th year, Gorpiaios 9."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -299,7 +324,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "31482e95cfcc4c8f34d492f1d29a0026f18d0602d819b5885021001c6b6d5ea4",
+      "sha256": "6ca8ad80c9e1655d09a60ddc4e42b6415cfc5bd7d82e98825ac1d5807814af0e",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

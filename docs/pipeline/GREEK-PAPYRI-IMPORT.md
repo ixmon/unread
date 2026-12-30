@@ -27,9 +27,10 @@ The committed tree holds only the imported sample used by the local reader. Do n
 
 - Source Greek from the source JSONL.
 - Display English from `english_clean`. The raw `english` field is not written to site files. A leftover leading `Translation:` header or trailing `Translation:` credit is dropped from the display text.
-- For a chunk with `loop_flag`, `display_text`, plus the note “Machine output was cut at a repetition.” If `display_text` is missing, that chunk’s English stays hidden behind the same notice.
-- The label on every machine English block: `Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist`.
-- Attribution and licence per record: papyri.info DDbDP or DCLP, CC BY 3.0, with the papyri.info edition link and the TM link built from `source_ids`.
+- For a chunk with `loop_flag`, `display_text`. The cut flag and the note stay in the record metadata. The reader’s English column shows the translation only.
+- The label `Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist` stays on the record metadata. The English column does not repeat it.
+- Attribution and licence per record: papyri.info DDbDP or DCLP, CC BY 3.0, with the papyri.info edition link and the TM link built from `source_ids`. The reader shows that credit block in the Meta panel.
+- Optional `chunk_greek`: the Greek lines that chunk was translated from. Chunk boundaries are hard anchors. Inside a chunk, the importer groups Greek lines with English sentences or clauses using numbers, names, and relative length. Without `chunk_greek`, alignment falls back to the whole document and is marked `document-fallback`. This is a group alignment, not a line-by-line translation.
 - Translation rights `display` and `link` only. Catalog rows set `eval_excluded` and `not_for_training`. Schema machine translations must not list `train`.
 
 ## Local reader

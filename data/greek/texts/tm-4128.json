@@ -53,25 +53,29 @@
       "type": "line",
       "n": "1",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἔτους κδ Παῦνι ι",
-      "translit": "ἔτους κδ Παῦνι ι"
+      "translit": "ἔτους κδ Παῦνι ι",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "Λέωγ ἁλικῆς συγ δραχμῆς ἥμισυ",
-      "translit": "Λέωγ ἁλικῆς συγ δραχμῆς ἥμισυ"
+      "translit": "Λέωγ ἁλικῆς συγ δραχμῆς ἥμισυ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "ὀβολὸς.",
-      "translit": "ὀβολὸς."
+      "translit": "ὀβολὸς.",
+      "align": 1
     }
   ],
   "content_lines": 4,
@@ -86,6 +90,36 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 24, Payni 10.",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Leog, son of Halices, 3 1/2 drachmas, 1 obol.",
+      "lines": [
+        3,
+        4
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 2.0,
+    "lines_aligned": 4,
+    "line_count": 4
+  },
   "english": "Year 24, Payni 10. Leog, son of Halices, 3 1/2 drachmas, 1 obol.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

@@ -179,20 +179,30 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "Apollonius, Boethus, Simmis, and Diophantus to Diogenes, banker of the bank at Perithéba, greeting."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
                 "l0006",
                 "l0007",
                 "l0008",
-                "l0009",
+                "l0009"
+              ],
+              "text": "We acknowledge that we have entrusted to you for us through your bank at Diospolis Magna the sum of 2000 talents 2000 drachmae, which is the sum of the daily receipts from the 1st to the 10th of Epeiph, inclusive, as follows:"
+            },
+            {
+              "refs": [
                 "l0010",
                 "l0011",
                 "l0012",
                 "l0013",
                 "l0014"
               ],
-              "text": "Apollonius, Boethus, Simmis, and Diophantus to Diogenes, banker of the bank at Perithéba, greeting. We acknowledge that we have entrusted to you for us through your bank at Diospolis Magna the sum of 2000 talents 2000 drachmae, which is the sum of the daily receipts from the 1st to the 10th of Epeiph, inclusive, as follows: 2000 talents 2000 drachmae. Apollophon... wrote on their behalf, having been asked to do so by...\nMachine output was cut at a repetition."
+              "text": "2000 talents 2000 drachmae. Apollophon... wrote on their behalf, having been asked to do so by..."
             }
           ],
           "coverage": {

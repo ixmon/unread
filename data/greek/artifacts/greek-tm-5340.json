@@ -289,7 +289,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -322,7 +322,12 @@
                 "l0018",
                 "l0019",
                 "l0020",
-                "l0021",
+                "l0021"
+              ],
+              "text": "To Archibius, son of Peteseph, and Teites, most great gods, and Aphrodite, ... for all time ... having no cause ... but having performed the sacrifices and libations and other customary rites ... we request you, ... in charge ... to write ... and to grant us from the ... for 20 years ... in consideration of which we will cultivate the land from the dry land and the other ... for 20 years ..."
+            },
+            {
+              "refs": [
                 "l0022",
                 "l0023",
                 "l0024",
@@ -332,21 +337,46 @@
                 "l0028",
                 "l0029",
                 "l0030",
-                "l0031",
-                "l0032",
+                "l0031"
+              ],
+              "text": "In the 33rd year, they shall lease to themselves from the unassessed land of 500 arouras, on the condition that for the first 5 years they shall pay for the arouras 4 artabae of barley, and for the remaining time … and in addition to this … the memoranda and the annexed documents shall be granted to them, on the condition that they shall have the right to the land for 10 years, and after that they shall pay for the arouras … artabae of wheat, and for the other 10 years … artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0032"
+              ],
+              "text": "And since there are other priests"
+            },
+            {
+              "refs": [
                 "l0033",
-                "l0034",
-                "l0035",
-                "l0036",
+                "l0034"
+              ],
+              "text": "they shall be granted to them from the unassessed land and the other"
+            },
+            {
+              "refs": [
+                "l0035"
+              ],
+              "text": "for 40 arouras for 20 years, on the condition that they shall cultivate"
+            },
+            {
+              "refs": [
+                "l0036"
+              ],
+              "text": "the land from the unassessed land and the other"
+            },
+            {
+              "refs": [
                 "l0037",
                 "l0038",
                 "l0039"
               ],
-              "text": "To Archibius, son of Peteseph, and Teites, most great gods, and Aphrodite, ... for all time ... having no cause ... but having performed the sacrifices and libations and other customary rites ... we request you, ... in charge ... to write ... and to grant us from the ... for 20 years ... in consideration of which we will cultivate the land from the dry land and the other ... for 20 years ..."
+              "text": "[...] will be calculated for 10 years [...]"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -365,7 +395,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "3689bbc856e5ffeed2f1109aa1b4ba8d4053acdebfe4e0f335c25c6c67857379",
+      "sha256": "9deeb2f759a6c1d8c7bb8523a14f4fdb29bc7547aef946ef78841d811e1c20c7",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

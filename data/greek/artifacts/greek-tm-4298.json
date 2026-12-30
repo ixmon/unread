@@ -163,7 +163,12 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "… we have sent … if you still need grain … a boat."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
@@ -174,7 +179,7 @@
                 "l0010",
                 "l0011"
               ],
-              "text": "… we have sent … if you still need grain … a boat. The samples and the letters … Scirtos, in whose charge Dionysos … to be brought in the Arsinoite … to you, the grain, unadulterated and unaltered … sample sealed … of the Arsinoite … of the 25th year … artabas of wheat 1250."
+              "text": "The samples and the letters … Scirtos, in whose charge Dionysos … to be brought in the Arsinoite … to you, the grain, unadulterated and unaltered … sample sealed … of the Arsinoite … of the 25th year … artabas of wheat 1250."
             }
           ],
           "coverage": {

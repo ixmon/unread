@@ -249,7 +249,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -265,28 +265,63 @@
                 "l0001",
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "... to the judges or without the epidekatos or epipentekatos, they are judged by a jury, they should present the accusations against which they are to be judged to the person appointed by the nomophylax according to the established procedure."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006",
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "And the soldiers should be registered with their names, their countries, the legions from which they are drawn, and the taxes which they pay. And the citizens should register their fathers and their tribes, and if they are in the military service, the legions and the taxes."
+            },
+            {
+              "refs": [
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "And the others should register their fathers, their countries, and in which tribe they belong. And let them register the judges or the jurors as well."
+            },
+            {
+              "refs": [
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "And the person appointed by the nomophylax should make a copy of the petition and present it to the praetor."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
                 "l0015",
-                "l0016",
+                "l0016"
+              ],
+              "text": "Let the judges mentioned below be appointed to hear the cases and to the copies of the summons issued, let them add the fee for the iconography."
+            },
+            {
+              "refs": [
                 "l0017",
                 "l0018",
                 "l0019",
-                "l0020",
+                "l0020"
+              ],
+              "text": "Let them lay down the accusation and charge 1 drachma. Those who are judged in the country will be chosen as arbitrators."
+            },
+            {
+              "refs": [
                 "l0021",
                 "l0022",
                 "l0023",
                 "l0024",
-                "l0025",
+                "l0025"
+              ],
+              "text": "Let the assistant of the collector, whose name is …, be chosen."
+            },
+            {
+              "refs": [
                 "l0026",
                 "l0027",
                 "l0028",
@@ -294,11 +329,11 @@
                 "l0030",
                 "l0031"
               ],
-              "text": "Let the judges mentioned below be appointed to hear the cases and to the copies of the summons issued, let them add the fee for the iconography. Let them lay down the accusation and charge 1 drachma. Those who are judged in the country will be chosen as arbitrators. Let the assistant of the collector, whose name is …, be chosen. Let the arbitrators be appointed … Let the accused … Let the sureties … until the arbitrators … Let\nMachine output was cut at a repetition."
+              "text": "Let the arbitrators be appointed … Let the accused … Let the sureties … until the arbitrators … Let"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -317,7 +352,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "9d9760300debde8f382b070deea0cb3c815fb5cd5cdd1b8964953ea2cb5021c4",
+      "sha256": "35929c7604fb956fe04f0c2bf7f0c19e98ff33cbc0ad722311b54edc1e951f7c",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

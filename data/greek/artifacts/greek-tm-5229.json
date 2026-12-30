@@ -1034,7 +1034,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -1093,42 +1093,142 @@
                 "l0044",
                 "l0045",
                 "l0046",
-                "l0047",
-                "l0048",
-                "l0049",
+                "l0047"
+              ],
+              "text": "From Apollodorus ... and from Apollonius 100 ... and from Petermouthis 80 ... and from Paalas 80 ... total 310 ... water 5 ... gnaphis 50 ... epeipeis 80 ..."
+            },
+            {
+              "refs": [
+                "l0048"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
+                "l0049"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
                 "l0050",
                 "l0051",
-                "l0052",
+                "l0052"
+              ],
+              "text": "20 ..."
+            },
+            {
+              "refs": [
                 "l0053",
                 "l0054",
                 "l0055",
                 "l0056",
                 "l0057",
                 "l0058",
-                "l0059",
+                "l0059"
+              ],
+              "text": "... ... to you ..."
+            },
+            {
+              "refs": [
                 "l0060",
-                "l0061",
-                "l0062",
-                "l0063",
-                "l0064",
-                "l0065",
-                "l0066",
-                "l0067",
-                "l0068",
-                "l0069",
+                "l0061"
+              ],
+              "text": "23rd. To ... machimoi 6."
+            },
+            {
+              "refs": [
+                "l0062"
+              ],
+              "text": "Of vegetables 10."
+            },
+            {
+              "refs": [
+                "l0063"
+              ],
+              "text": "Of vinegar 10."
+            },
+            {
+              "refs": [
+                "l0064"
+              ],
+              "text": "To Chaeremon 10."
+            },
+            {
+              "refs": [
+                "l0065"
+              ],
+              "text": "To Apollonius, secretary, 6."
+            },
+            {
+              "refs": [
+                "l0066"
+              ],
+              "text": "Total 66. Remainder 16 24."
+            },
+            {
+              "refs": [
+                "l0067"
+              ],
+              "text": "24 sheets of papyrus."
+            },
+            {
+              "refs": [
+                "l0068"
+              ],
+              "text": "20 loaves."
+            },
+            {
+              "refs": [
+                "l0069"
+              ],
+              "text": "1 artabas of bread."
+            },
+            {
+              "refs": [
                 "l0070",
                 "l0071",
-                "l0072",
+                "l0072"
+              ],
+              "text": "15 artabas of oil."
+            },
+            {
+              "refs": [
                 "l0073",
-                "l0074",
-                "l0075",
-                "l0076",
+                "l0074"
+              ],
+              "text": "To be paid ..."
+            },
+            {
+              "refs": [
+                "l0075"
+              ],
+              "text": "... 45 ..."
+            },
+            {
+              "refs": [
+                "l0076"
+              ],
+              "text": "1 artabas of oil. Total 250."
+            },
+            {
+              "refs": [
                 "l0077",
                 "l0078",
-                "l0079",
+                "l0079"
+              ],
+              "text": "Remainder 54. 29th. To Petesouchos, the secretary, by means of a payment ..."
+            },
+            {
+              "refs": [
                 "l0080",
                 "l0081",
-                "l0082",
+                "l0082"
+              ],
+              "text": "40 artabas of nitre. 40 artabas of bread. To Herakleides, machimos, for a cloak 100."
+            },
+            {
+              "refs": [
                 "l0083",
                 "l0084",
                 "l0085",
@@ -1137,17 +1237,52 @@
                 "l0088",
                 "l0089",
                 "l0090",
-                "l0091",
+                "l0091"
+              ],
+              "text": "To Akos, litos ... For the price of taxes about the achyrion for each month 600. For the land of Pachrates 10 ..."
+            },
+            {
+              "refs": [
                 "l0092",
-                "l0093",
-                "l0094",
+                "l0093"
+              ],
+              "text": "124. 5. 15 artabas of oil. ... 40 ... 54 ... To the same."
+            },
+            {
+              "refs": [
+                "l0094"
+              ],
+              "text": "20 artabas of oil. ... ... To Chaeremon."
+            },
+            {
+              "refs": [
                 "l0095",
-                "l0096",
+                "l0096"
+              ],
+              "text": "20 artabas of gifts."
+            },
+            {
+              "refs": [
                 "l0097",
-                "l0098",
+                "l0098"
+              ],
+              "text": "30 artabas of wine."
+            },
+            {
+              "refs": [
                 "l0099",
-                "l0100",
-                "l0101",
+                "l0100"
+              ],
+              "text": "10 artabas of vinegar. Total 50."
+            },
+            {
+              "refs": [
+                "l0101"
+              ],
+              "text": "Remainder 391."
+            },
+            {
+              "refs": [
                 "l0102",
                 "l0103",
                 "l0104",
@@ -1156,7 +1291,12 @@
                 "l0107",
                 "l0108",
                 "l0109",
-                "l0110",
+                "l0110"
+              ],
+              "text": "1st. To Petesouchos. For the price of a cloak 3. Total 250. Remainder 375. To the same. 20 artabas of oil. ... ..."
+            },
+            {
+              "refs": [
                 "l0111",
                 "l0112",
                 "l0113",
@@ -1164,7 +1304,12 @@
                 "l0115",
                 "l0116",
                 "l0117",
-                "l0118",
+                "l0118"
+              ],
+              "text": "For the completion of the price of a cloak ... of wool ... of wine to Herakleides ... of crowns ..."
+            },
+            {
+              "refs": [
                 "l0119",
                 "l0120",
                 "l0121",
@@ -1177,8 +1322,18 @@
                 "l0128",
                 "l0129",
                 "l0130",
-                "l0131",
-                "l0132",
+                "l0131"
+              ],
+              "text": "... on the same ... of corn ... of wool 50 ... of loaves 20 ... to Petesouchos 10 ... of oil 5 ... of rent 200 ... total 1,140 ..."
+            },
+            {
+              "refs": [
+                "l0132"
+              ],
+              "text": "... 32 ... ... 15 ..."
+            },
+            {
+              "refs": [
                 "l0133",
                 "l0134",
                 "l0135",
@@ -1188,8 +1343,18 @@
                 "l0139",
                 "l0140",
                 "l0141",
-                "l0142",
-                "l0143",
+                "l0142"
+              ],
+              "text": "I receive ... of Ptolemais on the 15th of Payni 1 talent 1 1/4 ... of oil 15 ..."
+            },
+            {
+              "refs": [
+                "l0143"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
                 "l0144",
                 "l0145",
                 "l0146",
@@ -1200,13 +1365,28 @@
                 "l0151",
                 "l0152",
                 "l0153",
-                "l0154",
+                "l0154"
+              ],
+              "text": "370 ... and interest ... from the strategus 350 ... and for the price of grass 100 ... to Petesouchion 100 ... of corn 1 ..."
+            },
+            {
+              "refs": [
                 "l0155",
                 "l0156",
                 "l0157",
                 "l0158",
-                "l0159",
-                "l0160",
+                "l0159"
+              ],
+              "text": "Total 3,650 ... remaining ... to the oil-seller ... and I have four ... of oil ... of grass ..."
+            },
+            {
+              "refs": [
+                "l0160"
+              ],
+              "text": "... of grass ..."
+            },
+            {
+              "refs": [
                 "l0161",
                 "l0162",
                 "l0163",
@@ -1214,10 +1394,20 @@
                 "l0165",
                 "l0166",
                 "l0167",
-                "l0168",
+                "l0168"
+              ],
+              "text": "... of silver 5 ... and of bronze 150 ... to the assistant 24 ... ..."
+            },
+            {
+              "refs": [
                 "l0169",
                 "l0170",
-                "l0171",
+                "l0171"
+              ],
+              "text": "49 1/6 ..."
+            },
+            {
+              "refs": [
                 "l0172",
                 "l0173",
                 "l0174",
@@ -1226,9 +1416,19 @@
                 "l0177",
                 "l0178",
                 "l0179",
-                "l0180",
+                "l0180"
+              ],
+              "text": "... water ... vinegar ... lees ..."
+            },
+            {
+              "refs": [
                 "l0181",
-                "l0182",
+                "l0182"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
                 "l0183",
                 "l0184",
                 "l0185",
@@ -1236,11 +1436,11 @@
                 "l0187",
                 "l0188"
               ],
-              "text": "23rd. To ... machimoi 6. Of vegetables 10. Of vinegar 10. To Chaeremon 10. To Apollonius, secretary, 6. Total 66. Remainder 16 24. 24 sheets of papyrus. 20 loaves. 1 artabas of bread. 15 artabas of oil. To be paid ... ... 45 ... 1 artabas of oil. Total 250. Remainder 54. 29th. To Petesouchos, the secretary, by means of a payment ... 40 artabas of nitre. 40 artabas of bread. To Herakleides, machimos, for a cloak 100. To Akos, litos ... For the price of taxes about the achyrion for each month 600. For the land of Pachrates 10 ... 124. 5. 15 artabas of oil. ... 40 ... 54 ... To the same. 20 artabas of oil. ... ... To Chaeremon. 20 artabas of gifts. 30 artabas of wine. 10 artabas of vinegar. Total 50. Remainder 391. 1st. To Petesouchos. For the price of a cloak 3. Total 250. Remainder 375. To the same. 20 artabas of oil. ... ..."
+              "text": "12th ... wine ... water ... lees ... wood ..."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 4,
             "total": 4
           }
         }
@@ -1259,7 +1459,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "1a893c7fe549d9415f9a4d049f3a17ec893ef16a775e9f4e6cfb5cd122718ba6",
+      "sha256": "818a5993892a356bdd803963f140d380fe4317a8fc607996834aa01cbd4c42cb",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

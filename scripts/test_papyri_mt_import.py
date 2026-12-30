@@ -53,8 +53,16 @@ def main() -> int:
         loop_chunk = multi["machine_chunks"][0]
         check("loop chunk shows display_text", loop_chunk["loop_flag"] and loop_chunk["text"] == imp.reader_english(loop["display_text"]))
         check("display English drops a leftover Translation credit", "Translation:" not in loop_chunk["text"])
-        check("loop chunk carries the cut note", loop_chunk["note"] == imp.LOOP_NOTE)
+        check("loop chunk keeps the cut flag in metadata", loop_chunk["note"] == imp.LOOP_NOTE and loop_chunk["loop_flag"])
+        check("reader English omits the cut note and chunk label", imp.LOOP_NOTE not in multi["english"] and LABEL not in multi["english"])
         check("loop chunk does not show raw english", loop["english"] not in json.dumps(multi["machine_chunks"]))
+        check("aligned fixture uses chunk_greek", multi["alignment"]["method"] == "chunk" and multi["alignment"]["chunks_anchored"] == 2)
+        check("short papyrus has one alignment group", short["alignment"]["groups"] == 1 and short["lines"][0]["align"] == 0)
+        # Chunk boundary: line 34 of tm:4175 is the first line of chunk 1.
+        line34 = next(ln for ln in multi["lines"] if ln["n"] == "34")
+        chunk0_aligns = {ln["align"] for ln in multi["lines"] if int(ln["n"]) <= 33}
+        check("chunk boundary stays a hard anchor", line34["align"] not in chunk0_aligns)
+        check("english segments cover the displayed translation", " ".join(s["text"] for s in multi["english_segments"]) == multi["english"])
         check("every chunk label is exact", all(c["label"] == LABEL for c in multi["machine_chunks"]))
         check("licence is CC BY 3.0", short["licence"] == "CC-BY-3.0" and "CC BY 3.0" in short["attribution"])
         check("papyri.info edition link uses ddb-hybrid", short["papyri_url"] == "https://papyri.info/ddbdp/upz;2;178")
@@ -74,6 +82,19 @@ def main() -> int:
         shutil.copy(FIX / "papyri_mt_sample.jsonl", shard / "batch_mt.jsonl")
         srcs, mts = imp.discover(shard)
         check("directory mode finds src and mt jsonl", len(srcs) == 1 and len(mts) == 1)
+        # Fallback when chunk_greek is absent.
+        bare = tmp / "bare"
+        bare.mkdir()
+        stripped = []
+        for line in (FIX / "papyri_mt_sample.jsonl").read_text().splitlines():
+            rec = json.loads(line)
+            rec.pop("chunk_greek", None)
+            stripped.append(rec)
+        (bare / "mt.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in stripped))
+        report2 = imp.import_corpus([FIX / "papyri_src_sample.jsonl"], [bare / "mt.jsonl"], bare / "out", validate=True)
+        fallback = json.loads((bare / "out" / "texts" / "tm-4175.json").read_text())
+        check("missing chunk_greek falls back", report2["written"] == 2 and fallback["alignment"]["method"] == "document-fallback")
+        check("fallback still aligns every Greek line", all(ln.get("align") is not None for ln in fallback["lines"]))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 

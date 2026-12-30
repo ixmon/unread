@@ -309,7 +309,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -322,27 +322,92 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "Year 2, Pharmouthi 15. Magdole, priestess and tenant, to the effect of the inspection."
+            },
+            {
+              "refs": [
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "The 1000000th part of the land of the temple of Souchouchus, the great god, great, according to the reckoning of the vineyard of the dry land, 120."
+            },
+            {
+              "refs": [
                 "l0004",
-                "l0005",
+                "l0005"
+              ],
+              "text": "Of which: Charition, son of Artemidorus, 5. Inspection, 2nd, 3000th part of the dry land, 5."
+            },
+            {
+              "refs": [
                 "l0006",
-                "l0007",
-                "l0008",
-                "l0009",
-                "l0010",
-                "l0011",
+                "l0007"
+              ],
+              "text": "Aniketos, son of Aristippus, 4."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "Inspection, 5th, 5000th part of the dry land, of which 2000 are olive-bearing, 3000 1/2 1/8 1/16, dry land 1/2 1/4 1/16, more than 1."
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "Ammonius, son of Taourinus, 15."
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "Inspection, 4th, 1000000th part of the vine-bearing land of Eubius, 1/2 1/4 1/16 1/32 1/64."
+            },
+            {
+              "refs": [
+                "l0011"
+              ],
+              "text": "Maron, son of Ischyrion, 15."
+            },
+            {
+              "refs": [
                 "l0012",
-                "l0013",
-                "l0014",
-                "l0015",
+                "l0013"
+              ],
+              "text": "Inspection, 4th, 5000th part of the dry land, 6000 1/2 1/8 1/16, of which 2000 are olive-bearing, 1/2 1/4 1/8 1/16, dry land 3000 1/2 1/8 1/16, another parcel of dry land leased for 8000 1/2 1/4 1/8, another parcel of dry land 1/2 1/8 1/16, total 15 1/2 1/4, more than 1/2 1/4."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "‘Hermophilus son of Theon, 15."
+            },
+            {
+              "refs": [
+                "l0015"
+              ],
+              "text": "2 1/28 artabae from the land belonging to Theon from 38 1/2 artabae of land, less 5."
+            },
+            {
+              "refs": [
                 "l0016",
-                "l0017",
+                "l0017"
+              ],
+              "text": "Petenephiges son of Petenephieus, 22."
+            },
+            {
+              "refs": [
                 "l0018",
                 "l0019",
                 "l0020",
-                "l0021",
+                "l0021"
+              ],
+              "text": "For inspection 5 1/28 artabae of land, 7 1/2 artabae of wheat, of which 3 1/2 artabae of land, 4 artabae of barley, 6 1/2 artabae of"
+            },
+            {
+              "refs": [
                 "l0022",
                 "l0023",
                 "l0024",
@@ -354,23 +419,63 @@
                 "l0030",
                 "l0031",
                 "l0032",
-                "l0033",
+                "l0033"
+              ],
+              "text": "Heraclides son of Heraclides, 15, of which 11 are olive trees, 3 1/2 1/4 1/4, 8 meadows, 3 1/4 choers, 4 1/2 1/8 1/16 1/32 1/64 arourae of land."
+            },
+            {
+              "refs": [
                 "l0034",
-                "l0035",
-                "l0036",
+                "l0035"
+              ],
+              "text": "Inspection of 2 1/3 1/17"
+            },
+            {
+              "refs": [
+                "l0036"
+              ],
+              "text": "The less sacred lands of the gods in the village:"
+            },
+            {
+              "refs": [
                 "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
+                "l0038"
+              ],
+              "text": "of the ibion of the food of Orsenouphis and his associates on the beach 1/3. Total."
+            },
+            {
+              "refs": [
+                "l0039"
+              ],
+              "text": "2nd inspection 3 bushels of embrochus, total."
+            },
+            {
+              "refs": [
+                "l0040"
+              ],
+              "text": "Orsenouphis, son of the god of the village, through Orsenouphis, son of Inaros, 10 bushels of wheat. 6th inspection 10 bushels of wheat, of which the seed is 2 1/2 bushels of wheat, 7 1/2 bushels of barley."
+            },
+            {
+              "refs": [
+                "l0041"
+              ],
+              "text": "Another ibion through Seny... and his associates 7 ... Total."
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "2nd inspection 4 bushels of wheat, 9 1/4 1/8 1/6, more than 2 1/4 1/8 1/16."
+            },
+            {
+              "refs": [
                 "l0043"
               ],
-              "text": "The less sacred lands of the gods in the village: ... of the ibion of the food of Orsenouphis and his associates on the beach ... 1/3. Total. 2nd inspection 3 bushels of embrochus, total. Orsenouphis, son of the god of the village, through Orsenouphis, son of Inaros, 10 bushels of wheat. 6th inspection 10 bushels of wheat, of which the seed is 2 1/2 bushels of wheat, 7 1/2 bushels of barley. Another ibion through Seny... and his associates 7 ... Total. 2nd inspection 4 bushels of wheat, 9 1/4 1/8 1/6, more than 2 1/4 1/8 1/16. Total 100 arourae of sacred lands, of which 80 are for vines, 20 for cereals."
+              "text": "Total 100 arourae of sacred lands, of which 80 are for vines, 20 for cereals."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 4,
             "total": 4
           }
         }
@@ -389,7 +494,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "bee1613385f984869cf07f90c6b6bd64a03be6d8734c49210177277f5634e9bc",
+      "sha256": "22f37ec19460525d6e073e2e98145eb2ea79a47b316ac834538e7b88aa086170",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

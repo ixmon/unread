@@ -1649,7 +1649,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -1668,22 +1668,42 @@
                 "l0004",
                 "l0005",
                 "l0006",
-                "l0007",
+                "l0007"
+              ],
+              "text": "Year 54, Hathyr 22, in the city of Zeus the Great, in the Herakleides division of the archisomatophylakes and the epistates of the Peri Thebae and the revenues of the nome, present Polemon, the archisomatophylakes, Herakleides, the same and gymnasiarch, Apollonios, son of Apollonios, and Hermogenes, the friends, Pankrates, the successors, Comanus, the prefects, Paniskos, son of Ammonios, the katoikoi, and others."
+            },
+            {
+              "refs": [
                 "l0008",
                 "l0009",
                 "l0010",
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "When Hermias, son of Ptolemaios, from the Ombitus, had come to the aid of the people of the place against the choachytae, and of Psenchons, and Panas, and Chonopren, and their brothers, the petition submitted was read to Hermias, his kinsman and strategos and nomarch, by the secretary of the epistates."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
-                "l0015",
+                "l0015"
+              ],
+              "text": "Hermia to her kinsman and strategus and nomarch from Hermias, son of Ptolemaios, of the successors of the royal palace and the prefect of the men."
+            },
+            {
+              "refs": [
                 "l0016",
                 "l0017",
                 "l0018",
                 "l0019",
                 "l0020",
                 "l0021",
-                "l0022",
+                "l0022"
+              ],
+              "text": "In the 53rd year, when Mecheir fell on Great Diospolis, I submitted a petition against Horos, son of Harseis, and Psenchonsis, son of Teephibis, Panas, son of Pechytis, Chonopreus, son of Harseis, and their brothers, who provide the services in the tombs, called choachytoi, through whom I had previously brought a complaint, that, although I have ancestral possessions in Diospolis, my ancestors"
+            },
+            {
+              "refs": [
                 "l0023",
                 "l0024",
                 "l0025",
@@ -1692,37 +1712,87 @@
                 "l0028",
                 "l0029",
                 "l0030",
-                "l0031",
+                "l0031"
+              ],
+              "text": "The defendants, who have a house in the Memnonian quarter, where they have the right to live, which right has been granted to them and their ancestors, but in the present crisis, having decided to have the house in another place, have come to one of my houses, which is situated in the southern and western part of Diospolis, from the northern part of the road leading to the river of the Great Goddess Hera, from the southern part leading to the Demetrium, where they have broken down the walls, and having used violence against me, have repaired the damaged parts and are living there, claiming unjustly."
+            },
+            {
+              "refs": [
                 "l0032",
                 "l0033",
                 "l0034",
                 "l0035",
-                "l0036",
+                "l0036"
+              ],
+              "text": "Therefore, in the same year, I made an application to the money-changers in the Thebaid, to the vessel which they had proposed in Diospolis, of which Dionysius was the introducer, to have them put in a position against Lobaitis, so that they might not be able to make any excuse."
+            },
+            {
+              "refs": [
                 "l0037",
                 "l0038",
                 "l0039",
                 "l0040",
-                "l0041",
+                "l0041"
+              ],
+              "text": "And when I had been put in a position against her in the month of Pachon of the aforesaid year, she, perceiving that she had nothing certain, because she had not received any of the rents, nor had any of her ancestors received any, she agreed with me, in accordance with which agreement she was to be bound not to make any claim to the house either before or now."
+            },
+            {
+              "refs": [
                 "l0042",
-                "l0043",
+                "l0043"
+              ],
+              "text": "When they had done this, the accused, having no right to do so, went back to Memnonia."
+            },
+            {
+              "refs": [
                 "l0044",
-                "l0045",
-                "l0046",
+                "l0045"
+              ],
+              "text": "I, however, after being exhausted for a sufficient number of days, was forced to break up the assembly, since the people would not come to my hands."
+            },
+            {
+              "refs": [
+                "l0046"
+              ],
+              "text": "And after this, although I often went to Diospolis, they would not leave."
+            },
+            {
+              "refs": [
                 "l0047",
                 "l0048",
                 "l0049",
                 "l0050",
-                "l0051",
+                "l0051"
+              ],
+              "text": "And not being satisfied with living in my house, they even happen to be burying the dead there, not taking into account the punishment that will follow them, and this, although it is the road of Hera and Demeter, the greatest of the gods, to whom it is not lawful to bring dead bodies and those who minister to them."
+            },
+            {
+              "refs": [
                 "l0052",
                 "l0053",
                 "l0054",
                 "l0055",
                 "l0056",
-                "l0057",
+                "l0057"
+              ],
+              "text": "And although Aineus, the former strategus, had written to Ptolemaios, the then epistatês of the nation, to transfer them to the Memnonia, as he had done before, from which Tatases, the royal physician, had brought him a letter from the king, and although Diasthenes, the former strategus, had written to transfer them, I shall produce copies of these letters as evidence."
+            },
+            {
+              "refs": [
                 "l0058",
-                "l0059",
+                "l0059"
+              ],
+              "text": "And although, through the orders of Demetrius, they were to come to the tribunal until our business was finished, they did not come."
+            },
+            {
+              "refs": [
                 "l0060",
-                "l0061",
+                "l0061"
+              ],
+              "text": "And when Demetrius was absent, I thought it right that the memorandum should be drawn up for you concerning them, which has been sent to you."
+            },
+            {
+              "refs": [
                 "l0062",
                 "l0063",
                 "l0064",
@@ -1731,21 +1801,51 @@
                 "l0067",
                 "l0068",
                 "l0069",
-                "l0070",
+                "l0070"
+              ],
+              "text": "And when you wrote to Ptolemaios, the then epistatous, to send them away, so that the matter between us might be settled and they not be sent away, and in the month of Pauni of the same year you came to Diospolis with Demetrios for the crossing of the greatest god Ammon, and you gave me the aforesaid memorandum according to the aforesaid instructions and ordered them to come to the tribunal, they, being fugitives, did not come, and in accordance with necessity I made the return journey with you to the places."
+            },
+            {
+              "refs": [
                 "l0071",
-                "l0072",
+                "l0072"
+              ],
+              "text": "Therefore I ask you, looking at the disaster that has befallen me at the hands of impious men, but if it seems good to you,"
+            },
+            {
+              "refs": [
                 "l0073",
                 "l0074",
                 "l0075",
                 "l0076",
                 "l0077",
                 "l0078",
-                "l0079",
-                "l0080",
-                "l0081",
+                "l0079"
+              ],
+              "text": "To Herakleides at Perithemba, with instructions to send the persons liable to the poll-tax to examine the matter, in order that, if I show that it is so, they may be compelled to vacate the house, and that the dead bodies, having been declared to be those of the plaintiffs, may be sent to you, that you may inflict on them the appropriate punishment. If this is done, I shall be entitled to my rights. Farewell."
+            },
+            {
+              "refs": [
+                "l0080"
+              ],
+              "text": "(Addressed) To Herakleides."
+            },
+            {
+              "refs": [
+                "l0081"
+              ],
+              "text": "The 54th year, Phaophi 21."
+            },
+            {
+              "refs": [
                 "l0082",
                 "l0083",
-                "l0084",
+                "l0084"
+              ],
+              "text": "This being the case, and the plaintiffs having been adjudged, concerning Hermias son of Philocles, and concerning Horus son of Deinon, the evidence being produced from the things which they had left behind them."
+            },
+            {
+              "refs": [
                 "l0085",
                 "l0086",
                 "l0087",
@@ -1756,18 +1856,33 @@
                 "l0092",
                 "l0093",
                 "l0094",
-                "l0095",
+                "l0095"
+              ],
+              "text": "and that Philocles, having read the memorandum, and having also read the copy of the petition which was annexed to the petition, said that he had deposited the petition in the aforesaid vessel by the money-changers who had been appointed to Dio’s city, Megalopolis, whom Dionysius had introduced, and that Lobais, daughter of Herieus, had consented to the sale of the house with him, by which consent she said that she had deposited the petition, and that she had not previously or now made any claim to the house, in order that the opponents might be placed in an unanswerable position, since they had no right to oppose."
+            },
+            {
+              "refs": [
                 "l0096",
                 "l0097",
                 "l0098",
                 "l0099",
                 "l0100",
                 "l0101",
-                "l0102",
+                "l0102"
+              ],
+              "text": "and likewise the referral of the royal scribe, in which he said that a trial had been instituted against the money-changers by him against Harmas, son of Nechthomethes, priests from Diospolis of the deme of Ammon, concerning 20 arouras of land producing wheat, of which he declared that he had sold to Harmas, contrary to the law, the 10 arouras which belonged to his ancestors, and that Apollonius, son of Damon, had inherited the case on behalf of Harmas."
+            },
+            {
+              "refs": [
                 "l0103",
                 "l0104",
                 "l0105",
-                "l0106",
+                "l0106"
+              ],
+              "text": "And when the referral of the royal scribe was made against the money-changers, on the basis of the petition presented by the topogrammateus and the comogrammateus concerning the registration of the land in the name of Hermon, son of Herminus, Harmas's grandfather,"
+            },
+            {
+              "refs": [
                 "l0107",
                 "l0108",
                 "l0109",
@@ -1779,7 +1894,12 @@
                 "l0115",
                 "l0116",
                 "l0117",
-                "l0118",
+                "l0118"
+              ],
+              "text": "that Apollonius had made a declaration of relinquishment of his right to the land, saying that this declaration was a strong proof in the case which he was bringing against the Horion party concerning the house, and that it was a copy of a proclamation that agreements not registered in the Egyptian land register are invalid, and that he said that the written agreements which the Horion party had produced concerning the house should not be used, and that according to the law of the land, if a written agreement is brought before the court without a seal, it should not be used, and if a false written agreement is brought, it should be annulled, and that there was a legal provision that if a written agreement is brought before the court without a seal, it should not be used, and if a false written agreement is brought, it should be annulled."
+            },
+            {
+              "refs": [
                 "l0119",
                 "l0120",
                 "l0121",
@@ -1790,9 +1910,19 @@
                 "l0126",
                 "l0127",
                 "l0128",
-                "l0129",
+                "l0129"
+              ],
+              "text": "and other acts of Hermias, his kinsman and strategus and nomarch, to whom the letter written by Diasthenes, the strategus, had been sent, and who had been instructed by it and by the letter sent to him by the priests of Ammon and by the report of Pamonthes, who had been topogrammateus, and by the letter of Aeneus, the strategus, concerning the transfer of the tarichoi from Diospolis to the Memnonia, saying that he had received a certain lordship from them, and a command concerning the fixed times, to which he had been instructed not to be in violation of the command of the former strategus,"
+            },
+            {
+              "refs": [
                 "l0130",
-                "l0131",
+                "l0131"
+              ],
+              "text": "and from the aforesaid and the foregoing I have read the depositions, I demanded that the opposers be evicted and that the house be delivered to me."
+            },
+            {
+              "refs": [
                 "l0132",
                 "l0133",
                 "l0134",
@@ -1801,7 +1931,12 @@
                 "l0137",
                 "l0138",
                 "l0139",
-                "l0140",
+                "l0140"
+              ],
+              "text": "Deinon, who was present at the hearing, took up the argument and brought forward Hermias, saying that the opposers had falsely accused the Horos, and that he had been subjected to every kind of calumny and vexation, and to no slight injury, and that he had no just cause to oppose it, and that the house belonged to them, and that the copies of the contracts of the Egyptians, which were translated into Greek, were in accordance with the original, one of which was made in the 28th year, Pachon, in the time of Philometor, in which the father of one of the persons accused, Psenchonsis and Chonopreus, Teephibis,"
+            },
+            {
+              "refs": [
                 "l0141",
                 "l0142",
                 "l0143",
@@ -1811,18 +1946,33 @@
                 "l0147",
                 "l0148",
                 "l0149",
-                "l0150",
+                "l0150"
+              ],
+              "text": "Hel[ecios] and Lobaitos and Tbai[ai]tos and Senerieus and Herieus and Senosorphibios and Sisoitos also called Herieus, seven in number, have received from the said Hel[ecios] and Lobaitos and Tbai[ai]tos and Senerieus and Herieus and Senosorphibios and Sisoitos also called Herieus, seven and a half cubits of building space from the southern part of the bare places belonging to them, ten cubits in total, and another, in which the father of the said Nehous and Hasos and another Nehous and the sister of the said Nehous, Nehouthis, Hasos, has received from the said Hel[ecios] and Lobaitos and Tbai[ai]tos and Senerieus and Herieus and Senosorphibios and Sisoitos also called Herieus, two and a half cubits in the same year and month, and another, which was made in the 35th year of the same king, in which the father of the others, Panatos and Patous and Pasemis and Harpchemis and Senamounis,"
+            },
+            {
+              "refs": [
                 "l0151",
                 "l0152",
                 "l0153",
-                "l0154",
+                "l0154"
+              ],
+              "text": "Pechutes from Ammonius and Zbendetis, the quarter of the same house, three cubits and a third, of which the taxes have been paid into the treasury of the city, and that they have been owners of it without any dispute for thirty-seven years."
+            },
+            {
+              "refs": [
                 "l0155",
                 "l0156",
                 "l0157",
                 "l0158",
                 "l0159",
                 "l0160",
-                "l0161",
+                "l0161"
+              ],
+              "text": "He also produced parts of the edicts of the benevolent emperor concerning those who have been owners of property and are unable to produce the contracts, that they may be allowed to keep it. He came forward and presented the claims of his opponent, and when the aforesaid petition had been read, he said that his opponent had complained to the emperor about his father, who had come from Diospolis to Alexandria."
+            },
+            {
+              "refs": [
                 "l0162",
                 "l0163",
                 "l0164",
@@ -1832,7 +1982,12 @@
                 "l0168",
                 "l0169",
                 "l0170",
-                "l0171",
+                "l0171"
+              ],
+              "text": "and he said that, reckoning the years, from the Epiphanius 24 years, from Philometor 35 years, and from the year 25 to the year 54 of the God Euergetus 29 years, the total is 88 years, so that, in accordance with his own confession, he is clearly testifying that he has never come down to Diospolis to his father or to himself, nor has he left any claim whatsoever about the house for all these years, and that no possession or ownership of any kind has come to him, nor to his father,"
+            },
+            {
+              "refs": [
                 "l0172",
                 "l0173",
                 "l0174",
@@ -1843,7 +1998,12 @@
                 "l0179",
                 "l0180",
                 "l0181",
-                "l0182",
+                "l0182"
+              ],
+              "text": "and that the contract was made in a bad and wicked manner and for the sake of fraud. And since the nine who have sold the house and those who are living in the house and are in possession of it, it is necessary that the petition be presented against them first, so that they either, having first paid the amount to the sellers, they themselves and having won the case against Hermias, will remove him from the dispute against them, or else they will deliver the house to the guarantors and will make the terms of the guarantee known, when the decision has been made public to each of them and they have been summoned,"
+            },
+            {
+              "refs": [
                 "l0183",
                 "l0184",
                 "l0185",
@@ -1851,19 +2011,49 @@
                 "l0187",
                 "l0188",
                 "l0189",
-                "l0190",
+                "l0190"
+              ],
+              "text": "If, then, he really thought that he was proceeding in accordance with the law, and that he was bringing the claim of the right of way in accordance with the law, and not acting through a hidden arrangement of bad management, and if his opponents were ignorant of this, he should have made a joint agreement with Lobais, since she no longer had the right to make a sale of her share of the house, which was seven cubits and a half and one cubit in height, according to the one of the above mentioned contracts."
+            },
+            {
+              "refs": [
                 "l0191",
-                "l0192",
+                "l0192"
+              ],
+              "text": "And he should have proved that it was as I have stated, by taking from the property of Hermias, about which he said that there had been a separate division,"
+            },
+            {
+              "refs": [
                 "l0193",
-                "l0194",
+                "l0194"
+              ],
+              "text": "To Harmas and Apollonius, he said that he had previously brought an action about the sale of the land by Apollonius to Harmas, from which he claimed to be the owner."
+            },
+            {
+              "refs": [
                 "l0195",
-                "l0196",
+                "l0196"
+              ],
+              "text": "He said that the summons had been issued against the party who had sold, Apollonius, and not against the party who had bought and was in possession, Harmas."
+            },
+            {
+              "refs": [
                 "l0197",
                 "l0198",
                 "l0199",
-                "l0200",
+                "l0200"
+              ],
+              "text": "Harmas had paid the party who had sold, Apollonius, and had handed over the decision, and he had also given his consent to the decision which had been made previously between Harmas and Hermias, in favour of Harmas, the party who had bought and was in possession."
+            },
+            {
+              "refs": [
                 "l0201",
-                "l0202",
+                "l0202"
+              ],
+              "text": "Therefore, he said that he had no claim against the sale to Lobais, and that the question of the time limit did not apply to this."
+            },
+            {
+              "refs": [
                 "l0203",
                 "l0204",
                 "l0205",
@@ -1873,7 +2063,12 @@
                 "l0209",
                 "l0210",
                 "l0211",
-                "l0212",
+                "l0212"
+              ],
+              "text": "that he acknowledged through the same declaration that Lobais with her brothers had given the house to Horos and his brothers, and that he had received the share of the declaration and had made a contract on the basis of it, and that he had the same defence as to the matters which were left out of the contract by the laws of the land concerning the binding of contracts, pointing out that even if they were to decide on the basis of the laws which were left out, it was necessary for him to prove that he is the son of Ptolemaios and of the woman whom he says is his mother, and that his parents are the ones whom he produces as his relatives, before he is heard in general."
+            },
+            {
+              "refs": [
                 "l0213",
                 "l0214",
                 "l0215",
@@ -1883,7 +2078,12 @@
                 "l0219",
                 "l0220",
                 "l0221",
-                "l0222",
+                "l0222"
+              ],
+              "text": "and after these proofs he shall ask for the proofs concerning the house, and in the same manner and according to the laws of the state and the decrees he shall make the same proofs and shall arrange the first fruits of the inheritance and register it or pay him ten thousand drachmas and whatever he may make of the administration, and that they shall be invalid and not be valid for the claims of the deceased, and further that the greatest kings have annulled all those who are under the empire and are liable to all the claims until Thoth 19 of the 53rd year and that the aforesaid contracts are irrevocable and that the possession and ownership of the house is secure for those who are in charge of it."
+            },
+            {
+              "refs": [
                 "l0223",
                 "l0224",
                 "l0225",
@@ -1894,26 +2094,51 @@
                 "l0230",
                 "l0231",
                 "l0232",
-                "l0233",
+                "l0233"
+              ],
+              "text": "Horon, from the same humane ordinances and also according to the aforesaid ordinances of themselves and their ancestors concerning the things which they have acquired, even if anyone should bring them contracts, not that the possessions should be brought and the right of the ordinances and humanity should be opposed, but the adversary should not have any proof. Concerning the aforesaid ordinances of the deadlines, he said that if anyone should consent to the coming and attempting to make contracts with strangers, it should not be allowed for more than one year or two or three years, and this should not be allowed in full to all, but only to those who have a just right, and that it should not be allowed to be consented to for all time,"
+            },
+            {
+              "refs": [
                 "l0234",
                 "l0235",
                 "l0236",
-                "l0237",
+                "l0237"
+              ],
+              "text": "The father of Hermias is still alive, and Hermias himself has already reached old age and is very old, and neither of them has had any property in Diospolis at all, so that they have no right to any land at all, and he has produced no proof at all."
+            },
+            {
+              "refs": [
                 "l0238",
                 "l0239",
                 "l0240",
                 "l0241",
-                "l0242",
+                "l0242"
+              ],
+              "text": "He also produced a written statement, saying that he had been born in the 51st year, Pauni 8, in which he said that Hermias had been adjudged in favour of Ptolemaios, the epistatês before us, and that the decision had been handed down to them, and that they should not be concerned about the time, but should let them have the land."
+            },
+            {
+              "refs": [
                 "l0243",
                 "l0244",
                 "l0245",
                 "l0246",
                 "l0247",
-                "l0248",
+                "l0248"
+              ],
+              "text": "And when he came to the matter about which Hermias had said that he was going to bring an action against Harmain and Apollonius, he brought forward the plea that the matter which he was introducing was not his own, and that he should not be required to bring another action in the same case, transferring the matter which had been brought before him against others in dispute about nothing, and that it had no connection whatever with the present action which he was bringing against those who were concerned about the question of the house."
+            },
+            {
+              "refs": [
                 "l0249",
                 "l0250",
                 "l0251",
-                "l0252",
+                "l0252"
+              ],
+              "text": "And in the same way, about the matters which were in dispute concerning the money transactions about the transfer of the tarichetoi from the place to the Mmenonia, he said that there was a great difference between these and the money transactions, and that they were much more easily understood by him."
+            },
+            {
+              "refs": [
                 "l0253",
                 "l0254",
                 "l0255",
@@ -1923,7 +2148,12 @@
                 "l0259",
                 "l0260",
                 "l0261",
-                "l0262",
+                "l0262"
+              ],
+              "text": "and that he is in a position to accuse and denounce them, and that he thinks that he can easily confound his opponents, for that they are not tarichetai, but choachytae, and that they do not perform the same work, but that the work of these men is different, and further that they transfer themselves on the days appointed by the laws of the demos and the named days, and spread dust on the road of Ammon and through the temple and into the Heraeum, and that they perform the same work when they go to the annual festivals of Ammon, and when they cross over to the Memnonia, he leads the way for the festival, and performs the customary services for them."
+            },
+            {
+              "refs": [
                 "l0263",
                 "l0264",
                 "l0265",
@@ -1934,20 +2164,35 @@
                 "l0270",
                 "l0271",
                 "l0272",
-                "l0273",
+                "l0273"
+              ],
+              "text": "But if any one should be so foolish as to attempt to remove the tarichetai, he shall have no power, nor shall Hermias touch any of them, whether he be an inhabitant or not. But if any one of them shall be found to be in possession of his own property, either by selling it or by transferring it to others and receiving the price, and if Hermias shall be found to be meddling with things which do not belong to the present trial, and not to be in possession of the property, but to be using all his efforts to obtain the power which belongs to the strategus, so that it is clear that he has no proof whatever, and that he has been brought forward in a false light,"
+            },
+            {
+              "refs": [
                 "l0274",
                 "l0275",
                 "l0276",
                 "l0277",
                 "l0278",
-                "l0279",
+                "l0279"
+              ],
+              "text": "and that the transactions with Harmain and Apollonius and the others are of great importance to him, and that if he thought that he had any just claim, he would by all means persuade the judge and not have the aforementioned transactions declared valid, so that he would never be forced to submit another contract which would not be of any importance to him."
+            },
+            {
+              "refs": [
                 "l0280",
                 "l0281",
                 "l0282",
                 "l0283",
                 "l0284",
                 "l0285",
-                "l0286",
+                "l0286"
+              ],
+              "text": "Such is the argument of Hermias and the other plaintiffs, and that no claim or other transaction of his, either ancestral or not, is being brought forward as the disputed house is being submitted, and that he declares that the house is his by word and by reason, and that the party of Horos submits"
+            },
+            {
+              "refs": [
                 "l0287",
                 "l0288",
                 "l0289",
@@ -1961,7 +2206,12 @@
                 "l0297",
                 "l0298",
                 "l0299",
-                "l0300",
+                "l0300"
+              ],
+              "text": "having been given as their predecessors had sold to Hel[ecios and] Lobaitos and the other aforementioned nine, the house mentioned above according to the Egyptian contract, of which the appropriate taxes have been paid into the treasury of the circle, and having shown that from the times of the contracts their parents had the right to the house for as long as they lived, and after their death they had occupied it themselves up to the present time without any dispute, and having made no claim to the house for all these years, and having submitted the part of the petition which was published in the 26th year about the sale of the house, and having submitted the petition of Ptolemaios, the epistatês before us,"
+            },
+            {
+              "refs": [
                 "l0301",
                 "l0302",
                 "l0303",
@@ -1974,11 +2224,11 @@
                 "l0310",
                 "l0311"
               ],
-              "text": "Hermia to her kinsman and strategus and nomarch from Hermias, son of Ptolemaios, of the successors of the royal palace and the prefect of the men. In the 53rd year, when Mecheir fell on Great Diospolis, I submitted a petition against Horos, son of Harseis, and Psenchonsis, son of Teephibis, Panas, son of Pechytis, Chonopreus, son of Harseis, and their brothers, who provide the services in the tombs, called choachytoi, through whom I had previously brought a complaint, that, although I have ancestral possessions in Diospolis, my ancestors"
+              "text": "and that Hermias has not made any claim, they have been ordered not to oppose him, and they themselves, in accordance with the written contracts which they have made and with the orders of the kings concerning the rights of possession, because no letter has been added to the contracts, we have said to Hermias that he is not to be forced in, and to those who are in the area that they have the right of possession, as they have had from the beginning."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 29,
             "total": 29
           }
         }
@@ -1997,7 +2247,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "e1a0ac83b651ad3a828adad7a44aa7d641f21f4ddd8b8bf7c3078e2c1371df0d",
+      "sha256": "afc8ece22b58a776d8f9c8414034535aa3e55ccf4dac9826c409b866d3fc820a",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

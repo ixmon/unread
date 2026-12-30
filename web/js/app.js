@@ -1632,9 +1632,9 @@ function renderReader() {
     pending.classList.toggle("failed", !!p.failed);
     $("#reader-pending-title span:last-child").textContent = p.failed
       ? `Couldn't load ${p.id}`
-      : `Loading tablet ${p.id}…`;
+      : `${/^tm:/i.test(p.id) ? "Loading papyrus" : "Loading tablet"} ${p.id}…`;
     $("#reader-pending-msg").textContent = p.failed
-      ? "The tablet may not exist, or the server didn't respond. Check the ID, or try again."
+      ? `${/^tm:/i.test(p.id) ? "The papyrus" : "The tablet"} may not exist, or the server didn't respond. Check the ID, or try again.`
       : "";
     $("#reader-pending-actions").hidden = !p.failed;
     return;
@@ -1698,22 +1698,12 @@ function renderReader() {
   }
 
   const greekOpen = isGreekText(text);
-  const atfChip = document.querySelector('.pchip[data-panel="atf"] .pchip-name');
-  const cuChip = document.querySelector('.pchip[data-panel="cuneiform"] .pchip-name');
-  const atfHead = $("#col-atf .col-head span");
-  const cuHead = $("#col-cuneiform .cu-head > span");
-  if (atfChip) atfChip.textContent = greekOpen ? "Greek" : "ATF";
-  if (cuChip) cuChip.textContent = greekOpen ? "Greek" : "Cuneiform";
-  if (atfHead) atfHead.textContent = greekOpen ? "Greek" : "ATF";
-  if (cuHead) cuHead.textContent = greekOpen ? "Greek" : "Cuneiform";
-  const fontCog = $("#btn-font-cog");
-  if (fontCog) fontCog.hidden = greekOpen;
-  const fontName = $("#cu-font-name");
-  if (fontName) fontName.hidden = greekOpen;
 
-  // Panel visibility
+  // Panel visibility. Greek records show one source column; the ATF column would repeat it.
   const panels = state.readerPanels;
-  const n = [panels.english, panels.atf, panels.cuneiform, panels.meta].filter(Boolean).length;
+  const showAtf = !greekOpen && panels.atf;
+  const showSource = greekOpen ? (panels.cuneiform || panels.atf) : panels.cuneiform;
+  const n = [panels.english, showAtf, showSource, panels.meta].filter(Boolean).length;
   const body = $("#reader-body");
   body.classList.remove("cols-2", "cols-3", "cols-4");
   if (n === 2) body.classList.add("cols-2");
@@ -1724,7 +1714,7 @@ function renderReader() {
   const aligned = isAlignedText(text) && (panels.english || panels.atf);
   $("#col-lines").style.display = aligned ? "flex" : "none";
   $("#col-english").style.display = !aligned && panels.english ? "flex" : "none";
-  $("#col-atf").style.display = !aligned && panels.atf ? "flex" : "none";
+  $("#col-atf").style.display = !aligned && showAtf ? "flex" : "none";
   body.classList.toggle("custom-cols", aligned);
   if (aligned) {
     const k = panels.english ? visibleTrCols(text).length : 0;
@@ -1734,12 +1724,13 @@ function renderReader() {
     if (panels.meta) w.push("minmax(0,0.9fr)");
     body.style.setProperty("--reader-cols", w.join(" "));
   }
-  $("#col-cuneiform").style.display = panels.cuneiform ? "flex" : "none";
+  $("#col-cuneiform").style.display = showSource ? "flex" : "none";
   $("#col-meta").style.display = panels.meta ? "flex" : "none";
 
   renderEnglishCol(text); // aligned API tablets: renders the lines column instead
   renderTrSlides(text);
   renderReaderChips(text);
+  syncReaderChrome(text);
   if (!aligned) renderAtfCol(text);
   renderCuneiformCol(text);
   if (panels.meta) {
@@ -1867,9 +1858,20 @@ function renderMetaCol(text) {
         ${metaRow("Publication history", text.publication_history)}
         ${metaRow("Publication date", text.publication_date)}
         ${metaRow("Author (edition)", text.author)}
-        ${metaRow("ATF source", text.atf_source)}
-        ${metaRow("Translation source (CDLI)", text.translation_source)}
+        ${isGreekText(text) ? "" : metaRow("ATF source", text.atf_source)}
+        ${isGreekText(text) ? "" : metaRow("Translation source (CDLI)", text.translation_source)}
       </dl>
+
+      ${isGreekText(text) ? `<h3>Credits</h3>
+      <dl class="meta-dl">
+        ${metaRow("Attribution", text.attribution)}
+        ${metaRow("Licence", text.licence === "CC-BY-3.0" ? "CC BY 3.0" : text.licence)}
+        ${metaRow("papyri.info", text.papyri_url ? `<a href="${escapeAttr(text.papyri_url)}" target="_blank" rel="noopener">${escapeHtml(text.papyri_url)}</a>` : null, { html: true })}
+        ${metaRow("TM", text.tm_url ? `<a href="${escapeAttr(text.tm_url)}" target="_blank" rel="noopener">TM ${escapeHtml(text.tm_id || "")}</a>` : null, { html: true })}
+        ${metaRow("Machine draft", text.machine_label || (text.translation_meta && text.translation_meta.label))}
+        ${metaRow("Model", text.translation_meta && text.translation_meta.model)}
+        ${metaRow("Use", text.eval_excluded || text.not_for_training ? "Eval-excluded; not for training" : null)}
+      </dl>` : ""}
 
       <h3>This reader</h3>
       <dl class="meta-dl">
@@ -1877,8 +1879,8 @@ function renderMetaCol(text) {
         ${metaRow("Open English?", text.open_english ? "Yes (known digital project)" : "No open English found")}
         ${metaRow("Print edition likely?", text.print_edition_likely ? "Yes" : "No / unknown")}
         ${metaRow("Font face", fontDescription())}
-        ${metaRow("ATF content lines", text.content_lines)}
-        ${metaRow("ATF chars (approx.)", text.chars)}
+        ${metaRow(isGreekText(text) ? "Greek lines" : "ATF content lines", text.content_lines)}
+        ${metaRow(isGreekText(text) ? "Greek chars (approx.)" : "ATF chars (approx.)", text.chars)}
         ${metaRow(
           "English lines",
           Array.isArray(text.english) ? `${text.english.length}${text.content_lines ? ` / ${text.content_lines}` : ""}` : text.english ? "prose" : "none"
@@ -2036,15 +2038,9 @@ function renderEnglishCol(text) {
     return;
   }
 
-  if (Array.isArray(text.machine_chunks) && text.machine_chunks.length && window.UnreadGreekCorpus) {
-    const chunks = text.machine_chunks.map((ch) => UnreadGreekCorpus.chunkHtml(ch, escapeHtml)).join("");
-    const missing = text.chunks_missing
-      ? `<p class="greek-loop-note">${text.chunks_missing} machine-draft chunk(s) were not in this import.</p>`
-      : "";
-    const attrib = text.attribution
-      ? `<p class="greek-attrib">${escapeHtml(text.attribution)}${text.papyri_url ? ` · <a href="${escapeAttr(text.papyri_url)}" target="_blank" rel="noopener">papyri.info</a>` : ""}${text.tm_url ? ` · <a href="${escapeAttr(text.tm_url)}" target="_blank" rel="noopener">TM ${escapeHtml(text.tm_id || "")}</a>` : ""}</p>`
-      : "";
-    body.innerHTML = `<div class="english-prose greek-text">${chunks}${missing}${attrib}</div>`;
+  if (isGreekText(text) && window.UnreadGreekCorpus && (text.english_segments || text.english || text.machine_chunks)) {
+    body.innerHTML = UnreadGreekCorpus.englishHtml(text, escapeHtml) || `<div class="english-prose"><p class="en-text"></p></div>`;
+    bindLineHover(body);
     return;
   }
 
@@ -2254,6 +2250,9 @@ function renderAtfCol(text) {
 }
 
 function fontDescription() {
+  if (isGreekText(state.currentText)) {
+    return "Noto Serif (polytonic Greek subset), by The Noto Project Authors";
+  }
   const f = FontMap.info(state.font);
   if (!f) return state.font || null;
   const auto = FontMap.info(state.fontAuto);
@@ -2270,9 +2269,53 @@ function fontAbbr(name) {
   const w = String(name || "").replace(/[()]/g, " ").split(/[\s_-]+/).filter(Boolean);
   return w.length > 1 ? w.map((x) => x[0]).join("").toUpperCase().slice(0, 4) : String(name || "").slice(0, 4);
 }
+function syncReaderChrome(text) {
+  const greek = isGreekText(text);
+  const content = (text.lines || []).filter((l) => l.type === "line");
+  const atfChip = document.querySelector('.pchip[data-panel="atf"]');
+  const cuChip = document.querySelector('.pchip[data-panel="cuneiform"]');
+  if (atfChip) {
+    atfChip.hidden = greek;
+    const name = atfChip.querySelector(".pchip-name");
+    const sub = atfChip.querySelector(".pchip-sub");
+    if (name) name.textContent = "ATF";
+    if (sub && !greek) sub.textContent = content.length ? "transliteration" : text.atf ? "withheld" : "none";
+  }
+  if (cuChip) {
+    const name = cuChip.querySelector(".pchip-name");
+    const sub = cuChip.querySelector(".pchip-sub");
+    if (name) name.textContent = greek ? "Greek" : "Cuneiform";
+    if (sub) sub.textContent = greek ? (content.length ? "text" : "none") : content.length ? "Unicode" : "none";
+  }
+  const atfHead = $("#col-atf .col-head");
+  if (atfHead && atfHead.children[0]) atfHead.children[0].textContent = "ATF";
+  if (atfHead && atfHead.children[1]) atfHead.children[1].textContent = "transliteration";
+  const cuHead = $("#col-cuneiform .cu-head > span");
+  if (cuHead) cuHead.textContent = greek ? "Greek" : "Cuneiform";
+  const fontCog = $("#btn-font-cog");
+  if (fontCog) {
+    fontCog.hidden = false;
+    fontCog.setAttribute("aria-label", greek ? "Choose Greek font" : "Choose cuneiform font");
+    fontCog.title = greek ? "Greek font" : "Cuneiform font";
+  }
+  const fontName = $("#cu-font-name");
+  if (fontName) fontName.hidden = false;
+  if (!document.body.dataset.readerTitle) document.body.dataset.readerTitle = document.title;
+  document.title = greek
+    ? `${text.designation || text.id} · Greek papyrus · Unread Atlas`
+    : document.body.dataset.readerTitle;
+  updateFontLabel();
+}
+
 function updateFontLabel() {
   const host = $("#cu-font-name");
   if (!host) return;
+  if (isGreekText(state.currentText)) {
+    host.querySelector(".cu-font-full").textContent = "Noto Serif";
+    host.querySelector(".cu-font-abbr").textContent = "NS";
+    host.title = "Font: Noto Serif, polytonic Greek";
+    return;
+  }
   const ov = FontMap.override();
   const f = FontMap.info(state.font) || {};
   const fam = f.family || state.font || "";
@@ -2282,6 +2325,10 @@ function updateFontLabel() {
   host.title = ov ? `Font: ${fam}${f.label ? ` (${f.label})` : ""}` : `Font: automatic by period — ${fam}`;
 }
 function applyFontChoice(id) {
+  if (isGreekText(state.currentText)) {
+    updateFontLabel();
+    return;
+  }
   FontMap.setOverride(id); // session only, as before
   state.font = id || state.fontAuto || "NotoSansCuneiform";
   updateFontLabel();
@@ -2299,6 +2346,23 @@ function closeFontModal() {
 }
 function openFontModal() {
   closeFontModal();
+  if (isGreekText(state.currentText)) {
+    const m = document.createElement("div");
+    m.id = "font-modal";
+    m.className = "font-modal-backdrop";
+    m.innerHTML = `<div class="font-modal" role="dialog" aria-modal="true" aria-labelledby="font-modal-h">
+      <div class="font-modal-head"><h3 id="font-modal-h">Greek font</h3><button type="button" class="font-modal-x" aria-label="Close">✕</button></div>
+      <div class="font-modal-body" role="radiogroup" aria-labelledby="font-modal-h">
+        <label class="font-opt"><input type="radio" name="ua-font" value="noto-serif" checked><span class="font-opt-name">Noto Serif</span><span class="font-opt-sub">polytonic Greek subset · The Noto Project Authors</span></label>
+      </div>
+      <p class="font-modal-note">Greek text is drawn in Noto Serif. <a href="credits.html#fonts">Font credits</a></p>
+    </div>`;
+    document.body.appendChild(m);
+    m.addEventListener("click", (e) => { if (e.target === m) closeFontModal(); });
+    m.querySelector(".font-modal-x").addEventListener("click", closeFontModal);
+    m.querySelector("input")?.focus();
+    return;
+  }
   const cur = FontMap.override();
   const auto = FontMap.info(state.fontAuto) || {};
   const opt = (id, name, sub) =>
@@ -2326,7 +2390,8 @@ async function renderCuneiformCol(text) {
   const body = $("#cuneiform-body");
   const lines = (text.lines || []).filter((l) => l.type === "line");
   if (isGreekText(text)) {
-    body.innerHTML = `<div class="cuneiform-lines greek-text">${lines.map((l) => `<div class="line-row"><span class="ln">${escapeHtml(l.n)}</span><span class="cunei">${sourceLineHtml(text, l.atf || l.translit || "")}</span></div>`).join("")}</div>`;
+    body.innerHTML = `<div class="cuneiform-lines greek-text">${lines.map((l, i) => `<div class="line-row" data-i="${i}" data-g="${escapeAttr(l.align ?? "")}"><span class="ln">${escapeHtml(l.n)}</span><span class="cunei">${sourceLineHtml(text, l.atf || l.translit || "")}</span></div>`).join("")}</div>`;
+    bindLineHover(body);
     return;
   }
   FontMap.ensure(state.font);
@@ -2377,8 +2442,12 @@ async function renderCuneiformCol(text) {
 }
 
 function bindLineHover(container) {
-  container.querySelectorAll(".line-row[data-i], .line-en[data-i], .lg-cell[data-i], .lg-cell[data-s]").forEach((el) => {
-    el.addEventListener("mouseenter", () => (el.dataset.s != null ? highlightLine(+el.dataset.s, +el.dataset.e) : highlightLine(el.dataset.i)));
+  container.querySelectorAll(".line-row[data-i], .line-en[data-i], .lg-cell[data-i], .lg-cell[data-s], .greek-en-seg[data-g]").forEach((el) => {
+    el.addEventListener("mouseenter", () => {
+      if (el.dataset.g != null && el.dataset.g !== "") highlightGroup(el.dataset.g);
+      else if (el.dataset.s != null) highlightLine(+el.dataset.s, +el.dataset.e);
+      else highlightLine(el.dataset.i);
+    });
     el.addEventListener("mouseleave", () => highlightLine(null));
   });
   // ATF note markers: tap toggles the CSS tip (hover/focus already covered)
@@ -2398,8 +2467,13 @@ function bindLineHover(container) {
  * Highlight row i (or rows i..e) in every column. Passage cells (ORACC paragraphs spanning rows s..e) light up
  * whenever any row they cover is hovered, and hovering a passage lights every row it covers.
  */
+function highlightGroup(g) {
+  $$(".line-row.hl, .line-en.hl, .lg-cell.hl, .greek-en-seg.hl").forEach((el) => el.classList.remove("hl"));
+  if (g == null || g === "") return;
+  $$(`[data-g="${CSS.escape(String(g))}"]`).forEach((el) => el.classList.add("hl"));
+}
 function highlightLine(i, e) {
-  $$(".line-row.hl, .line-en.hl, .lg-cell.hl").forEach((el) => el.classList.remove("hl"));
+  $$(".line-row.hl, .line-en.hl, .lg-cell.hl, .greek-en-seg.hl").forEach((el) => el.classList.remove("hl"));
   if (i == null) return;
   const s = +i, end = e == null ? s : +e;
   for (let k = s; k <= end; k++) $$(`[data-i="${k}"]`).forEach((el) => el.classList.add("hl"));

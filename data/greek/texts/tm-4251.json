@@ -53,97 +53,113 @@
       "type": "line",
       "n": "1",
       "atf": "Μουσαῖος Ζήνωνι χαίρειν· ἀπέσταλκά σοι τὸ ἀντίγραφον τῆς",
-      "translit": "Μουσαῖος Ζήνωνι χαίρειν· ἀπέσταλκά σοι τὸ ἀντίγραφον τῆς"
+      "translit": "Μουσαῖος Ζήνωνι χαίρειν· ἀπέσταλκά σοι τὸ ἀντίγραφον τῆς",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "γεγραμμένης ἡμῖν ἐπιστολῆς παρʼ Ἀπολλωνίου τοῦ οἰκονομήσαντος",
-      "translit": "γεγραμμένης ἡμῖν ἐπιστολῆς παρʼ Ἀπολλωνίου τοῦ οἰκονομήσαντος"
+      "translit": "γεγραμμένης ἡμῖν ἐπιστολῆς παρʼ Ἀπολλωνίου τοῦ οἰκονομήσαντος",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "τὴν κάτω τοπαρχίαν· καλῶς οὖν ποιήσεις παραδοὺς τοῖς ἀπεσταλμένοις παρ…τ…",
-      "translit": "τὴν κάτω τοπαρχίαν· καλῶς οὖν ποιήσεις παραδοὺς τοῖς ἀπεσταλμένοις παρ…τ…"
+      "translit": "τὴν κάτω τοπαρχίαν· καλῶς οὖν ποιήσεις παραδοὺς τοῖς ἀπεσταλμένοις παρ…τ…",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "…ἐαμ μὴ ἑκόντες βούλωνται τὰ δίκαια ποιῆσαι",
-      "translit": "…ἐαμ μὴ ἑκόντες βούλωνται τὰ δίκαια ποιῆσαι"
+      "translit": "…ἐαμ μὴ ἑκόντες βούλωνται τὰ δίκαια ποιῆσαι",
+      "align": 2
     },
     {
       "type": "line",
       "n": "5",
       "atf": "…… ἀποκαταστήσοντας αὐτοὺς εἰς τὸν τόπον.",
-      "translit": "…… ἀποκαταστήσοντας αὐτοὺς εἰς τὸν τόπον."
+      "translit": "…… ἀποκαταστήσοντας αὐτοὺς εἰς τὸν τόπον.",
+      "align": 2
     },
     {
       "type": "line",
       "n": "6",
       "atf": "… ἐρρωσω. ἔτους λγ Φαῶφι κε.",
-      "translit": "… ἐρρωσω. ἔτους λγ Φαῶφι κε."
+      "translit": "… ἐρρωσω. ἔτους λγ Φαῶφι κε.",
+      "align": 3
     },
     {
       "type": "line",
       "n": "7",
       "atf": "Ἀπολλώνιος Μουσαίωι χαίρειν· τῶν ἐκ τῆς τοπαρχίας ταπιδυφαντῶν",
-      "translit": "Ἀπολλώνιος Μουσαίωι χαίρειν· τῶν ἐκ τῆς τοπαρχίας ταπιδυφαντῶν"
+      "translit": "Ἀπολλώνιος Μουσαίωι χαίρειν· τῶν ἐκ τῆς τοπαρχίας ταπιδυφαντῶν",
+      "align": 4
     },
     {
       "type": "line",
       "n": "8",
       "atf": "…σα εἰς τὸν Ἀρσινοίτην ἔχοντες παρʼ ἡμῶν",
-      "translit": "…σα εἰς τὸν Ἀρσινοίτην ἔχοντες παρʼ ἡμῶν"
+      "translit": "…σα εἰς τὸν Ἀρσινοίτην ἔχοντες παρʼ ἡμῶν",
+      "align": 5
     },
     {
       "type": "line",
       "n": "9",
       "atf": "……υ……… εἶναι ἐν τῆι",
-      "translit": "……υ……… εἶναι ἐν τῆι"
+      "translit": "……υ……… εἶναι ἐν τῆι",
+      "align": 5
     },
     {
       "type": "line",
       "n": "10",
       "atf": "τοπαρχίαι καλῶς ἂν οὖν ποιήσαις, εἴ σοι δοκεῖ, γράψας αὐτῶι",
-      "translit": "τοπαρχίαι καλῶς ἂν οὖν ποιήσαις, εἴ σοι δοκεῖ, γράψας αὐτῶι"
+      "translit": "τοπαρχίαι καλῶς ἂν οὖν ποιήσαις, εἴ σοι δοκεῖ, γράψας αὐτῶι",
+      "align": 5
     },
     {
       "type": "line",
       "n": "11",
       "atf": "…… τὰ δίκαια ἡμῖν ποῆσαι· ἐὰν δὲ",
-      "translit": "…… τὰ δίκαια ἡμῖν ποῆσαι· ἐὰν δὲ"
+      "translit": "…… τὰ δίκαια ἡμῖν ποῆσαι· ἐὰν δὲ",
+      "align": 6
     },
     {
       "type": "line",
       "n": "12",
       "atf": "… ἐπιτρέπειν αὐτοῖς ἀλλὰ καὶ παραδοῦναι",
-      "translit": "… ἐπιτρέπειν αὐτοῖς ἀλλὰ καὶ παραδοῦναι"
+      "translit": "… ἐπιτρέπειν αὐτοῖς ἀλλὰ καὶ παραδοῦναι",
+      "align": 6
     },
     {
       "type": "line",
       "n": "13",
       "atf": "… ὅπως μηθὲν τῶι βασιλεῖ διαπέσηι. ἔτους λγ",
-      "translit": "… ὅπως μηθὲν τῶι βασιλεῖ διαπέσηι. ἔτους λγ"
+      "translit": "… ὅπως μηθὲν τῶι βασιλεῖ διαπέσηι. ἔτους λγ",
+      "align": 7
     },
     {
       "type": "line",
       "n": "14",
       "atf": "……",
-      "translit": "……"
+      "translit": "……",
+      "align": 7
     },
     {
       "type": "line",
       "n": "15",
       "atf": "της περὶ ταπι",
-      "translit": "της περὶ ταπι"
+      "translit": "της περὶ ταπι",
+      "align": 7
     },
     {
       "type": "line",
       "n": "16",
       "atf": "δυφαντῶν",
-      "translit": "δυφαντῶν"
+      "translit": "δυφαντῶν",
+      "align": 7
     }
   ],
   "content_lines": 16,
@@ -158,7 +174,91 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "Musaeus to Zenon, greeting. I have sent you a copy of the letter which we have received from Apollonius, the administrator of the lower toparchy. Please, therefore, give it to those who have been sent to... if they are unwilling to do what is right... restore them to their place. I am well. Year 33, Phaophi 25.\n Apollonius to Musaeus, greeting. The tapiphanes of the toparchy... to the Arsinoite, having... from us... in the toparchy. Please, therefore, if you think fit, write to him... that he do what is right for us. If... permit them... and give them... so that nothing may be lost to the king. Year 33.",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Musaeus to Zenon, greeting.",
+      "lines": [
+        1
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "I have sent you a copy of the letter which we have received from Apollonius, the administrator of the lower toparchy.",
+      "lines": [
+        2,
+        3
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "Please, therefore, give it to those who have been sent to... if they are unwilling to do what is right... restore them to their place.",
+      "lines": [
+        4,
+        5
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "I am well. Year 33, Phaophi 25.",
+      "lines": [
+        6
+      ],
+      "cue": 5
+    },
+    {
+      "align": 4,
+      "text": "Apollonius to Musaeus, greeting.",
+      "lines": [
+        7
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "The tapiphanes of the toparchy... to the Arsinoite, having... from us... in the toparchy.",
+      "lines": [
+        8,
+        9,
+        10
+      ],
+      "cue": 2
+    },
+    {
+      "align": 6,
+      "text": "Please, therefore, if you think fit, write to him... that he do what is right for us.",
+      "lines": [
+        11,
+        12
+      ],
+      "cue": 0
+    },
+    {
+      "align": 7,
+      "text": "If... permit them... and give them... so that nothing may be lost to the king. Year 33.",
+      "lines": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 8,
+    "cue_groups": 6,
+    "mean_greek_lines_per_group": 2.0,
+    "lines_aligned": 16,
+    "line_count": 16
+  },
+  "english": "Musaeus to Zenon, greeting. I have sent you a copy of the letter which we have received from Apollonius, the administrator of the lower toparchy. Please, therefore, give it to those who have been sent to... if they are unwilling to do what is right... restore them to their place. I am well. Year 33, Phaophi 25. Apollonius to Musaeus, greeting. The tapiphanes of the toparchy... to the Arsinoite, having... from us... in the toparchy. Please, therefore, if you think fit, write to him... that he do what is right for us. If... permit them... and give them... so that nothing may be lost to the king. Year 33.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
   "chunks_present": 1,

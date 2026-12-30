@@ -534,7 +534,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -550,12 +550,27 @@
                 "l0001",
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "‘... neighbours ... to the north, Apollonius, the one facing the anankreses, to the west, the canal of the city of the eastern Argaitis."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006",
                 "l0007",
-                "l0008",
-                "l0009",
+                "l0008"
+              ],
+              "text": "To the north, occupied by Apollonius, the one facing the anankreses, the former"
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "of the Pyrrhian canal, the dike of the so-called"
+            },
+            {
+              "refs": [
                 "l0010",
                 "l0011",
                 "l0012",
@@ -563,8 +578,18 @@
                 "l0014",
                 "l0015",
                 "l0016",
-                "l0017",
-                "l0018",
+                "l0017"
+              ],
+              "text": "4 1/8 1/16 1/32 1/64 1/2 1/8 1/2 1/16 1/32 1/64 To the south, the sacred canal, to the north, Demetrios, son of Thraex, to the west, the canal of the city of the eastern Argaitis."
+            },
+            {
+              "refs": [
+                "l0018"
+              ],
+              "text": "1 1/2"
+            },
+            {
+              "refs": [
                 "l0019",
                 "l0020",
                 "l0021",
@@ -576,7 +601,12 @@
                 "l0027",
                 "l0028",
                 "l0029",
-                "l0030",
+                "l0030"
+              ],
+              "text": "‘Neighbours to the south of the entrance of Apollonius, to the north of Hermione, 3 1/2 1/8 1/16 arouras."
+            },
+            {
+              "refs": [
                 "l0031",
                 "l0032",
                 "l0033",
@@ -586,15 +616,35 @@
                 "l0037",
                 "l0038",
                 "l0039",
-                "l0040",
-                "l0041",
+                "l0040"
+              ],
+              "text": "To the west, the enclosure of the city, to the east, the canal of the Argaitidus."
+            },
+            {
+              "refs": [
+                "l0041"
+              ],
+              "text": "."
+            },
+            {
+              "refs": [
                 "l0042",
-                "l0043",
+                "l0043"
+              ],
+              "text": "Neighbors to the south of Hermon of Apollonides, to the north and east: 2 1/4 1/8 1/32."
+            },
+            {
+              "refs": [
                 "l0044",
                 "l0045",
                 "l0046",
                 "l0047",
-                "l0048",
+                "l0048"
+              ],
+              "text": "The enclosure of the city to the east of the Argaitid canal."
+            },
+            {
+              "refs": [
                 "l0049",
                 "l0050",
                 "l0051",
@@ -606,41 +656,126 @@
                 "l0057",
                 "l0058",
                 "l0059",
-                "l0060",
-                "l0061",
-                "l0062",
-                "l0063",
-                "l0064",
-                "l0065",
+                "l0060"
+              ],
+              "text": "To the north, entering to the east, along the city, 4 1/2 1/3 1/12 1/48. Sarapion, son of the one from the royal house, 1 sacred plot, of which 1/2 is uninhabited, 1/2 is uninhabited."
+            },
+            {
+              "refs": [
+                "l0061"
+              ],
+              "text": ". . ."
+            },
+            {
+              "refs": [
+                "l0062"
+              ],
+              "text": "21 1/16 1/32 1/64 1/128."
+            },
+            {
+              "refs": [
+                "l0063"
+              ],
+              "text": "18. 3 1/4 1/16 1/32 1/64. ."
+            },
+            {
+              "refs": [
+                "l0064"
+              ],
+              "text": "To the north, belonging to the east, along the canal, ½ ¼ 1/16 1/32 1/64 1/128 1/256 arouras, total 7."
+            },
+            {
+              "refs": [
+                "l0065"
+              ],
+              "text": ". . 1/8 1/16 1/64 arouras."
+            },
+            {
+              "refs": [
                 "l0066",
-                "l0067",
+                "l0067"
+              ],
+              "text": "Neighbours to the south and west, the enclosure of the city to the north of the queen Cleopatra, to the east, the Argaitid canal. . . 1/2 1/4 1/8 arouras."
+            },
+            {
+              "refs": [
                 "l0068",
-                "l0069",
+                "l0069"
+              ],
+              "text": "To the north, belonging to the queen Cleopatra, ."
+            },
+            {
+              "refs": [
                 "l0070",
-                "l0071",
-                "l0072",
+                "l0071"
+              ],
+              "text": ". . the basement 1/2 aroura, the dry land 4 1/2 arouras, the vegetable garden 5 arouras. The lessees are Diod . ."
+            },
+            {
+              "refs": [
+                "l0072"
+              ],
+              "text": ". and the associates."
+            },
+            {
+              "refs": [
                 "l0073",
                 "l0074",
                 "l0075",
-                "l0076",
-                "l0077",
+                "l0076"
+              ],
+              "text": "Neighbours to the south, Ammonia, to the west, the dry land to the north of the cooling place, to the east, the enclosure 1/8 1/16 1/32 arouras."
+            },
+            {
+              "refs": [
+                "l0077"
+              ],
+              "text": "The city to the east, the Argaitid canal."
+            },
+            {
+              "refs": [
                 "l0078",
-                "l0079",
-                "l0080",
-                "l0081",
+                "l0079"
+              ],
+              "text": "1/8 1/16 1/32 arouras."
+            },
+            {
+              "refs": [
+                "l0080"
+              ],
+              "text": "1 1/2 1/4 1/8 arouras. To the north, opposite the aforementioned cooling place . ."
+            },
+            {
+              "refs": [
+                "l0081"
+              ],
+              "text": ". beginning to the east, Zobia, daughter of Heges . . ."
+            },
+            {
+              "refs": [
                 "l0082",
-                "l0083",
+                "l0083"
+              ],
+              "text": "6 1/2 1/4 1/8 1/32 1/128 1/1/2 1/4 1/16 1/1/2 1/4 1/16 1/32 1/128, total 6 1/2 1/4 1/8 1/32, of which ... cellar 1/8, mnê 1/4, vegetable garden 1/4, dry land 2 1/32."
+            },
+            {
+              "refs": [
                 "l0084",
-                "l0085",
+                "l0085"
+              ],
+              "text": "Neighbors to the south, a well, to the north, cellar 1/4, to the west, Dios' garden, to the east, the road."
+            },
+            {
+              "refs": [
                 "l0086",
                 "l0087",
                 "l0088"
               ],
-              "text": "‘Neighbours to the south of the entrance of Apollonius, to the north of Hermione, 3 1/2 1/8 1/16 arouras. To the west, the enclosure of the city, to the east, the canal of the Argaitidus. .\nMachine output was cut at a repetition."
+              "text": "... Marres, son of Permouthis ..."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 5,
             "total": 5
           }
         }
@@ -659,7 +794,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "6a8f57cc8bc69d30a1025841de5d478b277e7ffc3929926e5619082f222b585c",
+      "sha256": "fcfda7a3366cee0f808bd925490d8753b3f86441678714ff93f1beb429216426",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

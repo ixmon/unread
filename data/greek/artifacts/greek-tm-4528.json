@@ -1094,7 +1094,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -1111,36 +1111,146 @@
                 "l0002",
                 "l0003",
                 "l0004",
-                "l0005",
-                "l0006",
+                "l0005"
+              ],
+              "text": "... secretary ... year ... of the elders ... ibionoi with the assessment of ibionis ..."
+            },
+            {
+              "refs": [
+                "l0006"
+              ],
+              "text": "An[e]o ... 2 4 ..."
+            },
+            {
+              "refs": [
                 "l0007",
-                "l0008",
-                "l0009",
-                "l0010",
-                "l0011",
-                "l0012",
-                "l0013",
-                "l0014",
-                "l0015",
-                "l0016",
+                "l0008"
+              ],
+              "text": "8 8 16 ... of the village of Psychis ..."
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "1 ... of Poonpaonthis ..."
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "3 16 ... of Pases[os] ... 1 1/2 ... of Poontapektinis ..."
+            },
+            {
+              "refs": [
+                "l0011"
+              ],
+              "text": "2 1/2 ... of Panis ... 3 ... of Harpsaleos ... 1/2 ... of Neieis ..."
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "1 1/2 ... of Tathmosis ..."
+            },
+            {
+              "refs": [
+                "l0013"
+              ],
+              "text": "1 1/2 ... of the village ..."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "1 ... of the mountain ..."
+            },
+            {
+              "refs": [
+                "l0015"
+              ],
+              "text": "1 ... total 25 1/4 1/8 ... of the temple of Koios ..."
+            },
+            {
+              "refs": [
+                "l0016"
+              ],
+              "text": "3 1/4 1/16 ... of Poonpaonthis ..."
+            },
+            {
+              "refs": [
                 "l0017",
-                "l0018",
-                "l0019",
-                "l0020",
-                "l0021",
-                "l0022",
-                "l0023",
-                "l0024",
-                "l0025",
-                "l0026",
-                "l0027",
+                "l0018"
+              ],
+              "text": "1/2 1/4 ... total 1/16 ... of the accountant ... of the assessment ... up to the ... of the ... who has been in charge of the lease of waters ... of wells ..."
+            },
+            {
+              "refs": [
+                "l0019"
+              ],
+              "text": "4 ... of lakes ..."
+            },
+            {
+              "refs": [
+                "l0020"
+              ],
+              "text": "1/2 1/16 ... of canals ..."
+            },
+            {
+              "refs": [
+                "l0021"
+              ],
+              "text": "7 ... of dykes ..."
+            },
+            {
+              "refs": [
+                "l0022"
+              ],
+              "text": "1/2 1/8 1/16 ... of embankments ..."
+            },
+            {
+              "refs": [
+                "l0023"
+              ],
+              "text": "9 ... of trenches ... 4 ... of hills ..."
+            },
+            {
+              "refs": [
+                "l0024"
+              ],
+              "text": "16 ... of ... 1/4 1/8 1/16 ... of wood ..."
+            },
+            {
+              "refs": [
+                "l0025"
+              ],
+              "text": "... of ... 1/2 ... of the desert ..."
+            },
+            {
+              "refs": [
+                "l0026"
+              ],
+              "text": "38 ... of ... 1/2 ... of ..."
+            },
+            {
+              "refs": [
+                "l0027"
+              ],
+              "text": "1/16 ... of ... 1 ... of ... 1/2 ... total 128"
+            },
+            {
+              "refs": [
                 "l0028",
                 "l0029",
                 "l0030",
                 "l0031",
                 "l0032",
                 "l0033",
-                "l0034",
+                "l0034"
+              ],
+              "text": "canals, which bring and carry off the water for the irrigation of the land of Ptertareos, 52 arouras, Anethos 11 1/2 1/4 arouras, and of the great dike 19 1/2 arouras, total 71 1/4 1/16 arouras."
+            },
+            {
+              "refs": [
                 "l0035",
                 "l0036",
                 "l0037",
@@ -1155,7 +1265,12 @@
                 "l0046",
                 "l0047",
                 "l0048",
-                "l0049",
+                "l0049"
+              ],
+              "text": "The sacred land up to the 24th aroura, belonging to the god Epiphanus, the first priests of the temple of the nourishment of Hesietos, eternal Zeus, Isis the greatest goddess, to which no one is allowed to enter or to measure, except the priests and those with them, in order that the nourishment of the goddess may not be polluted, and that nothing may be set up in the royal land in accordance with the many ordinances concerning it, and which are combined with the arouras of the plain of To[ph]is 115, total 195 arouras, of bread and phacae of Harmotos and Harpoch[ra]tus, the greatest gods, 30 arouras."
+            },
+            {
+              "refs": [
                 "l0050",
                 "l0051",
                 "l0052",
@@ -1165,61 +1280,176 @@
                 "l0056",
                 "l0057",
                 "l0058",
-                "l0059",
+                "l0059"
+              ],
+              "text": "The 100th (aroura) of the temple of Aphrodite at the city of Harmotes and Harpochrates, the greatest gods, belongs to Oseiris, son of the (aroura) at Psennothis 16 1/2 1/4 1/8 1/16, of the temple of Harmotes at Alexandria 4, of the gods Nemesia and Adrasteia, the greatest, 2 acres of land, 116 1/8 of the (aroura) of the temple of Phthaï at Memphis, the greatest gods, 16 1/2 1/4 1/8 1/16, making 2,200 1/4 1/16 arouras."
+            },
+            {
+              "refs": [
                 "l0060",
                 "l0061",
                 "l0062",
-                "l0063",
+                "l0063"
+              ],
+              "text": "Of these Hesietus, son of the greatest goddess, has no right to assign any part to the royal (estate) according to the regulations concerning her, as has been ordered by many decrees, as aforesaid."
+            },
+            {
+              "refs": [
                 "l0064",
                 "l0065",
-                "l0066",
+                "l0066"
+              ],
+              "text": "The half of the arouras, 1,100 1/4 1/16, is the property of the cleruchy."
+            },
+            {
+              "refs": [
                 "l0067",
                 "l0068",
                 "l0069",
                 "l0070",
                 "l0071",
-                "l0072",
-                "l0073",
+                "l0072"
+              ],
+              "text": "The present state of the land is as follows, except that the arouras 42... of the 8th and 5th years, which are in the possession of the greater, are not included in the survey."
+            },
+            {
+              "refs": [
+                "l0073"
+              ],
+              "text": "of the village of Peri Aule 36."
+            },
+            {
+              "refs": [
                 "l0074",
-                "l0075",
-                "l0076",
-                "l0077",
+                "l0075"
+              ],
+              "text": "The 2,000 arouras in the Herakleopolite nome, owned by Askeris, likewise by Onnophris from the village of Peri Aule 123."
+            },
+            {
+              "refs": [
+                "l0076"
+              ],
+              "text": "The 2,000 arouras in the Memphite nome 272 1/2 1/4 1/8."
+            },
+            {
+              "refs": [
+                "l0077"
+              ],
+              "text": "Total with the 123 arouras of Onnophris 1,230 1/2 1/4 1/8."
+            },
+            {
+              "refs": [
                 "l0078",
                 "l0079",
                 "l0080",
-                "l0081",
-                "l0082",
+                "l0081"
+              ],
+              "text": "The 10 arouras of the passage. The 27 arouras of the guard-house. The 70 arouras of the seven arouras."
+            },
+            {
+              "refs": [
+                "l0082"
+              ],
+              "text": "The 50 arouras of the five arouras 4 1/2 1/8."
+            },
+            {
+              "refs": [
                 "l0083",
-                "l0084",
+                "l0084"
+              ],
+              "text": "And the 30 arouras assigned to the man who has been allotted to the garrison in S[k]ry."
+            },
+            {
+              "refs": [
                 "l0085",
-                "l0086",
-                "l0087",
+                "l0086"
+              ],
+              "text": "The 9 arouras from the list of the light-weighted 1/4 1/8. The 23 arouras of the royal pilot."
+            },
+            {
+              "refs": [
+                "l0087"
+              ],
+              "text": "The 10 arouras of the revenue. The 6 arouras of Isis Athena."
+            },
+            {
+              "refs": [
                 "l0088",
-                "l0089",
-                "l0090",
+                "l0089"
+              ],
+              "text": "The 55 arouras of the private property."
+            },
+            {
+              "refs": [
+                "l0090"
+              ],
+              "text": "Total of the allotment 4,250 1/2 1/4 1/8."
+            },
+            {
+              "refs": [
                 "l0091",
-                "l0092",
+                "l0092"
+              ],
+              "text": "The 1,000 arouras of the vineyard and the 1,000 arouras of the park."
+            },
+            {
+              "refs": [
                 "l0093",
                 "l0094",
                 "l0095",
                 "l0096",
-                "l0097",
-                "l0098",
+                "l0097"
+              ],
+              "text": "Of which there are the 1,000 arouras in the fields of the temple of the Great Goddess Athene, whose share will be paid to Philadelphia and the gods of Philopator."
+            },
+            {
+              "refs": [
+                "l0098"
+              ],
+              "text": "The 1,000 arouras are registered through the ..."
+            },
+            {
+              "refs": [
                 "l0099",
                 "l0100",
                 "l0101",
                 "l0102",
                 "l0103",
-                "l0104",
+                "l0104"
+              ],
+              "text": "The 8th year of the and 5th year ... arouras 229 1/2 1/4 1/8 ... and less than 29 1/2 1/2 1/8 1/16 1/18 1/8 1/2 1/4 1/16, total 4 1/2 1/2 arouras of the river-carrying land 44 ... total 27 ..."
+            },
+            {
+              "refs": [
                 "l0105",
-                "l0106",
-                "l0107",
+                "l0106"
+              ],
+              "text": "21 arouras of which 6 are dedicated to Hathor, the great goddess."
+            },
+            {
+              "refs": [
+                "l0107"
+              ],
+              "text": "The silver rents are to be paid into the royal treasury."
+            },
+            {
+              "refs": [
                 "l0108",
                 "l0109",
                 "l0110",
-                "l0111",
+                "l0111"
+              ],
+              "text": "221 1/2 1/8 ... of which I have reckoned 1026 ... of vine-land with a share in the reckoning 88 1/2 1/4 arouras."
+            },
+            {
+              "refs": [
                 "l0112",
-                "l0113",
+                "l0113"
+              ],
+              "text": "In the 23rd year another 122 arouras were flooded."
+            },
+            {
+              "refs": [
                 "l0114",
                 "l0115",
                 "l0116",
@@ -1228,7 +1458,12 @@
                 "l0119",
                 "l0120",
                 "l0121",
-                "l0122",
+                "l0122"
+              ],
+              "text": "The 29 1/2 1/2 1/8 1/16 1/18 1/8 1/2 1/4 1/16 arouras of the river-carrying land belong to the ... of the existing ... of the ... of Hesis, son of Aeizoius, to the great goddess Isis, to whom no one is to have access, nor to be measured, nor to be subject to any assessment for the royal treasury."
+            },
+            {
+              "refs": [
                 "l0123",
                 "l0124",
                 "l0125",
@@ -1256,7 +1491,12 @@
                 "l0147",
                 "l0148",
                 "l0149",
-                "l0150",
+                "l0150"
+              ],
+              "text": "Arurae 16 1/2 1/4 1/10 1/8 of a sub-plot and of the unhallowed land of Tothoei ... and Athena 34 1/2 ... of the marsh 30 1/2 ... of a sub-plot ... and of the unproductive land, of which the ... part has been washed away by the river 123 1/4 1/8 1/16"
+            },
+            {
+              "refs": [
                 "l0151",
                 "l0152",
                 "l0153",
@@ -1278,7 +1518,12 @@
                 "l0169",
                 "l0170",
                 "l0171",
-                "l0172",
+                "l0172"
+              ],
+              "text": "From which (land) there is no tax assessment for the (land) on the border of the (land) of the overseer of the water lease, there belong to"
+            },
+            {
+              "refs": [
                 "l0173",
                 "l0174",
                 "l0175",
@@ -1291,7 +1536,12 @@
                 "l0182",
                 "l0183",
                 "l0184",
-                "l0185",
+                "l0185"
+              ],
+              "text": "Hathermachius, of whom 1/2 1/20 1/40 1/80 of a kato (aroura) ..."
+            },
+            {
+              "refs": [
                 "l0186",
                 "l0187",
                 "l0188",
@@ -1305,14 +1555,19 @@
                 "l0196",
                 "l0197",
                 "l0198",
-                "l0199",
+                "l0199"
+              ],
+              "text": "Tathmoseus, son of the river-carrying man in Aphrodite Polis, ibion 16 1/2 1/40 1/80 of a kato ..."
+            },
+            {
+              "refs": [
                 "l0200"
               ],
-              "text": "of the village of Peri Aule 36. The 2,000 arouras in the Herakleopolite nome, owned by Askeris, likewise by Onnophris from the village of Peri Aule 123. The 2,000 arouras in the Memphite nome 272 1/2 1/4 1/8. Total with the 123 arouras of Onnophris 1,230 1/2 1/4 1/8. The 10 arouras of the passage. The 27 arouras of the guard-house. The 70 arouras of the seven arouras. The 50 arouras of the five arouras 4 1/2 1/8. And the 30 arouras assigned to the man who has been allotted to the garrison in S[k]ry. The 9 arouras from the list of the light-weighted 1/4 1/8. The 23 arouras of the royal pilot. The 10 arouras of the revenue. The 6 arouras of Isis Athena. The 55 arouras of the private property. Total of the allotment 4,250 1/2 1/4 1/8. The 1,000 arouras of the vineyard and the 1,000 arouras of the park. Of which there are the 1,000 arouras in the fields of the temple of the Great Goddess Athene, whose share will be paid to Philadelphia and the gods of Philopator. The 1,000 arouras are registered through the ..."
+              "text": "Tesenpsôchis, 22 1/8"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 8,
             "total": 8
           }
         }
@@ -1331,7 +1586,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "e78a4c5087875ba65a2b9c52d8311a5572988504c533292d3b7aba6d90160015",
+      "sha256": "e89faf55b5766efdcb76d68038dc30dcbe6ac18490f487b41d308381fe878e24",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

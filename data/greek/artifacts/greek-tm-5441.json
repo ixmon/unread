@@ -177,22 +177,52 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "‘... son of Teos."
+            },
+            {
+              "refs": [
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "To Mesore ... for the city six hundred and eleven, five hundred and three, two and a half, total 13 1/2, 14 keramia."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
-                "l0006",
+                "l0006"
+              ],
+              "text": "And to ... in Oxyrhynchus ... and Asclepiades six hundred, five hundred and twelve, one, total 20, 22 keramia."
+            },
+            {
+              "refs": [
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "To ... son of Horos, comarch of Oxyrhynchus, six hundred and seven, five hundred and three, two and a half, total 9 1/2, 1 keramion."
+            },
+            {
+              "refs": [
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "To Psenmysis son of Psegeragebthis, six hundred and one, five hundred and one, total 1 1/2 1/3, 2 keramia."
+            },
+            {
+              "refs": [
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "To ... six hundred and one, apostatis five hundred and one, total 1 1/2 1/3, in 2 keramia. ..."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014"
               ],
-              "text": "‘... son of Teos. To Mesore ... for the city six hundred and eleven, five hundred and three, two and a half, total 13 1/2, 14 keramia. And to ... in Oxyrhynchus ... and Asclepiades six hundred, five hundred and twelve, one, total 20, 22 keramia. To ... son of Horos, comarch of Oxyrhynchus, six hundred and seven, five hundred and three, two and a half, total 9 1/2, 1 keramion. To Psenmysis son of Psegeragebthis, six hundred and one, five hundred and one, total 1 1/2 1/3, 2 keramia. To ... six hundred and one, apostatis five hundred and one, total 1 1/2 1/3, in 2 keramia. ... Phaophi.’"
+              "text": "Phaophi.’"
             }
           ],
           "coverage": {

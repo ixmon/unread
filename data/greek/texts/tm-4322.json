@@ -53,191 +53,231 @@
       "type": "line",
       "n": "1",
       "atf": "… διαιτηταῖς ἐπιτρέπουσιν ἢ ἄνευ ἐπιδεκάτου",
-      "translit": "… διαιτηταῖς ἐπιτρέπουσιν ἢ ἄνευ ἐπιδεκάτου"
+      "translit": "… διαιτηταῖς ἐπιτρέπουσιν ἢ ἄνευ ἐπιδεκάτου",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἢ ἐπιπεντεκαιδεκάτου κρίνονται ἐπὶ κριτηρίου,",
-      "translit": "ἢ ἐπιπεντεκαιδεκάτου κρίνονται ἐπὶ κριτηρίου,"
+      "translit": "ἢ ἐπιπεντεκαιδεκάτου κρίνονται ἐπὶ κριτηρίου,",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "παραδιδότωσαν τῶι παρὰ τοῦ νομοφύλακος καθεστη",
-      "translit": "παραδιδότωσαν τῶι παρὰ τοῦ νομοφύλακος καθεστη"
+      "translit": "παραδιδότωσαν τῶι παρὰ τοῦ νομοφύλακος καθεστη",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "κότι τὰ ἐγκλήματα καθʼ ἃ μέλλουσιν κρίνεσθαι ………· καὶ",
-      "translit": "κότι τὰ ἐγκλήματα καθʼ ἃ μέλλουσιν κρίνεσθαι ………· καὶ"
+      "translit": "κότι τὰ ἐγκλήματα καθʼ ἃ μέλλουσιν κρίνεσθαι ………· καὶ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "οἱ μὲν στρατιῶται ἀπογραφέσθωσαν τά τε ὀνόματα",
-      "translit": "οἱ μὲν στρατιῶται ἀπογραφέσθωσαν τά τε ὀνόματα"
+      "translit": "οἱ μὲν στρατιῶται ἀπογραφέσθωσαν τά τε ὀνόματα",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "αὐτῶν καὶ τὰς πατρίδας καὶ ἐξ ὧν ἂν ταγμάτων ὦσιν",
-      "translit": "αὐτῶν καὶ τὰς πατρίδας καὶ ἐξ ὧν ἂν ταγμάτων ὦσιν"
+      "translit": "αὐτῶν καὶ τὰς πατρίδας καὶ ἐξ ὧν ἂν ταγμάτων ὦσιν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "7",
       "atf": "καὶ ἃς ἂν ἔχωσιν ἐπιφοράς· οἱ δὲ πολῖται τούς τε πατέρας",
-      "translit": "καὶ ἃς ἂν ἔχωσιν ἐπιφοράς· οἱ δὲ πολῖται τούς τε πατέρας"
+      "translit": "καὶ ἃς ἂν ἔχωσιν ἐπιφοράς· οἱ δὲ πολῖται τούς τε πατέρας",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "καὶ τοὺς δήμους, ἂν δὲ καὶ ἐν τῶι στρατιωτικῶι ὦσιν",
-      "translit": "καὶ τοὺς δήμους, ἂν δὲ καὶ ἐν τῶι στρατιωτικῶι ὦσιν"
+      "translit": "καὶ τοὺς δήμους, ἂν δὲ καὶ ἐν τῶι στρατιωτικῶι ὦσιν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "9",
       "atf": "καὶ τὰ τάγματα καὶ τὰς ἐπιφοράς· οἱ δʼ ἄλλοι τοὺς",
-      "translit": "καὶ τὰ τάγματα καὶ τὰς ἐπιφοράς· οἱ δʼ ἄλλοι τοὺς"
+      "translit": "καὶ τὰ τάγματα καὶ τὰς ἐπιφοράς· οἱ δʼ ἄλλοι τοὺς",
+      "align": 2
     },
     {
       "type": "line",
       "n": "10",
       "atf": "πατέρας καὶ τὰς πατρίδας καὶ ἐν ὧι ἂγ γένει ὦσιν· ὡσ",
-      "translit": "πατέρας καὶ τὰς πατρίδας καὶ ἐν ὧι ἂγ γένει ὦσιν· ὡσ"
+      "translit": "πατέρας καὶ τὰς πατρίδας καὶ ἐν ὧι ἂγ γένει ὦσιν· ὡσ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "11",
       "atf": "αύτως δὲ ἐπιγραφέτωσαν καὶ τοὺς διαιτητὰς ἢ καὶ κριτάς·",
-      "translit": "αύτως δὲ ἐπιγραφέτωσαν καὶ τοὺς διαιτητὰς ἢ καὶ κριτάς·"
+      "translit": "αύτως δὲ ἐπιγραφέτωσαν καὶ τοὺς διαιτητὰς ἢ καὶ κριτάς·",
+      "align": 3
     },
     {
       "type": "line",
       "n": "12",
       "atf": "καὶ ὁ παρὰ τοῦ νομοφύλακος πραγματευόμενος εἰκονο",
-      "translit": "καὶ ὁ παρὰ τοῦ νομοφύλακος πραγματευόμενος εἰκονο"
+      "translit": "καὶ ὁ παρὰ τοῦ νομοφύλακος πραγματευόμενος εἰκονο",
+      "align": 3
     },
     {
       "type": "line",
       "n": "13",
       "atf": "γραφέτω ἐν ἐγκλήματι δικαστὰς τοὺς ἐπιγραφομένους",
-      "translit": "γραφέτω ἐν ἐγκλήματι δικαστὰς τοὺς ἐπιγραφομένους"
+      "translit": "γραφέτω ἐν ἐγκλήματι δικαστὰς τοὺς ἐπιγραφομένους",
+      "align": 4
     },
     {
       "type": "line",
       "n": "14",
       "atf": "… τῶν ἐγκλημάτων καὶ πρὸς τἀντίγραφα",
-      "translit": "… τῶν ἐγκλημάτων καὶ πρὸς τἀντίγραφα"
+      "translit": "… τῶν ἐγκλημάτων καὶ πρὸς τἀντίγραφα",
+      "align": 4
     },
     {
       "type": "line",
       "n": "15",
       "atf": "τῶν ἀποδεδομένων κλήσεων προσγραφέτωσαν εἰκονο",
-      "translit": "τῶν ἀποδεδομένων κλήσεων προσγραφέτωσαν εἰκονο"
+      "translit": "τῶν ἀποδεδομένων κλήσεων προσγραφέτωσαν εἰκονο",
+      "align": 4
     },
     {
       "type": "line",
       "n": "16",
       "atf": "γραφίας· καταβαλλέτωσαν δὴ ἐγκαλοῦντες γραφῖον δραχμὴν α",
-      "translit": "γραφίας· καταβαλλέτωσαν δὴ ἐγκαλοῦντες γραφῖον δραχμὴν α"
+      "translit": "γραφίας· καταβαλλέτωσαν δὴ ἐγκαλοῦντες γραφῖον δραχμὴν α",
+      "align": 4
     },
     {
       "type": "line",
       "n": "17",
       "atf": "…ς· οἱ δὲ κατὰ τὴν χώραν κρινόμενοι το",
-      "translit": "…ς· οἱ δὲ κατὰ τὴν χώραν κρινόμενοι το"
+      "translit": "…ς· οἱ δὲ κατὰ τὴν χώραν κρινόμενοι το",
+      "align": 5
     },
     {
       "type": "line",
       "n": "18",
       "atf": "…… μέλλωσιν οἱ αἱρεθέντες διαιτηταὶ",
-      "translit": "…… μέλλωσιν οἱ αἱρεθέντες διαιτηταὶ"
+      "translit": "…… μέλλωσιν οἱ αἱρεθέντες διαιτηταὶ",
+      "align": 5
     },
     {
       "type": "line",
       "n": "19",
       "atf": "… ὑπηρέτης ὁ παρὰ τοῦ πράκτορος ὀνομααζ",
-      "translit": "… ὑπηρέτης ὁ παρὰ τοῦ πράκτορος ὀνομααζ"
+      "translit": "… ὑπηρέτης ὁ παρὰ τοῦ πράκτορος ὀνομααζ",
+      "align": 5
     },
     {
       "type": "line",
       "n": "20",
       "atf": "έτω ………ετω δὲ καὶ τοὺς ἀνιζ…",
-      "translit": "έτω ………ετω δὲ καὶ τοὺς ἀνιζ…"
+      "translit": "έτω ………ετω δὲ καὶ τοὺς ἀνιζ…",
+      "align": 5
     },
     {
       "type": "line",
       "n": "21",
       "atf": "…τω……",
-      "translit": "…τω……"
+      "translit": "…τω……",
+      "align": 6
     },
     {
       "type": "line",
       "n": "22",
       "atf": "… δικαστὰς ἐκ…",
-      "translit": "… δικαστὰς ἐκ…"
+      "translit": "… δικαστὰς ἐκ…",
+      "align": 6
     },
     {
       "type": "line",
       "n": "23",
       "atf": "…τους……",
-      "translit": "…τους……"
+      "translit": "…τους……",
+      "align": 6
     },
     {
       "type": "line",
       "n": "24",
       "atf": "… κατηγορηκ…",
-      "translit": "… κατηγορηκ…"
+      "translit": "… κατηγορηκ…",
+      "align": 6
     },
     {
       "type": "line",
       "n": "25",
       "atf": "… αὐτοὺς ἐκ…",
-      "translit": "… αὐτοὺς ἐκ…"
+      "translit": "… αὐτοὺς ἐκ…",
+      "align": 6
     },
     {
       "type": "line",
       "n": "26",
       "atf": "… ἐγγύους κα…",
-      "translit": "… ἐγγύους κα…"
+      "translit": "… ἐγγύους κα…",
+      "align": 7
     },
     {
       "type": "line",
       "n": "27",
       "atf": "…χενοις ἕως ἂν αἱρ…",
-      "translit": "…χενοις ἕως ἂν αἱρ…"
+      "translit": "…χενοις ἕως ἂν αἱρ…",
+      "align": 7
     },
     {
       "type": "line",
       "n": "28",
       "atf": "… κριτηρίωι τῶν ἐκκλ…",
-      "translit": "… κριτηρίωι τῶν ἐκκλ…"
+      "translit": "… κριτηρίωι τῶν ἐκκλ…",
+      "align": 7
     },
     {
       "type": "line",
       "n": "29",
       "atf": "…μενοις κατασχέτω…",
-      "translit": "…μενοις κατασχέτω…"
+      "translit": "…μενοις κατασχέτω…",
+      "align": 7
     },
     {
       "type": "line",
       "n": "30",
       "atf": "…ας τῶν ἐπω…………",
-      "translit": "…ας τῶν ἐπω…………"
+      "translit": "…ας τῶν ἐπω…………",
+      "align": 7
     },
     {
       "type": "line",
       "n": "31",
       "atf": "…οις δικ…",
-      "translit": "…οις δικ…"
+      "translit": "…οις δικ…",
+      "align": 7
     }
   ],
   "content_lines": 31,
   "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... to the judges or without the epidekatos or epipentekatos, they are judged by a jury, they should present the accusations against which they are to be judged to the person appointed by the nomophylax according to the established procedure. And the soldiers should be registered with their names, their countries, the legions from which they are drawn, and the taxes which they pay. And the citizens should register their fathers and their tribes, and if they are in the military service, the legions and the taxes. And the others should register their fathers, their countries, and in which tribe they belong. And let them register the judges or the jurors as well. And the person appointed by the nomophylax should make a copy of the petition and present it to the praetor.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
     {
       "chunk_idx": 1,
       "chunk_count": 2,
@@ -249,12 +289,111 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "Let the judges mentioned below be appointed to hear the cases and to the copies of the summons issued, let them add the fee for the iconography. Let them lay down the accusation and charge 1 drachma. Those who are judged in the country will be chosen as arbitrators. Let the assistant of the collector, whose name is …, be chosen. Let the arbitrators be appointed … Let the accused … Let the sureties … until the arbitrators … Let",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... to the judges or without the epidekatos or epipentekatos, they are judged by a jury, they should present the accusations against which they are to be judged to the person appointed by the nomophylax according to the established procedure.",
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "And the soldiers should be registered with their names, their countries, the legions from which they are drawn, and the taxes which they pay. And the citizens should register their fathers and their tribes, and if they are in the military service, the legions and the taxes.",
+      "lines": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "And the others should register their fathers, their countries, and in which tribe they belong. And let them register the judges or the jurors as well.",
+      "lines": [
+        9,
+        10
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "And the person appointed by the nomophylax should make a copy of the petition and present it to the praetor.",
+      "lines": [
+        11,
+        12
+      ],
+      "cue": 0
+    },
+    {
+      "align": 4,
+      "text": "Let the judges mentioned below be appointed to hear the cases and to the copies of the summons issued, let them add the fee for the iconography.",
+      "lines": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "cue": 0
+    },
+    {
+      "align": 5,
+      "text": "Let them lay down the accusation and charge 1 drachma. Those who are judged in the country will be chosen as arbitrators.",
+      "lines": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "cue": 0
+    },
+    {
+      "align": 6,
+      "text": "Let the assistant of the collector, whose name is …, be chosen.",
+      "lines": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "cue": 0
+    },
+    {
+      "align": 7,
+      "text": "Let the arbitrators be appointed … Let the accused … Let the sureties … until the arbitrators … Let",
+      "lines": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 2,
+    "chunk_count": 2,
+    "groups": 8,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 3.88,
+    "lines_aligned": 31,
+    "line_count": 31
+  },
+  "english": "... to the judges or without the epidekatos or epipentekatos, they are judged by a jury, they should present the accusations against which they are to be judged to the person appointed by the nomophylax according to the established procedure. And the soldiers should be registered with their names, their countries, the legions from which they are drawn, and the taxes which they pay. And the citizens should register their fathers and their tribes, and if they are in the military service, the legions and the taxes. And the others should register their fathers, their countries, and in which tribe they belong. And let them register the judges or the jurors as well. And the person appointed by the nomophylax should make a copy of the petition and present it to the praetor. Let the judges mentioned below be appointed to hear the cases and to the copies of the summons issued, let them add the fee for the iconography. Let them lay down the accusation and charge 1 drachma. Those who are judged in the country will be chosen as arbitrators. Let the assistant of the collector, whose name is …, be chosen. Let the arbitrators be appointed … Let the accused … Let the sureties … until the arbitrators … Let",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-  "chunks_present": 1,
+  "chunks_present": 2,
   "chunk_count": 2,
-  "chunks_missing": 1,
+  "chunks_missing": 0,
   "has_machine_draft": true,
   "translation_meta": {
     "model": "Unread Atlas Greek LoRA v1",

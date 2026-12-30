@@ -53,121 +53,141 @@
       "type": "line",
       "n": "1",
       "atf": "Δημήτριος Γλαύ",
-      "translit": "Δημήτριος Γλαύ"
+      "translit": "Δημήτριος Γλαύ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "κωι χαίρειν. κεκό",
-      "translit": "κωι χαίρειν. κεκό"
+      "translit": "κωι χαίρειν. κεκό",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "μικεν ἡμῖν Θαβῆς",
-      "translit": "μικεν ἡμῖν Θαβῆς"
+      "translit": "μικεν ἡμῖν Θαβῆς",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "ἔντευξιν παρὰ",
-      "translit": "ἔντευξιν παρὰ"
+      "translit": "ἔντευξιν παρὰ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "Διοφάνου κατὰ Μαρ",
-      "translit": "Διοφάνου κατὰ Μαρ"
+      "translit": "Διοφάνου κατὰ Μαρ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "ρέους τοῦ Σέωτος",
-      "translit": "ρέους τοῦ Σέωτος"
+      "translit": "ρέους τοῦ Σέωτος",
+      "align": 1
     },
     {
       "type": "line",
       "n": "7",
       "atf": "καὶ Σέωτος τοῦ πα",
-      "translit": "καὶ Σέωτος τοῦ πα"
+      "translit": "καὶ Σέωτος τοῦ πα",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "τρὸς καὶ τοῦ οἰκοδό",
-      "translit": "τρὸς καὶ τοῦ οἰκοδό"
+      "translit": "τρὸς καὶ τοῦ οἰκοδό",
+      "align": 1
     },
     {
       "type": "line",
       "n": "9",
       "atf": "μου Μαρρέους· ὡς ἂν",
-      "translit": "μου Μαρρέους· ὡς ἂν"
+      "translit": "μου Μαρρέους· ὡς ἂν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "10",
       "atf": "οὖν λάβηις τὴν ἐπι",
-      "translit": "οὖν λάβηις τὴν ἐπι"
+      "translit": "οὖν λάβηις τὴν ἐπι",
+      "align": 2
     },
     {
       "type": "line",
       "n": "11",
       "atf": "στολὴν ἀπόστει",
-      "translit": "στολὴν ἀπόστει"
+      "translit": "στολὴν ἀπόστει",
+      "align": 2
     },
     {
       "type": "line",
       "n": "12",
       "atf": "λον τοὺς ἀνθρώπους",
-      "translit": "λον τοὺς ἀνθρώπους"
+      "translit": "λον τοὺς ἀνθρώπους",
+      "align": 2
     },
     {
       "type": "line",
       "n": "13",
       "atf": "πρὸς ἡμᾶς, ὅπως",
-      "translit": "πρὸς ἡμᾶς, ὅπως"
+      "translit": "πρὸς ἡμᾶς, ὅπως",
+      "align": 2
     },
     {
       "type": "line",
       "n": "14",
       "atf": "ἀποσταλῶσι πρὸς",
-      "translit": "ἀποσταλῶσι πρὸς"
+      "translit": "ἀποσταλῶσι πρὸς",
+      "align": 2
     },
     {
       "type": "line",
       "n": "15",
       "atf": "Διοφάνην.",
-      "translit": "Διοφάνην."
+      "translit": "Διοφάνην.",
+      "align": 2
     },
     {
       "type": "line",
       "n": "16",
       "atf": "ἔρρωσο. ἔτους κε.",
-      "translit": "ἔρρωσο. ἔτους κε."
+      "translit": "ἔρρωσο. ἔτους κε.",
+      "align": 3
     },
     {
       "type": "line",
       "n": "17",
       "atf": "Φαμενὼθ κ̅ε̅.",
-      "translit": "Φαμενὼθ κ̅ε̅."
+      "translit": "Φαμενὼθ κ̅ε̅.",
+      "align": 4
     },
     {
       "type": "line",
       "n": "18",
       "atf": "……υ",
-      "translit": "……υ"
+      "translit": "……υ",
+      "align": 4
     },
     {
       "type": "line",
       "n": "19",
       "atf": "π……ων",
-      "translit": "π……ων"
+      "translit": "π……ων",
+      "align": 4
     },
     {
       "type": "line",
       "n": "20",
       "atf": "Γλαύκωι",
-      "translit": "Γλαύκωι"
+      "translit": "Γλαύκωι",
+      "align": 4
     }
   ],
   "content_lines": 20,
@@ -182,6 +202,73 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Demetrius to Glaucus, greeting.",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Thabes has sent us a letter from Diophanes against Marres, son of Seotes, and Seotes, his father and builder of Marres.",
+      "lines": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "When you receive the letter, send the men to us, that they may be sent to Diophanes.",
+      "lines": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cue": 2
+    },
+    {
+      "align": 3,
+      "text": "Farewell. The 25th year.",
+      "lines": [
+        16
+      ],
+      "cue": 3
+    },
+    {
+      "align": 4,
+      "text": "Phamenoth 25.",
+      "lines": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 5,
+    "cue_groups": 5,
+    "mean_greek_lines_per_group": 4.0,
+    "lines_aligned": 20,
+    "line_count": 20
+  },
   "english": "Demetrius to Glaucus, greeting. Thabes has sent us a letter from Diophanes against Marres, son of Seotes, and Seotes, his father and builder of Marres. When you receive the letter, send the men to us, that they may be sent to Diophanes. Farewell. The 25th year. Phamenoth 25.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

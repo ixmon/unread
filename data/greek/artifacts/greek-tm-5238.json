@@ -274,7 +274,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -288,34 +288,79 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "To Boethos, one of the first friends and strategus of the Thebaid, from Berenike, daughter of Doroteus, citizen of the city of Ptolemais."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
                 "l0006",
-                "l0007",
+                "l0007"
+              ],
+              "text": "Being wronged by Andronicus, one of the katoikoi of the same city, horsemen, I presented a petition to the king on behalf of my political land, which was leased from Panas, son of Aratus, son of Panopolis, that he had encroached upon a part of my land."
+            },
+            {
+              "refs": [
                 "l0008",
                 "l0009",
                 "l0010",
-                "l0011",
-                "l0012",
-                "l0013",
+                "l0011"
+              ],
+              "text": "He wrote back agreeing that it had been measured by him in the presence of the public surveyor, and that the amount of the encroachment was 6 arouras. After this I found the boundaries changed and demanded that he be sent to you."
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "In response to my petition, Athamas, the epistates, made a decision concerning the matter."
+            },
+            {
+              "refs": [
+                "l0013"
+              ],
+              "text": "I was appointed to the case, and he ordered Tychon to divide the land between us."
+            },
+            {
+              "refs": [
                 "l0014",
                 "l0015",
-                "l0016",
+                "l0016"
+              ],
+              "text": "But when the opponent, Athamas, deliberately avoided the division, he wanted to know what had been decided in the examination, so he wrote to Tychon to bring it to him."
+            },
+            {
+              "refs": [
                 "l0017",
                 "l0018",
                 "l0019",
                 "l0020",
-                "l0021",
+                "l0021"
+              ],
+              "text": "And Tychon, in his ignorance, brought it to him, as if the boundaries were not in the land itself and the land had been changed, although it is customary to examine the boundaries and the number of the strips of land in the office of the logistes, if anyone thinks it necessary."
+            },
+            {
+              "refs": [
                 "l0022",
                 "l0023",
-                "l0024",
+                "l0024"
+              ],
+              "text": "But the opponent has no land that is suitable for the king, but he has a strip of land in a wall, which is 9 arouras in size, and it is next to mine, and it is leased to me."
+            },
+            {
+              "refs": [
                 "l0025",
                 "l0026",
                 "l0027",
                 "l0028",
-                "l0029",
+                "l0029"
+              ],
+              "text": "I have a royal estate near... This man, therefore, transgressing the judgement given to me as aforesaid, and neglecting the royal estate, has appointed the god Saviour as customary first-friend in my stead, in accordance with the contract made in the public office."
+            },
+            {
+              "refs": [
                 "l0030",
                 "l0031",
                 "l0032",
@@ -324,11 +369,11 @@
                 "l0035",
                 "l0036"
               ],
-              "text": "I have a royal estate near... This man, therefore, transgressing the judgement given to me as aforesaid, and neglecting the royal estate, has appointed the god Saviour as customary first-friend in my stead, in accordance with the contract made in the public office. I therefore request you, since you are always doing what is just, to order that we be brought before you, and if you examine the matter as I write, to take with me the same Panas, and compel him to fulfil the obligations indicated by the contract, or else to restore to me the political land adjudged to me by the judgement. For if this is done, I shall be relieved."
+              "text": "I therefore request you, since you are always doing what is just, to order that we be brought before you, and if you examine the matter as I write, to take with me the same Panas, and compel him to fulfil the obligations indicated by the contract, or else to restore to me the political land adjudged to me by the judgement. For if this is done, I shall be relieved."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -347,7 +392,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "3c87a43d0c68f8094e689c991ee44258cd6ae48b21806dbe31c0861675632599",
+      "sha256": "6115326a9c05e70a0e261b7324059862eb1ad8f72d504e2f34d3e3588b14e681",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

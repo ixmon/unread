@@ -53,61 +53,71 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους ε Μεσορὴ τέτακται",
-      "translit": "ἔτους ε Μεσορὴ τέτακται"
+      "translit": "ἔτους ε Μεσορὴ τέτακται",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει",
-      "translit": "ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει"
+      "translit": "ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "τῇ μεγάλῃ τράπεζαν πορθμίδων",
-      "translit": "τῇ μεγάλῃ τράπεζαν πορθμίδων"
+      "translit": "τῇ μεγάλῃ τράπεζαν πορθμίδων",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "τοῦ αὐτοῦ ἔτους",
-      "translit": "τοῦ αὐτοῦ ἔτους"
+      "translit": "τοῦ αὐτοῦ ἔτους",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "Ποῆρις",
-      "translit": "Ποῆρις"
+      "translit": "Ποῆρις",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "Ἁρθώτου",
-      "translit": "Ἁρθώτου"
+      "translit": "Ἁρθώτου",
+      "align": 0
     },
     {
       "type": "line",
       "n": "7",
       "atf": "ἐνακοσίας",
-      "translit": "ἐνακοσίας"
+      "translit": "ἐνακοσίας",
+      "align": 0
     },
     {
       "type": "line",
       "n": "8",
       "atf": "γίνονται ϡ.",
-      "translit": "γίνονται ϡ."
+      "translit": "γίνονται ϡ.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "9",
       "atf": "Χαρμόγενης τραπεζίτης.",
-      "translit": "Χαρμόγενης τραπεζίτης."
+      "translit": "Χαρμόγενης τραπεζίτης.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "10",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 1
     }
   ],
   "content_lines": 10,
@@ -122,6 +132,42 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 5, Mesore, has paid for the bank of boats in the great city of Apollonopolis for the same year nine hundred drachmas, that is, 900 drachmas.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Char[mogenes], banker.",
+      "lines": [
+        9,
+        10
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 5.0,
+    "lines_aligned": 10,
+    "line_count": 10
+  },
   "english": "Year 5, Mesore, has paid for the bank of boats in the great city of Apollonopolis for the same year nine hundred drachmas, that is, 900 drachmas. Char[mogenes], banker.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

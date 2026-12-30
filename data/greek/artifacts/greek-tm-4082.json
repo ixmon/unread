@@ -123,10 +123,15 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "Harthotes, son of Horos, total: 762."
+            },
+            {
+              "refs": [
                 "l0003"
               ],
-              "text": "Harthotes, son of Horos, total: 762. His mother is Thamounis."
+              "text": "His mother is Thamounis."
             }
           ],
           "coverage": {

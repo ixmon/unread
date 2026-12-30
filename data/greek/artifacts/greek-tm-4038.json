@@ -209,7 +209,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -223,7 +223,12 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
@@ -236,21 +241,51 @@
                 "l0012",
                 "l0013",
                 "l0014",
-                "l0015",
-                "l0016",
-                "l0017",
+                "l0015"
+              ],
+              "text": "Herakleides son of Oryntes, farmer, 3 1/2 arouras of land, 21 1/4 1/8 arouras of marsh, Protogenes 63 1/4 1/8 arouras, from the above mentioned Thoteis and his associates, 1/2 aroura from the allotments of the cultivators, 10 arouras of land, 50 1/4 1/8 arouras of marsh, Hegesinus 41 1/4 arouras of marsh, total 120 1/4 1/8 arouras, Heron the farmer and his associates, 175 1/2 arouras of land, 63 1/4 1/8 arouras of marsh, 2 arouras of scolobrotous land, total 238 1/2 1/8 arouras, from the above mentioned Thoteis and his associates, 5 arouras, total 243 1/2 1/8 arouras, 125 1/4 1/8 arouras of marsh, total 368 1/2 1/8 arouras, of which 2 arouras of scolobrotous land, ..."
+            },
+            {
+              "refs": [
+                "l0016"
+              ],
+              "text": "From the asporos from the arakos: 22 1/2 1/8 1/32, total 43. Of which: 27 1/4 1/8 by wheat, 6 1/4 1/8 by barley, 3 1/4 1/8 by beans, total 43 1/2 1/4 1/8."
+            },
+            {
+              "refs": [
+                "l0017"
+              ],
+              "text": "From the asporos from the arakos: 22 1/2 1/8 1/4, of which: 3 1/2 1/4 1/8 by beans."
+            },
+            {
+              "refs": [
                 "l0018",
-                "l0019",
-                "l0020",
-                "l0021",
+                "l0019"
+              ],
+              "text": "From his own account: previously: 1 of Nikaios, total 1 1/2."
+            },
+            {
+              "refs": [
+                "l0020"
+              ],
+              "text": "By land: total 13 1/2."
+            },
+            {
+              "refs": [
+                "l0021"
+              ],
+              "text": "We are bringing to [NN] about him."
+            },
+            {
+              "refs": [
                 "l0022",
                 "l0023"
               ],
-              "text": "From the asporos from the arakos: 22 1/2 1/8 1/32, total 43. Of which: 27 1/4 1/8 by wheat, 6 1/4 1/8 by barley, 3 1/4 1/8 by beans, total 43 1/2 1/4 1/8. From the asporos from the arakos: 22 1/2 1/8 1/4, of which: 3 1/2 1/4 1/8 by beans. From his own account: previously: 1 of Nikaios, total 1 1/2. By land: total 13 1/2. We are bringing to [NN] about him. From Herakleides, son of Dionysios, who was son of Demetrios."
+              "text": "From Herakleides, son of Dionysios, who was son of Demetrios."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -269,7 +304,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "2f4d48a75da3cff632e1f374030f09d0301294ca60f43c712074f5531b6d2ce2",
+      "sha256": "4c1507fa29cf721fc2aa864a7cb25ca1fba19cdf71d788cf3c9b5eead4f949b9",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

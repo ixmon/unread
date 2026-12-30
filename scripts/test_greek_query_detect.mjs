@@ -51,4 +51,16 @@ assert.equal(reader.canDisplay({ license: "CC-BY-4.0", use: ["display"] }), true
 assert.equal(reader.evalOnly({ license: "unknown", use: ["eval"] }), true);
 assert.match(reader.licenseBadge({ license: "CC-BY-SA-4.0", use: ["display"] }), /CC-BY-SA-4.0/);
 
+const corpus = load("../web/js/greek-corpus.js").UnreadGreekCorpus;
+const rendered = corpus.englishHtml({
+  english: "Horos, son of Horos",
+  english_segments: [{ align: 0, text: "Horos, son of Horos" }],
+  machine_label: corpus.LABEL,
+}, (s) => String(s));
+assert.match(rendered, /Horos, son of Horos/);
+assert.match(rendered, /data-g="0"/);
+assert.doesNotMatch(rendered, /Machine draft/);
+assert.doesNotMatch(rendered, /Chunk /);
+assert.doesNotMatch(rendered, /cut at a repetition/);
+
 console.log("PASS greek query detection, identifiers, Leiden, licence guardrails");

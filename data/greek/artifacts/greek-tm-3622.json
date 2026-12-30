@@ -329,7 +329,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -342,35 +342,90 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "Dionysios to Herakleides, greetings."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
                 "l0004",
                 "l0005",
-                "l0006",
+                "l0006"
+              ],
+              "text": "Hermios, son of Ammonios, of those from Diospolis of the Great, having given us the memorandum mentioned below, through which he offered the tenth part of the land in the lower toparchy, 20 arouras, 1/7 1/3 1/12, from land belonging to an ownerless person, with 2 seals, registered in Semminis, son of Petepis, 8 1/2 1/4 1/8 arouras, one aroura, 4 1/2 1/8, 4 1/6, another aroura, 4 1/5 1/12, 1/7 1/4, having received the right to the tax on the land from the royal tax assessment, shall pay 4 bronze drachmas, and Pchorchonsis, son of the topogrammateus, on account of this, having presented the memorandum through the reference attached to it, from which Petenephotes, village scribe,"
+            },
+            {
+              "refs": [
                 "l0007",
                 "l0008",
                 "l0009",
                 "l0010",
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "We have made this sale in accordance with the law, and we have made no claim against each other in any way. They will pay the yearly taxes on the subject land."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
-                "l0015",
+                "l0015"
+              ],
+              "text": "If the aforesaid taxes are not paid in full, the land will be sold again, and if anything is missing, it will be recovered."
+            },
+            {
+              "refs": [
                 "l0016",
-                "l0017",
-                "l0018",
-                "l0019",
+                "l0017"
+              ],
+              "text": "The right of supercession shall be granted for ten days, and also to those who wish to supercede, until the 1st of the intercalary day, when the thallus is given, not less than the epidektae."
+            },
+            {
+              "refs": [
+                "l0018"
+              ],
+              "text": "You must also bring the double dues and any other dues that are due. Farewell."
+            },
+            {
+              "refs": [
+                "l0019"
+              ],
+              "text": "The 40th year, Mecheir 19."
+            },
+            {
+              "refs": [
                 "l0020",
                 "l0021",
                 "l0022",
-                "l0023",
+                "l0023"
+              ],
+              "text": "To Dionysius, chief of police and successor to the office of the thebarchis, from Hermias, son of Ammonius, of Diospolis Magna, ... from the north and west."
+            },
+            {
+              "refs": [
                 "l0024",
                 "l0025",
-                "l0026",
-                "l0027",
+                "l0026"
+              ],
+              "text": "I submit that, when the royal tax is granted to me, I shall pay 400 bronze drachmae. I request that you grant me the right to pay ..."
+            },
+            {
+              "refs": [
+                "l0027"
+              ],
+              "text": "Pchorchonsis."
+            },
+            {
+              "refs": [
                 "l0028",
-                "l0029",
+                "l0029"
+              ],
+              "text": "I submit that, when the royal tax is granted to me, I shall pay 400 bronze drachmae."
+            },
+            {
+              "refs": [
                 "l0030",
                 "l0031",
                 "l0032",
@@ -378,23 +433,58 @@
                 "l0034",
                 "l0035",
                 "l0036",
-                "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
-                "l0045",
-                "l0046",
-                "l0047"
+                "l0037"
               ],
               "text": "‘Petenephotes, village scribe of the village of Peri Theba, has transferred to us the memorandum given by Hermias, son of Ammonius, to Dionysius, his successor, concerning the land-tax on the land in the Thebarkia for the 10th part, 20 arourae, 7 1/3 choenices, 1/2 1/3 arourae, from the land of an ownerless man registered in the name of Pibis, 8 1/2 1/4 1/8 arourae, one 4 1/3 1/5 1/25 arourae, 1/4 1/5 1/25 arourae, and another 4 1/2 1/8 arourae, all of which are ownerless and registered in the name of Semminis, son of Petepis, all 28 1/2 1/4 1/8 arourae, by which he means that the memorandum has been given to him by the royal scribe,"
+            },
+            {
+              "refs": [
+                "l0038",
+                "l0039"
+              ],
+              "text": "We have had sent to us a list of the land, and we have found by the inspection of the books kept by us that the land is unowned and registered in the names of the aforesaid."
+            },
+            {
+              "refs": [
+                "l0040"
+              ],
+              "text": "It is necessary that the value of 5000 drachmae be assessed. ..."
+            },
+            {
+              "refs": [
+                "l0041"
+              ],
+              "text": "Year 40, Mecheir 16."
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "... to receive as aforesaid one talent of bronze, 2000 drachmae, and the double dues."
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "... Year 40, Mecheir 19."
+            },
+            {
+              "refs": [
+                "l0044",
+                "l0045",
+                "l0046"
+              ],
+              "text": "Posidonius, son of Heliodorus. If the topographer shall make no mistake in the measurements and the boundaries, he shall receive one talent of bronze, 2000 drachmae, that is, 1 talent 2000 drachmae, ... he shall pay the dues ..."
+            },
+            {
+              "refs": [
+                "l0047"
+              ],
+              "text": "Year 40, Mecheir 19."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 5,
             "total": 5
           }
         }
@@ -413,7 +503,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "84eb17abf85e194247ed0d71efcd8c83b106398b6b8faa419e5bcc7e9404dc51",
+      "sha256": "44be3a66daeff370f2b294da27e550bfc9b111e4e99561662be77fec9553fcb9",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

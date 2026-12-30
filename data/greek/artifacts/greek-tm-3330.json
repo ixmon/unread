@@ -214,7 +214,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -227,36 +227,96 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
-                "l0003",
+                "l0001"
+              ],
+              "text": "To King Ptolemaios, greetings."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "I am Polemaios, a Macedonian, son of Pythagelos and Ptolemaios, epilarches, tenant farmer."
+            },
+            {
+              "refs": [
+                "l0003"
+              ],
+              "text": "I am being wronged by Polemon, a Macedonian, thirty arouras, and Aristomachos."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
-                "l0006",
-                "l0007",
+                "l0006"
+              ],
+              "text": "For I have a holding from you, O King, near the village of Hiera Nesus, in the Herakleides division, 22 1/2 arouras, and in the 23rd year, when I was in Alexandria for a trial and there was no one in charge of the land, Polemon, the above mentioned, having leased the half of the holding from the royal treasury, without any agreement with me, sowed the whole holding with wheat."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "In the 23rd year, the crops of which are for the 24th year;"
+            },
+            {
+              "refs": [
                 "l0008",
-                "l0009",
+                "l0009"
+              ],
+              "text": "in the 24th year, the aforementioned lessees, who have leased the half-share, neither from the royal land nor from me, their agent, have sown sesame and wheat, and they are in arrears in all respects, Philo the tax collector assisting them."
+            },
+            {
+              "refs": [
                 "l0010",
                 "l0011",
-                "l0012",
-                "l0013",
-                "l0014",
+                "l0012"
+              ],
+              "text": "I came from Alexandria and demanded of them both the rent, as they had leased in the past each aroura at the rate of 4 1/2 artabae of wheat, which amounts to 2 artabae of wheat for two years, the rent of the half-share for one year being 18 1/2 1/8 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0013"
+              ],
+              "text": "In the 24th year, the crops of which are for the 25th year, the rent of the whole holding is 1000 1/4 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "They do not pay it, but always make a promise to pay and then cheat me."
+            },
+            {
+              "refs": [
                 "l0015",
-                "l0016",
+                "l0016"
+              ],
+              "text": "I therefore beg you, O king, to order Diophanes the strategus to write to Menellai the epistatês to send them away, to be tried."
+            },
+            {
+              "refs": [
                 "l0017",
                 "l0018",
                 "l0019",
-                "l0020",
+                "l0020"
+              ],
+              "text": "And if what I write is true, let each of them pay the rent of the above-mentioned amount to me, the price of each aroura being 4 silver drachmae."
+            },
+            {
+              "refs": [
                 "l0021",
-                "l0022",
+                "l0022"
+              ],
+              "text": "As to the fact that they have been beaten up, I shall get the right from them afterwards."
+            },
+            {
+              "refs": [
                 "l0023",
                 "l0024"
               ],
-              "text": "In the 24th year, the crops of which are for the 25th year, the rent of the whole holding is 1000 1/4 artabae of wheat. They do not pay it, but always make a promise to pay and then cheat me. I therefore beg you, O king, to order Diophanes the strategus to write to Menellai the epistatês to send them away, to be tried. And if what I write is true, let each of them pay the rent of the above-mentioned amount to me, the price of each aroura being 4 silver drachmae. As to the fact that they have been beaten up, I shall get the right from them afterwards. For if this is done, ..."
+              "text": "For if this is done, ..."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -275,7 +335,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "dc4bb305955fe3f8874fec425e687ca7d58e506ca74e6e876a7952eac5b6089f",
+      "sha256": "e95a99b8591462cd7f7d1d18d3c41cebf820b3feb3b798dae20c3b72edb423b1",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

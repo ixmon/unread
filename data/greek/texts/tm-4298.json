@@ -53,67 +53,78 @@
       "type": "line",
       "n": "1",
       "atf": "… ἐπιδέξασθαι ἀπεστάλκαμεν …",
-      "translit": "… ἐπιδέξασθαι ἀπεστάλκαμεν …"
+      "translit": "… ἐπιδέξασθαι ἀπεστάλκαμεν …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "… ἐὰν οὖν ἔτι σοι χρεία ἦι σίτου …",
-      "translit": "… ἐὰν οὖν ἔτι σοι χρεία ἦι σίτου …"
+      "translit": "… ἐὰν οὖν ἔτι σοι χρεία ἦι σίτου …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "… πλοῖον. τὰ δὲ δείγματα καὶ τὰς ἐπιστολὰς",
-      "translit": "… πλοῖον. τὰ δὲ δείγματα καὶ τὰς ἐπιστολὰς"
+      "translit": "… πλοῖον. τὰ δὲ δείγματα καὶ τὰς ἐπιστολὰς",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "…ται Σκίρτος ἐφʼ οὗ ἐπίσημον Διόνυσος",
-      "translit": "…ται Σκίρτος ἐφʼ οὗ ἐπίσημον Διόνυσος"
+      "translit": "…ται Σκίρτος ἐφʼ οὗ ἐπίσημον Διόνυσος",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "… πολιπέσθαι ῥυθμῶι ἐν τῶι Ἀρσινοίτηι",
-      "translit": "… πολιπέσθαι ῥυθμῶι ἐν τῶι Ἀρσινοίτηι"
+      "translit": "… πολιπέσθαι ῥυθμῶι ἐν τῶι Ἀρσινοίτηι",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "… περὶ Ἐπικράτην Νεχθοσῖριν",
-      "translit": "… περὶ Ἐπικράτην Νεχθοσῖριν"
+      "translit": "… περὶ Ἐπικράτην Νεχθοσῖριν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "7",
       "atf": "…ησαι πρὸς σὲ τὸν σῖτον ἀσινῆ καὶ ἄδολον",
-      "translit": "…ησαι πρὸς σὲ τὸν σῖτον ἀσινῆ καὶ ἄδολον"
+      "translit": "…ησαι πρὸς σὲ τὸν σῖτον ἀσινῆ καὶ ἄδολον",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "… δεῖγμα ἐσφραγισμένον",
-      "translit": "… δεῖγμα ἐσφραγισμένον"
+      "translit": "… δεῖγμα ἐσφραγισμένον",
+      "align": 1
     },
     {
       "type": "line",
       "n": "9",
       "atf": "…… τοῦ Ἀρσινοίτου εἰς τὴν",
-      "translit": "…… τοῦ Ἀρσινοίτου εἰς τὴν"
+      "translit": "…… τοῦ Ἀρσινοίτου εἰς τὴν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "10",
       "atf": "…… τοῦ κε ἔτους ἐγ κερκούρωι",
-      "translit": "…… τοῦ κε ἔτους ἐγ κερκούρωι"
+      "translit": "…… τοῦ κε ἔτους ἐγ κερκούρωι",
+      "align": 1
     },
     {
       "type": "line",
       "n": "11",
       "atf": "…… πυρῶν ἀρταβ Ασ.",
-      "translit": "…… πυρῶν ἀρταβ Ασ."
+      "translit": "…… πυρῶν ἀρταβ Ασ.",
+      "align": 1
     }
   ],
   "content_lines": 11,
@@ -128,6 +139,43 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "… we have sent … if you still need grain … a boat.",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "The samples and the letters … Scirtos, in whose charge Dionysos … to be brought in the Arsinoite … to you, the grain, unadulterated and unaltered … sample sealed … of the Arsinoite … of the 25th year … artabas of wheat 1250.",
+      "lines": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cue": 5
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 5.5,
+    "lines_aligned": 11,
+    "line_count": 11
+  },
   "english": "… we have sent … if you still need grain … a boat. The samples and the letters … Scirtos, in whose charge Dionysos … to be brought in the Arsinoite … to you, the grain, unadulterated and unaltered … sample sealed … of the Arsinoite … of the 25th year … artabas of wheat 1250.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

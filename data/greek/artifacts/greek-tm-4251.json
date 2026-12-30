@@ -187,24 +187,59 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "Musaeus to Zenon, greeting."
+            },
+            {
+              "refs": [
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "I have sent you a copy of the letter which we have received from Apollonius, the administrator of the lower toparchy."
+            },
+            {
+              "refs": [
                 "l0004",
-                "l0005",
-                "l0006",
-                "l0007",
+                "l0005"
+              ],
+              "text": "Please, therefore, give it to those who have been sent to... if they are unwilling to do what is right... restore them to their place."
+            },
+            {
+              "refs": [
+                "l0006"
+              ],
+              "text": "I am well. Year 33, Phaophi 25."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "Apollonius to Musaeus, greeting."
+            },
+            {
+              "refs": [
                 "l0008",
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "The tapiphanes of the toparchy... to the Arsinoite, having... from us... in the toparchy."
+            },
+            {
+              "refs": [
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "Please, therefore, if you think fit, write to him... that he do what is right for us."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
                 "l0015",
                 "l0016"
               ],
-              "text": "Musaeus to Zenon, greeting. I have sent you a copy of the letter which we have received from Apollonius, the administrator of the lower toparchy. Please, therefore, give it to those who have been sent to... if they are unwilling to do what is right... restore them to their place. I am well. Year 33, Phaophi 25.\n Apollonius to Musaeus, greeting. The tapiphanes of the toparchy... to the Arsinoite, having... from us... in the toparchy. Please, therefore, if you think fit, write to him... that he do what is right for us. If... permit them... and give them... so that nothing may be lost to the king. Year 33."
+              "text": "If... permit them... and give them... so that nothing may be lost to the king. Year 33."
             }
           ],
           "coverage": {

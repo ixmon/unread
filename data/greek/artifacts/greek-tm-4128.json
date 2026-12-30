@@ -128,11 +128,16 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "Year 24, Payni 10."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004"
               ],
-              "text": "Year 24, Payni 10. Leog, son of Halices, 3 1/2 drachmas, 1 obol."
+              "text": "Leog, son of Halices, 3 1/2 drachmas, 1 obol."
             }
           ],
           "coverage": {

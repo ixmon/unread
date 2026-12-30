@@ -151,12 +151,17 @@
                 "l0002",
                 "l0003",
                 "l0004",
-                "l0005",
+                "l0005"
+              ],
+              "text": "Year 3, Phamenoth, has paid to the bank in the Great City of Apollonopolis for the same year, Poeris, son of Harthotes, 2000 (dr.)."
+            },
+            {
+              "refs": [
                 "l0006",
                 "l0007",
                 "l0008"
               ],
-              "text": "Year 3, Phamenoth, has paid to the bank in the Great City of Apollonopolis for the same year, Poeris, son of Harthotes, 2000 (dr.). Total: 2000 (dr.). Char[mogenes], banker."
+              "text": "Total: 2000 (dr.). Char[mogenes], banker."
             }
           ],
           "coverage": {

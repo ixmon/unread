@@ -53,215 +53,268 @@
       "type": "line",
       "n": "1",
       "atf": "βασιλεύοντος Πτολεμαίου θεοῦ Νέου Διονύσου Φιλοπάτορος Φιλαδέλφου",
-      "translit": "βασιλεύοντος Πτολεμαίου θεοῦ Νέου Διονύσου Φιλοπάτορος Φιλαδέλφου"
+      "translit": "βασιλεύοντος Πτολεμαίου θεοῦ Νέου Διονύσου Φιλοπάτορος Φιλαδέλφου",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἔτους ἐννεακαιδεκάτου, τὰ δʼ ἄλλα τῶν κοινῶν ὡς ἐν Ἀλεξανδρείᾳ",
-      "translit": "ἔτους ἐννεακαιδεκάτου, τὰ δʼ ἄλλα τῶν κοινῶν ὡς ἐν Ἀλεξανδρείᾳ"
+      "translit": "ἔτους ἐννεακαιδεκάτου, τὰ δʼ ἄλλα τῶν κοινῶν ὡς ἐν Ἀλεξανδρείᾳ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "γράφεται, μηνὸς Περιτίου καὶ Χοίαχ ἐν Ὀξυρύγχων πόλει",
-      "translit": "γράφεται, μηνὸς Περιτίου καὶ Χοίαχ ἐν Ὀξυρύγχων πόλει"
+      "translit": "γράφεται, μηνὸς Περιτίου καὶ Χοίαχ ἐν Ὀξυρύγχων πόλει",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "τῆς Θηβαΐδος. ὁμολογοῦσιν Πασίων καὶ Πτολεμαῖος καὶ",
-      "translit": "τῆς Θηβαΐδος. ὁμολογοῦσιν Πασίων καὶ Πτολεμαῖος καὶ"
+      "translit": "τῆς Θηβαΐδος. ὁμολογοῦσιν Πασίων καὶ Πτολεμαῖος καὶ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "Ἀπολλώνιος, οἱ τρεῖς Διονυσίου Μακεδόνες τῶν ἐν τοῖς κατοίκοις",
-      "translit": "Ἀπολλώνιος, οἱ τρεῖς Διονυσίου Μακεδόνες τῶν ἐν τοῖς κατοίκοις"
+      "translit": "Ἀπολλώνιος, οἱ τρεῖς Διονυσίου Μακεδόνες τῶν ἐν τοῖς κατοίκοις",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "ἱππεῦσιν, τῶι τῆς γενομένης αὐτῶν ἀδελφῆς Βερενίκης",
-      "translit": "ἱππεῦσιν, τῶι τῆς γενομένης αὐτῶν ἀδελφῆς Βερενίκης"
+      "translit": "ἱππεῦσιν, τῶι τῆς γενομένης αὐτῶν ἀδελφῆς Βερενίκης",
+      "align": 1
     },
     {
       "type": "line",
       "n": "7",
       "atf": "τετελευτηκυίας υἱῶι Μοσχίωνι …………ος Μακε",
-      "translit": "τετελευτηκυίας υἱῶι Μοσχίωνι …………ος Μακε"
+      "translit": "τετελευτηκυίας υἱῶι Μοσχίωνι …………ος Μακε",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "δόνι τῶν κατοίκων ἱππέων, πάντες ἀγυιᾶς Κλεοπάτρας",
-      "translit": "δόνι τῶν κατοίκων ἱππέων, πάντες ἀγυιᾶς Κλεοπάτρας"
+      "translit": "δόνι τῶν κατοίκων ἱππέων, πάντες ἀγυιᾶς Κλεοπάτρας",
+      "align": 1
     },
     {
       "type": "line",
       "n": "9",
       "atf": "Ἀφροδίτης, μηθὲν ἐγκαλεῖν αὐτοὺς μηδʼ ἄλλον ὑπὲρ αὐτῶν",
-      "translit": "Ἀφροδίτης, μηθὲν ἐγκαλεῖν αὐτοὺς μηδʼ ἄλλον ὑπὲρ αὐτῶν"
+      "translit": "Ἀφροδίτης, μηθὲν ἐγκαλεῖν αὐτοὺς μηδʼ ἄλλον ὑπὲρ αὐτῶν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "10",
       "atf": "μηδʼ ἐγκαλέσειν μηδʼ ἐπελεύσεσθαι τῶι Μοσχίωνι μηδὲ τοῖς",
-      "translit": "μηδʼ ἐγκαλέσειν μηδʼ ἐπελεύσεσθαι τῶι Μοσχίωνι μηδὲ τοῖς"
+      "translit": "μηδʼ ἐγκαλέσειν μηδʼ ἐπελεύσεσθαι τῶι Μοσχίωνι μηδὲ τοῖς",
+      "align": 1
     },
     {
       "type": "line",
       "n": "11",
       "atf": "παρʼ αὐτοῦ περὶ οὗ ἔθετο ὁ Μοσχίων τῆι τῶν ὁμολογούντων",
-      "translit": "παρʼ αὐτοῦ περὶ οὗ ἔθετο ὁ Μοσχίων τῆι τῶν ὁμολογούντων"
+      "translit": "παρʼ αὐτοῦ περὶ οὗ ἔθετο ὁ Μοσχίων τῆι τῶν ὁμολογούντων",
+      "align": 1
     },
     {
       "type": "line",
       "n": "12",
       "atf": "μητρὶ αὐτοῦ δὲ Μοσχίωνος κατὰ μητέρα μάμμηι Ἀρσινόηι",
-      "translit": "μητρὶ αὐτοῦ δὲ Μοσχίωνος κατὰ μητέρα μάμμηι Ἀρσινόηι"
+      "translit": "μητρὶ αὐτοῦ δὲ Μοσχίωνος κατὰ μητέρα μάμμηι Ἀρσινόηι",
+      "align": 2
     },
     {
       "type": "line",
       "n": "13",
       "atf": "Πτολεμαίου καὶ ταύτης μετηλλαχυίας τὸν βίον",
-      "translit": "Πτολεμαίου καὶ ταύτης μετηλλαχυίας τὸν βίον"
+      "translit": "Πτολεμαίου καὶ ταύτης μετηλλαχυίας τὸν βίον",
+      "align": 2
     },
     {
       "type": "line",
       "n": "14",
       "atf": "δανείου ἐντόκου ἀργυρικοῦ κεφαλαίου ἄλλως χρηματί",
-      "translit": "δανείου ἐντόκου ἀργυρικοῦ κεφαλαίου ἄλλως χρηματί"
+      "translit": "δανείου ἐντόκου ἀργυρικοῦ κεφαλαίου ἄλλως χρηματί",
+      "align": 2
     },
     {
       "type": "line",
       "n": "15",
       "atf": "σθέντος κατὰ συγγραφὴν διὰ τοῦ ἐν τῆι προειρημένηι πόλει",
-      "translit": "σθέντος κατὰ συγγραφὴν διὰ τοῦ ἐν τῆι προειρημένηι πόλει"
+      "translit": "σθέντος κατὰ συγγραφὴν διὰ τοῦ ἐν τῆι προειρημένηι πόλει",
+      "align": 2
     },
     {
       "type": "line",
       "n": "16",
       "atf": "μνημονείου ἐν τοῖς ἔμπροσθεν χρόνοις, μηδὲ περὶ ἄλλου",
-      "translit": "μνημονείου ἐν τοῖς ἔμπροσθεν χρόνοις, μηδὲ περὶ ἄλλου"
+      "translit": "μνημονείου ἐν τοῖς ἔμπροσθεν χρόνοις, μηδὲ περὶ ἄλλου",
+      "align": 2
     },
     {
       "type": "line",
       "n": "17",
       "atf": "μηδενὸς ἁπλῶς τῶν κατὰ τὴν δηλουμένην τοῦ δανείου",
-      "translit": "μηδενὸς ἁπλῶς τῶν κατὰ τὴν δηλουμένην τοῦ δανείου"
+      "translit": "μηδενὸς ἁπλῶς τῶν κατὰ τὴν δηλουμένην τοῦ δανείου",
+      "align": 2
     },
     {
       "type": "line",
       "n": "18",
       "atf": "συγγραφήν, ἕνεκα τοῦ τὸν Μοσχίωνα διά τινας αἰτίας τὸν",
-      "translit": "συγγραφήν, ἕνεκα τοῦ τὸν Μοσχίωνα διά τινας αἰτίας τὸν"
+      "translit": "συγγραφήν, ἕνεκα τοῦ τὸν Μοσχίωνα διά τινας αἰτίας τὸν",
+      "align": 2
     },
     {
       "type": "line",
       "n": "19",
       "atf": "καινοχωρισμὸν τῆς προειρημένης ἀργυρικῆς συναλλάξεως",
-      "translit": "καινοχωρισμὸν τῆς προειρημένης ἀργυρικῆς συναλλάξεως"
+      "translit": "καινοχωρισμὸν τῆς προειρημένης ἀργυρικῆς συναλλάξεως",
+      "align": 2
     },
     {
       "type": "line",
       "n": "20",
       "atf": "εἰς τὴν Ἀρσινόην ἐν πίστει διὰ τὴν προγεγραμμένην",
-      "translit": "εἰς τὴν Ἀρσινόην ἐν πίστει διὰ τὴν προγεγραμμένην"
+      "translit": "εἰς τὴν Ἀρσινόην ἐν πίστει διὰ τὴν προγεγραμμένην",
+      "align": 2
     },
     {
       "type": "line",
       "n": "21",
       "atf": "ἰδιότητα πεποιῆσθαι. ἐὰν δέ τις ἡμῶν παρὰ τὰ προγε",
-      "translit": "ἰδιότητα πεποιῆσθαι. ἐὰν δέ τις ἡμῶν παρὰ τὰ προγε"
+      "translit": "ἰδιότητα πεποιῆσθαι. ἐὰν δέ τις ἡμῶν παρὰ τὰ προγε",
+      "align": 3
     },
     {
       "type": "line",
       "n": "22",
       "atf": "γραμμένα παρασυγγραφῇ ἢ ἐπέλθῃ τῶι Μοσχίωνι, χωρὶς",
-      "translit": "γραμμένα παρασυγγραφῇ ἢ ἐπέλθῃ τῶι Μοσχίωνι, χωρὶς"
+      "translit": "γραμμένα παρασυγγραφῇ ἢ ἐπέλθῃ τῶι Μοσχίωνι, χωρὶς",
+      "align": 3
     },
     {
       "type": "line",
       "n": "23",
       "atf": "τοῦ τὴν ἔφοδον ἄκυρον εἶναι καὶ προσαποτεισάτω",
-      "translit": "τοῦ τὴν ἔφοδον ἄκυρον εἶναι καὶ προσαποτεισάτω"
+      "translit": "τοῦ τὴν ἔφοδον ἄκυρον εἶναι καὶ προσαποτεισάτω",
+      "align": 3
     },
     {
       "type": "line",
       "n": "24",
       "atf": "ὁ ἐπελθὼν ἢ ὁ ὑπὲρ αὐτοῦ ἐπελευσόμενος Μοσχίωνι",
-      "translit": "ὁ ἐπελθὼν ἢ ὁ ὑπὲρ αὐτοῦ ἐπελευσόμενος Μοσχίωνι"
+      "translit": "ὁ ἐπελθὼν ἢ ὁ ὑπὲρ αὐτοῦ ἐπελευσόμενος Μοσχίωνι",
+      "align": 4
     },
     {
       "type": "line",
       "n": "25",
       "atf": "ἢ ὧι ἐὰν ἐπέλθῃ τῶν παρʼ αὐτοῦ ἐπίτιμον ἀργυρίου",
-      "translit": "ἢ ὧι ἐὰν ἐπέλθῃ τῶν παρʼ αὐτοῦ ἐπίτιμον ἀργυρίου"
+      "translit": "ἢ ὧι ἐὰν ἐπέλθῃ τῶν παρʼ αὐτοῦ ἐπίτιμον ἀργυρίου",
+      "align": 4
     },
     {
       "type": "line",
       "n": "26",
       "atf": "δραχμὰς πεντακοσίας καὶ εἰς τὸ βασιλικὸν τὰς ἴσας, καὶ μηθὲν",
-      "translit": "δραχμὰς πεντακοσίας καὶ εἰς τὸ βασιλικὸν τὰς ἴσας, καὶ μηθὲν"
+      "translit": "δραχμὰς πεντακοσίας καὶ εἰς τὸ βασιλικὸν τὰς ἴσας, καὶ μηθὲν",
+      "align": 4
     },
     {
       "type": "line",
       "n": "27",
       "atf": "ἧττον. ἐπὶ δὲ πᾶσι τοῖς προγεγραμμένοις συν",
-      "translit": "ἧττον. ἐπὶ δὲ πᾶσι τοῖς προγεγραμμένοις συν"
+      "translit": "ἧττον. ἐπὶ δὲ πᾶσι τοῖς προγεγραμμένοις συν",
+      "align": 4
     },
     {
       "type": "line",
       "n": "28",
       "atf": "ευδοκοῦσιν οἱ τῶν ὁμολογούντων μάρτυρες, τοῦ μὲν",
-      "translit": "ευδοκοῦσιν οἱ τῶν ὁμολογούντων μάρτυρες, τοῦ μὲν"
+      "translit": "ευδοκοῦσιν οἱ τῶν ὁμολογούντων μάρτυρες, τοῦ μὲν",
+      "align": 4
     },
     {
       "type": "line",
       "n": "29",
       "atf": "Πασίωνος Διονύσιος ……",
-      "translit": "Πασίωνος Διονύσιος ……"
+      "translit": "Πασίωνος Διονύσιος ……",
+      "align": 4
     },
     {
       "type": "line",
       "n": "30",
       "atf": "…λοδ…",
-      "translit": "…λοδ…"
+      "translit": "…λοδ…",
+      "align": 4
     },
     {
       "type": "line",
       "n": "31",
       "atf": "…τ……",
-      "translit": "…τ……"
+      "translit": "…τ……",
+      "align": 5
     },
     {
       "type": "line",
       "n": "32",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 5
     },
     {
       "type": "line",
       "n": "33",
       "atf": "ἔτους ιθ Χοίαχ, ὁμολογία",
-      "translit": "ἔτους ιθ Χοίαχ, ὁμολογία"
+      "translit": "ἔτους ιθ Χοίαχ, ὁμολογία",
+      "align": 5
     },
     {
       "type": "line",
       "n": "34",
       "atf": "Πασίωνος καὶ τῶν ἀδελφῶν",
-      "translit": "Πασίωνος καὶ τῶν ἀδελφῶν"
+      "translit": "Πασίωνος καὶ τῶν ἀδελφῶν",
+      "align": 5
     },
     {
       "type": "line",
       "n": "35",
       "atf": "πρὸς Μοσχίωνα.",
-      "translit": "πρὸς Μοσχίωνα."
+      "translit": "πρὸς Μοσχίωνα.",
+      "align": 5
     }
   ],
   "content_lines": 35,
   "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "In the reign of Ptolemaios, son of god Neos Dionysos Philopator Philadelphos, in the nineteenth year, and in all other matters as is written in Alexandria, in the month of Peritiou and Choiach in the city of Oxyrhyncha in the Thebaid. Pasion and Ptolemaios and Apollonios, the three Dionysii Macedones of the cavalry of the katoikoi, acknowledge to Moschion, son of …, a Macedonian of the cavalry of the katoikoi, all the children of the street of Cleopatra Aphrodite, that they will not accuse them or anyone else on their behalf, nor will they accuse or attack Moschion or his associates about the matter which Moschion has brought before the acknowledging parties.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "and that Moschion, according to his mother Mamme, daughter of Arsinoe, daughter of Ptolemaios, and her husband, has died, and that the loan with interest in silver, otherwise contracted, according to a contract, through the aforementioned mnemonikon in the aforesaid city, in the aforesaid times, and that no other thing whatsoever is concerned in the aforesaid contract of the loan, because Moschion, for some reason, has made the new division of the aforesaid silver exchange to Arsinoe, in accordance with the aforesaid property. If any one of us, contrary to the aforesaid, shall make a contract or shall come to Moschion, let him pay in addition to the invalidity of the coming,",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
     {
       "chunk_idx": 2,
       "chunk_count": 3,
@@ -272,12 +325,101 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "The party who has come forward or who will come forward on his behalf shall pay to Moschion or to any one who comes forward on his behalf a penalty of five hundred silver drachmae and the same amount to the royal treasury, and nothing less. The witnesses of the parties concerned agree to all the foregoing.",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "In the reign of Ptolemaios, son of god Neos Dionysos Philopator Philadelphos, in the nineteenth year, and in all other matters as is written in Alexandria, in the month of Peritiou and Choiach in the city of Oxyrhyncha in the Thebaid.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Pasion and Ptolemaios and Apollonios, the three Dionysii Macedones of the cavalry of the katoikoi, acknowledge to Moschion, son of …, a Macedonian of the cavalry of the katoikoi, all the children of the street of Cleopatra Aphrodite, that they will not accuse them or anyone else on their behalf, nor will they accuse or attack Moschion or his associates about the matter which Moschion has brought before the acknowledging parties.",
+      "lines": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "and that Moschion, according to his mother Mamme, daughter of Arsinoe, daughter of Ptolemaios, and her husband, has died, and that the loan with interest in silver, otherwise contracted, according to a contract, through the aforementioned mnemonikon in the aforesaid city, in the aforesaid times, and that no other thing whatsoever is concerned in the aforesaid contract of the loan, because Moschion, for some reason, has made the new division of the aforesaid silver exchange to Arsinoe, in accordance with the aforesaid property.",
+      "lines": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "cue": 2
+    },
+    {
+      "align": 3,
+      "text": "If any one of us, contrary to the aforesaid, shall make a contract or shall come to Moschion, let him pay in addition to the invalidity of the coming,",
+      "lines": [
+        21,
+        22,
+        23
+      ],
+      "cue": 2
+    },
+    {
+      "align": 4,
+      "text": "The party who has come forward or who will come forward on his behalf shall pay to Moschion or to any one who comes forward on his behalf a penalty of five hundred silver drachmae and the same amount to the royal treasury, and nothing less.",
+      "lines": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "The witnesses of the parties concerned agree to all the foregoing.",
+      "lines": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 3,
+    "chunk_count": 3,
+    "groups": 6,
+    "cue_groups": 5,
+    "mean_greek_lines_per_group": 5.83,
+    "lines_aligned": 35,
+    "line_count": 35
+  },
+  "english": "In the reign of Ptolemaios, son of god Neos Dionysos Philopator Philadelphos, in the nineteenth year, and in all other matters as is written in Alexandria, in the month of Peritiou and Choiach in the city of Oxyrhyncha in the Thebaid. Pasion and Ptolemaios and Apollonios, the three Dionysii Macedones of the cavalry of the katoikoi, acknowledge to Moschion, son of …, a Macedonian of the cavalry of the katoikoi, all the children of the street of Cleopatra Aphrodite, that they will not accuse them or anyone else on their behalf, nor will they accuse or attack Moschion or his associates about the matter which Moschion has brought before the acknowledging parties. and that Moschion, according to his mother Mamme, daughter of Arsinoe, daughter of Ptolemaios, and her husband, has died, and that the loan with interest in silver, otherwise contracted, according to a contract, through the aforementioned mnemonikon in the aforesaid city, in the aforesaid times, and that no other thing whatsoever is concerned in the aforesaid contract of the loan, because Moschion, for some reason, has made the new division of the aforesaid silver exchange to Arsinoe, in accordance with the aforesaid property. If any one of us, contrary to the aforesaid, shall make a contract or shall come to Moschion, let him pay in addition to the invalidity of the coming, The party who has come forward or who will come forward on his behalf shall pay to Moschion or to any one who comes forward on his behalf a penalty of five hundred silver drachmae and the same amount to the royal treasury, and nothing less. The witnesses of the parties concerned agree to all the foregoing.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-  "chunks_present": 1,
+  "chunks_present": 3,
   "chunk_count": 3,
-  "chunks_missing": 2,
+  "chunks_missing": 0,
   "has_machine_draft": true,
   "translation_meta": {
     "model": "Unread Atlas Greek LoRA v1",

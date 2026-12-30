@@ -53,55 +53,64 @@
       "type": "line",
       "n": "1",
       "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Σι……εμφ…ηι. ἀδικοῦμαι ὑπὸ Ὥρου τοῦ",
-      "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Σι……εμφ…ηι. ἀδικοῦμαι ὑπὸ Ὥρου τοῦ"
+      "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Σι……εμφ…ηι. ἀδικοῦμαι ὑπὸ Ὥρου τοῦ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "Ἁρπαήσιος βουκόλου ἐκ τῆς αὐτῆς κώμης …… τοῦ γὰρ β ἔτους, Τῦβι ϛ, εἰσελθὼν εἰς τὴν",
-      "translit": "Ἁρπαήσιος βουκόλου ἐκ τῆς αὐτῆς κώμης …… τοῦ γὰρ β ἔτους, Τῦβι ϛ, εἰσελθὼν εἰς τὴν"
+      "translit": "Ἁρπαήσιος βουκόλου ἐκ τῆς αὐτῆς κώμης …… τοῦ γὰρ β ἔτους, Τῦβι ϛ, εἰσελθὼν εἰς τὴν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "ἐμὴν οἰκίαν οὗ οἰκ… πληγάς μοι ἐνέβαλεν καὶ … με ἐκ τῆς κώμης παρὰ τὸ συμφ",
-      "translit": "ἐμὴν οἰκίαν οὗ οἰκ… πληγάς μοι ἐνέβαλεν καὶ … με ἐκ τῆς κώμης παρὰ τὸ συμφ"
+      "translit": "ἐμὴν οἰκίαν οὗ οἰκ… πληγάς μοι ἐνέβαλεν καὶ … με ἐκ τῆς κώμης παρὰ τὸ συμφ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "… τῶι πα…του καὶ ἐπ…υ. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δο",
-      "translit": "… τῶι πα…του καὶ ἐπ…υ. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δο"
+      "translit": "… τῶι πα…του καὶ ἐπ…υ. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δο",
+      "align": 2
     },
     {
       "type": "line",
       "n": "5",
       "atf": "κεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι γράψαι …… καὶ Ἀπιμηνεῖ ἀρχιφυλακίτηι",
-      "translit": "κεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι γράψαι …… καὶ Ἀπιμηνεῖ ἀρχιφυλακίτηι"
+      "translit": "κεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι γράψαι …… καὶ Ἀπιμηνεῖ ἀρχιφυλακίτηι",
+      "align": 2
     },
     {
       "type": "line",
       "n": "6",
       "atf": "ἀποστέλλειν τὸν Ὧρον ἐπὶ Διοφάνην … τῆς προσηκούσης τίμωρίας, ἵνα …",
-      "translit": "ἀποστέλλειν τὸν Ὧρον ἐπὶ Διοφάνην … τῆς προσηκούσης τίμωρίας, ἵνα …"
+      "translit": "ἀποστέλλειν τὸν Ὧρον ἐπὶ Διοφάνην … τῆς προσηκούσης τίμωρίας, ἵνα …",
+      "align": 2
     },
     {
       "type": "line",
       "n": "7",
       "atf": "… βουλ… σωτῆρα τοῦ δικαίου τύχω.",
-      "translit": "… βουλ… σωτῆρα τοῦ δικαίου τύχω."
+      "translit": "… βουλ… σωτῆρα τοῦ δικαίου τύχω.",
+      "align": 3
     },
     {
       "type": "line",
       "n": "8",
       "atf": "εὐτύχει.",
-      "translit": "εὐτύχει."
+      "translit": "εὐτύχει.",
+      "align": 4
     },
     {
       "type": "line",
       "n": "9",
       "atf": "… ἔτους α, Γορπιαίου κη, Τῦβι ιβ.",
-      "translit": "… ἔτους α, Γορπιαίου κη, Τῦβι ιβ."
+      "translit": "… ἔτους α, Γορπιαίου κη, Τῦβι ιβ.",
+      "align": 4
     }
   ],
   "content_lines": 9,
@@ -116,7 +125,63 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "To Ptolemy, king, greeting. I am being wronged by Horos, son of Harpaesis, a cowherd of the same village, for the 2nd year, Tybi 6, who entered my house and struck me and ... from the village to my father and ... . I therefore pray you, king, if you think fit, to order Diophanes, the strategus, to write ... and to Apimenes, chief of police, to send Horos to Diophanes ... the appropriate punishment, that I may ... the just man. Farewell. The 1st year, Gorpiaios 28, Tybi 12.",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "To Ptolemy, king, greeting.",
+      "lines": [
+        1
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "I am being wronged by Horos, son of Harpaesis, a cowherd of the same village, for the 2nd year, Tybi 6, who entered my house and struck me and from the village to my father and .",
+      "lines": [
+        2,
+        3
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "I therefore pray you, king, if you think fit, to order Diophanes, the strategus, to write ... and to Apimenes, chief of police, to send Horos to Diophanes ... the appropriate punishment, that I may ... the just man.",
+      "lines": [
+        4,
+        5,
+        6
+      ],
+      "cue": 2
+    },
+    {
+      "align": 3,
+      "text": "Farewell.",
+      "lines": [
+        7
+      ],
+      "cue": 0
+    },
+    {
+      "align": 4,
+      "text": "The 1st year, Gorpiaios 28, Tybi 12.",
+      "lines": [
+        8,
+        9
+      ],
+      "cue": 5
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 5,
+    "cue_groups": 3,
+    "mean_greek_lines_per_group": 1.8,
+    "lines_aligned": 9,
+    "line_count": 9
+  },
+  "english": "To Ptolemy, king, greeting. I am being wronged by Horos, son of Harpaesis, a cowherd of the same village, for the 2nd year, Tybi 6, who entered my house and struck me and from the village to my father and . I therefore pray you, king, if you think fit, to order Diophanes, the strategus, to write ... and to Apimenes, chief of police, to send Horos to Diophanes ... the appropriate punishment, that I may ... the just man. Farewell. The 1st year, Gorpiaios 28, Tybi 12.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
   "chunks_present": 1,

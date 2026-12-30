@@ -53,161 +53,205 @@
       "type": "line",
       "n": "1",
       "atf": "Ἀπολλώνιος.",
-      "translit": "Ἀπολλώνιος."
+      "translit": "Ἀπολλώνιος.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "τοῦ προκειμένου ὑπομνήματος ἐπιδεδομένου Σαραπίωνι",
-      "translit": "τοῦ προκειμένου ὑπομνήματος ἐπιδεδομένου Σαραπίωνι"
+      "translit": "τοῦ προκειμένου ὑπομνήματος ἐπιδεδομένου Σαραπίωνι",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "τῶν διαδόχων καὶ ὑποδιοικητῇ παρὰ Πτολεμαίου",
-      "translit": "τῶν διαδόχων καὶ ὑποδιοικητῇ παρὰ Πτολεμαίου"
+      "translit": "τῶν διαδόχων καὶ ὑποδιοικητῇ παρὰ Πτολεμαίου",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "τοῦ προεστηκότος τῶν ἐν τῶι μεγάλῳ Σαραπιείωι διδυμῶν",
-      "translit": "τοῦ προεστηκότος τῶν ἐν τῶι μεγάλῳ Σαραπιείωι διδυμῶν"
+      "translit": "τοῦ προεστηκότος τῶν ἐν τῶι μεγάλῳ Σαραπιείωι διδυμῶν",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "περὶ τοῦ καθήκοντος αὐταῖς ἐκ τοῦ βασιλεικοῦ κατʼ ἐνιαυτὸν",
-      "translit": "περὶ τοῦ καθήκοντος αὐταῖς ἐκ τοῦ βασιλεικοῦ κατʼ ἐνιαυτὸν"
+      "translit": "περὶ τοῦ καθήκοντος αὐταῖς ἐκ τοῦ βασιλεικοῦ κατʼ ἐνιαυτὸν",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "ἐλαίου σησαμίνου καὶ κίκιος ἔχωντος ὑπογραφὴν· Μεννίδει.",
-      "translit": "ἐλαίου σησαμίνου καὶ κίκιος ἔχωντος ὑπογραφὴν· Μεννίδει."
+      "translit": "ἐλαίου σησαμίνου καὶ κίκιος ἔχωντος ὑπογραφὴν· Μεννίδει.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "7",
       "atf": "ἐπισκεψάμενον ὅσα καθήκει ἀποδοῦναι, παρὰ δὲ σοῦ· τοῖς γραμ",
-      "translit": "ἐπισκεψάμενον ὅσα καθήκει ἀποδοῦναι, παρὰ δὲ σοῦ· τοῖς γραμ"
+      "translit": "ἐπισκεψάμενον ὅσα καθήκει ἀποδοῦναι, παρὰ δὲ σοῦ· τοῖς γραμ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "ματεῦσι. ἐπισκεψαμένους ἀνενεγκεῖν, καὶ διὰ τούτου",
-      "translit": "ματεῦσι. ἐπισκεψαμένους ἀνενεγκεῖν, καὶ διὰ τούτου"
+      "translit": "ματεῦσι. ἐπισκεψαμένους ἀνενεγκεῖν, καὶ διὰ τούτου",
+      "align": 2
     },
     {
       "type": "line",
       "n": "9",
       "atf": "σημαινομ σημαινομένου ἐπιδεδόσθαι ἔντευξιν τῶι βασιλεῖ",
-      "translit": "σημαινομ σημαινομένου ἐπιδεδόσθαι ἔντευξιν τῶι βασιλεῖ"
+      "translit": "σημαινομ σημαινομένου ἐπιδεδόσθαι ἔντευξιν τῶι βασιλεῖ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "10",
       "atf": "περὶ τούτων, ταύτης μὲν ἐπιβαλόντες τὸ ἀντίγραφον",
-      "translit": "περὶ τούτων, ταύτης μὲν ἐπιβαλόντες τὸ ἀντίγραφον"
+      "translit": "περὶ τούτων, ταύτης μὲν ἐπιβαλόντες τὸ ἀντίγραφον",
+      "align": 2
     },
     {
       "type": "line",
       "n": "11",
       "atf": "σὺν τῶι γεγονότι πρὸς αὐτὴν χρηματισμῶι προσήφαμεν,",
-      "translit": "σὺν τῶι γεγονότι πρὸς αὐτὴν χρηματισμῶι προσήφαμεν,"
+      "translit": "σὺν τῶι γεγονότι πρὸς αὐτὴν χρηματισμῶι προσήφαμεν,",
+      "align": 2
     },
     {
       "type": "line",
       "n": "12",
       "atf": "Δωρίων δὲ ὁ ἀντιγραφεὺς μεταλαβὸν ἀνενήνοχεν ἀντίγραφον",
-      "translit": "Δωρίων δὲ ὁ ἀντιγραφεὺς μεταλαβὸν ἀνενήνοχεν ἀντίγραφον"
+      "translit": "Δωρίων δὲ ὁ ἀντιγραφεὺς μεταλαβὸν ἀνενήνοχεν ἀντίγραφον",
+      "align": 2
     },
     {
       "type": "line",
       "n": "13",
       "atf": "ἧς πεποίηται ἐπὶ τὸν Σαραπιίωνα ἀναφορᾶς, διʼ ἧς σημαίνεται εἰς μὲν",
-      "translit": "ἧς πεποίηται ἐπὶ τὸν Σαραπιίωνα ἀναφορᾶς, διʼ ἧς σημαίνεται εἰς μὲν"
+      "translit": "ἧς πεποίηται ἐπὶ τὸν Σαραπιίωνα ἀναφορᾶς, διʼ ἧς σημαίνεται εἰς μὲν",
+      "align": 3
     },
     {
       "type": "line",
       "n": "14",
       "atf": "το… τὸ ϛ ἔτος ἀπὸ Φαμενὼθ, οὗ μηνὸς ἐγένετο τὸ πένθος,",
-      "translit": "το… τὸ ϛ ἔτος ἀπὸ Φαμενὼθ, οὗ μηνὸς ἐγένετο τὸ πένθος,"
+      "translit": "το… τὸ ϛ ἔτος ἀπὸ Φαμενὼθ, οὗ μηνὸς ἐγένετο τὸ πένθος,",
+      "align": 3
     },
     {
       "type": "line",
       "n": "15",
       "atf": "μέχρι τοῦ Μεσορὴ δεδόσθαι τοὺς ἐπιβάλλοντας τῆι ἑξαμηνου ἐλαίου",
-      "translit": "μέχρι τοῦ Μεσορὴ δεδόσθαι τοὺς ἐπιβάλλοντας τῆι ἑξαμηνου ἐλαίου"
+      "translit": "μέχρι τοῦ Μεσορὴ δεδόσθαι τοὺς ἐπιβάλλοντας τῆι ἑξαμηνου ἐλαίου",
+      "align": 3
     },
     {
       "type": "line",
       "n": "16",
       "atf": "χοῦς ϛ καὶ κίκιος χοῦς ϛ, τοὺς δʼ εἰς τὸ ηι ἔτος καθήκοντας ἐλαίου",
-      "translit": "χοῦς ϛ καὶ κίκιος χοῦς ϛ, τοὺς δʼ εἰς τὸ ηι ἔτος καθήκοντας ἐλαίου"
+      "translit": "χοῦς ϛ καὶ κίκιος χοῦς ϛ, τοὺς δʼ εἰς τὸ ηι ἔτος καθήκοντας ἐλαίου",
+      "align": 3
     },
     {
       "type": "line",
       "n": "17",
       "atf": "μετρητὴν α καὶ κίκιος μετρητὴν α ἐπισταλέντος τοῦ καθήκοντος",
-      "translit": "μετρητὴν α καὶ κίκιος μετρητὴν α ἐπισταλέντος τοῦ καθήκοντος"
+      "translit": "μετρητὴν α καὶ κίκιος μετρητὴν α ἐπισταλέντος τοῦ καθήκοντος",
+      "align": 3
     },
     {
       "type": "line",
       "n": "18",
       "atf": "χρηματισμοῦ καὶ ἐκπεσόντων εἰς τὸ ιθ ἔτος μὴ προσεθῆναι",
-      "translit": "χρηματισμοῦ καὶ ἐκπεσόντων εἰς τὸ ιθ ἔτος μὴ προσεθῆναι"
+      "translit": "χρηματισμοῦ καὶ ἐκπεσόντων εἰς τὸ ιθ ἔτος μὴ προσεθῆναι",
+      "align": 3
     },
     {
       "type": "line",
       "n": "19",
       "atf": "διὰ τοῦ ἐξεινιαύτους γενέσθαι. τοὺς δὲ εἰς τὸ ιθ ἔτος ἐπισκοποῦντες",
-      "translit": "διὰ τοῦ ἐξεινιαύτους γενέσθαι. τοὺς δὲ εἰς τὸ ιθ ἔτος ἐπισκοποῦντες"
+      "translit": "διὰ τοῦ ἐξεινιαύτους γενέσθαι. τοὺς δὲ εἰς τὸ ιθ ἔτος ἐπισκοποῦντες",
+      "align": 3
     },
     {
       "type": "line",
       "n": "20",
       "atf": "εὑρίσκομεν μὴ ἐπεσταλμένουςεπισταλμενους. ἐπὶ οὖν γραφη γέγραφεν",
-      "translit": "εὑρίσκομεν μὴ ἐπεσταλμένουςεπισταλμενους. ἐπὶ οὖν γραφη γέγραφεν"
+      "translit": "εὑρίσκομεν μὴ ἐπεσταλμένουςεπισταλμενους. ἐπὶ οὖν γραφη γέγραφεν",
+      "align": 4
     },
     {
       "type": "line",
       "n": "21",
       "atf": "ὁ διοικητὴς· τὰ ἡμίση τῶν ὑποκιμένωνυποκιμενον εἰς τὰ ἱερὰ διδόναιδιδοσθαι,",
-      "translit": "ὁ διοικητὴς· τὰ ἡμίση τῶν ὑποκιμένωνυποκιμενον εἰς τὰ ἱερὰ διδόναιδιδοσθαι,"
+      "translit": "ὁ διοικητὴς· τὰ ἡμίση τῶν ὑποκιμένωνυποκιμενον εἰς τὰ ἱερὰ διδόναιδιδοσθαι,",
+      "align": 5
     },
     {
       "type": "line",
       "n": "22",
       "atf": "ὁ δὲ βασιλεὺς πρὸς τὴν ἐπιδεδομένην ἔντευξιν προστέταχεν·",
-      "translit": "ὁ δὲ βασιλεὺς πρὸς τὴν ἐπιδεδομένην ἔντευξιν προστέταχεν·"
+      "translit": "ὁ δὲ βασιλεὺς πρὸς τὴν ἐπιδεδομένην ἔντευξιν προστέταχεν·",
+      "align": 5
     },
     {
       "type": "line",
       "n": "23",
       "atf": "εἰ καὶ πρότερον εἴληφαν καὶ νῦν δοῦναι, καὶ Σαραπίων δὲ",
-      "translit": "εἰ καὶ πρότερον εἴληφαν καὶ νῦν δοῦναι, καὶ Σαραπίων δὲ"
+      "translit": "εἰ καὶ πρότερον εἴληφαν καὶ νῦν δοῦναι, καὶ Σαραπίων δὲ",
+      "align": 6
     },
     {
       "type": "line",
       "n": "24",
       "atf": "ὁ ὑποδιοικητηι ἐπέσταλκεν ἡμῖν διὰ τοῦ προκειμένου ὑπομνή",
-      "translit": "ὁ ὑποδιοικητηι ἐπέσταλκεν ἡμῖν διὰ τοῦ προκειμένου ὑπομνή"
+      "translit": "ὁ ὑποδιοικητηι ἐπέσταλκεν ἡμῖν διὰ τοῦ προκειμένου ὑπομνή",
+      "align": 6
     },
     {
       "type": "line",
       "n": "25",
       "atf": "ματος· ἐπισκεψάμενον ὅσα καθήκει ἀποδοῦναι, ἀναφέρομεν.",
-      "translit": "ματος· ἐπισκεψάμενον ὅσα καθήκει ἀποδοῦναι, ἀναφέρομεν."
+      "translit": "ματος· ἐπισκεψάμενον ὅσα καθήκει ἀποδοῦναι, ἀναφέρομεν.",
+      "align": 6
     },
     {
       "type": "line",
       "n": "26",
       "atf": "ἔτους κ Ἁθὺρ ιγ. γραψε· προέσται ἀκολούθως.",
-      "translit": "ἔτους κ Ἁθὺρ ιγ. γραψε· προέσται ἀκολούθως."
+      "translit": "ἔτους κ Ἁθὺρ ιγ. γραψε· προέσται ἀκολούθως.",
+      "align": 7
     }
   ],
   "content_lines": 26,
   "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Copy of a letter from Apollonius to Sarapion, the successors and assistant, from Ptolemaios, the former overseer of the twin sisters in the Great Sarapieion, concerning the amount of oil of sesame and garlic which they are entitled to from the royal treasury annually, and having the signature of Mennides. Having examined the amount which they are entitled to pay, and from you, the clerks. Having examined, they presented it, and through this, having been given permission, they submitted an application to the king concerning this, and having attached the copy with the formalities which have been made to it, Dorian, the copyist, having taken it, presented the copy to the royal scribe.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "The contract has been made for Sarapion, in reference to which it is stated that in the 6th year from Phamenoth, the month in which the mourning took place, up to Mesore, the tax-payers have paid 6 choas of oil and 6 choas of cicis, and that in the 8th year the tax-payers are to pay 1 metretes of oil and 1 metretes of cicis, the sum to be paid in full, and that in the 19th year they shall not be liable to any further payment, because the contract has been made for ever. Those who are to examine the 19th year are found to have been paid. The dioiketes has therefore made a written statement, and the king, in accordance with the formal question put to him, has given his assent.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
     {
       "chunk_idx": 2,
       "chunk_count": 3,
@@ -218,12 +262,106 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "If they have received it before and are willing to give it now, and Sarapion, the assistant, has sent us through the above memorandum, we submit (this petition) after having considered what is due to be given. Year 20, Hathyr 13. Write (this petition) in a row.",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Copy of a letter from Apollonius to Sarapion, the successors and assistant, from Ptolemaios, the former overseer of the twin sisters in the Great Sarapieion, concerning the amount of oil of sesame and garlic which they are entitled to from the royal treasury annually, and having the signature of Mennides.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Having examined the amount which they are entitled to pay, and from you, the clerks.",
+      "lines": [
+        7
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "Having examined, they presented it, and through this, having been given permission, they submitted an application to the king concerning this, and having attached the copy with the formalities which have been made to it, Dorian, the copyist, having taken it, presented the copy to the royal scribe.",
+      "lines": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "The contract has been made for Sarapion, in reference to which it is stated that in the 6th year from Phamenoth, the month in which the mourning took place, up to Mesore, the tax-payers have paid 6 choas of oil and 6 choas of cicis, and that in the 8th year the tax-payers are to pay 1 metretes of oil and 1 metretes of cicis, the sum to be paid in full, and that in the 19th year they shall not be liable to any further payment, because the contract has been made for ever.",
+      "lines": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "cue": 5
+    },
+    {
+      "align": 4,
+      "text": "Those who are to examine the 19th year are found to have been paid.",
+      "lines": [
+        20
+      ],
+      "cue": 0
+    },
+    {
+      "align": 5,
+      "text": "The dioiketes has therefore made a written statement, and the king, in accordance with the formal question put to him, has given his assent.",
+      "lines": [
+        21,
+        22
+      ],
+      "cue": 0
+    },
+    {
+      "align": 6,
+      "text": "If they have received it before and are willing to give it now, and Sarapion, the assistant, has sent us through the above memorandum, we submit (this petition) after having considered what is due to be given.",
+      "lines": [
+        23,
+        24,
+        25
+      ],
+      "cue": 2
+    },
+    {
+      "align": 7,
+      "text": "Year 20, Hathyr 13. Write (this petition) in a row.",
+      "lines": [
+        26
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 3,
+    "chunk_count": 3,
+    "groups": 8,
+    "cue_groups": 4,
+    "mean_greek_lines_per_group": 3.25,
+    "lines_aligned": 26,
+    "line_count": 26
+  },
+  "english": "Copy of a letter from Apollonius to Sarapion, the successors and assistant, from Ptolemaios, the former overseer of the twin sisters in the Great Sarapieion, concerning the amount of oil of sesame and garlic which they are entitled to from the royal treasury annually, and having the signature of Mennides. Having examined the amount which they are entitled to pay, and from you, the clerks. Having examined, they presented it, and through this, having been given permission, they submitted an application to the king concerning this, and having attached the copy with the formalities which have been made to it, Dorian, the copyist, having taken it, presented the copy to the royal scribe. The contract has been made for Sarapion, in reference to which it is stated that in the 6th year from Phamenoth, the month in which the mourning took place, up to Mesore, the tax-payers have paid 6 choas of oil and 6 choas of cicis, and that in the 8th year the tax-payers are to pay 1 metretes of oil and 1 metretes of cicis, the sum to be paid in full, and that in the 19th year they shall not be liable to any further payment, because the contract has been made for ever. Those who are to examine the 19th year are found to have been paid. The dioiketes has therefore made a written statement, and the king, in accordance with the formal question put to him, has given his assent. If they have received it before and are willing to give it now, and Sarapion, the assistant, has sent us through the above memorandum, we submit (this petition) after having considered what is due to be given. Year 20, Hathyr 13. Write (this petition) in a row.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-  "chunks_present": 1,
+  "chunks_present": 3,
   "chunk_count": 3,
-  "chunks_missing": 2,
+  "chunks_missing": 0,
   "has_machine_draft": true,
   "translation_meta": {
     "model": "Unread Atlas Greek LoRA v1",

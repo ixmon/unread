@@ -147,16 +147,26 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "Year 15, Phamenoth."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
                 "l0004",
                 "l0005",
                 "l0006",
-                "l0007",
+                "l0007"
+              ],
+              "text": "Paid to the bank at Syene, on which Ammonius has a deposit for the same year, for the fourth fishing tax of Elephantine, Psenpoeris, son of Biechchis, two thousand one hundred and five bronze drachmas, total 2105."
+            },
+            {
+              "refs": [
                 "l0008"
               ],
-              "text": "Year 15, Phamenoth. Paid to the bank at Syene, on which Ammonius has a deposit for the same year, for the fourth fishing tax of Elephantine, Psenpoeris, son of Biechchis, two thousand one hundred and five bronze drachmas, total 2105. Ammonius, banker, Bpsp."
+              "text": "Ammonius, banker, Bpsp."
             }
           ],
           "coverage": {

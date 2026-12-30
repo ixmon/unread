@@ -1429,7 +1429,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -1442,16 +1442,36 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "... and Petobastis, son of ..., 4 1/2, tenant of Ptolemaeus, son of Ptolemaeus, ..."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
                 "l0006",
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "Achoapis, son of Achoapis, the son of Phan, 10, ... of Senthis, son of Labous, 1, tenant of Semthen, son of Senthis, 10, ... of Horus, son of Hegesippus, 6, tenant of Pherous, son of ... , 6 by the bushel, ... of Dali[s]kos, 5, unharvested from barley ... total 10, unharvested from barley ..."
+            },
+            {
+              "refs": [
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "26, of which in full, 10, are left, 16 of which are sown ..."
+            },
+            {
+              "refs": [
                 "l0011",
                 "l0012",
                 "l0013",
@@ -1459,54 +1479,204 @@
                 "l0015",
                 "l0016",
                 "l0017",
-                "l0018",
-                "l0019",
-                "l0020",
-                "l0021",
+                "l0018"
+              ],
+              "text": "Petosiris, son of Senthis, son of Meth, 4 1/2, tenant of Xoithos, 10 by the bushel ... in the ... of Ptolemaeus, son of Ptolemaeus, son of Dali[s]kos, 10, ... of Dionysius, son of Herois, son of Hegesidemos, 25, tenant of himself, 12 1/2 by the bushel ..."
+            },
+            {
+              "refs": [
+                "l0019"
+              ],
+              "text": "The sixth of the vineyards and the silver rents to the king."
+            },
+            {
+              "refs": [
+                "l0020"
+              ],
+              "text": "Of the vineyards about Archepolis ... of ..."
+            },
+            {
+              "refs": [
+                "l0021"
+              ],
+              "text": "2 1/2 1/32 1/64, of which 1/4 remain useful ..."
+            },
+            {
+              "refs": [
                 "l0022",
                 "l0023",
                 "l0024",
                 "l0025",
                 "l0026",
                 "l0027",
-                "l0028",
+                "l0028"
+              ],
+              "text": "1/64, of which ... of Alexander, son of Antipater, 3 1/4, of which 1/4 remain useful 3 of the marsh of Alexander, son of Antipater, 1 1/4 1/8 1/12 of the estate of Learchus, of Apollonius, son of Artemidorus, who is called Artemidorus, and his brother Heraclides, 1 1/2 1/4 1/8, tenant farmer of Apollonius, shall be adjudged equal to Leontus, son of Asphes, 1 1/2 1/4 1/8 1/24, equal to ... and of the vineyards in the siticene transferred to silver rents."
+            },
+            {
+              "refs": [
                 "l0029",
-                "l0030",
-                "l0031",
-                "l0032",
+                "l0030"
+              ],
+              "text": "Of Pythagoras, son of Boethus, who is called Tryphon, 1, and of the additions from"
+            },
+            {
+              "refs": [
+                "l0031"
+              ],
+              "text": "Total: 36."
+            },
+            {
+              "refs": [
+                "l0032"
+              ],
+              "text": "Apollonios, son of Chairemon, has received 4 1/2 1/16 arouras."
+            },
+            {
+              "refs": [
                 "l0033",
-                "l0034",
-                "l0035",
+                "l0034"
+              ],
+              "text": "Ebenos, son of Askles, which Apollonios has received, has transferred to the tax on silver ... and from the land through Sarapion, son of Asandros, son of Asandros, son of Protogenes, 4 1/2 1/8 1/16 arouras."
+            },
+            {
+              "refs": [
+                "l0035"
+              ],
+              "text": "Herakleios, son of Apollonios, from Herakleides, son of Archinos, son of Skiron, 3 1/2 1/8 arouras, of which 3 1/2 1/4 arouras are left, 1/8 aroura unproductive."
+            },
+            {
+              "refs": [
                 "l0036",
-                "l0037",
+                "l0037"
+              ],
+              "text": "Apollonios, son of Apollonios, from the same, 3 1/2 1/8 arouras, of which 3 1/2 1/4 arouras have been sown, 1/8 aroura unproductive. Total: 3 1/2 1/8 arouras."
+            },
+            {
+              "refs": [
                 "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
-                "l0045",
-                "l0046",
+                "l0039"
+              ],
+              "text": "Hermos, son of Dionysios, from the same, 3 1/2 1/8 arouras, and having added 1 aroura, total: 4 1/2 1/8 arouras, 1/8 aroura unproductive."
+            },
+            {
+              "refs": [
+                "l0040"
+              ],
+              "text": "Berenike, daughter of Apollonios, which Apollonios has received, from Erotios, son of Herakleides, from Ph[– – –] 2 1/2 arouras."
+            },
+            {
+              "refs": [
+                "l0041"
+              ],
+              "text": "The surplus is 3 1/2, of which 3 1/2 is on land, 1 1/2 on the sea."
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "Rhodocleus son of Ptolemaeus, of the Archepolis, 1 1/2 on land."
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "Petosiris son of Achoaepis, of the same, 1 1/2 on the sea."
+            },
+            {
+              "refs": [
+                "l0044"
+              ],
+              "text": "Ptolemaeus son of Leptius, of the Protogenes, 4 on land."
+            },
+            {
+              "refs": [
+                "l0045"
+              ],
+              "text": "Heraclius son of Dionysius, of the Philotes, 16, of which 1 is useful, 4 1/2 1/8 1/16 1/32 1/64."
+            },
+            {
+              "refs": [
+                "l0046"
+              ],
+              "text": "Ar... 8, of which 3... 5... Skiron 1 1/6 1/16, equal to... and 6 1/2 on the sea."
+            },
+            {
+              "refs": [
                 "l0047",
-                "l0048",
-                "l0049",
+                "l0048"
+              ],
+              "text": "... from the contributions of the epikatallagomenoi."
+            },
+            {
+              "refs": [
+                "l0049"
+              ],
+              "text": "Aphyunchis son of Haryot, of the ... 1/2 ..."
+            },
+            {
+              "refs": [
                 "l0050",
-                "l0051",
-                "l0052",
-                "l0053",
+                "l0051"
+              ],
+              "text": "Antipater son of Alexander, of the Archepolis, 2 1/4 1/8 1/32, of which 4 1/16 are useful, there remain 2 1/16 1/32, of which 3 1/4 are unproductive 1/2 1/4 1/32."
+            },
+            {
+              "refs": [
+                "l0052"
+              ],
+              "text": "Alexander son of Antipater, 2 1/2, unproductive."
+            },
+            {
+              "refs": [
+                "l0053"
+              ],
+              "text": "Tekmi, of which the sixth is Eseph, to the great god, and the silver tax to the king."
+            },
+            {
+              "refs": [
                 "l0054",
-                "l0055",
-                "l0056",
+                "l0055"
+              ],
+              "text": "Herakleia, daughter of Ptolemaeus, 1 1/2 arouras of desert land, and for the temple-tax of the temple in Heracleopolis;"
+            },
+            {
+              "refs": [
+                "l0056"
+              ],
+              "text": "Philoumene, daughter of Philotes, from the Archepolis, 5 1/4 arouras, and Kle... 1 aroura, total 6 1/4 arouras of desert land;"
+            },
+            {
+              "refs": [
                 "l0057",
                 "l0058",
                 "l0059",
-                "l0060",
-                "l0061",
+                "l0060"
+              ],
+              "text": "Thaesis, daughter of Ptolemaeus, according to the 7th, and Herakleia, daughter of Herakleides, according to the 3rd, total 6 1/2 arouras, for the temple of Esoph, son of the great god, 1 1/4 1/8 arouras of marsh-land, total 65 1/2 1/4 1/42 arouras of the park;"
+            },
+            {
+              "refs": [
+                "l0061"
+              ],
+              "text": "vine-land and arable land, subject to the rent for the king."
+            },
+            {
+              "refs": [
                 "l0062",
-                "l0063",
+                "l0063"
+              ],
+              "text": "Apollonius, son of Theodotus, of the katoikic cavalry, from Philotes, 1 1/8 1/16 arouras, and in the cavalry-land in his own allotment 2 1/2 arouras, total 3 1/2 1/8 1/16 arouras of marsh-land;"
+            },
+            {
+              "refs": [
                 "l0064",
-                "l0065",
+                "l0065"
+              ],
+              "text": "Ptolemaeus, son of Philon, in his own allotment 5 arouras, of which 1 aroura is left unharvested, and the 4 arouras which have been sold are to be paid for..."
+            },
+            {
+              "refs": [
                 "l0066",
                 "l0067",
                 "l0068",
@@ -1518,7 +1688,12 @@
                 "l0074",
                 "l0075",
                 "l0076",
-                "l0077",
+                "l0077"
+              ],
+              "text": "Pythagoras, son of Boethus, of the village of Archepolis, 1 aroura of land and 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            {
+              "refs": [
                 "l0078",
                 "l0079",
                 "l0080",
@@ -1527,13 +1702,23 @@
                 "l0083",
                 "l0084",
                 "l0085",
-                "l0086",
+                "l0086"
+              ],
+              "text": "and in the perimeter of Alexander around the Dionysium 16 1/2 1/32 and in the perimeter of Kollinpetou 5 1/8 1/32, total 6 1/4 1/8 1/32, of which the sitic ekphorion is 6 1/4 1/8 1/32, total 26 1/2 1/8 1/16 1/32, of which the sitic ekphorion is 6 1/4 1/8 1/32, remains 18 1/8."
+            },
+            {
+              "refs": [
                 "l0087",
                 "l0088",
                 "l0089",
                 "l0090",
                 "l0091",
-                "l0092",
+                "l0092"
+              ],
+              "text": "In the private right of Kastor from Sophokles and Areios 2 1/2, in the marshland of Eumelos 10 1/2,"
+            },
+            {
+              "refs": [
                 "l0093",
                 "l0094",
                 "l0095",
@@ -1548,7 +1733,12 @@
                 "l0104",
                 "l0105",
                 "l0106",
-                "l0107",
+                "l0107"
+              ],
+              "text": "Kastor son of Nikaios ... cultivator of Herakleia ... and the son of Xenodocus"
+            },
+            {
+              "refs": [
                 "l0108",
                 "l0109",
                 "l0110",
@@ -1560,113 +1750,423 @@
                 "l0116",
                 "l0117",
                 "l0118",
-                "l0119",
+                "l0119"
+              ],
+              "text": "The sacred dues of Stotoetis for the most gods from the E[ ] of Nikaios 4, for the Agathokles 5, for the … of the …,"
+            },
+            {
+              "refs": [
                 "l0120",
                 "l0121",
                 "l0122",
-                "l0123",
+                "l0123"
+              ],
+              "text": "10 1/2 ar. of land sown with wheat, total 13 ar."
+            },
+            {
+              "refs": [
                 "l0124",
                 "l0125",
                 "l0126",
                 "l0127",
-                "l0128",
+                "l0128"
+              ],
+              "text": "Empedocles, son of ..., tenant for 14 years, ..."
+            },
+            {
+              "refs": [
                 "l0129",
                 "l0130",
                 "l0131",
                 "l0132",
                 "l0133",
                 "l0134",
-                "l0135",
+                "l0135"
+              ],
+              "text": "From the same (village) from the Archepolis 18 arouras of Herakleides, son of Agathokles, whom Simaristos, his son, from the Corragos 2 arouras, tenant farmer, Demetrios, by fire equal to 2 arouras of Eutimos, tenant farmer, himself, by fire 2 arouras, total 24 arouras by fire equal to 2 arouras of Ammonios, son of Dionysios, formerly Philippos, from the Alexandros 15 arouras by fire, total 95 arouras of the meres of one artabion, total 95 arouras, total 77 arouras of the katoikoi of the ancient cavalrymen in the nome."
+            },
+            {
+              "refs": [
                 "l0136",
                 "l0137",
-                "l0138",
-                "l0139",
-                "l0140",
+                "l0138"
+              ],
+              "text": "Ptolemaios, son of Philon, whom Philon, his son, the others, after the other arouras transferred 15 arouras, of which 11 arouras are left, 6 arouras, tenant farmer, and his associates by fire 20, by barley 20, by fodder 20, total 60, and of the arouras transferred from the same (village)."
+            },
+            {
+              "refs": [
+                "l0139"
+              ],
+              "text": "Herakleides, son of Dion…, 15 arouras by fire."
+            },
+            {
+              "refs": [
+                "l0140"
+              ],
+              "text": "Sophon, son of Herakleides, likewise 10 arouras, farmer, himself 10 arouras by fire-land;"
+            },
+            {
+              "refs": [
                 "l0141",
-                "l0142",
-                "l0143",
+                "l0142"
+              ],
+              "text": "Artemidorus, son of Asklepiades, 15 arouras, farmer, Hermias 15 arouras by fire-land, total 45 arouras, total 150 arouras."
+            },
+            {
+              "refs": [
+                "l0143"
+              ],
+              "text": "Apollonius, son of Theodoros, 100 arouras, of which 2 1/2 arouras are in a park, are left 97 1/2 arouras, of which 20 arouras have been allotted, are left 77 1/2 arouras, 25 arouras unseeded from arakou, 25 arouras have been ploughed."
+            },
+            {
+              "refs": [
                 "l0144",
                 "l0145",
                 "l0146",
                 "l0147",
                 "l0148",
-                "l0149",
+                "l0149"
+              ],
+              "text": "Tryphon, son of Alexander, allotted from the same 20 arouras, farmer, himself 10 arouras by fire-land, 10 arouras by reed-land, total 20 arouras, total 125 arouras of the old land, of which 2 1/2 arouras are in a park, 5 arouras in a village, total 7 1/2 arouras, are left 177 1/2 arouras, of which 92 1/2 arouras are reckoned in full, are left 85 arouras sown with seed-crop, of which 15 arouras are in the possession of Exakton."
+            },
+            {
+              "refs": [
                 "l0150",
                 "l0151",
-                "l0152",
+                "l0152"
+              ],
+              "text": "From Skiron 15, Herakleides, son of Herakleides, from the same 15, tenant farmer, from Papontos, from un-sown land, 8 by wheat, 4 by scolobroutos, total 12, ...3, total 15."
+            },
+            {
+              "refs": [
                 "l0153",
-                "l0154",
+                "l0154"
+              ],
+              "text": "From Archinos, son of Archinos, from Skiron 24, Herakleides, son of Herakleides, from the same 6, total 30."
+            },
+            {
+              "refs": [
                 "l0155",
-                "l0156",
+                "l0156"
+              ],
+              "text": "From Neilos, son of Kallikratos, from Sophokles and Areios 30, tenant farmer, from Lysimachos, from barley 15 by wheat, 10 by barley, 2 by cnecos, total 27, from un-sown land from barley 3, total 30."
+            },
+            {
+              "refs": [
                 "l0157",
-                "l0158",
-                "l0159",
+                "l0158"
+              ],
+              "text": "From Demetrios, son of Apollonios, the arourae assigned to him after the other arourae assigned from Sophokles and Areios ... and from the same ..."
+            },
+            {
+              "refs": [
+                "l0159"
+              ],
+              "text": "Herakleides, son of Herakleides, from Skiron 7"
+            },
+            {
+              "refs": [
                 "l0160",
                 "l0161",
-                "l0162",
+                "l0162"
+              ],
+              "text": "tenant farmer, himself, by wheat equal Herakleides ... arourae 4 1/2 ..."
+            },
+            {
+              "refs": [
                 "l0163",
-                "l0164",
-                "l0165",
-                "l0166",
-                "l0167",
+                "l0164"
+              ],
+              "text": "Herakleides ... boloi ..."
+            },
+            {
+              "refs": [
+                "l0165"
+              ],
+              "text": "Herakleides, son of ... from Sophokles and Areios ..."
+            },
+            {
+              "refs": [
+                "l0166"
+              ],
+              "text": "Apollonius ..."
+            },
+            {
+              "refs": [
+                "l0167"
+              ],
+              "text": "8 1/2 1/4 1/8 arouras."
+            },
+            {
+              "refs": [
                 "l0168",
-                "l0169",
-                "l0170",
-                "l0171",
-                "l0172",
-                "l0173",
-                "l0174",
-                "l0175",
-                "l0176",
-                "l0177",
+                "l0169"
+              ],
+              "text": "Philippos, son of ... son of Apollonius ..."
+            },
+            {
+              "refs": [
+                "l0170"
+              ],
+              "text": "5 arouras, of which ... 5 ..."
+            },
+            {
+              "refs": [
+                "l0171"
+              ],
+              "text": "Total from Exakton ..."
+            },
+            {
+              "refs": [
+                "l0172"
+              ],
+              "text": "... son of Kallemachos ... from Philo ..."
+            },
+            {
+              "refs": [
+                "l0173"
+              ],
+              "text": "6 1/2 arouras of dry land and from the same ..."
+            },
+            {
+              "refs": [
+                "l0174"
+              ],
+              "text": "Herakleios, son of Dionysios, from Philo ... 8 1/2 arouras, tenant farmer Ammos, at the rate of 1 for 1 of Scironos ..."
+            },
+            {
+              "refs": [
+                "l0175"
+              ],
+              "text": "2 1/2 arouras, tenant farmer himself, at the rate of 1 for 1 Total ... 11 arouras."
+            },
+            {
+              "refs": [
+                "l0176"
+              ],
+              "text": "Herakleides, son of Nikanor, from Asandros ... 4 arouras, tenant farmer himself, at the rate of 1 for 1."
+            },
+            {
+              "refs": [
+                "l0177"
+              ],
+              "text": "Herakleides, son of Pontos, from Scironos ... 2 1/2 arouras, tenant farmer Ammos, at the rate of 2 1/2 for 1 Total ..."
+            },
+            {
+              "refs": [
                 "l0178",
-                "l0179",
-                "l0180",
-                "l0181",
+                "l0179"
+              ],
+              "text": "11 1/2 arouras, of which 6 arouras are left for vines, of which 1/3 are left for the whole, 1/6 1/16, of which 1/9 1/16 1/32 are left for the sown seed, of which 1/4 is for the scolobrotos."
+            },
+            {
+              "refs": [
+                "l0180"
+              ],
+              "text": "From … From Alexander, son of Sosibius, from Skiron 14 1/2 arouras of dry land and from the same 1/2 aroura."
+            },
+            {
+              "refs": [
+                "l0181"
+              ],
+              "text": "From Herakleides, son of Agathokles, from …, tenant farmer Ar- from barley from dry land 8."
+            },
+            {
+              "refs": [
                 "l0182",
-                "l0183",
-                "l0184",
+                "l0183"
+              ],
+              "text": "From Heron, son of …, transferred from Apollonios … from barley 5. Tenant farmer Ammos 1/2 … Total from … 14 1/2 arouras."
+            },
+            {
+              "refs": [
+                "l0184"
+              ],
+              "text": "Calculated in full 14 1/2 arouras."
+            },
+            {
+              "refs": [
                 "l0185",
                 "l0186",
                 "l0187",
                 "l0188",
-                "l0189",
-                "l0190",
-                "l0191",
-                "l0192",
-                "l0193",
-                "l0194",
-                "l0195",
-                "l0196",
-                "l0197",
-                "l0198",
-                "l0199",
-                "l0200",
-                "l0201",
-                "l0202",
-                "l0203",
-                "l0204",
+                "l0189"
+              ],
+              "text": "Remainder of arable land 13 1/2 … From … son of Artemidoros from Skiron … From … from the same 1/2 aroura of unarable land from arakos 25 1/2 arouras, total 10 arouras of unarable land."
+            },
+            {
+              "refs": [
+                "l0190"
+              ],
+              "text": "Transferred from the same. From Herakleides, son of Dionysios, from Korrax 6."
+            },
+            {
+              "refs": [
+                "l0191"
+              ],
+              "text": "Tenant farmer Semtheus from hay 6."
+            },
+            {
+              "refs": [
+                "l0192"
+              ],
+              "text": "Gorgos, tenant farmer himself, from Skiron 8 from hay 8."
+            },
+            {
+              "refs": [
+                "l0193"
+              ],
+              "text": "From Apollonios, son of Apollon, transferred from Herakleides, son of …, from barley 1/2 aroura."
+            },
+            {
+              "refs": [
+                "l0194"
+              ],
+              "text": "From Oryntus, son of Skiron, 4th."
+            },
+            {
+              "refs": [
+                "l0195"
+              ],
+              "text": "From Ammonius, a cultivator, from barley 4 artabae of wheat. To Heraclides, son of Apollonius, transferred from the same Skiron 10th."
+            },
+            {
+              "refs": [
+                "l0196"
+              ],
+              "text": "From Ammonius, a cultivator, 10 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0197"
+              ],
+              "text": "From Heraclides, son of Dionysius, from the same Skiron 10th. From Ammonius, a cultivator, from barley 5 artabae of wheat, 5 artabae of barley, total 10."
+            },
+            {
+              "refs": [
+                "l0198"
+              ],
+              "text": "From the estate of Heraclides, son of Heraclides, alias Soph... from Ptolemaeus 14th."
+            },
+            {
+              "refs": [
+                "l0199"
+              ],
+              "text": "From Philotas, a cultivator, 10 artabae of wheat, 4 artabae of fodder, total 14."
+            },
+            {
+              "refs": [
+                "l0200"
+              ],
+              "text": "From the estate of ... 5th. From himself, a cultivator, 5 artabae of barley. From Corrages, a cultivator, 5 artabae of fodder, total 24."
+            },
+            {
+              "refs": [
+                "l0201"
+              ],
+              "text": "From Apollonius, son of Apollonius, whose remainder is about ... from Skiron 6th, of which Heraclides has transferred 4, remain 2 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0202"
+              ],
+              "text": "From the estate of ..."
+            },
+            {
+              "refs": [
+                "l0203"
+              ],
+              "text": "6th. From Philon, a cultivator, 6 artabae of wheat, total 8 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0204"
+              ],
+              "text": "‘... of Theodosius, transferred from the Patrok from the Nikaios, 6 arourae, cultivated by the tenant himself, 6 pyra;"
+            },
+            {
+              "refs": [
                 "l0205",
-                "l0206",
-                "l0207",
+                "l0206"
+              ],
+              "text": "of Kalamos, son of Artem, from the Skiron, 4 arourae, 4 pyra, total 10 pyra;"
+            },
+            {
+              "refs": [
+                "l0207"
+              ],
+              "text": "of Herakleides, from the same Skiron, 4 arourae, cultivated by Herakleides, 2 pyra, 2 baskets of barley;"
+            },
+            {
+              "refs": [
                 "l0208",
                 "l0209",
-                "l0210",
+                "l0210"
+              ],
+              "text": "of Apollonius, son of Apollonius, whose further dealings with Mouchis ... transferred to Apollonius, son of Chairemon, 6 arourae, cultivated by Patron, 3 choorti, 3 arourae of un-sown land, total 6 arourae;"
+            },
+            {
+              "refs": [
                 "l0211",
                 "l0212",
-                "l0213",
+                "l0213"
+              ],
+              "text": "of Herakleides, son of Ptolemaeus, transferred to Eubios, son of Eubios, from the Philippus, 24 arourae, cultivated by Philon, 9 1/2 pyra, 14 1/2 arourae of un-sown land;"
+            },
+            {
+              "refs": [
                 "l0214",
-                "l0215",
-                "l0216",
-                "l0217",
+                "l0215"
+              ],
+              "text": "of Herakleides, son of Dionysius, from the Agathocles, 24 arourae, cultivated by Herakleides, 14 pyra, 5 baskets of barley, 5 choorti, total 24 arourae;"
+            },
+            {
+              "refs": [
+                "l0216"
+              ],
+              "text": "of Straton, son of Ptolemaeus, transferred to Dionysius, son of ..."
+            },
+            {
+              "refs": [
+                "l0217"
+              ],
+              "text": "Heracleides, son of Skiron, 24, farmer, Apollonius, 1000 artabas of wheat, total 1000, of which 100 are deducted for the seed, 160 of which are for the scolobratus, from the phylakitai."
+            },
+            {
+              "refs": [
                 "l0218",
                 "l0219",
-                "l0220",
+                "l0220"
+              ],
+              "text": "Heracleides, son of Sophon, 4, farmer, himself, 1000 artabas of wheat, equal to that of Sophocles and Areius, 6 artabas of wheat, 1000 artabas of barley, total 1000, of which 400 artabas of wheat and 6 artabas of barley are deducted."
+            },
+            {
+              "refs": [
                 "l0221",
-                "l0222",
-                "l0223",
-                "l0224",
-                "l0225",
+                "l0222"
+              ],
+              "text": "Heliodorus, son of Apollonius, also called Oaphres, whom Dionysius his son has taken over, 10, farmer, himself, 1000 artabas of wheat."
+            },
+            {
+              "refs": [
+                "l0223"
+              ],
+              "text": "Apollonius, son of Seuthes, formerly Heracleides, son of Asander, 4, farmer, himself, 400 artabas of wheat."
+            },
+            {
+              "refs": [
+                "l0224"
+              ],
+              "text": "Philippos, 6, farmer, himself, 3 artabas of barley, distributed among 3 phacoi, total 6, total 10. 400 artabas of wheat, 6 artabas of barley."
+            },
+            {
+              "refs": [
+                "l0225"
+              ],
+              "text": "Total for the 10th part of the sown land of the river guards:"
+            },
+            {
+              "refs": [
                 "l0226",
                 "l0227",
                 "l0228",
@@ -1674,23 +2174,48 @@
                 "l0230",
                 "l0231",
                 "l0232",
-                "l0233",
+                "l0233"
+              ],
+              "text": "Herakleides son of Aratomenes, from the village of Corragus, 10 arourae, 1/2 of which are cultivated by Philon, 6 by fire and 4 by grass, total 10;"
+            },
+            {
+              "refs": [
                 "l0234",
                 "l0235",
                 "l0236",
                 "l0237",
-                "l0238",
+                "l0238"
+              ],
+              "text": "Herakleides son of Theocharides, from the village of Nicaea, 10 arourae,"
+            },
+            {
+              "refs": [
                 "l0239",
                 "l0240",
                 "l0241",
                 "l0242",
                 "l0243",
                 "l0244",
-                "l0245",
-                "l0246",
+                "l0245"
+              ],
+              "text": "Herakleides son of A... from the asporon of Skiron, Tryphon son of Alexander from Skiron, 3rd. year, farmer, himself, 3rd. year, 3rd. year, 4th. year, farmer, himself, 5th. year, farmer, himself, 5th. year, Alexander son of Alexander from Empedocles, 10th. year, farmer, himself, 5th. year, 5th. year, 5th. year, total 10, of which 8 are whole, the remaining 2 are broken, of which 1/2 are sown, 1/2 of which are seed, 1/2 of which are worm-eaten, 15 1/2 of which are worm-eaten."
+            },
+            {
+              "refs": [
+                "l0246"
+              ],
+              "text": "Through Totheis."
+            },
+            {
+              "refs": [
                 "l0247",
                 "l0248",
-                "l0249",
+                "l0249"
+              ],
+              "text": "Parmenion and Herak have transferred to Herakleides son of Sophocles and Areios, 3rd. year, farmer, himself, 5th. year, 4th. year, farmer, himself, 2 1/2 1/2 1/4 1/4 1/4, total 4 1/4, Nicaios, 10th. year, farmer, himself, 10 of which are worm-eaten, Archepoles, 4th. year, farmer, himself, from barley, 4th. year, total 23 1/4."
+            },
+            {
+              "refs": [
                 "l0250",
                 "l0251",
                 "l0252",
@@ -1700,21 +2225,46 @@
                 "l0256",
                 "l0257",
                 "l0258",
-                "l0259",
-                "l0260",
+                "l0259"
+              ],
+              "text": "Herakleides, son of Theoge, of the village of Nicaea, 2 1/2 1/4 arouras, cultivator, himself, at the rate of 1 1/2 artabae of wheat per aroura;"
+            },
+            {
+              "refs": [
+                "l0260"
+              ],
+              "text": "Empedocles, son of"
+            },
+            {
+              "refs": [
                 "l0261",
-                "l0262",
-                "l0263",
-                "l0264",
+                "l0262"
+              ],
+              "text": ", cultivator, himself, at the rate of 1 1/2 artabae of wheat per aroura;"
+            },
+            {
+              "refs": [
+                "l0263"
+              ],
+              "text": "total 10 1/2."
+            },
+            {
+              "refs": [
+                "l0264"
+              ],
+              "text": "Total 55 1/2."
+            },
+            {
+              "refs": [
                 "l0265",
                 "l0266",
                 "l0267"
               ],
-              "text": "Apollonius ... 8 1/2 1/4 1/8 arouras. Philippos, son of ... son of Apollonius ... 5 arouras, of which ... 5 ... Total from Exakton ... ... son of Kallemachos ... from Philo ... 6 1/2 arouras of dry land and from the same ... Herakleios, son of Dionysios, from Philo ... 8 1/2 arouras, tenant farmer Ammos, at the rate of 1 for 1 of Scironos ... 2 1/2 arouras, tenant farmer himself, at the rate of 1 for 1 Total ... 11 arouras. Herakleides, son of Nikanor, from Asandros ... 4 arouras, tenant farmer himself, at the rate of 1 for 1. Herakleides, son of Pontos, from Scironos ... 2 1/2 arouras, tenant farmer Ammos, at the rate of 2 1/2 for 1 Total ... 11 1/2 arouras, of which 6 arouras are left for vines, of which 1/3 are left for the whole, 1/6 1/16, of which 1/9 1/16 1/32 are left for the sown seed, of which 1/4 is for the scolobrotos."
+              "text": "Total 116."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 22,
             "total": 22
           }
         }
@@ -1733,7 +2283,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "f69b2006fa41228f07287538820c50ffc24ccf1b44f053df5f0ef87baa7cd26c",
+      "sha256": "b46f9450ab1a141ccd14535a890514a93b3b9164d29c9fb9cfdebf4f8aafda52",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

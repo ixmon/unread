@@ -137,14 +137,24 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "Onesandros to Poseidon, greetings."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
                 "l0006"
               ],
-              "text": "... Onesandros to Poseidon, greetings. He has brought me a petition ... for he has borrowed ... bronze ... for the period of 15 ... of the petition ..."
+              "text": "He has brought me a petition ... for he has borrowed ... bronze ... for the period of 15 ... of the petition ..."
             }
           ],
           "coverage": {

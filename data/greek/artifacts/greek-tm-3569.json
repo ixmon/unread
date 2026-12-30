@@ -119,7 +119,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -134,15 +134,25 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
-                "l0004",
+                "l0003"
+              ],
+              "text": "Heraclides, son of Ammonius, has paid for the year 49, Choiak 16, for the bank in Diospolis Magna, to which Eirenaios, in the tenth circle, according to the registration of Proitos and Haryothos, under which Apollonius, the copyist, is registered, has received from Horos, son of Horos, the 1/6th part of a house, enclosed and built and inhabited and dedicated, and from the southern and northern parts and the yard and the courtyard from the western part and all appurtenances, according to the division in the contract,"
+            },
+            {
+              "refs": [
+                "l0004"
+              ],
+              "text": "From the southern quarter of Diospolis Magna, from the west of the Heraclian racecourse, which they assigned to him, Chonopres, son of Harseis, A[m]enothes, son of Teephibis, Psenchosis, son of Teephibis, Mentom[es], son of Herieus, Panas, son of Pechytus, Nechothes, son of Hasos, one talent of bronze, 600 drachmae in total."
+            },
+            {
+              "refs": [
                 "l0005"
               ],
-              "text": "From the southern quarter of Diospolis Magna, from the west of the Heraclian racecourse, which they assigned to him, Chonopres, son of Harseis, A[m]enothes, son of Teephibis, Psenchosis, son of Teephibis, Mentom[es], son of Herieus, Panas, son of Pechytus, Nechothes, son of Hasos, one talent of bronze, 600 drachmae in total. Eirenaios, banker."
+              "text": "Eirenaios, banker."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -161,7 +171,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "ae63e5a33698f95cd33efb3c39f777f9af99725de80011257e2bd0f6a0f797d5",
+      "sha256": "ac1438c2f4445785147703ca7f564b78eff555e9613d795e3dc090309f0ff97b",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

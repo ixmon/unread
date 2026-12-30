@@ -203,13 +203,28 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "Leonides son of Leonides to his kinsmen Heliodorus, strategus, and to the revenue officers of Herakleopolis, greeting."
+            },
+            {
+              "refs": [
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "I, Leonides, and Nikephorus and Zosimos, son of Numenius, kinsman and dioiketes, have sent you a private letter in my own hand, to the effect that we have received from you ..."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006",
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "I acknowledge that I have received with full payment the donkeys and horses and cattle, and also the old baskets and barley and the other things."
+            },
+            {
+              "refs": [
                 "l0009",
                 "l0010",
                 "l0011",
@@ -219,10 +234,15 @@
                 "l0015",
                 "l0016",
                 "l0017",
-                "l0018",
+                "l0018"
+              ],
+              "text": "We shall also present to you the letter which I have already sent about the same subject, and that no account shall be left with you ... and to Heliodorus, because we have received from him, about which I have already sent you another receipt. And I shall not bring any charge against him about anything ... in short, either written or unwritten."
+            },
+            {
+              "refs": [
                 "l0019"
               ],
-              "text": "Leonides son of Leonides to his kinsmen Heliodorus, strategus, and to the revenue officers of Herakleopolis, greeting. I, Leonides, and Nikephorus and Zosimos, son of Numenius, kinsman and dioiketes, have sent you a private letter in my own hand, to the effect that we have received from you ... I acknowledge that I have received with full payment the donkeys and horses and cattle, and also the old baskets and barley and the other things. We shall also present to you the letter which I have already sent about the same subject, and that no account shall be left with you ... and to Heliodorus, because we have received from him, about which I have already sent you another receipt. And I shall not bring any charge against him about anything ... in short, either written or unwritten. This receipt is valid."
+              "text": "This receipt is valid."
             }
           ],
           "coverage": {

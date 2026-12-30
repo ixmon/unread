@@ -169,7 +169,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -182,27 +182,67 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "To Ptolemaeus, king, greeting. I am wronged by Neilus."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "For when Theodotus, son of ..., had been seized, Neilus took the fruit of the palm-tree belonging to me, which was situated near Samaria, and sold it at the price fixed by Theodotus, about which he had sent me a letter."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
-                "l0006",
+                "l0006"
+              ],
+              "text": "When Theodotus died before he had brought the fruit to me, I was left with the fruit which had been left by Theodotus, and I was distributing it among the needy and the good."
+            },
+            {
+              "refs": [
                 "l0007",
                 "l0008",
-                "l0009",
-                "l0010",
-                "l0011",
-                "l0012",
+                "l0009"
+              ],
+              "text": "Then Neilus, son of Mesore, came and drove me out of the aforesaid palm-tree..."
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "I beg you, O king, to order Diophanes the strategus to write to the epistates and send Nilus..."
+            },
+            {
+              "refs": [
+                "l0011"
+              ],
+              "text": "If my request is granted, compel him to pay me the price..."
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "100 drachmae, and to adjudicate the matter of the deposit to Diophanes as he thinks fit."
+            },
+            {
+              "refs": [
                 "l0013",
-                "l0014",
+                "l0014"
+              ],
+              "text": "If this is done, I shall obtain my right through you, O king. Farewell. ... Resolve the matter as far as possible; if not, send them so that they may obtain their right according to the laws."
+            },
+            {
+              "refs": [
                 "l0015"
               ],
-              "text": "I beg you, O king, to order Diophanes the strategus to write to the epistates and send Nilus... If my request is granted, compel him to pay me the price... 100 drachmae, and to adjudicate the matter of the deposit to Diophanes as he thinks fit. If this is done, I shall obtain my right through you, O king. Farewell. ... Resolve the matter as far as possible; if not, send them so that they may obtain their right according to the laws. Year 1, Gorpiaios 30, Tybi 13."
+              "text": "Year 1, Gorpiaios 30, Tybi 13."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -221,7 +261,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "806523142d36d27bac22c1b1e19a8f91e13f7bb9db4ea7fa823bb1e836dd3a6a",
+      "sha256": "1bdc4c9cf2d5a3bdca6b0f7bbc4cf01eebd8320b03617394e29cf384b179aeec",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

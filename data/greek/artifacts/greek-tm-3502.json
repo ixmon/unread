@@ -1164,7 +1164,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -1178,25 +1178,65 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "Hermes... to Heroides, daughter of Onias, greeting."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
-                "l0005",
-                "l0006",
-                "l0007",
-                "l0008",
+                "l0005"
+              ],
+              "text": "The king Ptolemy, the king Ptolemy his brother, and the queen Cleopatra his sister, and their children, and their property, are in good condition."
+            },
+            {
+              "refs": [
+                "l0006"
+              ],
+              "text": "And you are well, and all else is as it should be, if it is as we wish."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "And we are in good health."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "You have a copy of the letter to Dorion the hypodiœcetes."
+            },
+            {
+              "refs": [
                 "l0009",
                 "l0010",
                 "l0011",
                 "l0012",
                 "l0013",
                 "l0014",
-                "l0015",
+                "l0015"
+              ],
+              "text": "Having regard, therefore, that the care of the sowing is a matter of common concern to all who are concerned about the property, you will do well to take all necessary precautions and to provide beforehand that no one who is unable to cultivate the land should be left without, and that no one who is able to do so should be left without."
+            },
+            {
+              "refs": [
                 "l0016",
                 "l0017",
                 "l0018",
-                "l0019",
-                "l0020",
+                "l0019"
+              ],
+              "text": "I am waiting for you, and I am being kept in prison, in no way, but everything is to be done in accordance with the manner indicated in the memorandum sent to you by us."
+            },
+            {
+              "refs": [
+                "l0020"
+              ],
+              "text": "I am also concerned for your health, so farewell. Year 6, Mesore 24."
+            },
+            {
+              "refs": [
                 "l0021",
                 "l0022",
                 "l0023",
@@ -1204,7 +1244,12 @@
                 "l0025",
                 "l0026",
                 "l0027",
-                "l0028",
+                "l0028"
+              ],
+              "text": "Dorian. The officers of the epilēktoi and the machimoi of the seven and five drachmae, and the men stationed in the guardships, have made a complaint against us, saying that they have been left behind in the places and are being maltreated in an excessive manner, not being able to bear the burden of their business in accordance with the spirit of the commandment concerning agriculture, but being vexed and angry."
+            },
+            {
+              "refs": [
                 "l0029",
                 "l0030",
                 "l0031",
@@ -1218,7 +1263,12 @@
                 "l0039",
                 "l0040",
                 "l0041",
-                "l0042",
+                "l0042"
+              ],
+              "text": "And we have received from others some of the oikonomoi and others, in the same spirit, the opinion that all those who live in the land should cultivate with a smaller capital. We are astonished, then, that, although so many and so great interdictions have been made to you, and in your presence, and by letters, and by us who are in authority, you have not taken oaths from us, not only in regard to the sacred things, but also in regard to the kings, written, in order to impose on you the obligations of the sowing, with the possibility of being liable to the penalty of death."
+            },
+            {
+              "refs": [
                 "l0043",
                 "l0044",
                 "l0045",
@@ -1234,7 +1284,12 @@
                 "l0055",
                 "l0056",
                 "l0057",
-                "l0058",
+                "l0058"
+              ],
+              "text": "and at the time of the sale, to look at everything with attention and to make a careful examination of everything, neither for pleasure nor for any other reason, without any one of you overlooking anything, but with the greatest care to make the most thorough investigation, so that each of you may be allotted his share of the land in accordance with his ability, without any one being overlooked or any one of the others being assigned to him, and through the memoranda which have been given to you, in a manner which we have made instructive, the way in which each of you is to act, so that even the most experienced man among you, who is guided by these matters, may be able to follow the instructions given and to fill up the blanks of the contract easily, returning the two copies to us."
+            },
+            {
+              "refs": [
                 "l0059",
                 "l0060",
                 "l0061",
@@ -1249,7 +1304,12 @@
                 "l0070",
                 "l0071",
                 "l0072",
-                "l0073",
+                "l0073"
+              ],
+              "text": "and in addition to the aforesaid, they have issued the most important orders that no one who lives in the land is to be wronged, in particular by the letter which has been sent to you concerning the hatred of the proscription … so that this may be published in the metropoleis and in the other most important places, and be divided according to the power of each, who is able to stand up, without any one of them having any desire for glory or any arrogance, and they have added that this has been decided by a certain vote, and that neither the inscription has been made too weak or too strong,"
+            },
+            {
+              "refs": [
                 "l0074",
                 "l0075",
                 "l0076",
@@ -1259,11 +1319,21 @@
                 "l0080",
                 "l0081",
                 "l0082",
-                "l0083",
+                "l0083"
+              ],
+              "text": "and that you have not, in any way, either the greatest or the most necessary thing, you have been guided by the fact that you have been shown to be statesmen who are well adapted to the times and to the people. You have all forgotten these things, and it is fitting for you, even if it should happen that we, who are entrusted with the whole administration, have been more completely instructed, to add something at the present time, in order to remove the doubts which seem to exist."
+            },
+            {
+              "refs": [
                 "l0084",
                 "l0085",
                 "l0086",
-                "l0087",
+                "l0087"
+              ],
+              "text": "You have shown such a degree of good will that, perhaps, it is fitting to say that you have made the intention of the commandment seem like that of a child, and that you should think that you ought to be"
+            },
+            {
+              "refs": [
                 "l0088",
                 "l0089",
                 "l0090",
@@ -1278,7 +1348,12 @@
                 "l0099",
                 "l0100",
                 "l0101",
-                "l0102",
+                "l0102"
+              ],
+              "text": "and by day and night in the services, and those who are unable to do so, to compel them to accept the dues of agriculture and to pay the taxes of those in the city, as if by the edict the capital sum had been fixed for all those who are written in the list of the land. For who is so stupid or unlearned as to find a difference in reckoning and in a matter, who will not be able to understand this very thing, that those who are subject to the fisherman and the tax-gatherer and to all the other dues are included in the list of all the people, and that the greater part of the inhabitants of the villages are included, who, because of the taxes of the land,"
+            },
+            {
+              "refs": [
                 "l0103",
                 "l0104",
                 "l0105",
@@ -1291,7 +1366,12 @@
                 "l0112",
                 "l0113",
                 "l0114",
-                "l0115",
+                "l0115"
+              ],
+              "text": "and that the soldiers, who are not paid, and those who are in the military service, and who have only just enough to live on from the produce of the royal lands, and some of the fighting men, and, in fact, most of them, who are not even able to cultivate their own land, but borrow money for the rent of their land at the time of the harvest, at a higher interest, and who, although they are willing, cannot be trusted to cultivate the land, and who do not even sow their seed in the fields, if he should attempt to compel them to receive the produce of the aforesaid quantity, he will be watching that all be assigned to the people according to the edict."
+            },
+            {
+              "refs": [
                 "l0116",
                 "l0117",
                 "l0118",
@@ -1300,12 +1380,22 @@
                 "l0121",
                 "l0122",
                 "l0123",
-                "l0124",
+                "l0124"
+              ],
+              "text": "However, since we must all submit to you in a simple manner everything that concerns all of us, and since the meaning of the edict must be interpreted, the general clause in it is not to be applied to all, but only to those who are able to pay at least the amount mentioned. But the clause which is inserted in it and which seems to be harsh, is not to be applied to those who are weak and unable to serve, but only to those who are able, but unwilling."
+            },
+            {
+              "refs": [
                 "l0125",
                 "l0126",
                 "l0127",
                 "l0128",
-                "l0129",
+                "l0129"
+              ],
+              "text": "Those who are in a worse position and who think that it is right to restore the people, who have been recently rescued from such a great destruction, will be punished in accordance with their deserts. But if we are to be punished for our own faults,"
+            },
+            {
+              "refs": [
                 "l0130",
                 "l0131",
                 "l0132",
@@ -1319,7 +1409,12 @@
                 "l0140",
                 "l0141",
                 "l0142",
-                "l0143",
+                "l0143"
+              ],
+              "text": "You are to take care and not wish to take the risk of the penalties which are to follow for those who neglect any of the things which are in their minds with all diligence, the poor people and the warriors and the others who are unable to work, you are to spare and not to seize them, even if you find them engaged in any business or in any other occupation, and to put them on the list of those who are unable to work, and to send them to us, with a guard, and to look after those who are able to work, for the order is to summon those who will do the work, but not those who will not be able to do it. And you are to hold a meeting with the strategi and the inspectors of the guards and the oikonomoi and the"
+            },
+            {
+              "refs": [
                 "l0144",
                 "l0145",
                 "l0146",
@@ -1334,7 +1429,12 @@
                 "l0155",
                 "l0156",
                 "l0157",
-                "l0158",
+                "l0158"
+              ],
+              "text": "and the machimoi and the topographoi and the comographoi and the other officials whom you may think necessary for this purpose, and with all the zeal and eagerness that you can bring to bear, take care that neither those who are unable to cultivate the land are left out, nor those who are able are neglected in any way, but that the land is divided among all of them in accordance with the epigaph which will be sufficient to enable each of them to have a share, and that this is done in the villages which are in need. For if the land which is cultivated by those who are accustomed to cultivate it is not divided among the royal and the descendants of these and those who are concerned with the business and the"
+            },
+            {
+              "refs": [
                 "l0159",
                 "l0160",
                 "l0161",
@@ -1348,7 +1448,12 @@
                 "l0169",
                 "l0170",
                 "l0171",
-                "l0172",
+                "l0172"
+              ],
+              "text": "that the strategi and the epistatai of the phylakitai and the other officials of the same class, who owe it to their good will towards the public service to gladly accept the proposal, shall be chosen in the best manner and shall not refuse to serve, but that, if all cooperate in the sowing, the result will be that a small part of the land, which is completely unworked, will be left and that those who are called upon by the edict will be able to contribute to this easily, if the necessary supplies are provided for those who need them."
+            },
+            {
+              "refs": [
                 "l0173",
                 "l0174",
                 "l0175",
@@ -1361,7 +1466,12 @@
                 "l0182",
                 "l0183",
                 "l0184",
-                "l0185",
+                "l0185"
+              ],
+              "text": "In order that all the flocks may not be only for the warriors, but also for the other men who are serving in the army, and for the strategi, and for any other man who is in a more important position and has the power, and for the flocks of those who are cultivating the land in the open and the sacred land and the rest of the land, it is ordered that they be assigned to the cultivation of the royal land in accordance with the command and the memoranda which are attached to it."
+            },
+            {
+              "refs": [
                 "l0186",
                 "l0187",
                 "l0188",
@@ -1369,12 +1479,27 @@
                 "l0190",
                 "l0191",
                 "l0192",
-                "l0193",
-                "l0194",
+                "l0193"
+              ],
+              "text": "In view of these instructions, take care not to be negligent, since you must remind them more frequently about the same thing. For if you consider the importance of this matter first, you will easily accomplish the work of sowing, since those who have the cattle will be eager to do so, when they see that the service is advantageous to them and when they understand that it is a common good."
+            },
+            {
+              "refs": [
+                "l0194"
+              ],
+              "text": "To Theon, superintendant of the lower parts of the Saites."
+            },
+            {
+              "refs": [
                 "l0195",
                 "l0196",
                 "l0197",
-                "l0198",
+                "l0198"
+              ],
+              "text": "After writing this letter for those who are being sent to the farming from those who are staying in Alexandria, the picked men and the seven- and five-our men and the others,"
+            },
+            {
+              "refs": [
                 "l0199",
                 "l0200",
                 "l0201",
@@ -1384,19 +1509,34 @@
                 "l0205",
                 "l0206",
                 "l0207",
-                "l0208",
+                "l0208"
+              ],
+              "text": "The men in the city who are called to arms have again ordered us to plant the land with their baggage. You must therefore not be so much concerned about the small sums of money which have been paid to you through the aforesaid transactions for the things which must be dragged to the cultivation and which must not be in any way neglected, since you would not be so completely senseless as to disturb the baggage of those who are in the city."
+            },
+            {
+              "refs": [
                 "l0209",
                 "l0210",
                 "l0211",
-                "l0212",
-                "l0213",
+                "l0212"
+              ],
+              "text": "But from now on take care that no one lays hands on such things in any way whatever, in which we have been instructed, if no one of them has cultivated them up to the 12th year."
+            },
+            {
+              "refs": [
+                "l0213"
+              ],
+              "text": "To the other epimeletai and hypodiioiketai the same."
+            },
+            {
+              "refs": [
                 "l0214"
               ],
-              "text": "and that you have not, in any way, either the greatest or the most necessary thing, you have been guided by the fact that you have been shown to be statesmen who are well adapted to the times and to the people. You have all forgotten these things, and it is fitting for you, even if it should happen that we, who are entrusted with the whole administration, have been more completely instructed, to add something at the present time, in order to remove the doubts which seem to exist. You have shown such a degree of good will that, perhaps, it is fitting to say that you have made the intention of the commandment seem like that of a child, and that you should think that you ought to be"
+              "text": "Year 7, Thyoth 21."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 16,
             "total": 16
           }
         }
@@ -1415,7 +1555,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "3ffc6d417cb862449629debf37c8735886ad429507762b233e25ae35bb6c6875",
+      "sha256": "3fb656727ee9e18ba0ad2d4896ee58f69cd8a1f2f0be15324d65775130fe1008",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

@@ -247,21 +247,41 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "To Ptolemy, king, greeting."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
                 "l0004",
-                "l0005",
+                "l0005"
+              ],
+              "text": "I am being wronged by Petesios, for I have leased the holding of Theokles, and the contract is with him."
+            },
+            {
+              "refs": [
                 "l0006",
                 "l0007",
                 "l0008",
                 "l0009",
                 "l0010",
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "We are sowing the seed, but we have sown it up to the point where the threshing is to be done, and I am the lessee, and I have the right to the produce."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
-                "l0015",
+                "l0015"
+              ],
+              "text": "But he has not sown the seed, nor has he measured out the pairs of oxen, and he has not paid the rent to the royal granary at the hundred-rouble rate."
+            },
+            {
+              "refs": [
                 "l0016",
                 "l0017",
                 "l0018",
@@ -269,14 +289,29 @@
                 "l0020",
                 "l0021",
                 "l0022",
-                "l0023",
-                "l0024",
+                "l0023"
+              ],
+              "text": "I therefore request you, king, to write to Moschion, the superintendent, to examine the contract, and to order Petesios to pay me the rent of sesame for the remainder of the lease."
+            },
+            {
+              "refs": [
+                "l0024"
+              ],
+              "text": "I shall obtain my right. (Addressed) To Moschion."
+            },
+            {
+              "refs": [
                 "l0025",
                 "l0026",
-                "l0027",
+                "l0027"
+              ],
+              "text": "Please dissolve them, and if you cannot, send to us to examine the matter."
+            },
+            {
+              "refs": [
                 "l0028"
               ],
-              "text": "To Ptolemy, king, greeting. I am being wronged by Petesios, for I have leased the holding of Theokles, and the contract is with him. We are sowing the seed, but we have sown it up to the point where the threshing is to be done, and I am the lessee, and I have the right to the produce. But he has not sown the seed, nor has he measured out the pairs of oxen, and he has not paid the rent to the royal granary at the hundred-rouble rate. I therefore request you, king, to write to Moschion, the superintendent, to examine the contract, and to order Petesios to pay me the rent of sesame for the remainder of the lease. I shall obtain my right. (Addressed) To Moschion. Please dissolve them, and if you cannot, send to us to examine the matter. Date."
+              "text": "Date."
             }
           ],
           "coverage": {

@@ -53,49 +53,57 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους ε Ἁθὺρ γ τέτακται",
-      "translit": "ἔτους ε Ἁθὺρ γ τέτακται"
+      "translit": "ἔτους ε Ἁθὺρ γ τέτακται",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἐπὶ τὴν ἐν Συήνῃ τράπεζαν ἐφʼ ἧς",
-      "translit": "ἐπὶ τὴν ἐν Συήνῃ τράπεζαν ἐφʼ ἧς"
+      "translit": "ἐπὶ τὴν ἐν Συήνῃ τράπεζαν ἐφʼ ἧς",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "Ἀμμώνιος εἰς τὸ αὐτὸ ἔτος ἀκροδρύων οἱ ἱερεῖς",
-      "translit": "Ἀμμώνιος εἰς τὸ αὐτὸ ἔτος ἀκροδρύων οἱ ἱερεῖς"
+      "translit": "Ἀμμώνιος εἰς τὸ αὐτὸ ἔτος ἀκροδρύων οἱ ἱερεῖς",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "τοῦ Ἀσκληπιοῦ θεοῦ μεγίστου",
-      "translit": "τοῦ Ἀσκληπιοῦ θεοῦ μεγίστου"
+      "translit": "τοῦ Ἀσκληπιοῦ θεοῦ μεγίστου",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "χαλκοῦ οὗ ἀλλαγὴ χιλίας φ γίνονται Αφ.",
-      "translit": "χαλκοῦ οὗ ἀλλαγὴ χιλίας φ γίνονται Αφ."
+      "translit": "χαλκοῦ οὗ ἀλλαγὴ χιλίας φ γίνονται Αφ.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "Ἀμμώνιος τραπεζίτης.",
-      "translit": "Ἀμμώνιος τραπεζίτης."
+      "translit": "Ἀμμώνιος τραπεζίτης.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "7",
       "atf": "Αω.",
-      "translit": "Αω."
+      "translit": "Αω.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 1
     }
   ],
   "content_lines": 8,
@@ -110,6 +118,40 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 5, Hathyr 3, has paid for the bank in Syene, to which Ammonius is paying the interest on the same year for the priests of the greatest god Asclepius in bronze, the exchange being 1000 for 900, that is, 1,000 bronze drachmas.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Ammonius, banker.",
+      "lines": [
+        7,
+        8
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 4.0,
+    "lines_aligned": 8,
+    "line_count": 8
+  },
   "english": "Year 5, Hathyr 3, has paid for the bank in Syene, to which Ammonius is paying the interest on the same year for the priests of the greatest god Asclepius in bronze, the exchange being 1000 for 900, that is, 1,000 bronze drachmas. Ammonius, banker.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

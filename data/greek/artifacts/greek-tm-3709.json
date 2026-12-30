@@ -254,7 +254,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -267,18 +267,33 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "From the village of Mecheir by Kerkeosiris, village scribe."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
                 "l0004",
                 "l0005",
                 "l0006",
-                "l0007",
+                "l0007"
+              ],
+              "text": "In the ... year I have submitted through the prosallagmena the prosallagmena in accordance with the aforesaid prosopopanagogical edict, the holders of the lots of the aforesaid persons having paid in full the amount due and the equal amount of interest on the loan, which was made by our predecessors in the 40th year."
+            },
+            {
+              "refs": [
                 "l0008",
                 "l0009",
                 "l0010",
                 "l0011",
-                "l0012",
+                "l0012"
+              ],
+              "text": "To Chaeremon son of Theon, the ... metepigraphed to Protarchus son of Dionysius, from the 30 arourae formerly cultivated by Phaesius son of Haryotes and Senthis and Horus son of Petesouchus and their associates, of which the aforesaid 20 arourae were subject to a rent of 10 artabae at 1 1/2 dr. per artaba, 10 at 2 1/2 dr. per artaba, total 30 artabae at 1 1/2 dr. per artaba."
+            },
+            {
+              "refs": [
                 "l0013",
                 "l0014",
                 "l0015",
@@ -296,15 +311,20 @@
                 "l0027",
                 "l0028",
                 "l0029",
-                "l0030",
+                "l0030"
+              ],
+              "text": "To Taursiskos son of Apollonius, from Demetrios son of Herakleides, who has transferred to him from his income the 12 arourae and 1 artaba of land which he has inherited from his father, and to Apollonius son of Dionysius, from Phaesios son of Haryotos and his brother Haryotos, the 20"
+            },
+            {
+              "refs": [
                 "l0031",
                 "l0032"
               ],
-              "text": "From the village of Mecheir by Kerkeosiris, village scribe. In the ... year I have submitted through the prosallagmena the prosallagmena in accordance with the aforesaid prosopopanagogical edict, the holders of the lots of the aforesaid persons having paid in full the amount due and the equal amount of interest on the loan, which was made by our predecessors in the 40th year. To Chaeremon son of Theon, the ... metepigraphed to Protarchus son of Dionysius, from the 30 arourae formerly cultivated by Phaesius son of Haryotes and Senthis and Horus son of Petesouchus and their associates, of which the aforesaid 20 arourae were subject to a rent of 10 artabae at 1 1/2 dr. per artaba, 10 at 2 1/2 dr. per artaba, total 30 artabae at 1 1/2 dr. per artaba."
+              "text": "Horos, son of Har[sigis], the priest of …"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -323,7 +343,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "bfb3805d10d86a715085a5eecc9de9397564d910cd420bae9ed434608ce4834f",
+      "sha256": "d0ce8e81318e6f65c9d959dc73e68ce874f7ce2582df89fac4c6d5eb452dcc54",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

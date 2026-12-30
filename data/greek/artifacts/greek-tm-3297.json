@@ -189,7 +189,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -202,31 +202,86 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "To King Ptolemy, greetings."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "My husband Pausanias died in the 23rd year, leaving a will of the same year, on the 20th of Panemos, by which he appointed his son as my guardian."
+            },
+            {
+              "refs": [
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "It has happened that he too died in the 4th year, in the month of Daisios, on the Egyptian Hathyr. I have no relative who will be my guardian."
+            },
+            {
+              "refs": [
                 "l0005",
-                "l0006",
+                "l0006"
+              ],
+              "text": "In order that the property left by my husband may not be destroyed for this reason, since I have no guardian with whom I can manage these affairs, I ask you, King, to order Diophanes, the strategos, to appoint me a guardian."
+            },
+            {
+              "refs": [
                 "l0007",
                 "l0008",
                 "l0009",
-                "l0010",
-                "l0011",
-                "l0012",
-                "l0013",
+                "l0010"
+              ],
+              "text": "I request that my lord Demetrios, son of Thracias, of the cavalry of Ptolemaeus, son of Eteoneus, of the hundredth, to whom Pausanias has assigned his sister as his wife, may be allowed to make a written contract about these matters with the strategus, in order that I may have a right to the property;"
+            },
+            {
+              "refs": [
+                "l0011"
+              ],
+              "text": "and since, being an old woman and having become weak, I am unable to go to the city of Crocodilopolis, and having sent Demetrios, the above-mentioned, to present the petition, I request that Diophane, daughter of Dioscuris, the superintendent, may paint me and register the person whom I request, Diophanes."
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "For if this is done, I shall be well provided, O King, with the kindness which you have shown me."
+            },
+            {
+              "refs": [
+                "l0013"
+              ],
+              "text": "Farewell."
+            },
+            {
+              "refs": [
                 "l0014",
-                "l0015",
-                "l0016",
-                "l0017",
+                "l0015"
+              ],
+              "text": "To Dioscurides. Having received some elders from the village, he went to Nikia and if he has any news of the statues, let him inform us."
+            },
+            {
+              "refs": [
+                "l0016"
+              ],
+              "text": "The 4th year, Daisios 27, Hathyr 29."
+            },
+            {
+              "refs": [
+                "l0017"
+              ],
+              "text": "The 4th year, Daisios 27, Hathyr 29."
+            },
+            {
+              "refs": [
                 "l0018",
                 "l0019"
               ],
-              "text": "To Dioscurides. Having received some elders from the village, he went to Nikia and if he has any news of the statues, let him inform us. The 4th year, Daisios 27, Hathyr 29. The 4th year, Daisios 27, Hathyr 29. Nikia, daughter of Nikias, son of Persine, about whom he wishes."
+              "text": "Nikia, daughter of Nikias, son of Persine, about whom he wishes."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -245,7 +300,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "7daf5cd402255afae9f8574b83782d6f8b2920ec85b497f46f78ae5fbe98ee29",
+      "sha256": "aae0f5b73da5a878dc25386c0b04359e9afd047c9919645e067363dc521ca7db",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

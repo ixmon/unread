@@ -53,73 +53,85 @@
       "type": "line",
       "n": "1",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "εἰς Ψε κ…σαν κ………οχε ἐν ……",
-      "translit": "εἰς Ψε κ…σαν κ………οχε ἐν ……"
+      "translit": "εἰς Ψε κ…σαν κ………οχε ἐν ……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "νων ἐν τῆι αὐλῆι μετὰ Μεγχέους …",
-      "translit": "νων ἐν τῆι αὐλῆι μετὰ Μεγχέους …"
+      "translit": "νων ἐν τῆι αὐλῆι μετὰ Μεγχέους …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "ἐπιπηδήσας Μεγχῆς Στοτοήτιος …",
-      "translit": "ἐπιπηδήσας Μεγχῆς Στοτοήτιος …"
+      "translit": "ἐπιπηδήσας Μεγχῆς Στοτοήτιος …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "τιος καὶ Νεχθνῖβις Πετοσίριος ……",
-      "translit": "τιος καὶ Νεχθνῖβις Πετοσίριος ……"
+      "translit": "τιος καὶ Νεχθνῖβις Πετοσίριος ……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "ὁμοίως τῶν ἐπὶ ὄνων τὰς ῥάβδους ἔχοντ …",
-      "translit": "ὁμοίως τῶν ἐπὶ ὄνων τὰς ῥάβδους ἔχοντ …"
+      "translit": "ὁμοίως τῶν ἐπὶ ὄνων τὰς ῥάβδους ἔχοντ …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "7",
       "atf": "ἐμοῦ τε καὶ Μεγχέους τοῦ καὶ ………",
-      "translit": "ἐμοῦ τε καὶ Μεγχέους τοῦ καὶ ………"
+      "translit": "ἐμοῦ τε καὶ Μεγχέους τοῦ καὶ ………",
+      "align": 0
     },
     {
       "type": "line",
       "n": "8",
       "atf": "πάντας οὐκ διαγ καὶ ὁπείους ἄρχοντας ε……",
-      "translit": "πάντας οὐκ διαγ καὶ ὁπείους ἄρχοντας ε……"
+      "translit": "πάντας οὐκ διαγ καὶ ὁπείους ἄρχοντας ε……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "9",
       "atf": "ἀπηγμένους ὧν τὰ ὀνόματα ……",
-      "translit": "ἀπηγμένους ὧν τὰ ὀνόματα ……"
+      "translit": "ἀπηγμένους ὧν τὰ ὀνόματα ……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "10",
       "atf": "τοῦ τὴν ἐπίθεσιν πεποιημένου ἀδελφο …",
-      "translit": "τοῦ τὴν ἐπίθεσιν πεποιημένου ἀδελφο …"
+      "translit": "τοῦ τὴν ἐπίθεσιν πεποιημένου ἀδελφο …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "11",
       "atf": "Πετοβάστις Πετεχῶντος καὶ Πετεχῶν Πε……",
-      "translit": "Πετοβάστις Πετεχῶντος καὶ Πετεχῶν Πε……"
+      "translit": "Πετοβάστις Πετεχῶντος καὶ Πετεχῶν Πε……",
+      "align": 1
     },
     {
       "type": "line",
       "n": "12",
       "atf": "…………ε…σ…………ν καὶ Τεσενοῦφις …",
-      "translit": "…………ε…σ…………ν καὶ Τεσενοῦφις …"
+      "translit": "…………ε…σ…………ν καὶ Τεσενοῦφις …",
+      "align": 1
     }
   ],
   "content_lines": 12,
@@ -134,6 +146,44 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... to Pses ... in ... in the courtyard with Mecheus ... lying on the ground, Mecheus son of Stotoetis ... and Nechtnebisis son of Petosiris ... likewise the men with the rods on donkeys ... me and Mecheus alias ... all of us not having passed through and the overseers ... led away whose names ... the brother who committed the attack ...",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Petobastis son of Petechon and Petechon son of ... and Tesenouphis ...",
+      "lines": [
+        11,
+        12
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 6.0,
+    "lines_aligned": 12,
+    "line_count": 12
+  },
   "english": "... to Pses ... in ... in the courtyard with Mecheus ... lying on the ground, Mecheus son of Stotoetis ... and Nechtnebisis son of Petosiris ... likewise the men with the rods on donkeys ... me and Mecheus alias ... all of us not having passed through and the overseers ... led away whose names ... the brother who committed the attack ... Petobastis son of Petechon and Petechon son of ... and Tesenouphis ...",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

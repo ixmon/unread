@@ -53,73 +53,85 @@
       "type": "line",
       "n": "1",
       "atf": "stamp",
-      "translit": "stamp"
+      "translit": "stamp",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "Πανίσκωι συγγενεῖ καὶ στρατηγῶι καὶ",
-      "translit": "Πανίσκωι συγγενεῖ καὶ στρατηγῶι καὶ"
+      "translit": "Πανίσκωι συγγενεῖ καὶ στρατηγῶι καὶ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "ἐπὶ τῶν προσόδων",
-      "translit": "ἐπὶ τῶν προσόδων"
+      "translit": "ἐπὶ τῶν προσόδων",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "παρὰ Ἀμινοκλέους τοῦ Μνησιμάχου",
-      "translit": "παρὰ Ἀμινοκλέους τοῦ Μνησιμάχου"
+      "translit": "παρὰ Ἀμινοκλέους τοῦ Μνησιμάχου",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "Βοιωτίου τῶν κατοίκων ἱππέων.",
-      "translit": "Βοιωτίου τῶν κατοίκων ἱππέων."
+      "translit": "Βοιωτίου τῶν κατοίκων ἱππέων.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "εἰς τὸν σπόρον τοῦ ἐνεστῶτος κα ἔτους",
-      "translit": "εἰς τὸν σπόρον τοῦ ἐνεστῶτος κα ἔτους"
+      "translit": "εἰς τὸν σπόρον τοῦ ἐνεστῶτος κα ἔτους",
+      "align": 1
     },
     {
       "type": "line",
       "n": "7",
       "atf": "ἐμίσθωσα Θεοφίλωι Αἰσχυλίνου",
-      "translit": "ἐμίσθωσα Θεοφίλωι Αἰσχυλίνου"
+      "translit": "ἐμίσθωσα Θεοφίλωι Αἰσχυλίνου",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "ἀπὸ τοῦ ὑπάρχοντός μοι περὶ Τεβέτνοι",
-      "translit": "ἀπὸ τοῦ ὑπάρχοντός μοι περὶ Τεβέτνοι"
+      "translit": "ἀπὸ τοῦ ὑπάρχοντός μοι περὶ Τεβέτνοι",
+      "align": 1
     },
     {
       "type": "line",
       "n": "9",
       "atf": "κλήρου γῆς ἀρούρας κ ἐκφορίου τῆς",
-      "translit": "κλήρου γῆς ἀρούρας κ ἐκφορίου τῆς"
+      "translit": "κλήρου γῆς ἀρούρας κ ἐκφορίου τῆς",
+      "align": 1
     },
     {
       "type": "line",
       "n": "10",
       "atf": "ἀρούρας ………μετα",
-      "translit": "ἀρούρας ………μετα"
+      "translit": "ἀρούρας ………μετα",
+      "align": 1
     },
     {
       "type": "line",
       "n": "11",
       "atf": "σι……",
-      "translit": "σι……"
+      "translit": "σι……",
+      "align": 1
     },
     {
       "type": "line",
       "n": "12",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 1
     }
   ],
   "content_lines": 12,
@@ -134,6 +146,44 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "To Paniskos, his kinsman and strategus, and in regard to the revenues, from Aminokles, son of Mnesimachus, a Boeotian katoikos, a cavalryman.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "For the sowing of the present 21st year I have leased to Theophilus, son of Aischylinus, from the aroura of land belonging to me near Tebetno, 20 arourae, with the rent of the aroura...",
+      "lines": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "cue": 5
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 6.0,
+    "lines_aligned": 12,
+    "line_count": 12
+  },
   "english": "To Paniskos, his kinsman and strategus, and in regard to the revenues, from Aminokles, son of Mnesimachus, a Boeotian katoikos, a cavalryman. For the sowing of the present 21st year I have leased to Theophilus, son of Aischylinus, from the aroura of land belonging to me near Tebetno, 20 arourae, with the rent of the aroura...",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

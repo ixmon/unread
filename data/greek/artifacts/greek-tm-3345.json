@@ -199,7 +199,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -212,16 +212,41 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "To Ptolemy, king, greeting."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "I, Ptolemy, a Macedonian, am being wronged by Horos, son of Isionomus, and Thotor, and Pathis, and Palous, who live in the Arsinoite nome."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
                 "l0006",
-                "l0007",
-                "l0008",
+                "l0007"
+              ],
+              "text": "They kept me under surveillance for three days, and when I swore an oath, they pursued me with their guards and cut me in two, and then, as I was passing along, they gave me to the executioners at Oxyrhynchus to be cut up in the plain."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "Afterwards we found her torn to pieces by dogs and ravens, and we showed her to the guards and to many others."
+            },
+            {
+              "refs": [
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "I therefore beg you, O king, if you think fit, to order Diophanes, the strategus, to write to Moschion, the epistates at Oxyrhynchus, to send me to you."
+            },
+            {
+              "refs": [
                 "l0011",
                 "l0012",
                 "l0013",
@@ -230,15 +255,20 @@
                 "l0016",
                 "l0017",
                 "l0018",
-                "l0019",
+                "l0019"
+              ],
+              "text": "To Moschion. Resolve the matter as far as possible; if not, send them to the common tribunal."
+            },
+            {
+              "refs": [
                 "l0020",
                 "l0021"
               ],
-              "text": "To Moschion. Resolve the matter as far as possible; if not, send them to the common tribunal. Date."
+              "text": "Date."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -257,7 +287,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "a58818f180c4cd8ffa718de75b1674a53c05e830496184fc4019d77730e72936",
+      "sha256": "6805112548685878d3f907dd4d6eb8e8ec5b7cea99646619d3bd7576bbd52e3f",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

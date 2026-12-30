@@ -53,19 +53,22 @@
       "type": "line",
       "n": "1",
       "atf": "Ἁρθώτης Ὥρου",
-      "translit": "Ἁρθώτης Ὥρου"
+      "translit": "Ἁρθώτης Ὥρου",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "γίνονται τξβ",
-      "translit": "γίνονται τξβ"
+      "translit": "γίνονται τξβ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "μητρὸς Θαμούνιος",
-      "translit": "μητρὸς Θαμούνιος"
+      "translit": "μητρὸς Θαμούνιος",
+      "align": 1
     }
   ],
   "content_lines": 3,
@@ -80,6 +83,35 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Harthotes, son of Horos, total: 762.",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "His mother is Thamounis.",
+      "lines": [
+        3
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 1.5,
+    "lines_aligned": 3,
+    "line_count": 3
+  },
   "english": "Harthotes, son of Horos, total: 762. His mother is Thamounis.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

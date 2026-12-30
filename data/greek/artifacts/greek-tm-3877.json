@@ -1079,7 +1079,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -1092,86 +1092,391 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
-                "l0003",
+                "l0001"
+              ],
+              "text": "Horus, son of Orsenouphis, 1/2 art."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "2 1/2. Thotes, son of Pholemis, 1 art."
+            },
+            {
+              "refs": [
+                "l0003"
+              ],
+              "text": "5 1/3."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
                 "l0006",
-                "l0007",
+                "l0007"
+              ],
+              "text": "Measured on the 16th of Payni 6 1/2 art. of wheat, on the 9th of Epeiph 1/2 art. of wheat."
+            },
+            {
+              "refs": [
                 "l0008",
-                "l0009",
+                "l0009"
+              ],
+              "text": "Haronnophris, son of Horus, 1 1/3 art."
+            },
+            {
+              "refs": [
                 "l0010",
                 "l0011",
                 "l0012",
                 "l0013",
                 "l0014",
                 "l0015",
-                "l0016",
-                "l0017",
-                "l0018",
-                "l0019",
-                "l0020",
-                "l0021",
-                "l0022",
-                "l0023",
-                "l0024",
-                "l0025",
-                "l0026",
+                "l0016"
+              ],
+              "text": "Measured on the 16th of Payni 6 1/2 art. of wheat, on the 9th of Epeiph 1/2 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0017"
+              ],
+              "text": "Harmiusis, son of Phatres,"
+            },
+            {
+              "refs": [
+                "l0018"
+              ],
+              "text": "Phaeus, son of Sokis, 1 artaba, 5 1/3 artabae."
+            },
+            {
+              "refs": [
+                "l0019"
+              ],
+              "text": "Measured on Payni 17, 6 1/2 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0020"
+              ],
+              "text": "Pesus, son of Pachos, 1 artaba, 5 1/3 artabae."
+            },
+            {
+              "refs": [
+                "l0021"
+              ],
+              "text": "Measured on Payni 19, 6 1/4 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0022"
+              ],
+              "text": "Onnophris, son of Petermouthis, 1 artaba, 5 1/3 artabae."
+            },
+            {
+              "refs": [
+                "l0023"
+              ],
+              "text": "Measured on Payni 19, 5 1/3 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0024"
+              ],
+              "text": "Pasis, son of Orseius, 1 artaba, 5 1/3 artabae."
+            },
+            {
+              "refs": [
+                "l0025"
+              ],
+              "text": "Harpethis, son of Kollouthos, 2 1/2 artabae, 135 artabae."
+            },
+            {
+              "refs": [
+                "l0026"
+              ],
+              "text": "Pachon 9, 6 1/2 artabae of wheat, 1 artaba of barley."
+            },
+            {
+              "refs": [
                 "l0027",
-                "l0028",
+                "l0028"
+              ],
+              "text": "And of the 1/2 artaba of the land of the sacred places, and of what we have received: Soknebtynis, 111 artabae, 65 artabae."
+            },
+            {
+              "refs": [
                 "l0029",
-                "l0030",
-                "l0031",
-                "l0032",
-                "l0033",
-                "l0034",
-                "l0035",
-                "l0036",
-                "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
+                "l0030"
+              ],
+              "text": "Less sacred lands: Petesouchos, son of God, through Marreius and his associates, 5 1/4 1/8 artabae, 2 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0031"
+              ],
+              "text": "Measured on Payni 8, 2 1/2 artabae of wheat, 20 1/2 artabae, total 5 1/6 artabae."
+            },
+            {
+              "refs": [
+                "l0032"
+              ],
+              "text": "Orsenouphis, son of God, through Orsenouphis, 1 artaba, 1/2 artaba."
+            },
+            {
+              "refs": [
+                "l0033"
+              ],
+              "text": "Measured on Payni 3, 1/2 artaba of wheat."
+            },
+            {
+              "refs": [
+                "l0034"
+              ],
+              "text": "The 12th. Cheuris and his brothers have paid 5 artabae, 2 1/2 of wheat."
+            },
+            {
+              "refs": [
+                "l0035"
+              ],
+              "text": "On the 7th of Payni 2 1/2, 19, 2 1/2 artabae of wheat, total 5 artabae."
+            },
+            {
+              "refs": [
+                "l0036"
+              ],
+              "text": "Erges and his partners have paid 4 artabae, 2 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0037"
+              ],
+              "text": "On the 2nd of Payni 2 1/2, 19, 2 1/2 artabae of wheat, total 4 1/6 artabae."
+            },
+            {
+              "refs": [
+                "l0038"
+              ],
+              "text": "Pnepheros and his brothers have paid 5 artabae, 2 1/2 of wheat."
+            },
+            {
+              "refs": [
+                "l0039"
+              ],
+              "text": "On the 3rd of Payni 2 1/2 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0040"
+              ],
+              "text": "The total of the less than 40 artabae is 10 1/6 artabae, of which 1 artaba is for the sacred tax which is demanded."
+            },
+            {
+              "refs": [
                 "l0041",
-                "l0042",
-                "l0043",
+                "l0042"
+              ],
+              "text": "Apollonius, son of Ptolemaeus, has paid 24 artabae, 1 grammicus, total 24 artabae."
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "Of these 24 artabae 24 have been measured on the 26th of Payni."
+            },
+            {
+              "refs": [
                 "l0044",
-                "l0045",
-                "l0046",
-                "l0047",
-                "l0048",
-                "l0049",
+                "l0045"
+              ],
+              "text": "And that which we have received from Ptolemaeus, son of Meniskos, ..."
+            },
+            {
+              "refs": [
+                "l0046"
+              ],
+              "text": "24 artabae, 1 grammicus, total 25 artabae. Of these 25 artabae 14 have been measured on the 19th of Payni."
+            },
+            {
+              "refs": [
+                "l0047"
+              ],
+              "text": "Of ..."
+            },
+            {
+              "refs": [
+                "l0048"
+              ],
+              "text": "1/2 artaba. Akousilaus, son of Apollonius, has paid 10 artabae, 5, 1 grammicus, total 6 artabae."
+            },
+            {
+              "refs": [
+                "l0049"
+              ],
+              "text": "Paid in Pachon 30th, 6 artabae of wheat."
+            },
+            {
+              "refs": [
                 "l0050",
-                "l0051",
-                "l0052",
-                "l0053",
-                "l0054",
-                "l0055",
-                "l0056",
-                "l0057",
-                "l0058",
+                "l0051"
+              ],
+              "text": "Paid in Pachon 27th, 6 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0052"
+              ],
+              "text": "Paid in Pachon 20th, 10 artabae, 1 grammateus, total 11."
+            },
+            {
+              "refs": [
+                "l0053"
+              ],
+              "text": "Paid in Pachon 13th, 6 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0054"
+              ],
+              "text": "Paid in Pachon 10th, 10 artabae, 2 grammatei, total 12."
+            },
+            {
+              "refs": [
+                "l0055"
+              ],
+              "text": "Earmarked for the tax on desert guards: Paid in Pachon 10th, 5 artabae, 10th tax, total 15. Paid in Pachon 10th, 5 artabae, 10th tax, total 15."
+            },
+            {
+              "refs": [
+                "l0056"
+              ],
+              "text": "Paid in Pachon 10th, 5 artabae, 10th tax, total 15."
+            },
+            {
+              "refs": [
+                "l0057"
+              ],
+              "text": "Total 45 artabae, 30th tax, total 75."
+            },
+            {
+              "refs": [
+                "l0058"
+              ],
+              "text": "And of the twenty- and thirty- and twenty-roubles, of which the artaba is..."
+            },
+            {
+              "refs": [
                 "l0059",
-                "l0060",
-                "l0061",
-                "l0062",
-                "l0063",
-                "l0064",
-                "l0065",
-                "l0066",
-                "l0067",
-                "l0068",
-                "l0069",
+                "l0060"
+              ],
+              "text": "Paid in Pauni 8th, 2 1/2 artabae of wheat, 19 1/2 artabae of wheat, total 5 1/3."
+            },
+            {
+              "refs": [
+                "l0061"
+              ],
+              "text": "Paid in Pauni 20th, 20 1/2 artabae. Paid in Pauni 27th, 20 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0062"
+              ],
+              "text": "Measured on the 11th of Payni 4 1/2 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0063"
+              ],
+              "text": "Lysimachus, son of Chomenis, 20 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0064"
+              ],
+              "text": "Measured on the ..."
+            },
+            {
+              "refs": [
+                "l0065"
+              ],
+              "text": "60 artabae of wheat. Chomenis, son of Acrisius, 20 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0066"
+              ],
+              "text": "Of which measured on the ..."
+            },
+            {
+              "refs": [
+                "l0067"
+              ],
+              "text": "... artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0068"
+              ],
+              "text": "Zopyrus, son of Dionysius, the former Kephalas, son of Petesouchus, 20 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0069"
+              ],
+              "text": "Measured on the 11th of Payni 20 1/2 artabae."
+            },
+            {
+              "refs": [
                 "l0070",
-                "l0071",
-                "l0072",
-                "l0073",
-                "l0074",
-                "l0075",
-                "l0076",
+                "l0071"
+              ],
+              "text": "Thotes, son of Orseius, the remainder of the inheritance about Tebtunis 20 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0072"
+              ],
+              "text": "Measured on the 2nd of Payni 11 1/4, 19 1/4, total 20 1/2 artabae. Phmersis, son of Horos, 5 1/4 artabae of wheat 5 1/3."
+            },
+            {
+              "refs": [
+                "l0073"
+              ],
+              "text": "Measured on the 8th of Payni 2 1/2, 19 1/2, total 5 1/3."
+            },
+            {
+              "refs": [
+                "l0074"
+              ],
+              "text": "Harmiusis, son of Phatres, 20 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0075"
+              ],
+              "text": "Measured on the 2nd of Payni 11 1/4, 19 1/4, total 20 1/2 artabae."
+            },
+            {
+              "refs": [
+                "l0076"
+              ],
+              "text": "Thirty-two artabae and twenty-six 1/4 artabae. Seven artabae, of which 1/4 4."
+            },
+            {
+              "refs": [
                 "l0077",
                 "l0078",
-                "l0079",
-                "l0080",
+                "l0079"
+              ],
+              "text": "Poregebthis, son of Apynchis, 5 1/4, of which measured on the 30th of Payni 3 1/2 artabae of wheat, on the 17th of Payni 1 1/2 1/4 artabae, total 5 1/4."
+            },
+            {
+              "refs": [
+                "l0080"
+              ],
+              "text": "Horos, son of Horos, 5 1/4."
+            },
+            {
+              "refs": [
                 "l0081",
                 "l0082",
                 "l0083",
@@ -1184,22 +1489,42 @@
                 "l0090",
                 "l0091",
                 "l0092",
-                "l0093",
+                "l0093"
+              ],
+              "text": "Horus, son of Thotoris, 5 1/4 artabae of wheat measured in Payni 8."
+            },
+            {
+              "refs": [
                 "l0094",
                 "l0095",
                 "l0096",
                 "l0097",
-                "l0098",
+                "l0098"
+              ],
+              "text": "Horus, son of Petosiris,"
+            },
+            {
+              "refs": [
                 "l0099",
                 "l0100",
                 "l0101",
                 "l0102",
                 "l0103",
                 "l0104",
-                "l0105",
+                "l0105"
+              ],
+              "text": "Measured at Pachon 30 1/2 art. of wheat, at Pauni 17 1/4 1/16 art. of wheat, total 5 1/4 art."
+            },
+            {
+              "refs": [
                 "l0106",
                 "l0107",
-                "l0108",
+                "l0108"
+              ],
+              "text": "Phatres son of Horos 5 1/4 art."
+            },
+            {
+              "refs": [
                 "l0109",
                 "l0110",
                 "l0111",
@@ -1207,8 +1532,18 @@
                 "l0113",
                 "l0114",
                 "l0115",
-                "l0116",
-                "l0117",
+                "l0116"
+              ],
+              "text": "Measured at Pauni 2 1/2 art. of wheat, at 19th 1 1/4 1/16 art. of wheat, total 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0117"
+              ],
+              "text": "Mestasysymis son of Horos"
+            },
+            {
+              "refs": [
                 "l0118",
                 "l0119",
                 "l0120",
@@ -1223,10 +1558,20 @@
                 "l0129",
                 "l0130",
                 "l0131",
-                "l0132",
+                "l0132"
+              ],
+              "text": "Pauni 2, 3 1/2 art. of wheat, 19 1 1/4 art. of wheat, total 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
                 "l0133",
                 "l0134",
-                "l0135",
+                "l0135"
+              ],
+              "text": "Pholemis son of Nektenibis,"
+            },
+            {
+              "refs": [
                 "l0136",
                 "l0137",
                 "l0138",
@@ -1243,7 +1588,12 @@
                 "l0149",
                 "l0150",
                 "l0151",
-                "l0152",
+                "l0152"
+              ],
+              "text": "Haruyotes, son of Haruyotes, 5 1/4 (artabas) of wheat, measured on the 2nd of Payni, 1 1/4 (artabas) of wheat, measured on the 8th of Payni, total"
+            },
+            {
+              "refs": [
                 "l0153",
                 "l0154",
                 "l0155",
@@ -1258,9 +1608,19 @@
                 "l0164",
                 "l0165",
                 "l0166",
-                "l0167",
+                "l0167"
+              ],
+              "text": "Marres son of Harapis, formerly Sokonpis son of Pasis, 5 1/4 artabae of wheat measured on the 2nd of Payni, 21 1/4 1/8 artabae, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0168",
-                "l0169",
+                "l0169"
+              ],
+              "text": "Pasos son of Phanesis,"
+            },
+            {
+              "refs": [
                 "l0170",
                 "l0171",
                 "l0172",
@@ -1281,7 +1641,12 @@
                 "l0187",
                 "l0188",
                 "l0189",
-                "l0190",
+                "l0190"
+              ],
+              "text": "And of those through Horos, Marres son of Paapios, 5 1/4, measured in Payni 8 1/2 1/4 1/16 of wheat, 21 1/4"
+            },
+            {
+              "refs": [
                 "l0191",
                 "l0192",
                 "l0193",
@@ -1290,11 +1655,11 @@
                 "l0196",
                 "l0197"
               ],
-              "text": "The 12th. Cheuris and his brothers have paid 5 artabae, 2 1/2 of wheat. On the 7th of Payni 2 1/2, 19, 2 1/2 artabae of wheat, total 5 artabae. Erges and his partners have paid 4 artabae, 2 artabae of wheat. On the 2nd of Payni 2 1/2, 19, 2 1/2 artabae of wheat, total 4 1/6 artabae. Pnepheros and his brothers have paid 5 artabae, 2 1/2 of wheat. On the 3rd of Payni 2 1/2 artabae of wheat. The total of the less than 40 artabae is 10 1/6 artabae, of which 1 artaba is for the sacred tax which is demanded. Apollonius, son of Ptolemaeus, has paid 24 artabae, 1 grammicus, total 24 artabae. Of these 24 artabae 24 have been measured on the 26th of Payni. And that which we have received from Ptolemaeus, son of Meniskos, ... 24 artabae, 1 grammicus, total 25 artabae. Of these 25 artabae 14 have been measured on the 19th of Payni. Of ... 1/2 artaba. Akousilaus, son of Apollonius, has paid 10 artabae, 5, 1 grammicus, total 6 artabae."
+              "text": "[...] of Polemon, son of Ammonios [...] of Asklepiades, son of Ptolemaios [...] of Maron, son of Dionysios [...] measured [...] total [...]"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 12,
             "total": 12
           }
         }
@@ -1313,7 +1678,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "47c720ba61d7f47db407e564f7e9a41cc1ffd7b2b9c8334756fe5396ef55d384",
+      "sha256": "09b5c07a7f1a088e18e7f5bece41bba0fa92147dbe2f4a7bbe9b9edfa17f6bef",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

@@ -199,7 +199,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -213,7 +213,12 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "Tryphon and another ... in the 16th year, the month of Xandicus, the 8th of Mecheir, in the city of Heracleopolis ..."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
@@ -221,24 +226,34 @@
                 "l0007",
                 "l0008",
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "I swear by the king Ptolemy also called Alexander, by the god Philometor, and by the queen Berenice, his sister, the goddess Philadelphus, and the goddess Euergetis, and the goddess Euergete, and the goddess Neon Philopator, and the goddess Philometor, and the goddess Eupator, and the goddess Epiphane, and the goddesses Philopatores, and the goddesses Adelphoi, and the goddesses Soterai, and by Sarapis, and by Isis, and by all the other gods and goddesses."
+            },
+            {
+              "refs": [
                 "l0011",
                 "l0012",
                 "l0013",
                 "l0014",
                 "l0015",
-                "l0016",
+                "l0016"
+              ],
+              "text": "which I have given to you together with this contract, in which I have made a declaration of non-objection, it is agreeable to me that you have the right of succession from my estate concerning , of which I have ceded to you 18 arouras, the boundary of which and the neighbors are shown in the contract, in return for which you have used for the royal dues"
+            },
+            {
+              "refs": [
                 "l0017",
                 "l0018",
                 "l0019",
                 "l0020",
                 "l0021"
               ],
-              "text": "Tryphon and another ... in the 16th year, the month of Xandicus, the 8th of Mecheir, in the city of Heracleopolis ... I swear by the king Ptolemy also called Alexander, by the god Philometor, and by the queen Berenice, his sister, the goddess Philadelphus, and the goddess Euergetis, and the goddess Euergete, and the goddess Neon Philopator, and the goddess Philometor, and the goddess Eupator, and the goddess Epiphane, and the goddesses Philopatores, and the goddesses Adelphoi, and the goddesses Soterai, and by Sarapis, and by Isis, and by all the other gods and goddesses."
+              "text": "and you will pay clear from all royal and private debts and other debts from the past times up to the time of the succession, and from other cessions you will guarantee for ever with every guarantee"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -257,7 +272,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "bac99c6c0e89dfce16f10a1d13485a319ae11942cd2dd0d3538b53568e528e33",
+      "sha256": "e0eb457cbe6c25a9e9a495403df10f61fddb2cd5c8062deb7e15656156abb87c",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

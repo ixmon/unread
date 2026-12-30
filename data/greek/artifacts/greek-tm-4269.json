@@ -249,7 +249,12 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "Protarchus to Heliodorus and Apollonius, greeting."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
                 "l0006",
@@ -261,13 +266,28 @@
                 "l0012",
                 "l0013",
                 "l0014",
-                "l0015",
+                "l0015"
+              ],
+              "text": "Load at the harbour of Ptolemais from the workshop near Polis to Alexandria at the royal dockyard from the produce of the 21st year into the above mentioned wagons ... artabae of wheat, measured by the measure for the bronze, the quantity in each case being 400 artabae, total 400."
+            },
+            {
+              "refs": [
                 "l0016",
                 "l0017",
                 "l0018",
-                "l0019",
+                "l0019"
+              ],
+              "text": "When you have loaded, make a receipt to the shipowners as usual, and send us a copy, with the samples."
+            },
+            {
+              "refs": [
                 "l0020",
-                "l0021",
+                "l0021"
+              ],
+              "text": "Farewell. The 21st year, Mesore 4."
+            },
+            {
+              "refs": [
                 "l0022",
                 "l0023",
                 "l0024",
@@ -276,7 +296,7 @@
                 "l0027",
                 "l0028"
               ],
-              "text": "Protarchus to Heliodorus and Apollonius, greeting. Load at the harbour of Ptolemais from the workshop near Polis to Alexandria at the royal dockyard from the produce of the 21st year into the above mentioned wagons ... artabae of wheat, measured by the measure for the bronze, the quantity in each case being 400 artabae, total 400. When you have loaded, make a receipt to the shipowners as usual, and send us a copy, with the samples. Farewell. The 21st year, Mesore 4. For the Areius canal, 100 artabae, for the Potamon, 100 artabae, for the same canal, 100 artabae, total 300."
+              "text": "For the Areius canal, 100 artabae, for the Potamon, 100 artabae, for the same canal, 100 artabae, total 300."
             }
           ],
           "coverage": {

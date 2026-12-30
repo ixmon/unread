@@ -53,25 +53,29 @@
       "type": "line",
       "n": "1",
       "atf": "τέτακται εἰς τὴν σύν",
-      "translit": "τέτακται εἰς τὴν σύν"
+      "translit": "τέτακται εἰς τὴν σύν",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ταξιν τῶν πορθμι",
-      "translit": "ταξιν τῶν πορθμι"
+      "translit": "ταξιν τῶν πορθμι",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "κῶν τοῦ ι ἔτους Πατοῦς",
-      "translit": "κῶν τοῦ ι ἔτους Πατοῦς"
+      "translit": "κῶν τοῦ ι ἔτους Πατοῦς",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "Ἁρεμσύνιος χαλκοῦ δραχμὰς υ γίνονται υ.",
-      "translit": "Ἁρεμσύνιος χαλκοῦ δραχμὰς υ γίνονται υ."
+      "translit": "Ἁρεμσύνιος χαλκοῦ δραχμὰς υ γίνονται υ.",
+      "align": 1
     }
   ],
   "content_lines": 4,
@@ -86,6 +90,36 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "(m.",
+      "lines": [
+        1
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "2) Paid to the tax on the passage dues of the 10th year, Patous, son of Harem[synis], 4 bronze drachmas, = 4 drachmas.",
+      "lines": [
+        2,
+        3,
+        4
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 2.0,
+    "lines_aligned": 4,
+    "line_count": 4
+  },
   "english": "(m. 2) Paid to the tax on the passage dues of the 10th year, Patous, son of Harem[synis], 4 bronze drachmas, = 4 drachmas.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

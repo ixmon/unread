@@ -152,17 +152,37 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "To Ptolemy, king, greeting."
+            },
+            {
+              "refs": [
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "I am being wronged by Horos, son of Harpaesis, a cowherd of the same village, for the 2nd year, Tybi 6, who entered my house and struck me and from the village to my father and ."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
-                "l0006",
-                "l0007",
+                "l0006"
+              ],
+              "text": "I therefore pray you, king, if you think fit, to order Diophanes, the strategus, to write ... and to Apimenes, chief of police, to send Horos to Diophanes ... the appropriate punishment, that I may ... the just man."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "Farewell."
+            },
+            {
+              "refs": [
                 "l0008",
                 "l0009"
               ],
-              "text": "To Ptolemy, king, greeting. I am being wronged by Horos, son of Harpaesis, a cowherd of the same village, for the 2nd year, Tybi 6, who entered my house and struck me and ... from the village to my father and ... . I therefore pray you, king, if you think fit, to order Diophanes, the strategus, to write ... and to Apimenes, chief of police, to send Horos to Diophanes ... the appropriate punishment, that I may ... the just man. Farewell. The 1st year, Gorpiaios 28, Tybi 12."
+              "text": "The 1st year, Gorpiaios 28, Tybi 12."
             }
           ],
           "coverage": {

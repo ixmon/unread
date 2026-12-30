@@ -53,19 +53,22 @@
       "type": "line",
       "n": "1",
       "atf": "καὶ ἡ πρᾶξις ἔστω τῷ δεῖνι",
-      "translit": "καὶ ἡ πρᾶξις ἔστω τῷ δεῖνι"
+      "translit": "καὶ ἡ πρᾶξις ἔστω τῷ δεῖνι",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "παρὰ Εὐκλέους πράσσοντι κατὰ τὸ διάγραμμα. ἡ δὲ συγγραφὴ ἥδε",
-      "translit": "παρὰ Εὐκλέους πράσσοντι κατὰ τὸ διάγραμμα. ἡ δὲ συγγραφὴ ἥδε"
+      "translit": "παρὰ Εὐκλέους πράσσοντι κατὰ τὸ διάγραμμα. ἡ δὲ συγγραφὴ ἥδε",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "κυρία ἔστω οὗ ἂν ἐπιφέρηται. μάρτυρες.",
-      "translit": "κυρία ἔστω οὗ ἂν ἐπιφέρηται. μάρτυρες."
+      "translit": "κυρία ἔστω οὗ ἂν ἐπιφέρηται. μάρτυρες.",
+      "align": 0
     }
   ],
   "content_lines": 3,
@@ -80,6 +83,28 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "And the execution shall be made by the one who is needed from Eukleides, acting according to the plan. This contract shall be valid wherever it is presented. Witnesses.",
+      "lines": [
+        1,
+        2,
+        3
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 3.0,
+    "lines_aligned": 3,
+    "line_count": 3
+  },
   "english": "And the execution shall be made by the one who is needed from Eukleides, acting according to the plan. This contract shall be valid wherever it is presented. Witnesses.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

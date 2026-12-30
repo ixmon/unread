@@ -269,7 +269,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -286,13 +286,23 @@
                 "l0002",
                 "l0003",
                 "l0004",
-                "l0005",
+                "l0005"
+              ],
+              "text": "In the reign of Ptolemaios, son of god Neos Dionysos Philopator Philadelphos, in the nineteenth year, and in all other matters as is written in Alexandria, in the month of Peritiou and Choiach in the city of Oxyrhyncha in the Thebaid."
+            },
+            {
+              "refs": [
                 "l0006",
                 "l0007",
                 "l0008",
                 "l0009",
                 "l0010",
-                "l0011",
+                "l0011"
+              ],
+              "text": "Pasion and Ptolemaios and Apollonios, the three Dionysii Macedones of the cavalry of the katoikoi, acknowledge to Moschion, son of …, a Macedonian of the cavalry of the katoikoi, all the children of the street of Cleopatra Aphrodite, that they will not accuse them or anyone else on their behalf, nor will they accuse or attack Moschion or his associates about the matter which Moschion has brought before the acknowledging parties."
+            },
+            {
+              "refs": [
                 "l0012",
                 "l0013",
                 "l0014",
@@ -301,28 +311,43 @@
                 "l0017",
                 "l0018",
                 "l0019",
-                "l0020",
+                "l0020"
+              ],
+              "text": "and that Moschion, according to his mother Mamme, daughter of Arsinoe, daughter of Ptolemaios, and her husband, has died, and that the loan with interest in silver, otherwise contracted, according to a contract, through the aforementioned mnemonikon in the aforesaid city, in the aforesaid times, and that no other thing whatsoever is concerned in the aforesaid contract of the loan, because Moschion, for some reason, has made the new division of the aforesaid silver exchange to Arsinoe, in accordance with the aforesaid property."
+            },
+            {
+              "refs": [
                 "l0021",
                 "l0022",
-                "l0023",
+                "l0023"
+              ],
+              "text": "If any one of us, contrary to the aforesaid, shall make a contract or shall come to Moschion, let him pay in addition to the invalidity of the coming,"
+            },
+            {
+              "refs": [
                 "l0024",
                 "l0025",
                 "l0026",
                 "l0027",
                 "l0028",
                 "l0029",
-                "l0030",
+                "l0030"
+              ],
+              "text": "The party who has come forward or who will come forward on his behalf shall pay to Moschion or to any one who comes forward on his behalf a penalty of five hundred silver drachmae and the same amount to the royal treasury, and nothing less."
+            },
+            {
+              "refs": [
                 "l0031",
                 "l0032",
                 "l0033",
                 "l0034",
                 "l0035"
               ],
-              "text": "The party who has come forward or who will come forward on his behalf shall pay to Moschion or to any one who comes forward on his behalf a penalty of five hundred silver drachmae and the same amount to the royal treasury, and nothing less. The witnesses of the parties concerned agree to all the foregoing."
+              "text": "The witnesses of the parties concerned agree to all the foregoing."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -341,7 +366,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "659137baafe5e07a0c3b1c3fc929c84ec92c12b459ced32ee99ead15cc2b8dd4",
+      "sha256": "9d843049b26d2f7e88c3fc86b240db9bff52608f1e97988e60f35e79dc3a6d0b",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

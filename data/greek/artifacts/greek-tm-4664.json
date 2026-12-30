@@ -140,11 +140,16 @@
                 "l0001",
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "Year [x] 15, has paid for the bank in the great city of Apollonopolis for the 45th year, Herakleides, fifteen talents, that is, 15 talents."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006"
               ],
-              "text": "Year [x] 15, has paid for the bank in the great city of Apollonopolis for the 45th year, Herakleides, fifteen talents, that is, 15 talents. Apollo[nios], banker, 18 talents, 4500 dr."
+              "text": "Apollo[nios], banker, 18 talents, 4500 dr."
             }
           ],
           "coverage": {

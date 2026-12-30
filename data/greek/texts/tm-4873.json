@@ -53,61 +53,71 @@
       "type": "line",
       "n": "1",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "προυποκειμένων α…",
-      "translit": "προυποκειμένων α…"
+      "translit": "προυποκειμένων α…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "μηδʼ ἀπόρρητόν τι ἐνθ…",
-      "translit": "μηδʼ ἀπόρρητόν τι ἐνθ…"
+      "translit": "μηδʼ ἀπόρρητόν τι ἐνθ…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "εἰς τὰ πλοῖα μηδʼ ἄλλο τι κατὰ τῶν …",
-      "translit": "εἰς τὰ πλοῖα μηδʼ ἄλλο τι κατὰ τῶν …"
+      "translit": "εἰς τὰ πλοῖα μηδʼ ἄλλο τι κατὰ τῶν …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "τελωνικῶν ἢ τῶν ἄλλων νόμων διατε",
-      "translit": "τελωνικῶν ἢ τῶν ἄλλων νόμων διατε"
+      "translit": "τελωνικῶν ἢ τῶν ἄλλων νόμων διατε",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "λέσειν ἐξυπηρετήσειν τατε… ἕκαστα δὲ ποιήσειν κατὰ τὰ",
-      "translit": "λέσειν ἐξυπηρετήσειν τατε… ἕκαστα δὲ ποιήσειν κατὰ τὰ"
+      "translit": "λέσειν ἐξυπηρετήσειν τατε… ἕκαστα δὲ ποιήσειν κατὰ τὰ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "7",
       "atf": "προστάγματα καὶ διαγράμματα …",
-      "translit": "προστάγματα καὶ διαγράμματα …"
+      "translit": "προστάγματα καὶ διαγράμματα …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "8",
       "atf": "… καὶ ὑπέγγυα διδόμενα …",
-      "translit": "… καὶ ὑπέγγυα διδόμενα …"
+      "translit": "… καὶ ὑπέγγυα διδόμενα …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "9",
       "atf": "……νη…",
-      "translit": "……νη…"
+      "translit": "……νη…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "10",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     }
   ],
   "content_lines": 10,
@@ -122,6 +132,35 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "… of the aforesaid … and no secret matter … for the boats and no other matter according to the … taxes or the other laws … will fulfil … and will do everything according to the commands and the diagrams … and the guarantees given …",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 10.0,
+    "lines_aligned": 10,
+    "line_count": 10
+  },
   "english": "… of the aforesaid … and no secret matter … for the boats and no other matter according to the … taxes or the other laws … will fulfil … and will do everything according to the commands and the diagrams … and the guarantees given …",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

@@ -53,37 +53,43 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους κθ Ἐπεὶφ παρα",
-      "translit": "ἔτους κθ Ἐπεὶφ παρα"
+      "translit": "ἔτους κθ Ἐπεὶφ παρα",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "δέχεται τιμὴν ἐλαίων",
-      "translit": "δέχεται τιμὴν ἐλαίων"
+      "translit": "δέχεται τιμὴν ἐλαίων",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "φορτικῶν ἄνω τόπου Πατκῶ",
-      "translit": "φορτικῶν ἄνω τόπου Πατκῶ"
+      "translit": "φορτικῶν ἄνω τόπου Πατκῶ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "τος τουτου κη ἔτους",
-      "translit": "τος τουτου κη ἔτους"
+      "translit": "τος τουτου κη ἔτους",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "δραχμὰς ἓξ 𐅵 γίνονται ϛ 𐅵.",
-      "translit": "δραχμὰς ἓξ 𐅵 γίνονται ϛ 𐅵."
+      "translit": "δραχμὰς ἓξ 𐅵 γίνονται ϛ 𐅵.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "Ἁρνοῦφις.",
-      "translit": "Ἁρνοῦφις."
+      "translit": "Ἁρνοῦφις.",
+      "align": 1
     }
   ],
   "content_lines": 6,
@@ -98,6 +104,38 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 29, Epeiph, receives for the price of oil freight charges for the upper top of the area of Patk[os] for this 28th year six and a half drachmas, that is, 6 1/2 drachmas.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Har[nou]phis.",
+      "lines": [
+        6
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 3.0,
+    "lines_aligned": 6,
+    "line_count": 6
+  },
   "english": "Year 29, Epeiph, receives for the price of oil freight charges for the upper top of the area of Patk[os] for this 28th year six and a half drachmas, that is, 6 1/2 drachmas. Har[nou]phis.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

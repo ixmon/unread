@@ -214,7 +214,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -236,8 +236,18 @@
                 "l0007",
                 "l0008",
                 "l0009",
-                "l0010",
-                "l0011",
+                "l0010"
+              ],
+              "text": "... have been sent to the ... of the ... of the Oxyrhynchite strategos, the greatest care ... in my name, saying that he has not given to those from me ... but ... and, as far as possible, writing everything in a trustworthy manner ... you, on the other hand, say ... as you know, who or who have been the robbers to us and ... to the neighboring parts of the Herakleopolite nome, of which ... if not, but because of the fortune of God and the lord king and your care, then also because of our fear and lack of sleep, ... you will take a witness that Numenius ... from Koites ..."
+            },
+            {
+              "refs": [
+                "l0011"
+              ],
+              "text": "... and the Oxyrhynchite."
+            },
+            {
+              "refs": [
                 "l0012",
                 "l0013",
                 "l0014",
@@ -252,11 +262,11 @@
                 "l0023",
                 "l0024"
               ],
-              "text": "... have been sent to the ... of the ... of the Oxyrhynchite strategos, the greatest care ... in my name, saying that he has not given to those from me ... but ... and, as far as possible, writing everything in a trustworthy manner ... you, on the other hand, say ... as you know, who or who have been the robbers to us and ... to the neighboring parts of the Herakleopolite nome, of which ... if not, but because of the fortune of God and the lord king and your care, then also because of our fear and lack of sleep, ... you will take a witness that Numenius ... from Koites ..."
+              "text": "But to accuse those who are quiet by another calumny from us, as receiving those who practise different rites, ... and being of different nationalities, and also to blame us for providing food for men who ought to have been punished for the sake of keeping the Heracleopolite quiet, is worthy of the utmost hatred of evil-doers. But that I am to be put in charge of all this, ... Dioscurides, the strategus of the Arsinoite nome, will give the evidence from the Arsinoite ..."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -275,7 +285,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "dd53554af62252584e582d4a305603283cf1e83ab26398a97ea59314e3b23c6b",
+      "sha256": "11667387b18c32f45dd041e5f53c14b7fff939dfe16e50d535c4a9edc776074c",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

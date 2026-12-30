@@ -53,61 +53,71 @@
       "type": "line",
       "n": "1",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἔτους λζ Ἁθὺρ ι. συγγραφὴ",
-      "translit": "ἔτους λζ Ἁθὺρ ι. συγγραφὴ"
+      "translit": "ἔτους λζ Ἁθὺρ ι. συγγραφὴ",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "περὶ Πτολεμαίου ζυτικῶν",
-      "translit": "περὶ Πτολεμαίου ζυτικῶν"
+      "translit": "περὶ Πτολεμαίου ζυτικῶν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "ὧν ὤφειλεν. Ὦφις Τεῶς Ψε",
-      "translit": "ὧν ὤφειλεν. Ὦφις Τεῶς Ψε"
+      "translit": "ὧν ὤφειλεν. Ὦφις Τεῶς Ψε",
+      "align": 2
     },
     {
       "type": "line",
       "n": "5",
       "atf": "ννῆς Ἀπολλόδωρος Ποτα",
-      "translit": "ννῆς Ἀπολλόδωρος Ποτα"
+      "translit": "ννῆς Ἀπολλόδωρος Ποτα",
+      "align": 2
     },
     {
       "type": "line",
       "n": "6",
       "atf": "μώνιος ὀλυρῶν ἀρταβῶν κε δραχμῶν",
-      "translit": "μώνιος ὀλυρῶν ἀρταβῶν κε δραχμῶν"
+      "translit": "μώνιος ὀλυρῶν ἀρταβῶν κε δραχμῶν",
+      "align": 2
     },
     {
       "type": "line",
       "n": "7",
       "atf": "ὀκτώ . ἔγγυος Δημήτρι",
-      "translit": "ὀκτώ . ἔγγυος Δημήτρι"
+      "translit": "ὀκτώ . ἔγγυος Δημήτρι",
+      "align": 3
     },
     {
       "type": "line",
       "n": "8",
       "atf": "ος Χαλκιδεύς. λοιπὰ προσ",
-      "translit": "ος Χαλκιδεύς. λοιπὰ προσ"
+      "translit": "ος Χαλκιδεύς. λοιπὰ προσ",
+      "align": 3
     },
     {
       "type": "line",
       "n": "9",
       "atf": "ωφείλησα ἀπὸ Μεχεὶρ ἕως",
-      "translit": "ωφείλησα ἀπὸ Μεχεὶρ ἕως"
+      "translit": "ωφείλησα ἀπὸ Μεχεὶρ ἕως",
+      "align": 4
     },
     {
       "type": "line",
       "n": "10",
       "atf": "Μεσορὴ δραχμὰς ρ.",
-      "translit": "Μεσορὴ δραχμὰς ρ."
+      "translit": "Μεσορὴ δραχμὰς ρ.",
+      "align": 4
     }
   ],
   "content_lines": 10,
@@ -122,6 +132,63 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 37, Hathyr 10.",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 3
+    },
+    {
+      "align": 1,
+      "text": "Contract concerning the debts of Ptolemaios.",
+      "lines": [
+        3
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "Ophis, son of Theos, son of Psennes, son of Apollodorus, son of Potamon, 25 artabas of wheat, eight drachmas.",
+      "lines": [
+        4,
+        5,
+        6
+      ],
+      "cue": 5
+    },
+    {
+      "align": 3,
+      "text": "Security: Demetrios, son of Chalkideus.",
+      "lines": [
+        7,
+        8
+      ],
+      "cue": 2
+    },
+    {
+      "align": 4,
+      "text": "I owe a further 100 drachmas from Mecheir to Mesore.",
+      "lines": [
+        9,
+        10
+      ],
+      "cue": 5
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 5,
+    "cue_groups": 5,
+    "mean_greek_lines_per_group": 2.0,
+    "lines_aligned": 10,
+    "line_count": 10
+  },
   "english": "Year 37, Hathyr 10. Contract concerning the debts of Ptolemaios. Ophis, son of Theos, son of Psennes, son of Apollodorus, son of Potamon, 25 artabas of wheat, eight drachmas. Security: Demetrios, son of Chalkideus. I owe a further 100 drachmas from Mecheir to Mesore.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

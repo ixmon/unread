@@ -53,109 +53,127 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους λβ Παχώνι ια, πυροῦ ἀρτάβας Ακϛ 𐅵",
-      "translit": "ἔτους λβ Παχώνι ια, πυροῦ ἀρτάβας Ακϛ 𐅵"
+      "translit": "ἔτους λβ Παχώνι ια, πυροῦ ἀρτάβας Ακϛ 𐅵",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἔτους λβ Παχώνι ια. ὁμολο",
-      "translit": "ἔτους λβ Παχώνι ια. ὁμολο"
+      "translit": "ἔτους λβ Παχώνι ια. ὁμολο",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "γεῖ Κεφάλων ναύκληρος",
-      "translit": "γεῖ Κεφάλων ναύκληρος"
+      "translit": "γεῖ Κεφάλων ναύκληρος",
+      "align": 2
     },
     {
       "type": "line",
       "n": "4",
       "atf": "τῆς Εὐβούλου κερκουροσκάφης ἀγωγῆς Δ",
-      "translit": "τῆς Εὐβούλου κερκουροσκάφης ἀγωγῆς Δ"
+      "translit": "τῆς Εὐβούλου κερκουροσκάφης ἀγωγῆς Δ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "5",
       "atf": "ἐμβεβλῆσθαι ἐπὶ τοῦ κὰ",
-      "translit": "ἐμβεβλῆσθαι ἐπὶ τοῦ κὰ"
+      "translit": "ἐμβεβλῆσθαι ἐπὶ τοῦ κὰ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "6",
       "atf": "τὴν Καινὴν ὡρμουν",
-      "translit": "τὴν Καινὴν ὡρμουν"
+      "translit": "τὴν Καινὴν ὡρμουν",
+      "align": 2
     },
     {
       "type": "line",
       "n": "7",
       "atf": "ὥτʼ εἰς Ἀλεξάνδρειαν",
-      "translit": "ὥτʼ εἰς Ἀλεξάνδρειαν"
+      "translit": "ὥτʼ εἰς Ἀλεξάνδρειαν",
+      "align": 2
     },
     {
       "type": "line",
       "n": "8",
       "atf": "εἰς τὸ βασιλικὸν ἀπὸ τῶν",
-      "translit": "εἰς τὸ βασιλικὸν ἀπὸ τῶν"
+      "translit": "εἰς τὸ βασιλικὸν ἀπὸ τῶν",
+      "align": 2
     },
     {
       "type": "line",
       "n": "9",
       "atf": "γενημάτων τοῦ λβ ἔτους",
-      "translit": "γενημάτων τοῦ λβ ἔτους"
+      "translit": "γενημάτων τοῦ λβ ἔτους",
+      "align": 2
     },
     {
       "type": "line",
       "n": "10",
       "atf": "παρὰ Θέωνος τοῦ σιτο",
-      "translit": "παρὰ Θέωνος τοῦ σιτο"
+      "translit": "παρὰ Θέωνος τοῦ σιτο",
+      "align": 2
     },
     {
       "type": "line",
       "n": "11",
       "atf": "λογουτος τὸ περὶ Ὀξυρυγ",
-      "translit": "λογουτος τὸ περὶ Ὀξυρυγ"
+      "translit": "λογουτος τὸ περὶ Ὀξυρυγ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "12",
       "atf": "κον ἐργαστήρειον πυροῦ",
-      "translit": "κον ἐργαστήρειον πυροῦ"
+      "translit": "κον ἐργαστήρειον πυροῦ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "13",
       "atf": "φορικοῦ ἀρτάβας χιλίας",
-      "translit": "φορικοῦ ἀρτάβας χιλίας"
+      "translit": "φορικοῦ ἀρτάβας χιλίας",
+      "align": 2
     },
     {
       "type": "line",
       "n": "14",
       "atf": "εἴκοσι ἕξ 𐅵, γίνονται Ακϛ 𐅵",
-      "translit": "εἴκοσι ἕξ 𐅵, γίνονται Ακϛ 𐅵"
+      "translit": "εἴκοσι ἕξ 𐅵, γίνονται Ακϛ 𐅵",
+      "align": 2
     },
     {
       "type": "line",
       "n": "15",
       "atf": "μέτρῳ δοχικῷ το συμβεβλη",
-      "translit": "μέτρῳ δοχικῷ το συμβεβλη"
+      "translit": "μέτρῳ δοχικῷ το συμβεβλη",
+      "align": 2
     },
     {
       "type": "line",
       "n": "16",
       "atf": "μένῳ πρὸς τὸ χαλκοῦν καὶ",
-      "translit": "μένῳ πρὸς τὸ χαλκοῦν καὶ"
+      "translit": "μένῳ πρὸς τὸ χαλκοῦν καὶ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "17",
       "atf": "σκυτάλῃσκυ…αλη δικαίᾳ καὶ οὐ",
-      "translit": "σκυτάλῃσκυ…αλη δικαίᾳ καὶ οὐ"
+      "translit": "σκυτάλῃσκυ…αλη δικαίᾳ καὶ οὐ",
+      "align": 2
     },
     {
       "type": "line",
       "n": "18",
       "atf": "θέν σοι ἐνκαλῶ.",
-      "translit": "θέν σοι ἐνκαλῶ."
+      "translit": "θέν σοι ἐνκαλῶ.",
+      "align": 2
     }
   ],
   "content_lines": 18,
@@ -170,6 +188,57 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "The 32nd year, Pachon 11, 1661/2 artabae of wheat.",
+      "lines": [
+        1
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "The 32nd year, Pachon 11.",
+      "lines": [
+        2
+      ],
+      "cue": 5
+    },
+    {
+      "align": 2,
+      "text": "Kephalon, shipowner of Eubulon, agrees that he has loaded on board the royal ship at the harbour of Kaisen for Alexandria from the produce of the 32nd year from Theon, sitologus, at the granary at Oxyrhynchus, 1206 1/2 artabae of wheat, total 1661 1/2 artabae, by the measure of the dochi, which has been weighed on the balance and with the scytale, in accordance with the law, and I make no complaint against you.",
+      "lines": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "cue": 5
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 3,
+    "mean_greek_lines_per_group": 6.0,
+    "lines_aligned": 18,
+    "line_count": 18
+  },
   "english": "The 32nd year, Pachon 11, 1661/2 artabae of wheat. The 32nd year, Pachon 11. Kephalon, shipowner of Eubulon, agrees that he has loaded on board the royal ship at the harbour of Kaisen for Alexandria from the produce of the 32nd year from Theon, sitologus, at the granary at Oxyrhynchus, 1206 1/2 artabae of wheat, total 1661 1/2 artabae, by the measure of the dochi, which has been weighed on the balance and with the scytale, in accordance with the law, and I make no complaint against you.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

@@ -53,31 +53,36 @@
       "type": "line",
       "n": "1",
       "atf": "Λυκομήδης Ἱπποδάμωι χαίρειν …ν…",
-      "translit": "Λυκομήδης Ἱπποδάμωι χαίρειν …ν…"
+      "translit": "Λυκομήδης Ἱπποδάμωι χαίρειν …ν…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "…υνστα…υ……",
-      "translit": "…υνστα…υ……"
+      "translit": "…υνστα…υ……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "……π…ι υπε……",
-      "translit": "……π…ι υπε……"
+      "translit": "……π…ι υπε……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "…αδ…π……",
-      "translit": "…αδ…π……"
+      "translit": "…αδ…π……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "Ἱπποδάμωι ……",
-      "translit": "Ἱπποδάμωι ……"
+      "translit": "Ἱπποδάμωι ……",
+      "align": 0
     }
   ],
   "content_lines": 5,
@@ -92,6 +97,30 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Lycomedes to Hippodamos, greetings.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 5.0,
+    "lines_aligned": 5,
+    "line_count": 5
+  },
   "english": "Lycomedes to Hippodamos, greetings.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

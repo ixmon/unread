@@ -210,25 +210,60 @@
                 "l0001",
                 "l0002",
                 "l0003",
-                "l0004",
-                "l0005",
-                "l0006",
+                "l0004"
+              ],
+              "text": "The diggers in the garden ... the workmen are 29 2/3 1/24 ... boys 20, Patroüs has the boy's place ..."
+            },
+            {
+              "refs": [
+                "l0005"
+              ],
+              "text": "I have spent for the present change"
+            },
+            {
+              "refs": [
+                "l0006"
+              ],
+              "text": "those from Psis have 60 drachmae"
+            },
+            {
+              "refs": [
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "the man from Taneus has a monthly allowance without the two drachmae"
+            },
+            {
+              "refs": [
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "Menander has a donkey ..."
+            },
+            {
+              "refs": [
                 "l0011",
                 "l0012",
-                "l0013",
+                "l0013"
+              ],
+              "text": "Axies has the donkey of Celebios and the two drachmae ..."
+            },
+            {
+              "refs": [
                 "l0014",
                 "l0015",
                 "l0016",
                 "l0017",
                 "l0018",
-                "l0019",
+                "l0019"
+              ],
+              "text": "Axies has a mule ... ... the chersokop ... 25 1/6 ... boys 3 1/6 1/24 ... boys 3."
+            },
+            {
+              "refs": [
                 "l0020"
               ],
-              "text": "The diggers in the garden ... the workmen are 29 2/3 1/24 ... boys 20, Patroüs has the boy's place ... I have spent for the present change ... those from Psis have 60 drachmae ... the man from Taneus has a monthly allowance without the two drachmae ... Menander has a donkey ... Axies has the donkey of Celebios and the two drachmae ... Axies has a mule ... ... the chersokop ... 25 1/6 ... boys 3 1/6 1/24 ... boys 3. ... ..."
+              "text": "... ..."
             }
           ],
           "coverage": {

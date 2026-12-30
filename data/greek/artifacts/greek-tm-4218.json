@@ -132,13 +132,23 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "Hippalus … greetings."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "Charge … son of Aristot[les] one hundred twenty bronze drachmas, = 120 bronze drachmas."
+            },
+            {
+              "refs": [
                 "l0005"
               ],
-              "text": "Hippalus … greetings. Charge … son of Aristot[les] one hundred twenty bronze drachmas, = 120 bronze drachmas. Year 32, Choiak 19."
+              "text": "Year 32, Choiak 19."
             }
           ],
           "coverage": {

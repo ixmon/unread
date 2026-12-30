@@ -53,55 +53,64 @@
       "type": "line",
       "n": "1",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "α……",
-      "translit": "α……"
+      "translit": "α……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "ἐπ…",
-      "translit": "ἐπ…"
+      "translit": "ἐπ…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "ἔχεις τρα……",
-      "translit": "ἔχεις τρα……"
+      "translit": "ἔχεις τρα……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "αὐτοὺς ἐπὶ σὲ καὶ περ……",
-      "translit": "αὐτοὺς ἐπὶ σὲ καὶ περ……"
+      "translit": "αὐτοὺς ἐπὶ σὲ καὶ περ……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "κατοικισθέντων ……",
-      "translit": "κατοικισθέντων ……"
+      "translit": "κατοικισθέντων ……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "7",
       "atf": "ἔχωσιν ὀσπρίων ἐκ…",
-      "translit": "ἔχωσιν ὀσπρίων ἐκ…"
+      "translit": "ἔχωσιν ὀσπρίων ἐκ…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "8",
       "atf": "τὴν ἀπὸ τούτων τιμὴν ει…",
-      "translit": "τὴν ἀπὸ τούτων τιμὴν ει…"
+      "translit": "τὴν ἀπὸ τούτων τιμὴν ει…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "9",
       "atf": "ἑτέρων καταστολήν …",
-      "translit": "ἑτέρων καταστολήν …"
+      "translit": "ἑτέρων καταστολήν …",
+      "align": 0
     }
   ],
   "content_lines": 9,
@@ -116,6 +125,34 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... you have ... them against you and ... settled ... they have ... osprion ... the price from them ... another ...",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 9.0,
+    "lines_aligned": 9,
+    "line_count": 9
+  },
   "english": "... you have ... them against you and ... settled ... they have ... osprion ... the price from them ... another ...",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

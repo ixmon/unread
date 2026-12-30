@@ -199,7 +199,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -213,7 +213,12 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "... in Tholthis of the Oxyrhynchite nome."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
@@ -224,21 +229,36 @@
                 "l0010",
                 "l0011",
                 "l0012",
-                "l0013",
-                "l0014",
+                "l0013"
+              ],
+              "text": "Eupolis, son of Athenaeus, a private person of Philo, has leased for one year for sowing and harvest one of the crops of the ninth year, the produce of which for the tenth year shall be given to Eupolis, son of Athenaeus, a private person of Philo, to Alexandros, son of Krates, of the Cyrenaic epigone, and Horos, son of ... of the Oxyrhynchite nome, a priest-servant of Thoeris, for half the unencumbered portion of his own inheritance, twenty-two arouras with seed, free from risk of exportation, yielding one hundred and forty-six artabae of wheat, and Eupolis shall give them seed for each aroura, one artaba of wheat, on the condition that if Eupolis finds more than twenty-two arouras of land, of the same size, they shall be divided between them."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "The rent of each aroura is eight artabas of wheat, including seed."
+            },
+            {
+              "refs": [
                 "l0015",
                 "l0016",
                 "l0017",
                 "l0018",
-                "l0019",
+                "l0019"
+              ],
+              "text": "The rent, as written above, was paid by Alexandros and Horos to Eupoleis in the month of Dystrois of the tenth year in the form of wheat, pure and free from adulteration, which was produced in the land, measured by the choi of Eupoleis, in accordance with the customary measure, and they brought it to the private threshing floor of Eupoleis."
+            },
+            {
+              "refs": [
                 "l0020",
                 "l0021"
               ],
-              "text": "The rent of each aroura is eight artabas of wheat, including seed. The rent, as written above, was paid by Alexandros and Horos to Eupoleis in the month of Dystrois of the tenth year in the form of wheat, pure and free from adulteration, which was produced in the land, measured by the choi of Eupoleis, in accordance with the customary measure, and they brought it to the private threshing floor of Eupoleis. If they do not pay according to the written agreement, let them pay Eupoleis the price of …"
+              "text": "If they do not pay according to the written agreement, let them pay Eupoleis the price of …"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 2,
             "total": 2
           }
         }
@@ -257,7 +277,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "ca17c215cc5b2fa14c58b8927403fe6896c33f86aae363b8f573d04cc34896f9",
+      "sha256": "8444c5d76d74e5377f34d3a6bf0e7c0e447dff80c4ff75e67eec711482bd7d5e",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

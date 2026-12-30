@@ -174,7 +174,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -187,28 +187,73 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "Copy of a contract of sale of Egyptian land, translated with the help of an interpreter, as far as possible."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "Year 26, Payni 22, the 8th (or 9th) year of the rule of the elder Ptolemy, son of Philopator, son of Philadelphus, in the priestly office of Alexander, and the associates being in Alexandria."
+            },
+            {
+              "refs": [
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "Tathosis alias Hermione, daughter of Antiphilus, a Greek of the katoikoi, horseman, in the district of the men of Medokos, son of Eudemus, son of Arcas, has sold to me, Meidokos, son of Eudemus, son of Arcas, the half of the courtyard belonging to the house of my brother Antiphilus, which I have in dispute, and the half of the courtyard belonging to me, which I have in dispute,"
+            },
+            {
+              "refs": [
                 "l0005",
-                "l0006",
+                "l0006"
+              ],
+              "text": "a courtyard in the southern parts of the above mentioned house in a certain part in the northern and southern parts from the corner of the window of Ailourus of the first roof of the house of Antiphilus, the above mentioned my brother, until the north to the room of the north of the rooms in the southern parts inside the Great Guardhouse of Hermias, which is now the Guardhouse of the King."
+            },
+            {
+              "refs": [
                 "l0007",
-                "l0008",
-                "l0009",
+                "l0008"
+              ],
+              "text": "The neighbors of the courtyard which I sold to you the half part of the price which belongs to me as is written in the northern parts of the house of Antiphilus, the above mentioned my brother. The south is the same house of which I have a claim in dispute, the north and the eastern room through which entrance and exit are made."
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "to the south of the other courtyard, which I sold to you, the remaining half of the courtyard, as aforesaid."
+            },
+            {
+              "refs": [
                 "l0010",
-                "l0011",
-                "l0012",
+                "l0011"
+              ],
+              "text": "To the south of the courtyard of Antiphilus, my aforesaid brother, from the corner of the window of Aelurus, also aforesaid, to the corner of the south and west of the aforesaid house, a passage, through which there is entrance and exit to the east, another courtyard, which I sold to you, the remaining half of the courtyard, as aforesaid, to the south of your house and the house of Kaminon."
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "All the above-mentioned"
+            },
+            {
+              "refs": [
                 "l0013",
-                "l0014",
+                "l0014"
+              ],
+              "text": "I have given you the deeds at the price from the present day and I will guarantee them to you in every way. If anyone comes to you about them, I will defend you against him. All the contracts concerning them, the sales, the judgements, the guarantees and the victory are yours."
+            },
+            {
+              "refs": [
                 "l0015",
                 "l0016"
               ],
-              "text": "Copy of a contract of sale of Egyptian land, translated with the help of an interpreter, as far as possible. Year 26, Payni 22, the 8th (or 9th) year of the rule of the elder Ptolemy, son of Philopator, son of Philadelphus, in the priestly office of Alexander, and the associates being in Alexandria. Tathosis alias Hermione, daughter of Antiphilus, a Greek of the katoikoi, horseman, in the district of the men of Medokos, son of Eudemus, son of Arcas, has sold to me, Meidokos, son of Eudemus, son of Arcas, the half of the courtyard belonging to the house of my brother Antiphilus, which I have in dispute, and the half of the courtyard belonging to me, which I have in dispute,"
+              "text": "If any oath or proof is imposed on you about them, I will myself perform it and again guarantee them to you in every way. There is also the contract concerning this separation and I have written it and I have sworn by the twelve witnesses from the past."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 4,
             "total": 4
           }
         }
@@ -227,7 +272,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "5d68d0d1552d3b2bc693c41ab7cf4c9c787b9ef35583cfd70947af7d57418712",
+      "sha256": "f4b1e3c9602e998bc185b738206e2770244f20b7f7235913d051ce0e3f887ecb",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

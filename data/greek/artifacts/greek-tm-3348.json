@@ -182,23 +182,48 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "To Ptolemy, king, greeting."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
                 "l0004",
                 "l0005",
                 "l0006",
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "Sperchides, son of Petesouchus, has leased to me the aforesaid village, which I sowed with sicus ... and has received rent and a receipt for the sicus from ... with other persons ... and has made no account of me ... and you, O king ... so that I have been released in the village. He has done this ..."
+            },
+            {
+              "refs": [
                 "l0009",
                 "l0010",
-                "l0011",
-                "l0012",
-                "l0013",
+                "l0011"
+              ],
+              "text": "I therefore beg you, O king, to order Diophanes, the strategus, to write ... and to send ... so that justice may be done to me, as Diophanes may decide ... to Dioscuris."
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "Above all, please to settle the matter; if not, please to send to us so that we may make an investigation."
+            },
+            {
+              "refs": [
+                "l0013"
+              ],
+              "text": "The 25th year, Louis 26, Choiak 13."
+            },
+            {
+              "refs": [
                 "l0014",
                 "l0015"
               ],
-              "text": "To Ptolemy, king, greeting. Sperchides, son of Petesouchus, has leased to me the aforesaid village, which I sowed with sicus ... and has received rent and a receipt for the sicus from ... with other persons ... and has made no account of me ... and you, O king ... so that I have been released in the village. He has done this ... I therefore beg you, O king, to order Diophanes, the strategus, to write ... and to send ... so that justice may be done to me, as Diophanes may decide ... to Dioscuris. Above all, please to settle the matter; if not, please to send to us so that we may make an investigation. The 25th year, Louis 26, Choiak 13. Sperchides against Petesouchus concerning 1000 drachmae for outrage."
+              "text": "Sperchides against Petesouchus concerning 1000 drachmae for outrage."
             }
           ],
           "coverage": {

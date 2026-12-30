@@ -53,43 +53,50 @@
       "type": "line",
       "n": "1",
       "atf": "…ετυβδ……………",
-      "translit": "…ετυβδ……………"
+      "translit": "…ετυβδ……………",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "…αχ………καὶ τὰ ἀγορασθέντα …",
-      "translit": "…αχ………καὶ τὰ ἀγορασθέντα …"
+      "translit": "…αχ………καὶ τὰ ἀγορασθέντα …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "…μ…ανορ…εογενου διὰ τοῦ χρηματιστηρίου …",
-      "translit": "…μ…ανορ…εογενου διὰ τοῦ χρηματιστηρίου …"
+      "translit": "…μ…ανορ…εογενου διὰ τοῦ χρηματιστηρίου …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "………ν αὐτὸν π…εθρα ἑπτὰ …π……",
-      "translit": "………ν αὐτὸν π…εθρα ἑπτὰ …π……"
+      "translit": "………ν αὐτὸν π…εθρα ἑπτὰ …π……",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "… μηνὸς Δείου ἐν τῶι ρϙζ ε ἔτει …",
-      "translit": "… μηνὸς Δείου ἐν τῶι ρϙζ ε ἔτει …"
+      "translit": "… μηνὸς Δείου ἐν τῶι ρϙζ ε ἔτει …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "…………ν… κ…",
-      "translit": "…………ν… κ…"
+      "translit": "…………ν… κ…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "7",
       "atf": "…ανορος …",
-      "translit": "…ανορος …"
+      "translit": "…ανορος …",
+      "align": 0
     }
   ],
   "content_lines": 7,
@@ -104,6 +111,32 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "and the things bought … through the money-changer … in the same year …",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 7.0,
+    "lines_aligned": 7,
+    "line_count": 7
+  },
   "english": "and the things bought … through the money-changer … in the same year …",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

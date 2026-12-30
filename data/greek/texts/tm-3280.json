@@ -53,97 +53,113 @@
       "type": "line",
       "n": "1",
       "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Ἁρμεῦσις ἐριέμπορος, τῶν κατοικούντων ἐν Κροκοδείλων πόλει.",
-      "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Ἁρμεῦσις ἐριέμπορος, τῶν κατοικούντων ἐν Κροκοδείλων πόλει."
+      "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Ἁρμεῦσις ἐριέμπορος, τῶν κατοικούντων ἐν Κροκοδείλων πόλει.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἀδικοῦμαι ὑπὸ Σεῶτος Ἰουδαίου, τῶν κατοικούντων ἐν Ἀλαβανθίδι. ἀποδόμενος γάρ μοι ἐρίων",
-      "translit": "ἀδικοῦμαι ὑπὸ Σεῶτος Ἰουδαίου, τῶν κατοικούντων ἐν Ἀλαβανθίδι. ἀποδόμενος γάρ μοι ἐρίων"
+      "translit": "ἀδικοῦμαι ὑπὸ Σεῶτος Ἰουδαίου, τῶν κατοικούντων ἐν Ἀλαβανθίδι. ἀποδόμενος γάρ μοι ἐρίων",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "νόθων πόκους ριη ἀνὰ δραχμὰς δ πεντώβολον χαλκοῦς 2, οὓς συνηγόρακα Ἀμύνται ὥστε ………ειαν ἀπὸ τῆς βασι",
-      "translit": "νόθων πόκους ριη ἀνὰ δραχμὰς δ πεντώβολον χαλκοῦς 2, οὓς συνηγόρακα Ἀμύνται ὥστε ………ειαν ἀπὸ τῆς βασι"
+      "translit": "νόθων πόκους ριη ἀνὰ δραχμὰς δ πεντώβολον χαλκοῦς 2, οὓς συνηγόρακα Ἀμύνται ὥστε ………ειαν ἀπὸ τῆς βασι",
+      "align": 2
     },
     {
       "type": "line",
       "n": "4",
       "atf": "λικῆς παραβολῆς, καὶ λαβὼν παρʼ ἐμοῦ ἀρραβῶνα δραχμὰς οϛ, ἐφʼ ὧι τὸ λοιπὸν … ἀποδώσω αὐτῶι",
-      "translit": "λικῆς παραβολῆς, καὶ λαβὼν παρʼ ἐμοῦ ἀρραβῶνα δραχμὰς οϛ, ἐφʼ ὧι τὸ λοιπὸν … ἀποδώσω αὐτῶι"
+      "translit": "λικῆς παραβολῆς, καὶ λαβὼν παρʼ ἐμοῦ ἀρραβῶνα δραχμὰς οϛ, ἐφʼ ὧι τὸ λοιπὸν … ἀποδώσω αὐτῶι",
+      "align": 2
     },
     {
       "type": "line",
       "n": "5",
       "atf": "ὅτανοσταν κείρω τὰ ἔρια, Σεῶς ἐπελθὼν ἐπὶ τὴν π……μναν πεπ…υκε καὶ ἐ…… καὶ κέκαρκε",
-      "translit": "ὅτανοσταν κείρω τὰ ἔρια, Σεῶς ἐπελθὼν ἐπὶ τὴν π……μναν πεπ…υκε καὶ ἐ…… καὶ κέκαρκε"
+      "translit": "ὅτανοσταν κείρω τὰ ἔρια, Σεῶς ἐπελθὼν ἐπὶ τὴν π……μναν πεπ…υκε καὶ ἐ…… καὶ κέκαρκε",
+      "align": 2
     },
     {
       "type": "line",
       "n": "6",
       "atf": "καὶ ἀπενήνεκται πρὸς αὑτόν, ἀπαιτούμενός τε ὑπʼ ἐμοῦ τὰ ἔρια οὐκ ἀποδίδωσι. δέομαι οὖν",
-      "translit": "καὶ ἀπενήνεκται πρὸς αὑτόν, ἀπαιτούμενός τε ὑπʼ ἐμοῦ τὰ ἔρια οὐκ ἀποδίδωσι. δέομαι οὖν"
+      "translit": "καὶ ἀπενήνεκται πρὸς αὑτόν, ἀπαιτούμενός τε ὑπʼ ἐμοῦ τὰ ἔρια οὐκ ἀποδίδωσι. δέομαι οὖν",
+      "align": 2
     },
     {
       "type": "line",
       "n": "7",
       "atf": "σου, βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι ὅπως γράφηι … τῶι ἐπισ",
-      "translit": "σου, βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι ὅπως γράφηι … τῶι ἐπισ"
+      "translit": "σου, βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι ὅπως γράφηι … τῶι ἐπισ",
+      "align": 3
     },
     {
       "type": "line",
       "n": "8",
       "atf": "τάτῃ ἀποστεῖλαι τὸν Σεῶν ἐπὶ Διοφάνην τὸν στρατηγὸν ὅπως, ἐὰν φαίνηται …",
-      "translit": "τάτῃ ἀποστεῖλαι τὸν Σεῶν ἐπὶ Διοφάνην τὸν στρατηγὸν ὅπως, ἐὰν φαίνηται …"
+      "translit": "τάτῃ ἀποστεῖλαι τὸν Σεῶν ἐπὶ Διοφάνην τὸν στρατηγὸν ὅπως, ἐὰν φαίνηται …",
+      "align": 4
     },
     {
       "type": "line",
       "n": "9",
       "atf": "τὰ ἔρια καὶ εἰληφὼς ἀρραβῶνα, ἐπαναγκάσηι αὐτὸν ἀποδοῦναί μοι τὰ ἔρια. τούτου γὰρ γενομένου,",
-      "translit": "τὰ ἔρια καὶ εἰληφὼς ἀρραβῶνα, ἐπαναγκάσηι αὐτὸν ἀποδοῦναί μοι τὰ ἔρια. τούτου γὰρ γενομένου,"
+      "translit": "τὰ ἔρια καὶ εἰληφὼς ἀρραβῶνα, ἐπαναγκάσηι αὐτὸν ἀποδοῦναί μοι τὰ ἔρια. τούτου γὰρ γενομένου,",
+      "align": 4
     },
     {
       "type": "line",
       "n": "10",
       "atf": "ἐγώ τε οὐκ ἀδικηθήσομαι, τά τε τέλη τὰ ὀφειλόμενα κατʼ Ἀλεξάνδρειαν … Ἀμύν",
-      "translit": "ἐγώ τε οὐκ ἀδικηθήσομαι, τά τε τέλη τὰ ὀφειλόμενα κατʼ Ἀλεξάνδρειαν … Ἀμύν"
+      "translit": "ἐγώ τε οὐκ ἀδικηθήσομαι, τά τε τέλη τὰ ὀφειλόμενα κατʼ Ἀλεξάνδρειαν … Ἀμύν",
+      "align": 5
     },
     {
       "type": "line",
       "n": "11",
       "atf": "τας ὧι συνηγόρακα καὶ πλείω φόρτον, ἀλλὰ ἐπὶ σέ, βασιλεῦ, καταφυγόντες, τὸν πάντων",
-      "translit": "τας ὧι συνηγόρακα καὶ πλείω φόρτον, ἀλλὰ ἐπὶ σέ, βασιλεῦ, καταφυγόντες, τὸν πάντων"
+      "translit": "τας ὧι συνηγόρακα καὶ πλείω φόρτον, ἀλλὰ ἐπὶ σέ, βασιλεῦ, καταφυγόντες, τὸν πάντων",
+      "align": 6
     },
     {
       "type": "line",
       "n": "12",
       "atf": "κοινὸν σωτῆρα, τευξόμεθα τοῦ δικαίου.",
-      "translit": "κοινὸν σωτῆρα, τευξόμεθα τοῦ δικαίου."
+      "translit": "κοινὸν σωτῆρα, τευξόμεθα τοῦ δικαίου.",
+      "align": 6
     },
     {
       "type": "line",
       "n": "13",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 7
     },
     {
       "type": "line",
       "n": "14",
       "atf": "ἔτους δ, Δίου γ, Φαμενὼθ κζ.",
-      "translit": "ἔτους δ, Δίου γ, Φαμενὼθ κζ."
+      "translit": "ἔτους δ, Δίου γ, Φαμενὼθ κζ.",
+      "align": 7
     },
     {
       "type": "line",
       "n": "15",
       "atf": "Ἁρμιῦσις ἐριέμπορος πρὸς",
-      "translit": "Ἁρμιῦσις ἐριέμπορος πρὸς"
+      "translit": "Ἁρμιῦσις ἐριέμπορος πρὸς",
+      "align": 8
     },
     {
       "type": "line",
       "n": "16",
       "atf": "Σεῶν περὶ ἐρίων.",
-      "translit": "Σεῶν περὶ ἐρίων."
+      "translit": "Σεῶν περὶ ἐρίων.",
+      "align": 8
     }
   ],
   "content_lines": 16,
@@ -156,14 +172,114 @@
       "text": "To Ptolemy, king, greeting. I am Harmesis, weaver, of those who live in the city of the Crocodiles. I am being wronged by Seos, a Jew, of those who live in Alabanthis. For when he was selling me the wool of the she-goats at 18 drachmae 4 obols 2 carats, which I bought from Amyntas, he took from me as a deposit 6 drachmae, on condition that I should pay him the balance when I cut the wool, but Seos came to the place where I was cutting the wool and cut it up and carried it off to himself, and when I demanded the wool from him he refused to give it to me. I therefore pray you, king, if you think fit, to order Diophanes the strategus to write to ...",
       "note": "",
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Seon, to Diophanes the strategus, that if it appears... that the wool has been taken and a deposit received, he may compel him to restore the wool to me. For if this is done, I shall not be wronged, and the taxes which I owe at Alexandria... Amyntas, whom I represented, and a greater burden, but, having taken refuge with you, O king, we shall obtain the right, the common saviour of all. The 4th year, Diou 3, Phamenoth 27. Harmiysis, wool merchant, to Seon about wool.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "To Ptolemy, king, greeting. I am Harmesis, weaver, of those who live in the city of the Crocodiles. I am being wronged by Seos, a Jew, of those who live in Alabanthis. For when he was selling me the wool of the she-goats at 18 drachmae 4 obols 2 carats, which I bought from Amyntas, he took from me as a deposit 6 drachmae, on condition that I should pay him the balance when I cut the wool, but Seos came to the place where I was cutting the wool and cut it up and carried it off to himself, and when I demanded the wool from him he refused to give it to me. I therefore pray you, king, if you think fit, to order Diophanes the strategus to write to ...",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "To Ptolemy, king, greeting. I am Harmesis, weaver, of those who live in the city of the Crocodiles.",
+      "lines": [
+        1
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "I am being wronged by Seos, a Jew, of those who live in Alabanthis.",
+      "lines": [
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "For when he was selling me the wool of the she-goats at 18 drachmae 4 obols 2 carats, which I bought from Amyntas, he took from me as a deposit 6 drachmae, on condition that I should pay him the balance when I cut the wool, but Seos came to the place where I was cutting the wool and cut it up and carried it off to himself, and when I demanded the wool from him he refused to give it to me.",
+      "lines": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "cue": 5
+    },
+    {
+      "align": 3,
+      "text": "I therefore pray you, king, if you think fit, to order Diophanes the strategus to write to ...",
+      "lines": [
+        7
+      ],
+      "cue": 2
+    },
+    {
+      "align": 4,
+      "text": "To Seon, to Diophanes the strategus, that if it appears... that the wool has been taken and a deposit received, he may compel him to restore the wool to me.",
+      "lines": [
+        8,
+        9
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "For if this is done, I shall not be wronged, and the taxes which I owe at Alexandria...",
+      "lines": [
+        10
+      ],
+      "cue": 2
+    },
+    {
+      "align": 6,
+      "text": "Amyntas, whom I represented, and a greater burden, but, having taken refuge with you, O king, we shall obtain the right, the common saviour of all.",
+      "lines": [
+        11,
+        12
+      ],
+      "cue": 0
+    },
+    {
+      "align": 7,
+      "text": "The 4th year, Diou 3, Phamenoth 27.",
+      "lines": [
+        13,
+        14
+      ],
+      "cue": 5
+    },
+    {
+      "align": 8,
+      "text": "Harmiysis, wool merchant, to Seon about wool.",
+      "lines": [
+        15,
+        16
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 2,
+    "chunk_count": 2,
+    "groups": 9,
+    "cue_groups": 7,
+    "mean_greek_lines_per_group": 1.78,
+    "lines_aligned": 16,
+    "line_count": 16
+  },
+  "english": "To Ptolemy, king, greeting. I am Harmesis, weaver, of those who live in the city of the Crocodiles. I am being wronged by Seos, a Jew, of those who live in Alabanthis. For when he was selling me the wool of the she-goats at 18 drachmae 4 obols 2 carats, which I bought from Amyntas, he took from me as a deposit 6 drachmae, on condition that I should pay him the balance when I cut the wool, but Seos came to the place where I was cutting the wool and cut it up and carried it off to himself, and when I demanded the wool from him he refused to give it to me. I therefore pray you, king, if you think fit, to order Diophanes the strategus to write to ... To Seon, to Diophanes the strategus, that if it appears... that the wool has been taken and a deposit received, he may compel him to restore the wool to me. For if this is done, I shall not be wronged, and the taxes which I owe at Alexandria... Amyntas, whom I represented, and a greater burden, but, having taken refuge with you, O king, we shall obtain the right, the common saviour of all. The 4th year, Diou 3, Phamenoth 27. Harmiysis, wool merchant, to Seon about wool.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-  "chunks_present": 1,
+  "chunks_present": 2,
   "chunk_count": 2,
-  "chunks_missing": 1,
+  "chunks_missing": 0,
   "has_machine_draft": true,
   "translation_meta": {
     "model": "Unread Atlas Greek LoRA v1",

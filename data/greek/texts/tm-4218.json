@@ -53,31 +53,36 @@
       "type": "line",
       "n": "1",
       "atf": "Ἵππαλος …… δ…",
-      "translit": "Ἵππαλος …… δ…"
+      "translit": "Ἵππαλος …… δ…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "χαίρειν· χρημάτισον … Ἀρ",
-      "translit": "χαίρειν· χρημάτισον … Ἀρ"
+      "translit": "χαίρειν· χρημάτισον … Ἀρ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "3",
       "atf": "ιστοτέλους χαλκοῦ δραχμὰς",
-      "translit": "ιστοτέλους χαλκοῦ δραχμὰς"
+      "translit": "ιστοτέλους χαλκοῦ δραχμὰς",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "ἑκατὸν εἴκοσι γίνονται χαλκοῦ δραχμαὶ ρκ.",
-      "translit": "ἑκατὸν εἴκοσι γίνονται χαλκοῦ δραχμαὶ ρκ."
+      "translit": "ἑκατὸν εἴκοσι γίνονται χαλκοῦ δραχμαὶ ρκ.",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "ἔτους λβ Χοίακ ιθ.",
-      "translit": "ἔτους λβ Χοίακ ιθ."
+      "translit": "ἔτους λβ Χοίακ ιθ.",
+      "align": 2
     }
   ],
   "content_lines": 5,
@@ -92,6 +97,44 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Hippalus … greetings.",
+      "lines": [
+        1
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "Charge … son of Aristot[les] one hundred twenty bronze drachmas, = 120 bronze drachmas.",
+      "lines": [
+        2,
+        3,
+        4
+      ],
+      "cue": 3
+    },
+    {
+      "align": 2,
+      "text": "Year 32, Choiak 19.",
+      "lines": [
+        5
+      ],
+      "cue": 5
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 1.67,
+    "lines_aligned": 5,
+    "line_count": 5
+  },
   "english": "Hippalus … greetings. Charge … son of Aristot[les] one hundred twenty bronze drachmas, = 120 bronze drachmas. Year 32, Choiak 19.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

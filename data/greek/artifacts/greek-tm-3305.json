@@ -177,22 +177,47 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "To Ptolemy, king, greeting, from those in the island of Alexandria."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "I am wronged by Doroth... of the village of ... for in the 5th year, when the revenues were being collected, on the 25th of Phamenoth, he, having noticed my cloak, took it away with him."
+            },
+            {
+              "refs": [
                 "l0005",
-                "l0006",
+                "l0006"
+              ],
+              "text": "When I became aware of it, he had already sold it in the synagogue of the Jews."
+            },
+            {
+              "refs": [
                 "l0007",
                 "l0008",
                 "l0009",
                 "l0010",
-                "l0011",
+                "l0011"
+              ],
+              "text": "Now Lese... the centurion has brought the cloak to Nicomachus the collector, and I request you, O king, to order Diophanes the strategus to write to the epistatès to send Doroth... and Nicomachus... the cloak to him, and if my complaint is true, to compel him to restore the cloak to me or its value."
+            },
+            {
+              "refs": [
                 "l0012",
-                "l0013",
+                "l0013"
+              ],
+              "text": "As to the fraud... for if this is done, I shall be in a position to obtain my right through you, O king."
+            },
+            {
+              "refs": [
                 "l0014"
               ],
-              "text": "To Ptolemy, king, greeting, from those in the island of Alexandria. I am wronged by Doroth... of the village of ... for in the 5th year, when the revenues were being collected, on the 25th of Phamenoth, he, having noticed my cloak, took it away with him. When I became aware of it, he had already sold it in the synagogue of the Jews. Now Lese... the centurion has brought the cloak to Nicomachus the collector, and I request you, O king, to order Diophanes the strategus to write to the epistatès to send Doroth... and Nicomachus... the cloak to him, and if my complaint is true, to compel him to restore the cloak to me or its value. As to the fraud... for if this is done, I shall be in a position to obtain my right through you, O king. Farewell."
+              "text": "Farewell."
             }
           ],
           "coverage": {

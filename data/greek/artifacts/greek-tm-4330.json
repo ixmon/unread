@@ -132,13 +132,33 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
-                "l0003",
-                "l0004",
+                "l0001"
+              ],
+              "text": "Ammonius to Nikanor, greeting. Give Telesetes, our agent, for the postal office fifteen tablets."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "Farewell. The 6th year, Choiach 27."
+            },
+            {
+              "refs": [
+                "l0003"
+              ],
+              "text": "Choiach 30."
+            },
+            {
+              "refs": [
+                "l0004"
+              ],
+              "text": "Ammonius to Nikanor."
+            },
+            {
+              "refs": [
                 "l0005"
               ],
-              "text": "Ammonius to Nikanor, greeting. Give Telesetes, our agent, for the postal office fifteen tablets. Farewell. The 6th year, Choiach 27. Choiach 30. Ammonius to Nikanor. Telesetes about 15 tablets."
+              "text": "Telesetes about 15 tablets."
             }
           ],
           "coverage": {

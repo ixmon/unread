@@ -53,131 +53,161 @@
       "type": "line",
       "n": "1",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "… ἐν Θώλθει τοῦ Ὀξυρυγχίτου νομοῦ.",
-      "translit": "… ἐν Θώλθει τοῦ Ὀξυρυγχίτου νομοῦ."
+      "translit": "… ἐν Θώλθει τοῦ Ὀξυρυγχίτου νομοῦ.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "ἐμίσθωσεν εἰς ἐνιαυτὸν σπόρον καὶ θερισμὸν ἕνα ἀπὸ τοῦ",
-      "translit": "ἐμίσθωσεν εἰς ἐνιαυτὸν σπόρον καὶ θερισμὸν ἕνα ἀπὸ τοῦ"
+      "translit": "ἐμίσθωσεν εἰς ἐνιαυτὸν σπόρον καὶ θερισμὸν ἕνα ἀπὸ τοῦ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "4",
       "atf": "σπόρου τοῦ ἐν τῶι ἐνάτωι ἔτει ὧν οἱ καρποὶ εἰς τὸ δέκατον",
-      "translit": "σπόρου τοῦ ἐν τῶι ἐνάτωι ἔτει ὧν οἱ καρποὶ εἰς τὸ δέκατον"
+      "translit": "σπόρου τοῦ ἐν τῶι ἐνάτωι ἔτει ὧν οἱ καρποὶ εἰς τὸ δέκατον",
+      "align": 1
     },
     {
       "type": "line",
       "n": "5",
       "atf": "ἔτος Εὔπολις Ἀθηναῖος τῶν Φίλωνος ἰδιώτης Ἀλεξάν",
-      "translit": "ἔτος Εὔπολις Ἀθηναῖος τῶν Φίλωνος ἰδιώτης Ἀλεξάν"
+      "translit": "ἔτος Εὔπολις Ἀθηναῖος τῶν Φίλωνος ἰδιώτης Ἀλεξάν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "6",
       "atf": "δρωι Κράτητος Κυρηναίωι τῆς ἐπιγονῆς καὶ Ὥρωι",
-      "translit": "δρωι Κράτητος Κυρηναίωι τῆς ἐπιγονῆς καὶ Ὥρωι"
+      "translit": "δρωι Κράτητος Κυρηναίωι τῆς ἐπιγονῆς καὶ Ὥρωι",
+      "align": 1
     },
     {
       "type": "line",
       "n": "7",
       "atf": "… Ὀξυρυγχίτηι ἱεροδούλωι τῆς Θοήριος τὸ ἥμισυ",
-      "translit": "… Ὀξυρυγχίτηι ἱεροδούλωι τῆς Θοήριος τὸ ἥμισυ"
+      "translit": "… Ὀξυρυγχίτηι ἱεροδούλωι τῆς Θοήριος τὸ ἥμισυ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "8",
       "atf": "τοῦ ἀναπαύματος τοῦ ἐν τῶι αὑτοῦ κλήρωι αἵ εἰσιν ἄρουραι",
-      "translit": "τοῦ ἀναπαύματος τοῦ ἐν τῶι αὑτοῦ κλήρωι αἵ εἰσιν ἄρουραι"
+      "translit": "τοῦ ἀναπαύματος τοῦ ἐν τῶι αὑτοῦ κλήρωι αἵ εἰσιν ἄρουραι",
+      "align": 1
     },
     {
       "type": "line",
       "n": "9",
       "atf": "εἴκοσι καὶ δύο σὺν σπέρματι ἀκίνδυνον ἐκφορίου πυρῶν ἀρ",
-      "translit": "εἴκοσι καὶ δύο σὺν σπέρματι ἀκίνδυνον ἐκφορίου πυρῶν ἀρ"
+      "translit": "εἴκοσι καὶ δύο σὺν σπέρματι ἀκίνδυνον ἐκφορίου πυρῶν ἀρ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "10",
       "atf": "ταβῶν ἑκατὸν τεσσαράκοντα ἕξ, δότω δʼ αὐτοῖς Εὔπολις",
-      "translit": "ταβῶν ἑκατὸν τεσσαράκοντα ἕξ, δότω δʼ αὐτοῖς Εὔπολις"
+      "translit": "ταβῶν ἑκατὸν τεσσαράκοντα ἕξ, δότω δʼ αὐτοῖς Εὔπολις",
+      "align": 1
     },
     {
       "type": "line",
       "n": "11",
       "atf": "σπέρμα εἰς ἑκάστην ἄρουραν πυροῦ ἀρτάβην μίαν ἐπὶ τῆς",
-      "translit": "σπέρμα εἰς ἑκάστην ἄρουραν πυροῦ ἀρτάβην μίαν ἐπὶ τῆς"
+      "translit": "σπέρμα εἰς ἑκάστην ἄρουραν πυροῦ ἀρτάβην μίαν ἐπὶ τῆς",
+      "align": 1
     },
     {
       "type": "line",
       "n": "12",
       "atf": "χρέας. ἐὰν δέ τινα γῆν εὕρῃ Εὔπολις πλέω τῶν εἴκοσι καὶ",
-      "translit": "χρέας. ἐὰν δέ τινα γῆν εὕρῃ Εὔπολις πλέω τῶν εἴκοσι καὶ"
+      "translit": "χρέας. ἐὰν δέ τινα γῆν εὕρῃ Εὔπολις πλέω τῶν εἴκοσι καὶ",
+      "align": 1
     },
     {
       "type": "line",
       "n": "13",
       "atf": "δύο ἀρουρῶν ἐ γεωμετρίας τοῦ αὐτοῦ μέρους, τασσέσθωσαν",
-      "translit": "δύο ἀρουρῶν ἐ γεωμετρίας τοῦ αὐτοῦ μέρους, τασσέσθωσαν"
+      "translit": "δύο ἀρουρῶν ἐ γεωμετρίας τοῦ αὐτοῦ μέρους, τασσέσθωσαν",
+      "align": 1
     },
     {
       "type": "line",
       "n": "14",
       "atf": "Εὐπόλει ἐκφόριον ἑκάστης ἀρούρης πυρῶν ἀρτάβας ὀκτὼ σὺν",
-      "translit": "Εὐπόλει ἐκφόριον ἑκάστης ἀρούρης πυρῶν ἀρτάβας ὀκτὼ σὺν"
+      "translit": "Εὐπόλει ἐκφόριον ἑκάστης ἀρούρης πυρῶν ἀρτάβας ὀκτὼ σὺν",
+      "align": 2
     },
     {
       "type": "line",
       "n": "15",
       "atf": "σπέρματι. τὰ δʼ ἐκφόρια τὰ συγγεγραμμένα ἀποδότωσαν Ἀλέ",
-      "translit": "σπέρματι. τὰ δʼ ἐκφόρια τὰ συγγεγραμμένα ἀποδότωσαν Ἀλέ"
+      "translit": "σπέρματι. τὰ δʼ ἐκφόρια τὰ συγγεγραμμένα ἀποδότωσαν Ἀλέ",
+      "align": 3
     },
     {
       "type": "line",
       "n": "16",
       "atf": "ξανδρος καὶ Ὧρος Εὐπόλει ἐμ μηνὶ Δύστρωι τοῦ δεκάτου ἔτους",
-      "translit": "ξανδρος καὶ Ὧρος Εὐπόλει ἐμ μηνὶ Δύστρωι τοῦ δεκάτου ἔτους"
+      "translit": "ξανδρος καὶ Ὧρος Εὐπόλει ἐμ μηνὶ Δύστρωι τοῦ δεκάτου ἔτους",
+      "align": 3
     },
     {
       "type": "line",
       "n": "17",
       "atf": "σῖτον καθαρὸν καὶ ἄδολον τὸγ γενόμενον ἐν τῆι γῆι μέτρωι",
-      "translit": "σῖτον καθαρὸν καὶ ἄδολον τὸγ γενόμενον ἐν τῆι γῆι μέτρωι"
+      "translit": "σῖτον καθαρὸν καὶ ἄδολον τὸγ γενόμενον ἐν τῆι γῆι μέτρωι",
+      "align": 3
     },
     {
       "type": "line",
       "n": "18",
       "atf": "χόϊ τῶι Εὐπόλεως μετρήσει δικαίαι καὶ ἀπενεγκάτωσαν εἰς τὰ",
-      "translit": "χόϊ τῶι Εὐπόλεως μετρήσει δικαίαι καὶ ἀπενεγκάτωσαν εἰς τὰ"
+      "translit": "χόϊ τῶι Εὐπόλεως μετρήσει δικαίαι καὶ ἀπενεγκάτωσαν εἰς τὰ",
+      "align": 3
     },
     {
       "type": "line",
       "n": "19",
       "atf": "Εὐπόλεως ἰδίωι ἀνηλώματι. ἐὰν δὲ μὴ ἀποδῶσι κατὰ τὰ",
-      "translit": "Εὐπόλεως ἰδίωι ἀνηλώματι. ἐὰν δὲ μὴ ἀποδῶσι κατὰ τὰ"
+      "translit": "Εὐπόλεως ἰδίωι ἀνηλώματι. ἐὰν δὲ μὴ ἀποδῶσι κατὰ τὰ",
+      "align": 3
     },
     {
       "type": "line",
       "n": "20",
       "atf": "γεγραμμένα, ἀποτεισάτωσαν Εὐπόλει τιμὴν …",
-      "translit": "γεγραμμένα, ἀποτεισάτωσαν Εὐπόλει τιμὴν …"
+      "translit": "γεγραμμένα, ἀποτεισάτωσαν Εὐπόλει τιμὴν …",
+      "align": 4
     },
     {
       "type": "line",
       "n": "21",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 4
     }
   ],
   "content_lines": 21,
   "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... in Tholthis of the Oxyrhynchite nome. Eupolis, son of Athenaeus, a private person of Philo, has leased for one year for sowing and harvest one of the crops of the ninth year, the produce of which for the tenth year shall be given to Eupolis, son of Athenaeus, a private person of Philo, to Alexandros, son of Krates, of the Cyrenaic epigone, and Horos, son of ... of the Oxyrhynchite nome, a priest-servant of Thoeris, for half the unencumbered portion of his own inheritance, twenty-two arouras with seed, free from risk of exportation, yielding one hundred and forty-six artabae of wheat, and Eupolis shall give them seed for each aroura, one artaba of wheat, on the condition that if Eupolis finds more than twenty-two arouras of land, of the same size, they shall be divided between them.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
     {
       "chunk_idx": 1,
       "chunk_count": 2,
@@ -188,12 +218,80 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
-  "english": "The rent of each aroura is eight artabas of wheat, including seed. The rent, as written above, was paid by Alexandros and Horos to Eupoleis in the month of Dystrois of the tenth year in the form of wheat, pure and free from adulteration, which was produced in the land, measured by the choi of Eupoleis, in accordance with the customary measure, and they brought it to the private threshing floor of Eupoleis. If they do not pay according to the written agreement, let them pay Eupoleis the price of …",
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... in Tholthis of the Oxyrhynchite nome.",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Eupolis, son of Athenaeus, a private person of Philo, has leased for one year for sowing and harvest one of the crops of the ninth year, the produce of which for the tenth year shall be given to Eupolis, son of Athenaeus, a private person of Philo, to Alexandros, son of Krates, of the Cyrenaic epigone, and Horos, son of ... of the Oxyrhynchite nome, a priest-servant of Thoeris, for half the unencumbered portion of his own inheritance, twenty-two arouras with seed, free from risk of exportation, yielding one hundred and forty-six artabae of wheat, and Eupolis shall give them seed for each aroura, one artaba of wheat, on the condition that if Eupolis finds more than twenty-two arouras of land, of the same size, they shall be divided between them.",
+      "lines": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "The rent of each aroura is eight artabas of wheat, including seed.",
+      "lines": [
+        14
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "The rent, as written above, was paid by Alexandros and Horos to Eupoleis in the month of Dystrois of the tenth year in the form of wheat, pure and free from adulteration, which was produced in the land, measured by the choi of Eupoleis, in accordance with the customary measure, and they brought it to the private threshing floor of Eupoleis.",
+      "lines": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "cue": 2
+    },
+    {
+      "align": 4,
+      "text": "If they do not pay according to the written agreement, let them pay Eupoleis the price of …",
+      "lines": [
+        20,
+        21
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 2,
+    "chunk_count": 2,
+    "groups": 5,
+    "cue_groups": 3,
+    "mean_greek_lines_per_group": 4.2,
+    "lines_aligned": 21,
+    "line_count": 21
+  },
+  "english": "... in Tholthis of the Oxyrhynchite nome. Eupolis, son of Athenaeus, a private person of Philo, has leased for one year for sowing and harvest one of the crops of the ninth year, the produce of which for the tenth year shall be given to Eupolis, son of Athenaeus, a private person of Philo, to Alexandros, son of Krates, of the Cyrenaic epigone, and Horos, son of ... of the Oxyrhynchite nome, a priest-servant of Thoeris, for half the unencumbered portion of his own inheritance, twenty-two arouras with seed, free from risk of exportation, yielding one hundred and forty-six artabae of wheat, and Eupolis shall give them seed for each aroura, one artaba of wheat, on the condition that if Eupolis finds more than twenty-two arouras of land, of the same size, they shall be divided between them. The rent of each aroura is eight artabas of wheat, including seed. The rent, as written above, was paid by Alexandros and Horos to Eupoleis in the month of Dystrois of the tenth year in the form of wheat, pure and free from adulteration, which was produced in the land, measured by the choi of Eupoleis, in accordance with the customary measure, and they brought it to the private threshing floor of Eupoleis. If they do not pay according to the written agreement, let them pay Eupoleis the price of …",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-  "chunks_present": 1,
+  "chunks_present": 2,
   "chunk_count": 2,
-  "chunks_missing": 1,
+  "chunks_missing": 0,
   "has_machine_draft": true,
   "translation_meta": {
     "model": "Unread Atlas Greek LoRA v1",

@@ -53,31 +53,36 @@
       "type": "line",
       "n": "1",
       "atf": "ὑπῆρχεν τοῦ ιϛ ἔτους …",
-      "translit": "ὑπῆρχεν τοῦ ιϛ ἔτους …"
+      "translit": "ὑπῆρχεν τοῦ ιϛ ἔτους …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἀφʼ ὧν τετελευτήκασι …",
-      "translit": "ἀφʼ ὧν τετελευτήκασι …"
+      "translit": "ἀφʼ ὧν τετελευτήκασι …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "καὶ ἀνακεχωρήκασι …",
-      "translit": "καὶ ἀνακεχωρήκασι …"
+      "translit": "καὶ ἀνακεχωρήκασι …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "… …",
-      "translit": "… …"
+      "translit": "… …",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 0
     }
   ],
   "content_lines": 5,
@@ -92,6 +97,30 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "[...] of the 16th year [...] from whom (?) they have died [...] and have returned [...]",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 5.0,
+    "lines_aligned": 5,
+    "line_count": 5
+  },
   "english": "[...] of the 16th year [...] from whom (?) they have died [...] and have returned [...]",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

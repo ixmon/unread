@@ -53,37 +53,43 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους κη Παχὼν ἀναφέρειν",
-      "translit": "ἔτους κη Παχὼν ἀναφέρειν"
+      "translit": "ἔτους κη Παχὼν ἀναφέρειν",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἐκ γεομετρίας τοῦ αὐτοῦ ἔτους",
-      "translit": "ἐκ γεομετρίας τοῦ αὐτοῦ ἔτους"
+      "translit": "ἐκ γεομετρίας τοῦ αὐτοῦ ἔτους",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "…τις Σμήθιος",
-      "translit": "…τις Σμήθιος"
+      "translit": "…τις Σμήθιος",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "ἰδίας διʼ Ἀσκληπιάδου Ἀριστο",
-      "translit": "ἰδίας διʼ Ἀσκληπιάδου Ἀριστο"
+      "translit": "ἰδίας διʼ Ἀσκληπιάδου Ἀριστο",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "πόλιος ἀρούρας δ η γίνεται δ η.",
-      "translit": "πόλιος ἀρούρας δ η γίνεται δ η."
+      "translit": "πόλιος ἀρούρας δ η γίνεται δ η.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "Πολ.",
-      "translit": "Πολ."
+      "translit": "Πολ.",
+      "align": 0
     }
   ],
   "content_lines": 6,
@@ -98,6 +104,31 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 28, Pachon, to transfer from the survey of the same year [?] Smetheus, son of [?] from his own (land) through Asklepiades, son of Aristopolis, 4 1/8 arouras, that is, 4 1/8 arouras.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cue": 5
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 6.0,
+    "lines_aligned": 6,
+    "line_count": 6
+  },
   "english": "Year 28, Pachon, to transfer from the survey of the same year [?] Smetheus, son of [?] from his own (land) through Asklepiades, son of Aristopolis, 4 1/8 arouras, that is, 4 1/8 arouras.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

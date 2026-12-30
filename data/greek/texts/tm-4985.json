@@ -53,25 +53,29 @@
       "type": "line",
       "n": "1",
       "atf": "ὥστε εἶναι δραχμαὶ οβ.",
-      "translit": "ὥστε εἶναι δραχμαὶ οβ."
+      "translit": "ὥστε εἶναι δραχμαὶ οβ.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "σὺ οὖν καλῶς ἂν ποιήσαις",
-      "translit": "σὺ οὖν καλῶς ἂν ποιήσαις"
+      "translit": "σὺ οὖν καλῶς ἂν ποιήσαις",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "πράξας αὐτούς.",
-      "translit": "πράξας αὐτούς."
+      "translit": "πράξας αὐτούς.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "ἔτος γ……",
-      "translit": "ἔτος γ……"
+      "translit": "ἔτος γ……",
+      "align": 0
     }
   ],
   "content_lines": 4,
@@ -86,6 +90,29 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Therefore you would do well to collect them. Year 3[.].",
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 4.0,
+    "lines_aligned": 4,
+    "line_count": 4
+  },
   "english": "Therefore you would do well to collect them. Year 3[.].",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

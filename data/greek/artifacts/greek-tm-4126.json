@@ -208,27 +208,47 @@
             {
               "refs": [
                 "l0001",
-                "l0002",
+                "l0002"
+              ],
+              "text": "Demetrius to Glaucus, greeting."
+            },
+            {
+              "refs": [
                 "l0003",
                 "l0004",
                 "l0005",
                 "l0006",
                 "l0007",
                 "l0008",
-                "l0009",
+                "l0009"
+              ],
+              "text": "Thabes has sent us a letter from Diophanes against Marres, son of Seotes, and Seotes, his father and builder of Marres."
+            },
+            {
+              "refs": [
                 "l0010",
                 "l0011",
                 "l0012",
                 "l0013",
                 "l0014",
-                "l0015",
-                "l0016",
+                "l0015"
+              ],
+              "text": "When you receive the letter, send the men to us, that they may be sent to Diophanes."
+            },
+            {
+              "refs": [
+                "l0016"
+              ],
+              "text": "Farewell. The 25th year."
+            },
+            {
+              "refs": [
                 "l0017",
                 "l0018",
                 "l0019",
                 "l0020"
               ],
-              "text": "Demetrius to Glaucus, greeting. Thabes has sent us a letter from Diophanes against Marres, son of Seotes, and Seotes, his father and builder of Marres. When you receive the letter, send the men to us, that they may be sent to Diophanes. Farewell. The 25th year. Phamenoth 25."
+              "text": "Phamenoth 25."
             }
           ],
           "coverage": {

@@ -11,9 +11,10 @@ in chunk_idx order, and writes the files the reader and search load:
   OUT/artifacts/*.json      unread-artifact/0.2 records
 
 The raw model field `english` is never written to site output. Loop-flagged
-chunks use `display_text` and carry a cut-at-repetition note. Every machine
-English block keeps the required public label. Translations are marked
-eval-excluded and not for training.
+chunks use `display_text`. The machine-draft label, model, and loop flags stay
+on the record metadata. Translations are marked eval-excluded and not for
+training. When a chunk includes `chunk_greek`, the importer aligns Greek line
+groups to English sentences inside that chunk.
 
 Usage:
   python3 scripts/pipeline/import_papyri_mt.py \\
@@ -36,6 +37,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import validate_artifact as va  # noqa: E402
+import align_papyri as align  # noqa: E402
 
 LABEL = (
     "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), "
@@ -235,12 +237,11 @@ def artifact_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> di
         line_objs = [{"id": "l0001", "translit": greek or "…", "atf": greek or "…"}]
         greek = greek or "…"
     shown = [display_chunk(c) for c in chunks]
+    aligned = align.align_record(greek, chunks, lambda c: _chunk_english(c))
     tr_lines = []
-    for item in shown:
-        text = item["text"] if not item["hidden"] else f"[{item['note']}]"
-        if item.get("note") and item["text"]:
-            text = f"{item['text']}\n{item['note']}"
-        tr_lines.append({"refs": refs, "text": text or f"[{LOOP_NOTE}]"})
+    for seg in aligned["segments"]:
+        seg_refs = [f"l{n:04d}" for n in seg["lines"] if 1 <= n <= len(line_objs)]
+        tr_lines.append({"refs": seg_refs or refs, "text": seg["text"]})
     if not tr_lines:
         tr_lines = [{"refs": refs, "text": "[No machine English chunks were supplied.]"}]
     body = greek if greek.strip() else "…"
@@ -328,23 +329,24 @@ def artifact_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> di
     }
 
 
+def _chunk_english(chunk: dict) -> str:
+    item = display_chunk(chunk)
+    return "" if item["hidden"] else item["text"]
+
+
 def reader_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> dict:
     shown = [display_chunk(c) for c in chunks]
     lines_txt = greek_lines(rec.get("greek") or "")
+    aligned = align.align_record(rec.get("greek") or "", chunks, _chunk_english)
     lines = [
-        {"type": "line", "n": str(i), "atf": ln, "translit": ln}
+        {"type": "line", "n": str(i), "atf": ln, "translit": ln, "align": aligned["line_align"][i - 1]}
         for i, ln in enumerate(lines_txt, 1)
     ]
     pub = (rec.get("source_ids") or {}).get("publication")
     tm = rec.get("tm_id") or (rec.get("source_ids") or {}).get("tm")
     designation = pub or (f"TM {tm}" if tm else rec["id"])
     kind = source_kind(rec)
-    english_bits = []
-    for item in shown:
-        if item["hidden"]:
-            english_bits.append(item["note"] or LOOP_NOTE)
-        else:
-            english_bits.append(item["text"])
+    english_bits = [seg["text"] for seg in aligned["segments"] if seg.get("text")]
     expected = chunks[0].get("chunk_count") if chunks else 0
     missing = max(0, (expected or 0) - len(chunks))
     return {
@@ -372,7 +374,9 @@ def reader_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> dict
         "lines": lines,
         "content_lines": len(lines),
         "machine_chunks": shown,
-        "english": "\n\n".join(english_bits),
+        "english_segments": aligned["segments"],
+        "alignment": aligned["quality"],
+        "english": " ".join(english_bits),
         "english_kind": "machine",
         "machine_label": LABEL,
         "chunks_present": len(chunks),
@@ -483,6 +487,9 @@ def import_corpus(src_paths: list[Path], mt_paths: list[Path], out: Path, valida
     search = []
     manifest = []
     failures = []
+    align_methods = {}
+    align_groups = 0
+    align_cue = 0
     missing_src = sorted(set(chunks) - set(sources))
     for pid in missing_src:
         failures.append(f"{pid}: MT chunks have no source record")
@@ -500,6 +507,11 @@ def import_corpus(src_paths: list[Path], mt_paths: list[Path], out: Path, valida
                 continue
         write_json(out / "texts" / f"{reader['file']}.json", reader)
         write_json(out / "artifacts" / f"greek-{reader['file']}.json", artifact)
+        quality = reader.get("alignment") or {}
+        method = quality.get("method") or "none"
+        align_methods[method] = align_methods.get(method, 0) + 1
+        align_groups += int(quality.get("groups") or 0)
+        align_cue += int(quality.get("cue_groups") or 0)
         catalog.append(catalog_item(reader))
         search.append(search_row(reader))
         manifest.append({"id": reader["id"], "file": reader["file"], "designation": reader["designation"]})
@@ -517,6 +529,16 @@ def import_corpus(src_paths: list[Path], mt_paths: list[Path], out: Path, valida
         "written": len(catalog),
         "failures": failures,
         "out": str(out),
+        "alignment": {
+            "methods": align_methods,
+            "groups": align_groups,
+            "cue_groups": align_cue,
+            "note": (
+                "Chunk boundaries are hard anchors when chunk_greek is present. "
+                "Inside a chunk, English is grouped with Greek lines by numbers, "
+                "names, and relative length. This is not a line-by-line translation alignment."
+            ),
+        },
     }
     write_json(out / "import-report.json", report)
     return report
@@ -546,6 +568,12 @@ def main(argv=None) -> int:
         f"import_papyri_mt: sources {report['sources']} · written {report['written']} · "
         f"failures {len(report['failures'])} · out {report['out']}"
     )
+    al = report.get("alignment") or {}
+    if al:
+        print(
+            f"alignment: methods {al.get('methods')} · groups {al.get('groups')} · "
+            f"cue groups {al.get('cue_groups')}"
+        )
     for fail in report["failures"][:20]:
         print("  FAIL", fail)
     return 1 if report["failures"] else 0

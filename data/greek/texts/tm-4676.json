@@ -53,43 +53,50 @@
       "type": "line",
       "n": "1",
       "atf": "ἔτους λδ Ἐπεὶφ ϛ τέτακται",
-      "translit": "ἔτους λδ Ἐπεὶφ ϛ τέτακται"
+      "translit": "ἔτους λδ Ἐπεὶφ ϛ τέτακται",
+      "align": 0
     },
     {
       "type": "line",
       "n": "2",
       "atf": "ἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν ἐφʼ ἧς Ἡρακλείδης",
-      "translit": "ἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν ἐφʼ ἧς Ἡρακλείδης"
+      "translit": "ἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν ἐφʼ ἧς Ἡρακλείδης",
+      "align": 0
     },
     {
       "type": "line",
       "n": "3",
       "atf": "τρίτης περιστερώνων Παθυρίτου Ζμιν…εχ…ως",
-      "translit": "τρίτης περιστερώνων Παθυρίτου Ζμιν…εχ…ως"
+      "translit": "τρίτης περιστερώνων Παθυρίτου Ζμιν…εχ…ως",
+      "align": 0
     },
     {
       "type": "line",
       "n": "4",
       "atf": "καὶ Σενθώτης χαλκοῦ χιλίας τετρα",
-      "translit": "καὶ Σενθώτης χαλκοῦ χιλίας τετρα"
+      "translit": "καὶ Σενθώτης χαλκοῦ χιλίας τετρα",
+      "align": 0
     },
     {
       "type": "line",
       "n": "5",
       "atf": "κοσίας ἑβδομήκοντα πέντε",
-      "translit": "κοσίας ἑβδομήκοντα πέντε"
+      "translit": "κοσίας ἑβδομήκοντα πέντε",
+      "align": 0
     },
     {
       "type": "line",
       "n": "6",
       "atf": "γίνονται Αυοε. Ἡρακλείδης τραπεζίτης.",
-      "translit": "γίνονται Αυοε. Ἡρακλείδης τραπεζίτης."
+      "translit": "γίνονται Αυοε. Ἡρακλείδης τραπεζίτης.",
+      "align": 0
     },
     {
       "type": "line",
       "n": "7",
       "atf": "…",
-      "translit": "…"
+      "translit": "…",
+      "align": 1
     }
   ],
   "content_lines": 7,
@@ -104,6 +111,39 @@
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     }
   ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 34, Epeiph 6, has paid to the bank in Hermonthis, on which Heraclides is the third pigeon of Pathyritus, Zmin... and Senthis, one thousand four hundred and seventy five bronze drachmas, that is 1475 drachmas.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Heraclides, banker.",
+      "lines": [
+        7
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 3.5,
+    "lines_aligned": 7,
+    "line_count": 7
+  },
   "english": "Year 34, Epeiph 6, has paid to the bank in Hermonthis, on which Heraclides is the third pigeon of Pathyritus, Zmin... and Senthis, one thousand four hundred and seventy five bronze drachmas, that is 1475 drachmas. Heraclides, banker.",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",

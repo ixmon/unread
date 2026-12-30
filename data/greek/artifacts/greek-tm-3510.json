@@ -234,7 +234,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -247,40 +247,90 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "To the collector of foreign taxes at Memphis."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "The copy of the written contract is attached. Let it, therefore, be executed as aforesaid. Date."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006",
                 "l0007",
                 "l0008",
-                "l0009",
+                "l0009"
+              ],
+              "text": "The agents of the royal revenue of the Memphite nome, Alexander, son of Alexander, Philometorius, Heraclides, son of Heraclides, Thesmophorius, Sogenes, son of Sogenes, Coineus, who are the judges of the royal, revenue, and private causes, having received a petition from Chonophis, son of Petesius, and from the person summoned, Psintaeus, who did not appear, Chonophis has given a receipt and has declared that he has lent to the person liable to account, according to a written contract, the sum of 200 silver drachmae, as aforesaid,"
+            },
+            {
+              "refs": [
                 "l0010",
                 "l0011",
                 "l0012",
                 "l0013",
                 "l0014",
-                "l0015",
+                "l0015"
+              ],
+              "text": "and the wife of Psintaeus, Thaues, and their son Zmanreus, that the existing things be submitted to the just terms of the contract, and for this reason he has asked that he be allowed to pay the aforesaid 400 drachmas of silver and 4 years, the total of 2700 artabae of wheat, at the rate of 2 drachmas of silver per artaba, and all the 1280 drachmas of silver, and 5 talents of bronze for damages and expenses, and if he does not appear before the tribunal, that a letter be sent to the collector of foreign taxes to collect the money from him."
+            },
+            {
+              "refs": [
                 "l0016",
                 "l0017",
                 "l0018",
-                "l0019",
+                "l0019"
+              ],
+              "text": "The summons for the hearing was brought to Psintaeus, in order that he might receive the copy of the petition in person, by the assistant from the tribunal."
+            },
+            {
+              "refs": [
                 "l0020",
                 "l0021",
-                "l0022",
-                "l0023",
+                "l0022"
+              ],
+              "text": "The petitioners, however, having not obeyed him, even though he had listened to them on several occasions, including the 2nd of the present month, he summoned them again, and ordered them to appear before the tribunal on the present day, or else the petition would be granted to Chonophis."
+            },
+            {
+              "refs": [
+                "l0023"
+              ],
+              "text": "We followed the aforesaid procedure and, thinking that the appropriate administration of the present case was good, we decided to grant the petition of the petitioner."
+            },
+            {
+              "refs": [
                 "l0024",
-                "l0025",
-                "l0026",
-                "l0027",
+                "l0025"
+              ],
+              "text": "To the aforesaid collector of taxes, it is necessary that he should collect the taxes on the aforesaid capital and the surplus."
+            },
+            {
+              "refs": [
+                "l0026"
+              ],
+              "text": "Artemidorus. (Addressed) Through the introduction of Artemidorus."
+            },
+            {
+              "refs": [
+                "l0027"
+              ],
+              "text": "(Signed) Read."
+            },
+            {
+              "refs": [
                 "l0028"
               ],
-              "text": "To the collector of foreign taxes at Memphis. The copy of the written contract is attached. Let it, therefore, be executed as aforesaid. Date. The agents of the royal revenue of the Memphite nome, Alexander, son of Alexander, Philometorius, Heraclides, son of Heraclides, Thesmophorius, Sogenes, son of Sogenes, Coineus, who are the judges of the royal, revenue, and private causes, having received a petition from Chonophis, son of Petesius, and from the person summoned, Psintaeus, who did not appear, Chonophis has given a receipt and has declared that he has lent to the person liable to account, according to a written contract, the sum of 200 silver drachmae, as aforesaid,"
+              "text": "To the collector of taxes at Memphis."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 4,
             "total": 4
           }
         }
@@ -299,7 +349,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "2a83e1b2396975f56dc9b455293544b8cb7ca4d1bab5f8218bba58fbed73d673",
+      "sha256": "4f148969e75b89f865693dd8eb8017b99bcd67deda0ee715e65bc7163ff8a126",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

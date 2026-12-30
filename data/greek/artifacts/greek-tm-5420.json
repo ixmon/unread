@@ -519,7 +519,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -532,29 +532,69 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "... Year 3, 1 1/2 1/8 1/16 1/32 oluyras, Year 4, 15 oluyras, for purification 1 1/2 1/8 1/16 1/32, for scouring 1 1/2, total for purification and scouring 1 1/6, total 16 1/6 ..."
+            },
+            {
+              "refs": [
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "Petobastis 2, for purification 1 1/2, total 2 1/2 ... Phom...tos 2, for purification 1 1/2, for scouring 1 1/2, total 6, total 2 6 ..."
+            },
+            {
+              "refs": [
                 "l0004",
-                "l0005",
+                "l0005"
+              ],
+              "text": "Harpaesis, son of Tesenouphis, Year 4, 1 1/2,"
+            },
+            {
+              "refs": [
                 "l0006",
                 "l0007",
                 "l0008",
-                "l0009",
-                "l0010",
+                "l0009"
+              ],
+              "text": "with the 5th year’s wheat 14, 32 oluyras, for purification 1 1/3 wheat, 1 1/4 1/8 1/16 oluyras, for scouring 1/2 wheat, 6 oluyras, total 2 wheat, 1 1/4 1/8 1/16 1/32 oluyras, total 26 wheat, 32 1/4 1/8 1/16 1/32 oluyras"
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "and for the forest of the Philadelphians"
+            },
+            {
+              "refs": [
                 "l0011",
                 "l0012",
                 "l0013",
-                "l0014",
+                "l0014"
+              ],
+              "text": "Pasis 1 1/2 seed of wheat, for rent 5 1/2 1/3 wheat, for purification 6, for scouring 1 1/2, total 4, total 6 1/2 ..."
+            },
+            {
+              "refs": [
                 "l0015",
                 "l0016",
                 "l0017",
                 "l0018",
                 "l0019",
-                "l0020",
+                "l0020"
+              ],
+              "text": "Eirenaios son of Ptolemaios ..."
+            },
+            {
+              "refs": [
                 "l0021",
                 "l0022",
-                "l0023",
+                "l0023"
+              ],
+              "text": "Haryotes son of Theos ..."
+            },
+            {
+              "refs": [
                 "l0024",
                 "l0025",
                 "l0026",
@@ -565,7 +605,12 @@
                 "l0031",
                 "l0032",
                 "l0033",
-                "l0034",
+                "l0034"
+              ],
+              "text": "Apollonius son of Hermocles ... for the loan of ... for the dues of ..."
+            },
+            {
+              "refs": [
                 "l0035",
                 "l0036",
                 "l0037",
@@ -582,9 +627,19 @@
                 "l0048",
                 "l0049",
                 "l0050",
-                "l0051",
+                "l0051"
+              ],
+              "text": "And for Pharbaiton of the … Ast[is, son of Phnebseus, of the …] in the 4th year Marres … Taos … of the … of"
+            },
+            {
+              "refs": [
                 "l0052",
-                "l0053",
+                "l0053"
+              ],
+              "text": "And for the past 4 years 4 1/2, 15 oluyras, 3rd year 6 1/4 artabas of wheat, 1 oluyra, 2nd year 12 1/2 1/3 artabas of wheat, 13 1/2 1/4 oluyras, 25th year 12 1/2 artabas of wheat, total 36 1/3 artabas of wheat, 30 oluyras."
+            },
+            {
+              "refs": [
                 "l0054",
                 "l0055",
                 "l0056",
@@ -593,36 +648,76 @@
                 "l0059",
                 "l0060",
                 "l0061",
-                "l0062",
+                "l0062"
+              ],
+              "text": "For purification 1/2 1/4 artaba of wheat 1 1/2 1/4 oluyras, for beating 3 artabas of wheat 6 oluyras, total for purification and beating 1 artaba of wheat 1 1/2 1/3 1/12 oluyras, and with the unharvested 37 1/3 artabas of wheat, 31 1/2 1/3 1/12 oluyras, and with the for the 5th year 74 artabas of wheat, 32 oluyras, for purification 1 1/3 artaba of wheat 1 1/2 1/4 oluyras, for beating 2 artabas of wheat 6 oluyras, total 76 artabas of wheat 33 1/2 1/3 1/12 oluyras."
+            },
+            {
+              "refs": [
                 "l0063",
                 "l0064",
-                "l0065",
-                "l0066",
+                "l0065"
+              ],
+              "text": "And for the forest of the area of Philadelphia: Loan from the past"
+            },
+            {
+              "refs": [
+                "l0066"
+              ],
+              "text": "for the private sirs 5 1/2 artabas of wheat"
+            },
+            {
+              "refs": [
                 "l0067",
-                "l0068",
+                "l0068"
+              ],
+              "text": "In the 14th year 6, in the 25th year 2 1/2, total 22 1/2 of wheat, 3 of purification, 6 of scything, total 1/2, total 23 1/2."
+            },
+            {
+              "refs": [
                 "l0069",
                 "l0070",
-                "l0071",
-                "l0072",
+                "l0071"
+              ],
+              "text": "And with the seed of the 5th year 5 1/4 of wheat, 1000 of barley, loan of 46 1/2 of barley, 120 of wheat for hire, 2 1/4 of purification, 1 1/2 of scything, total 3 1/4, total 123 1/4."
+            },
+            {
+              "refs": [
+                "l0072"
+              ],
+              "text": "And for Pharbaiton..."
+            },
+            {
+              "refs": [
                 "l0073",
-                "l0074",
+                "l0074"
+              ],
+              "text": "And for Kerkeesis..."
+            },
+            {
+              "refs": [
                 "l0075",
                 "l0076",
                 "l0077",
                 "l0078",
                 "l0079",
                 "l0080",
-                "l0081",
+                "l0081"
+              ],
+              "text": "Phanesis, son of Phnebseus, 1 1/2 of wheat, Sarapion, son of Theodoros, 2 of barley, Petethymis, son of Theos, 8 1/2 1/12 of wheat for hire, 6 of purification, 1 1/2 of scything, total 4, total 8 1/2 1/12, Psenpanoupis, son of Petesouchus, 8 1/2 of wheat, 6 of purification, 1 1/2 of scything, total 4, total 8 1/2 1/4, Onnophris, son of Pasos and Cephalon, 1/2 of wheat,"
+            },
+            {
+              "refs": [
                 "l0082",
                 "l0083",
                 "l0084",
                 "l0085"
               ],
-              "text": "In the 14th year 6, in the 25th year 2 1/2, total 22 1/2 of wheat, 3 of purification, 6 of scything, total 1/2, total 23 1/2. And with the seed of the 5th year 5 1/4 of wheat, 1000 of barley, loan of 46 1/2 of barley, 120 of wheat for hire, 2 1/4 of purification, 1 1/2 of scything, total 3 1/4, total 123 1/4. And for Pharbaiton... And for Kerkeesis... Phanesis, son of Phnebseus, 1 1/2 of wheat, Sarapion, son of Theodoros, 2 of barley, Petethymis, son of Theos, 8 1/2 1/12 of wheat for hire, 6 of purification, 1 1/2 of scything, total 4, total 8 1/2 1/12, Psenpanoupis, son of Petesouchus, 8 1/2 of wheat, 6 of purification, 1 1/2 of scything, total 4, total 8 1/2 1/4, Onnophris, son of Pasos and Cephalon, 1/2 of wheat,"
+              "text": "Peteesis, son of Anempis, ½ ¼ artabas of wheat; Petethymis, son of Teos, 1 artaba of wheat; Pnepheros, son of ..., ½ artaba of wheat;"
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 6,
             "total": 6
           }
         }
@@ -641,7 +736,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "0b218824f47e289a88ce843e773c73f9354532cd685d3de27d56d7cf48d5f183",
+      "sha256": "c3052c6d8b9a2a277fb2dd83b886732f0d88129907e83c344aac169b1a79e0f3",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

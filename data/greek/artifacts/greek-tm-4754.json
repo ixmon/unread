@@ -182,23 +182,63 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
+                "l0001"
+              ],
+              "text": "Year 16."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "To Pammene, 1 keramion."
+            },
+            {
+              "refs": [
                 "l0003",
-                "l0004",
-                "l0005",
+                "l0004"
+              ],
+              "text": "Ptolemaios, son of a freedman, through his brother, 5 keramia."
+            },
+            {
+              "refs": [
+                "l0005"
+              ],
+              "text": "The scordytês, 1 keramion."
+            },
+            {
+              "refs": [
                 "l0006",
                 "l0007",
-                "l0008",
+                "l0008"
+              ],
+              "text": "I have received from Stotoetis, 1 keramion."
+            },
+            {
+              "refs": [
                 "l0009",
-                "l0010",
+                "l0010"
+              ],
+              "text": "Pet ... Horpaas, 1 keramion."
+            },
+            {
+              "refs": [
                 "l0011",
                 "l0012",
-                "l0013",
-                "l0014",
+                "l0013"
+              ],
+              "text": "Petosiris, the assistant, 1 keramion."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "... keramia. Marres, keramia."
+            },
+            {
+              "refs": [
                 "l0015"
               ],
-              "text": "Year 16. To Pammene, 1 keramion. Ptolemaios, son of a freedman, through his brother, 5 keramia. The scordytês, 1 keramion. I have received from Stotoetis, 1 keramion. Pet ... Horpaas, 1 keramion. Petosiris, the assistant, 1 keramion. ... keramia. Marres, keramia. Teuth, 1 keramion."
+              "text": "Teuth, 1 keramion."
             }
           ],
           "coverage": {

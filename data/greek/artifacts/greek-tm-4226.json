@@ -134,11 +134,16 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "Herakleides, son of Epi[odoros] to Protarchos, son of Herakleides, banker, greetings."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005"
               ],
-              "text": "Herakleides, son of Epi[odoros] to Protarchos, son of Herakleides, banker, greetings. Charge [---] in bronze 3600 drachmas, that is, 3600 drachmas. Year [---]."
+              "text": "Charge [---] in bronze 3600 drachmas, that is, 3600 drachmas. Year [---]."
             }
           ],
           "coverage": {

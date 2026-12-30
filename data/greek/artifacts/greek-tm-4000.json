@@ -174,7 +174,7 @@
           "model_alias": "Unread Atlas Greek LoRA v1",
           "generated": "2026-12-29",
           "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
-          "status": "partial",
+          "status": "complete",
           "rights": {
             "license": "CC-BY-3.0",
             "use": [
@@ -189,26 +189,66 @@
               "refs": [
                 "l0001",
                 "l0002",
-                "l0003",
+                "l0003"
+              ],
+              "text": "... of Arsinoe, daughter of Sosibius, in the month of Peritius at Tholthis in the Oxyrhynchite nome."
+            },
+            {
+              "refs": [
                 "l0004",
                 "l0005",
-                "l0006",
-                "l0007",
-                "l0008",
+                "l0006"
+              ],
+              "text": "The lessee, Theochrestus son of Thrax, son of Philoxenus, a private person, has leased to Simia daughter of Demetrius, Athenian of the epigone, for one year for sowing and harvest, one of the crops of the ninth year, the produce of which is to be reckoned for the tenth year, the residue of the ... of the whole, which are five arourae or whatever they may amount to by measurement, with seed free from risk of loss, at the rate of seven and a half artabae of wheat per aroura."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "Let Theochrestus give seed for each aroura at the rate of one artaba of wheat for the purpose."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "The rents agreed upon shall be paid ..."
+            },
+            {
+              "refs": [
                 "l0009",
                 "l0010",
-                "l0011",
+                "l0011"
+              ],
+              "text": "Let Simias give to Theochrestus, when the remaining grain of the village has been measured for the royal granary of the tenth year, the grain, pure and unadulterated, which has grown in the land, by the royal measure, in accordance with the just measure, and bring it to the royal granary in Tholthis, by his own unaided labour."
+            },
+            {
+              "refs": [
                 "l0012",
-                "l0013",
-                "l0014",
-                "l0015",
+                "l0013"
+              ],
+              "text": "If ... then ... each ... of the wheat ... and the deed shall be made to Theochrestus by Simias acting according to the diagram."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "Let Theochrestus have the right to the crops until he has received his own. Let Theochrestus guarantee to Simias the land and the crops which have been sown in it, according to the terms of the lease."
+            },
+            {
+              "refs": [
+                "l0015"
+              ],
+              "text": "If he does not guarantee according to the terms written, let Theochrestus pay to Simias ..."
+            },
+            {
+              "refs": [
                 "l0016"
               ],
               "text": "The present contract shall be binding wherever it is produced."
             }
           ],
           "coverage": {
-            "translated": 1,
+            "translated": 3,
             "total": 3
           }
         }
@@ -227,7 +267,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "323f80276ba093a8e1488d78bdba8dcc7944f5e5ae6ec7023f7af370dbc543ae",
+      "sha256": "aff0aaa08042c2e3aeda5f03cf2e2f7660538b00fb7f203cc3ea655dacb529c5",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

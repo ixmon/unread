@@ -142,15 +142,25 @@
           "lines": [
             {
               "refs": [
-                "l0001",
+                "l0001"
+              ],
+              "text": "Year 24, Pauni 15."
+            },
+            {
+              "refs": [
                 "l0002",
                 "l0003",
-                "l0004",
+                "l0004"
+              ],
+              "text": "Ps[egchon]sis, son of Pab[ys], has paid for the granary in Diospolis Magna for the toparchy of year 24 twenty eight sixths of wheat, that is 28 1/6 of wheat."
+            },
+            {
+              "refs": [
                 "l0005",
                 "l0006",
                 "l0007"
               ],
-              "text": "Year 24, Pauni 15. Ps[egchon]sis, son of Pab[ys], has paid for the granary in Diospolis Magna for the toparchy of year 24 twenty eight sixths of wheat, that is 28 1/6 of wheat. I, Ambr[yon, son of T– – –], have had measured to me twenty eight sixths of wheat, that is 28 1/6 of wheat."
+              "text": "I, Ambr[yon, son of T– – –], have had measured to me twenty eight sixths of wheat, that is 28 1/6 of wheat."
             }
           ],
           "coverage": {
