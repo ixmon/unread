@@ -1733,6 +1733,7 @@ function renderReader() {
   syncReaderChrome(text);
   if (!aligned) renderAtfCol(text);
   renderCuneiformCol(text);
+  if (greekOpen) alignGreekParallel();
   if (panels.meta) {
     renderMetaCol(text);
     maybeFetchCdliMeta(text);
@@ -2041,6 +2042,7 @@ function renderEnglishCol(text) {
   if (isGreekText(text) && window.UnreadGreekCorpus && (text.english_segments || text.english || text.machine_chunks)) {
     body.innerHTML = UnreadGreekCorpus.englishHtml(text, escapeHtml) || `<div class="english-prose"><p class="en-text"></p></div>`;
     bindLineHover(body);
+    alignGreekParallel();
     return;
   }
 
@@ -2390,8 +2392,17 @@ async function renderCuneiformCol(text) {
   const body = $("#cuneiform-body");
   const lines = (text.lines || []).filter((l) => l.type === "line");
   if (isGreekText(text)) {
-    body.innerHTML = `<div class="cuneiform-lines greek-text">${lines.map((l, i) => `<div class="line-row" data-i="${i}" data-g="${escapeAttr(l.align ?? "")}"><span class="ln">${escapeHtml(l.n)}</span><span class="cunei">${sourceLineHtml(text, l.atf || l.translit || "")}</span></div>`).join("")}</div>`;
+    const groups = [];
+    lines.forEach((l, i) => {
+      const g = l.align == null ? "" : String(l.align);
+      const row = `<div class="line-row" data-i="${i}" data-g="${escapeAttr(g)}"><span class="ln">${escapeHtml(l.n)}</span><span class="cunei">${sourceLineHtml(text, l.atf || l.translit || "")}</span></div>`;
+      const last = groups[groups.length - 1];
+      if (last && last.g === g) last.rows.push(row);
+      else groups.push({ g, rows: [row] });
+    });
+    body.innerHTML = `<div class="cuneiform-lines greek-text greek-parallel">${groups.map((grp) => `<div class="greek-gr-group" data-g="${escapeAttr(grp.g)}">${grp.rows.join("")}</div>`).join("")}</div>`;
     bindLineHover(body);
+    alignGreekParallel();
     return;
   }
   FontMap.ensure(state.font);
@@ -2448,7 +2459,12 @@ function bindLineHover(container) {
       else if (el.dataset.s != null) highlightLine(+el.dataset.s, +el.dataset.e);
       else highlightLine(el.dataset.i);
     });
-    el.addEventListener("mouseleave", () => highlightLine(null));
+    el.addEventListener("mouseleave", () => {
+      if (!window.matchMedia("(hover: none)").matches) highlightLine(null);
+    });
+    el.addEventListener("click", () => {
+      if (el.dataset.g != null && el.dataset.g !== "") highlightGroup(el.dataset.g);
+    });
   });
   // ATF note markers: tap toggles the CSS tip (hover/focus already covered)
   container.querySelectorAll(".atf-note-mark").forEach((btn) => {
@@ -2467,6 +2483,47 @@ function bindLineHover(container) {
  * Highlight row i (or rows i..e) in every column. Passage cells (ORACC paragraphs spanning rows s..e) light up
  * whenever any row they cover is hovered, and hovering a passage lights every row it covers.
  */
+let greekScrollLock = false;
+function alignGreekParallel() {
+  const text = state.currentText;
+  const en = $("#english-body");
+  const gr = $("#cuneiform-body");
+  if (!text || !isGreekText(text) || !en || !gr) return;
+  const enSegs = [...en.querySelectorAll(".greek-en-seg")];
+  const grGroups = [...gr.querySelectorAll(".greek-gr-group")];
+  enSegs.forEach((el) => { el.style.minHeight = ""; });
+  grGroups.forEach((el) => { el.style.minHeight = ""; });
+  const paired = !NARROW_Q.matches
+    && $("#col-english")?.style.display !== "none"
+    && $("#col-cuneiform")?.style.display !== "none"
+    && enSegs.length
+    && grGroups.length;
+  if (paired) {
+    const byAlign = new Map(grGroups.map((el) => [el.dataset.g, el]));
+    enSegs.forEach((seg) => {
+      const group = byAlign.get(seg.dataset.g);
+      if (!group) return;
+      const h = Math.max(seg.getBoundingClientRect().height, group.getBoundingClientRect().height);
+      seg.style.minHeight = `${Math.ceil(h)}px`;
+      group.style.minHeight = `${Math.ceil(h)}px`;
+    });
+  }
+  if (!en.dataset.greekScroll) {
+    en.dataset.greekScroll = "1";
+    gr.dataset.greekScroll = "1";
+    const sync = (from, to) => {
+      if (greekScrollLock || NARROW_Q.matches || !isGreekText(state.currentText)) return;
+      greekScrollLock = true;
+      to.scrollTop = from.scrollTop;
+      greekScrollLock = false;
+    };
+    en.addEventListener("scroll", () => sync(en, gr));
+    gr.addEventListener("scroll", () => sync(gr, en));
+  }
+}
+if (document.fonts?.ready) document.fonts.ready.then(() => alignGreekParallel());
+window.addEventListener("resize", () => alignGreekParallel());
+
 function highlightGroup(g) {
   $$(".line-row.hl, .line-en.hl, .lg-cell.hl, .greek-en-seg.hl").forEach((el) => el.classList.remove("hl"));
   if (g == null || g === "") return;

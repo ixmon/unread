@@ -63,9 +63,9 @@
     if (segments.length) {
       const body = segments
         .filter((seg) => seg && seg.text)
-        .map((seg) => `<span class="greek-en-seg" data-g="${escapeHtml(String(seg.align))}">${escapeHtml(seg.text)}</span>`)
-        .join(" ");
-      return `<div class="english-prose greek-text"><p class="en-text greek-aligned">${body}</p></div>`;
+        .map((seg) => `<div class="greek-en-seg" data-g="${escapeHtml(String(seg.align))}"><span class="greek-en-text">${escapeHtml(seg.text)}</span></div>`)
+        .join("");
+      return `<div class="english-prose greek-text greek-parallel">${body}</div>`;
     }
     const plain = String((text && text.english) || "").trim();
     if (!plain) return "";
