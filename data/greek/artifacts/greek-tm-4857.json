@@ -1,0 +1,235 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4857",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4857",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1776",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1776",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1776",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4857",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1776",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1776. TM 4857: https://papyri.info/hgv/4857",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4857",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…αι\n…… διοικητῆι\n…ε μοι παρὰ σοῦ χρηματισμός\n…\n……… παραγγεῖλαι Ἀπολλωνίαι\n…\nκαὶ Κλειτοδώρωι καὶ Κάλλιδι ἀπαντᾶν ἐπὶ τὸ\nἐπακολουθοῦν σοι κριτήριον,\nΤρύφωνος δὲ τῶν ἀπὸ τοῦ χρηματισμοῦ\nὑπηρετῶν ἀνενηνοχότος\nσυνεστάσθαι τὰς β παραγγελίας\nτῆι μὲν Ἀπολλωνίαι ἀπʼ οἰκίας\nτοῖς δὲ περὶ τὸν Κλειτόδωρον\nἐνωπίοις καλῶς ἔχειν ὑπέλαβον\n…",
+        "sha256": "5f78e06a0dc112950547f19ecd51c6f7ffa92435cffaac8681a603c8467f8736",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1776. TM 4857: https://papyri.info/hgv/4857",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…αι",
+          "atf": "…αι"
+        },
+        {
+          "id": "l0002",
+          "translit": "…… διοικητῆι",
+          "atf": "…… διοικητῆι"
+        },
+        {
+          "id": "l0003",
+          "translit": "…ε μοι παρὰ σοῦ χρηματισμός",
+          "atf": "…ε μοι παρὰ σοῦ χρηματισμός"
+        },
+        {
+          "id": "l0004",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0005",
+          "translit": "……… παραγγεῖλαι Ἀπολλωνίαι",
+          "atf": "……… παραγγεῖλαι Ἀπολλωνίαι"
+        },
+        {
+          "id": "l0006",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0007",
+          "translit": "καὶ Κλειτοδώρωι καὶ Κάλλιδι ἀπαντᾶν ἐπὶ τὸ",
+          "atf": "καὶ Κλειτοδώρωι καὶ Κάλλιδι ἀπαντᾶν ἐπὶ τὸ"
+        },
+        {
+          "id": "l0008",
+          "translit": "ἐπακολουθοῦν σοι κριτήριον,",
+          "atf": "ἐπακολουθοῦν σοι κριτήριον,"
+        },
+        {
+          "id": "l0009",
+          "translit": "Τρύφωνος δὲ τῶν ἀπὸ τοῦ χρηματισμοῦ",
+          "atf": "Τρύφωνος δὲ τῶν ἀπὸ τοῦ χρηματισμοῦ"
+        },
+        {
+          "id": "l0010",
+          "translit": "ὑπηρετῶν ἀνενηνοχότος",
+          "atf": "ὑπηρετῶν ἀνενηνοχότος"
+        },
+        {
+          "id": "l0011",
+          "translit": "συνεστάσθαι τὰς β παραγγελίας",
+          "atf": "συνεστάσθαι τὰς β παραγγελίας"
+        },
+        {
+          "id": "l0012",
+          "translit": "τῆι μὲν Ἀπολλωνίαι ἀπʼ οἰκίας",
+          "atf": "τῆι μὲν Ἀπολλωνίαι ἀπʼ οἰκίας"
+        },
+        {
+          "id": "l0013",
+          "translit": "τοῖς δὲ περὶ τὸν Κλειτόδωρον",
+          "atf": "τοῖς δὲ περὶ τὸν Κλειτόδωρον"
+        },
+        {
+          "id": "l0014",
+          "translit": "ἐνωπίοις καλῶς ἔχειν ὑπέλαβον",
+          "atf": "ἐνωπίοις καλῶς ἔχειν ὑπέλαβον"
+        },
+        {
+          "id": "l0015",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1776. TM 4857: https://papyri.info/hgv/4857",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1776. TM 4857: https://papyri.info/hgv/4857",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015"
+              ],
+              "text": "... to the dioiketes ... to me from you the money order ... to be sent to Apollonia ... and to Kleitodor and Kallis to meet at the following criterion for you, and Tryphon, the agent of the money order, to be present, I have assumed that the 2nd and 3rd orders will be well received by Apollonia from the house and by those around Kleitodor in person."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "5f78e06a0dc112950547f19ecd51c6f7ffa92435cffaac8681a603c8467f8736",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "2a66c10cf3ee7b384e630f7f05e312cbe4d81fb17def811152c7fc80da6ff169",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4857",
+      "url": "https://papyri.info/hgv/4857"
+    }
+  ]
+}

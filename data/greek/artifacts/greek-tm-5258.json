@@ -1,0 +1,380 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5258",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5258",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.oxy;14;1644",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.oxy.14.1644",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0181;14;1644",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5258",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Oxy. 14 1644",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.oxy;14;1644. TM 5258: https://papyri.info/hgv/5258",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5258",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεύοντος Πτολεμαίου θεοῦ Νέου Διονύσου Φιλοπάτορος Φιλαδέλφου\nἔτους ἐννεακαιδεκάτου, τὰ δʼ ἄλλα τῶν κοινῶν ὡς ἐν Ἀλεξανδρείᾳ\nγράφεται, μηνὸς Περιτίου καὶ Χοίαχ ἐν Ὀξυρύγχων πόλει\nτῆς Θηβαΐδος. ὁμολογοῦσιν Πασίων καὶ Πτολεμαῖος καὶ\nἈπολλώνιος, οἱ τρεῖς Διονυσίου Μακεδόνες τῶν ἐν τοῖς κατοίκοις\nἱππεῦσιν, τῶι τῆς γενομένης αὐτῶν ἀδελφῆς Βερενίκης\nτετελευτηκυίας υἱῶι Μοσχίωνι …………ος Μακε\nδόνι τῶν κατοίκων ἱππέων, πάντες ἀγυιᾶς Κλεοπάτρας\nἈφροδίτης, μηθὲν ἐγκαλεῖν αὐτοὺς μηδʼ ἄλλον ὑπὲρ αὐτῶν\nμηδʼ ἐγκαλέσειν μηδʼ ἐπελεύσεσθαι τῶι Μοσχίωνι μηδὲ τοῖς\nπαρʼ αὐτοῦ περὶ οὗ ἔθετο ὁ Μοσχίων τῆι τῶν ὁμολογούντων\nμητρὶ αὐτοῦ δὲ Μοσχίωνος κατὰ μητέρα μάμμηι Ἀρσινόηι\nΠτολεμαίου καὶ ταύτης μετηλλαχυίας τὸν βίον\nδανείου ἐντόκου ἀργυρικοῦ κεφαλαίου ἄλλως χρηματί\nσθέντος κατὰ συγγραφὴν διὰ τοῦ ἐν τῆι προειρημένηι πόλει\nμνημονείου ἐν τοῖς ἔμπροσθεν χρόνοις, μηδὲ περὶ ἄλλου\nμηδενὸς ἁπλῶς τῶν κατὰ τὴν δηλουμένην τοῦ δανείου\nσυγγραφήν, ἕνεκα τοῦ τὸν Μοσχίωνα διά τινας αἰτίας τὸν\nκαινοχωρισμὸν τῆς προειρημένης ἀργυρικῆς συναλλάξεως\nεἰς τὴν Ἀρσινόην ἐν πίστει διὰ τὴν προγεγραμμένην\nἰδιότητα πεποιῆσθαι. ἐὰν δέ τις ἡμῶν παρὰ τὰ προγε\nγραμμένα παρασυγγραφῇ ἢ ἐπέλθῃ τῶι Μοσχίωνι, χωρὶς\nτοῦ τὴν ἔφοδον ἄκυρον εἶναι καὶ προσαποτεισάτω\nὁ ἐπελθὼν ἢ ὁ ὑπὲρ αὐτοῦ ἐπελευσόμενος Μοσχίωνι\nἢ ὧι ἐὰν ἐπέλθῃ τῶν παρʼ αὐτοῦ ἐπίτιμον ἀργυρίου\nδραχμὰς πεντακοσίας καὶ εἰς τὸ βασιλικὸν τὰς ἴσας, καὶ μηθὲν\nἧττον. ἐπὶ δὲ πᾶσι τοῖς προγεγραμμένοις συν\nευδοκοῦσιν οἱ τῶν ὁμολογούντων μάρτυρες, τοῦ μὲν\nΠασίωνος Διονύσιος ……\n…λοδ…\n…τ……\n…\nἔτους ιθ Χοίαχ, ὁμολογία\nΠασίωνος καὶ τῶν ἀδελφῶν\nπρὸς Μοσχίωνα.",
+        "sha256": "88627ad810e5a0e5ce20b8a3f9e0e778dfb099317dff998fc2721f661cfad001",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.oxy;14;1644. TM 5258: https://papyri.info/hgv/5258",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεύοντος Πτολεμαίου θεοῦ Νέου Διονύσου Φιλοπάτορος Φιλαδέλφου",
+          "atf": "βασιλεύοντος Πτολεμαίου θεοῦ Νέου Διονύσου Φιλοπάτορος Φιλαδέλφου"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἔτους ἐννεακαιδεκάτου, τὰ δʼ ἄλλα τῶν κοινῶν ὡς ἐν Ἀλεξανδρείᾳ",
+          "atf": "ἔτους ἐννεακαιδεκάτου, τὰ δʼ ἄλλα τῶν κοινῶν ὡς ἐν Ἀλεξανδρείᾳ"
+        },
+        {
+          "id": "l0003",
+          "translit": "γράφεται, μηνὸς Περιτίου καὶ Χοίαχ ἐν Ὀξυρύγχων πόλει",
+          "atf": "γράφεται, μηνὸς Περιτίου καὶ Χοίαχ ἐν Ὀξυρύγχων πόλει"
+        },
+        {
+          "id": "l0004",
+          "translit": "τῆς Θηβαΐδος. ὁμολογοῦσιν Πασίων καὶ Πτολεμαῖος καὶ",
+          "atf": "τῆς Θηβαΐδος. ὁμολογοῦσιν Πασίων καὶ Πτολεμαῖος καὶ"
+        },
+        {
+          "id": "l0005",
+          "translit": "Ἀπολλώνιος, οἱ τρεῖς Διονυσίου Μακεδόνες τῶν ἐν τοῖς κατοίκοις",
+          "atf": "Ἀπολλώνιος, οἱ τρεῖς Διονυσίου Μακεδόνες τῶν ἐν τοῖς κατοίκοις"
+        },
+        {
+          "id": "l0006",
+          "translit": "ἱππεῦσιν, τῶι τῆς γενομένης αὐτῶν ἀδελφῆς Βερενίκης",
+          "atf": "ἱππεῦσιν, τῶι τῆς γενομένης αὐτῶν ἀδελφῆς Βερενίκης"
+        },
+        {
+          "id": "l0007",
+          "translit": "τετελευτηκυίας υἱῶι Μοσχίωνι …………ος Μακε",
+          "atf": "τετελευτηκυίας υἱῶι Μοσχίωνι …………ος Μακε"
+        },
+        {
+          "id": "l0008",
+          "translit": "δόνι τῶν κατοίκων ἱππέων, πάντες ἀγυιᾶς Κλεοπάτρας",
+          "atf": "δόνι τῶν κατοίκων ἱππέων, πάντες ἀγυιᾶς Κλεοπάτρας"
+        },
+        {
+          "id": "l0009",
+          "translit": "Ἀφροδίτης, μηθὲν ἐγκαλεῖν αὐτοὺς μηδʼ ἄλλον ὑπὲρ αὐτῶν",
+          "atf": "Ἀφροδίτης, μηθὲν ἐγκαλεῖν αὐτοὺς μηδʼ ἄλλον ὑπὲρ αὐτῶν"
+        },
+        {
+          "id": "l0010",
+          "translit": "μηδʼ ἐγκαλέσειν μηδʼ ἐπελεύσεσθαι τῶι Μοσχίωνι μηδὲ τοῖς",
+          "atf": "μηδʼ ἐγκαλέσειν μηδʼ ἐπελεύσεσθαι τῶι Μοσχίωνι μηδὲ τοῖς"
+        },
+        {
+          "id": "l0011",
+          "translit": "παρʼ αὐτοῦ περὶ οὗ ἔθετο ὁ Μοσχίων τῆι τῶν ὁμολογούντων",
+          "atf": "παρʼ αὐτοῦ περὶ οὗ ἔθετο ὁ Μοσχίων τῆι τῶν ὁμολογούντων"
+        },
+        {
+          "id": "l0012",
+          "translit": "μητρὶ αὐτοῦ δὲ Μοσχίωνος κατὰ μητέρα μάμμηι Ἀρσινόηι",
+          "atf": "μητρὶ αὐτοῦ δὲ Μοσχίωνος κατὰ μητέρα μάμμηι Ἀρσινόηι"
+        },
+        {
+          "id": "l0013",
+          "translit": "Πτολεμαίου καὶ ταύτης μετηλλαχυίας τὸν βίον",
+          "atf": "Πτολεμαίου καὶ ταύτης μετηλλαχυίας τὸν βίον"
+        },
+        {
+          "id": "l0014",
+          "translit": "δανείου ἐντόκου ἀργυρικοῦ κεφαλαίου ἄλλως χρηματί",
+          "atf": "δανείου ἐντόκου ἀργυρικοῦ κεφαλαίου ἄλλως χρηματί"
+        },
+        {
+          "id": "l0015",
+          "translit": "σθέντος κατὰ συγγραφὴν διὰ τοῦ ἐν τῆι προειρημένηι πόλει",
+          "atf": "σθέντος κατὰ συγγραφὴν διὰ τοῦ ἐν τῆι προειρημένηι πόλει"
+        },
+        {
+          "id": "l0016",
+          "translit": "μνημονείου ἐν τοῖς ἔμπροσθεν χρόνοις, μηδὲ περὶ ἄλλου",
+          "atf": "μνημονείου ἐν τοῖς ἔμπροσθεν χρόνοις, μηδὲ περὶ ἄλλου"
+        },
+        {
+          "id": "l0017",
+          "translit": "μηδενὸς ἁπλῶς τῶν κατὰ τὴν δηλουμένην τοῦ δανείου",
+          "atf": "μηδενὸς ἁπλῶς τῶν κατὰ τὴν δηλουμένην τοῦ δανείου"
+        },
+        {
+          "id": "l0018",
+          "translit": "συγγραφήν, ἕνεκα τοῦ τὸν Μοσχίωνα διά τινας αἰτίας τὸν",
+          "atf": "συγγραφήν, ἕνεκα τοῦ τὸν Μοσχίωνα διά τινας αἰτίας τὸν"
+        },
+        {
+          "id": "l0019",
+          "translit": "καινοχωρισμὸν τῆς προειρημένης ἀργυρικῆς συναλλάξεως",
+          "atf": "καινοχωρισμὸν τῆς προειρημένης ἀργυρικῆς συναλλάξεως"
+        },
+        {
+          "id": "l0020",
+          "translit": "εἰς τὴν Ἀρσινόην ἐν πίστει διὰ τὴν προγεγραμμένην",
+          "atf": "εἰς τὴν Ἀρσινόην ἐν πίστει διὰ τὴν προγεγραμμένην"
+        },
+        {
+          "id": "l0021",
+          "translit": "ἰδιότητα πεποιῆσθαι. ἐὰν δέ τις ἡμῶν παρὰ τὰ προγε",
+          "atf": "ἰδιότητα πεποιῆσθαι. ἐὰν δέ τις ἡμῶν παρὰ τὰ προγε"
+        },
+        {
+          "id": "l0022",
+          "translit": "γραμμένα παρασυγγραφῇ ἢ ἐπέλθῃ τῶι Μοσχίωνι, χωρὶς",
+          "atf": "γραμμένα παρασυγγραφῇ ἢ ἐπέλθῃ τῶι Μοσχίωνι, χωρὶς"
+        },
+        {
+          "id": "l0023",
+          "translit": "τοῦ τὴν ἔφοδον ἄκυρον εἶναι καὶ προσαποτεισάτω",
+          "atf": "τοῦ τὴν ἔφοδον ἄκυρον εἶναι καὶ προσαποτεισάτω"
+        },
+        {
+          "id": "l0024",
+          "translit": "ὁ ἐπελθὼν ἢ ὁ ὑπὲρ αὐτοῦ ἐπελευσόμενος Μοσχίωνι",
+          "atf": "ὁ ἐπελθὼν ἢ ὁ ὑπὲρ αὐτοῦ ἐπελευσόμενος Μοσχίωνι"
+        },
+        {
+          "id": "l0025",
+          "translit": "ἢ ὧι ἐὰν ἐπέλθῃ τῶν παρʼ αὐτοῦ ἐπίτιμον ἀργυρίου",
+          "atf": "ἢ ὧι ἐὰν ἐπέλθῃ τῶν παρʼ αὐτοῦ ἐπίτιμον ἀργυρίου"
+        },
+        {
+          "id": "l0026",
+          "translit": "δραχμὰς πεντακοσίας καὶ εἰς τὸ βασιλικὸν τὰς ἴσας, καὶ μηθὲν",
+          "atf": "δραχμὰς πεντακοσίας καὶ εἰς τὸ βασιλικὸν τὰς ἴσας, καὶ μηθὲν"
+        },
+        {
+          "id": "l0027",
+          "translit": "ἧττον. ἐπὶ δὲ πᾶσι τοῖς προγεγραμμένοις συν",
+          "atf": "ἧττον. ἐπὶ δὲ πᾶσι τοῖς προγεγραμμένοις συν"
+        },
+        {
+          "id": "l0028",
+          "translit": "ευδοκοῦσιν οἱ τῶν ὁμολογούντων μάρτυρες, τοῦ μὲν",
+          "atf": "ευδοκοῦσιν οἱ τῶν ὁμολογούντων μάρτυρες, τοῦ μὲν"
+        },
+        {
+          "id": "l0029",
+          "translit": "Πασίωνος Διονύσιος ……",
+          "atf": "Πασίωνος Διονύσιος ……"
+        },
+        {
+          "id": "l0030",
+          "translit": "…λοδ…",
+          "atf": "…λοδ…"
+        },
+        {
+          "id": "l0031",
+          "translit": "…τ……",
+          "atf": "…τ……"
+        },
+        {
+          "id": "l0032",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0033",
+          "translit": "ἔτους ιθ Χοίαχ, ὁμολογία",
+          "atf": "ἔτους ιθ Χοίαχ, ὁμολογία"
+        },
+        {
+          "id": "l0034",
+          "translit": "Πασίωνος καὶ τῶν ἀδελφῶν",
+          "atf": "Πασίωνος καὶ τῶν ἀδελφῶν"
+        },
+        {
+          "id": "l0035",
+          "translit": "πρὸς Μοσχίωνα.",
+          "atf": "πρὸς Μοσχίωνα."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.oxy;14;1644. TM 5258: https://papyri.info/hgv/5258",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.oxy;14;1644. TM 5258: https://papyri.info/hgv/5258",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005"
+              ],
+              "text": "In the reign of Ptolemaios, son of god Neos Dionysos Philopator Philadelphos, in the nineteenth year, and in all other matters as is written in Alexandria, in the month of Peritiou and Choiach in the city of Oxyrhyncha in the Thebaid."
+            },
+            {
+              "refs": [
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011"
+              ],
+              "text": "Pasion and Ptolemaios and Apollonios, the three Dionysii Macedones of the cavalry of the katoikoi, acknowledge to Moschion, son of …, a Macedonian of the cavalry of the katoikoi, all the children of the street of Cleopatra Aphrodite, that they will not accuse them or anyone else on their behalf, nor will they accuse or attack Moschion or his associates about the matter which Moschion has brought before the acknowledging parties."
+            },
+            {
+              "refs": [
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020"
+              ],
+              "text": "and that Moschion, according to his mother Mamme, daughter of Arsinoe, daughter of Ptolemaios, and her husband, has died, and that the loan with interest in silver, otherwise contracted, according to a contract, through the aforementioned mnemonikon in the aforesaid city, in the aforesaid times, and that no other thing whatsoever is concerned in the aforesaid contract of the loan, because Moschion, for some reason, has made the new division of the aforesaid silver exchange to Arsinoe, in accordance with the aforesaid property."
+            },
+            {
+              "refs": [
+                "l0021",
+                "l0022",
+                "l0023"
+              ],
+              "text": "If any one of us, contrary to the aforesaid, shall make a contract or shall come to Moschion, let him pay in addition to the invalidity of the coming,"
+            },
+            {
+              "refs": [
+                "l0024",
+                "l0025",
+                "l0026",
+                "l0027",
+                "l0028",
+                "l0029",
+                "l0030"
+              ],
+              "text": "The party who has come forward or who will come forward on his behalf shall pay to Moschion or to any one who comes forward on his behalf a penalty of five hundred silver drachmae and the same amount to the royal treasury, and nothing less."
+            },
+            {
+              "refs": [
+                "l0031",
+                "l0032",
+                "l0033",
+                "l0034",
+                "l0035"
+              ],
+              "text": "The witnesses of the parties concerned agree to all the foregoing."
+            }
+          ],
+          "coverage": {
+            "translated": 3,
+            "total": 3
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "88627ad810e5a0e5ce20b8a3f9e0e778dfb099317dff998fc2721f661cfad001",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "9d843049b26d2f7e88c3fc86b240db9bff52608f1e97988e60f35e79dc3a6d0b",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5258",
+      "url": "https://papyri.info/hgv/5258"
+    }
+  ]
+}

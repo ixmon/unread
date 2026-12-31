@@ -1,0 +1,402 @@
+{
+  "id": "tm:3709",
+  "file": "tm-3709",
+  "designation": "P.Tebt. 1 73",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3709",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3709",
+    "ddb-hybrid": "p.tebt;1;73",
+    "ddb-filename": "p.tebt.1.73",
+    "ddb-perseus": "0206;1;73",
+    "hgv": "3709",
+    "publication": "P.Tebt. 1 73",
+    "idp_file": "DDbDP/3/3709.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;73. TM 3709: https://papyri.info/hgv/3709",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;73. TM 3709: https://papyri.info/hgv/3709",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;73. TM 3709: https://papyri.info/hgv/3709",
+  "papyri_url": "https://papyri.info/ddbdp/p.tebt;1;73",
+  "tm_url": "https://papyri.info/hgv/3709",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.tebt;1;73",
+    "tm": "https://papyri.info/hgv/3709",
+    "trismegistos": "https://www.trismegistos.org/text/3709"
+  },
+  "greek": "παρὰ Μεγχείους κωμογραμματέως Κερκεοσίρεως. ἐν τῶι … ἔτει\nἐπιδέδωκα διὰ τῶν προσαγγελμάτων προσ\nαγγέλλωι κατὰ τὸ ἐκκείμενον τῶν φιλανθρώπων\nπροσταγμας τοὺς τῶν ὑπογεγραμμένων κλήρων κατεσχηκότες\nἀπὸ σπορίμου ἀντὶ τοῦ ἐπισταλέντος ὑπολόγου καὶ τὴν\nἴσην ἀνενηνέχθαι ἐν ψευδέσι … ὑπὸ τῶν\nπρὸ ἡμῶν τοῦ ἀπὸ τοῦ μ ἔτους.\nΧαιρήμονι Θέωνος τὰς …ιτ…… μετεπιγεγραμμένας\nΠρωτάρχωι Διονυσίου ἀπὸ τῆς πρότερον γεωργουμένης ὑπὸ\nΦαήσιος τοῦ Ἁρυώτου καὶ Σενθέως καὶ Ὥρου τοῦ Πετεσούχου\nκαὶ τῶν μετόχων ἄρουραι λ, ὧν ἦν τὸ προεπιγεγραμμένον ἐκφόριον ἀρουρῶν\nκ ἀνὰ ε ρκε, ι ἀνὰ β 𐅵 κε, γίνονται λ ἀρτάβαι ρκε,\nκαὶ ἀπὸ τῆς διὰ Πετοσίριος τοῦ Ὥρου ι ἀρτάβαι ν,\nκαὶ τῆς διὰ Πετεσούχου ι ἀρτάβαι μ, γίνονται ἄρουραι ν ἀρτάβαι σιε.\nΤαυρίσκωι…ρισκωι Ἀπολλωνίου τὰς μετεπιγεγραμμένας αὐτων ἀπὸ\nΔημητρίου τοῦ Ἡρακλείδου ἐξ ἐφόδων μεταβεβηκότος ἄρουραι ιβ ἀρτάβαι.\nἈπολλωνίωι Διονυσίου τὰς γεωργηθείσας ὑπὸ Φαήσιος …\nἉρυώτου καὶ Ἁρυώτου τοῦ ἀδελφοῦ ἀρούρας κ … ἀρτάβαι …\nγίνονται ἄρουραι π … ἀρτάβαι\nκαὶ τῶν ἐν τῶι νβ ἔτει· γίνονται\nἈθηνίωνι Ἀρχίου τὰς μετεπιγεγραμμένας αὐτῶι\nἀβρόχου ἀρούρας κ καὶ …\n…σθεως……\n………\nγίνονται …\nφυλακιτῶν ὁμοίως·\nἩρακλείδου τοῦ Ἐτφεμούνιος …\nτὸν προυπάρχοντα αυ…\nκατεσχηκέναι τῆς πρότερον γεωργηθείσης …\nὑπὸ Πετεσούχου τοῦ …ου……\nὭρου τοῦ Ἁρσιγήσιος ἱερᾶς …… χέρσου\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "παρὰ Μεγχείους κωμογραμματέως Κερκεοσίρεως. ἐν τῶι … ἔτει",
+      "translit": "παρὰ Μεγχείους κωμογραμματέως Κερκεοσίρεως. ἐν τῶι … ἔτει",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἐπιδέδωκα διὰ τῶν προσαγγελμάτων προσ",
+      "translit": "ἐπιδέδωκα διὰ τῶν προσαγγελμάτων προσ",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "αγγέλλωι κατὰ τὸ ἐκκείμενον τῶν φιλανθρώπων",
+      "translit": "αγγέλλωι κατὰ τὸ ἐκκείμενον τῶν φιλανθρώπων",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "προσταγμας τοὺς τῶν ὑπογεγραμμένων κλήρων κατεσχηκότες",
+      "translit": "προσταγμας τοὺς τῶν ὑπογεγραμμένων κλήρων κατεσχηκότες",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ἀπὸ σπορίμου ἀντὶ τοῦ ἐπισταλέντος ὑπολόγου καὶ τὴν",
+      "translit": "ἀπὸ σπορίμου ἀντὶ τοῦ ἐπισταλέντος ὑπολόγου καὶ τὴν",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "ἴσην ἀνενηνέχθαι ἐν ψευδέσι … ὑπὸ τῶν",
+      "translit": "ἴσην ἀνενηνέχθαι ἐν ψευδέσι … ὑπὸ τῶν",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "πρὸ ἡμῶν τοῦ ἀπὸ τοῦ μ ἔτους.",
+      "translit": "πρὸ ἡμῶν τοῦ ἀπὸ τοῦ μ ἔτους.",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "Χαιρήμονι Θέωνος τὰς …ιτ…… μετεπιγεγραμμένας",
+      "translit": "Χαιρήμονι Θέωνος τὰς …ιτ…… μετεπιγεγραμμένας",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "Πρωτάρχωι Διονυσίου ἀπὸ τῆς πρότερον γεωργουμένης ὑπὸ",
+      "translit": "Πρωτάρχωι Διονυσίου ἀπὸ τῆς πρότερον γεωργουμένης ὑπὸ",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "Φαήσιος τοῦ Ἁρυώτου καὶ Σενθέως καὶ Ὥρου τοῦ Πετεσούχου",
+      "translit": "Φαήσιος τοῦ Ἁρυώτου καὶ Σενθέως καὶ Ὥρου τοῦ Πετεσούχου",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "καὶ τῶν μετόχων ἄρουραι λ, ὧν ἦν τὸ προεπιγεγραμμένον ἐκφόριον ἀρουρῶν",
+      "translit": "καὶ τῶν μετόχων ἄρουραι λ, ὧν ἦν τὸ προεπιγεγραμμένον ἐκφόριον ἀρουρῶν",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "κ ἀνὰ ε ρκε, ι ἀνὰ β 𐅵 κε, γίνονται λ ἀρτάβαι ρκε,",
+      "translit": "κ ἀνὰ ε ρκε, ι ἀνὰ β 𐅵 κε, γίνονται λ ἀρτάβαι ρκε,",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "καὶ ἀπὸ τῆς διὰ Πετοσίριος τοῦ Ὥρου ι ἀρτάβαι ν,",
+      "translit": "καὶ ἀπὸ τῆς διὰ Πετοσίριος τοῦ Ὥρου ι ἀρτάβαι ν,",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "καὶ τῆς διὰ Πετεσούχου ι ἀρτάβαι μ, γίνονται ἄρουραι ν ἀρτάβαι σιε.",
+      "translit": "καὶ τῆς διὰ Πετεσούχου ι ἀρτάβαι μ, γίνονται ἄρουραι ν ἀρτάβαι σιε.",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "Ταυρίσκωι…ρισκωι Ἀπολλωνίου τὰς μετεπιγεγραμμένας αὐτων ἀπὸ",
+      "translit": "Ταυρίσκωι…ρισκωι Ἀπολλωνίου τὰς μετεπιγεγραμμένας αὐτων ἀπὸ",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "Δημητρίου τοῦ Ἡρακλείδου ἐξ ἐφόδων μεταβεβηκότος ἄρουραι ιβ ἀρτάβαι.",
+      "translit": "Δημητρίου τοῦ Ἡρακλείδου ἐξ ἐφόδων μεταβεβηκότος ἄρουραι ιβ ἀρτάβαι.",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "Ἀπολλωνίωι Διονυσίου τὰς γεωργηθείσας ὑπὸ Φαήσιος …",
+      "translit": "Ἀπολλωνίωι Διονυσίου τὰς γεωργηθείσας ὑπὸ Φαήσιος …",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "Ἁρυώτου καὶ Ἁρυώτου τοῦ ἀδελφοῦ ἀρούρας κ … ἀρτάβαι …",
+      "translit": "Ἁρυώτου καὶ Ἁρυώτου τοῦ ἀδελφοῦ ἀρούρας κ … ἀρτάβαι …",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "γίνονται ἄρουραι π … ἀρτάβαι",
+      "translit": "γίνονται ἄρουραι π … ἀρτάβαι",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "καὶ τῶν ἐν τῶι νβ ἔτει· γίνονται",
+      "translit": "καὶ τῶν ἐν τῶι νβ ἔτει· γίνονται",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "Ἀθηνίωνι Ἀρχίου τὰς μετεπιγεγραμμένας αὐτῶι",
+      "translit": "Ἀθηνίωνι Ἀρχίου τὰς μετεπιγεγραμμένας αὐτῶι",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "ἀβρόχου ἀρούρας κ καὶ …",
+      "translit": "ἀβρόχου ἀρούρας κ καὶ …",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "…σθεως……",
+      "translit": "…σθεως……",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "………",
+      "translit": "………",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "γίνονται …",
+      "translit": "γίνονται …",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "φυλακιτῶν ὁμοίως·",
+      "translit": "φυλακιτῶν ὁμοίως·",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "Ἡρακλείδου τοῦ Ἐτφεμούνιος …",
+      "translit": "Ἡρακλείδου τοῦ Ἐτφεμούνιος …",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "τὸν προυπάρχοντα αυ…",
+      "translit": "τὸν προυπάρχοντα αυ…",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "κατεσχηκέναι τῆς πρότερον γεωργηθείσης …",
+      "translit": "κατεσχηκέναι τῆς πρότερον γεωργηθείσης …",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "ὑπὸ Πετεσούχου τοῦ …ου……",
+      "translit": "ὑπὸ Πετεσούχου τοῦ …ου……",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "Ὥρου τοῦ Ἁρσιγήσιος ἱερᾶς …… χέρσου",
+      "translit": "Ὥρου τοῦ Ἁρσιγήσιος ἱερᾶς …… χέρσου",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "…",
+      "translit": "…",
+      "align": 4
+    }
+  ],
+  "content_lines": 32,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "From the village of Mecheir by Kerkeosiris, village scribe. In the ... year I have submitted through the prosallagmena the prosallagmena in accordance with the aforesaid prosopopanagogical edict, the holders of the lots of the aforesaid persons having paid in full the amount due and the equal amount of interest on the loan, which was made by our predecessors in the 40th year. To Chaeremon son of Theon, the ... metepigraphed to Protarchus son of Dionysius, from the 30 arourae formerly cultivated by Phaesius son of Haryotes and Senthis and Horus son of Petesouchus and their associates, of which the aforesaid 20 arourae were subject to a rent of 10 artabae at 1 1/2 dr. per artaba, 10 at 2 1/2 dr. per artaba, total 30 artabae at 1 1/2 dr. per artaba.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 3,
+      "loop_flag": true,
+      "hidden": false,
+      "text": "To Taursiskos son of Apollonius, from Demetrios son of Herakleides, who has transferred to him from his income the 12 arourae and 1 artaba of land which he has inherited from his father, and to Apollonius son of Dionysius, from Phaesios son of Haryotos and his brother Haryotos, the 20",
+      "note": "Machine output was cut at a repetition.",
+      "display_truncated": true,
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 2,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Horos, son of Har[sigis], the priest of …",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "From the village of Mecheir by Kerkeosiris, village scribe.",
+      "lines": [
+        1
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "In the ... year I have submitted through the prosallagmena the prosallagmena in accordance with the aforesaid prosopopanagogical edict, the holders of the lots of the aforesaid persons having paid in full the amount due and the equal amount of interest on the loan, which was made by our predecessors in the 40th year.",
+      "lines": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cue": 3
+    },
+    {
+      "align": 2,
+      "text": "To Chaeremon son of Theon, the ... metepigraphed to Protarchus son of Dionysius, from the 30 arourae formerly cultivated by Phaesius son of Haryotes and Senthis and Horus son of Petesouchus and their associates, of which the aforesaid 20 arourae were subject to a rent of 10 artabae at 1 1/2 dr. per artaba, 10 at 2 1/2 dr. per artaba, total 30 artabae at 1 1/2 dr. per artaba.",
+      "lines": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "cue": 5
+    },
+    {
+      "align": 3,
+      "text": "To Taursiskos son of Apollonius, from Demetrios son of Herakleides, who has transferred to him from his income the 12 arourae and 1 artaba of land which he has inherited from his father, and to Apollonius son of Dionysius, from Phaesios son of Haryotos and his brother Haryotos, the 20",
+      "lines": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "cue": 5
+    },
+    {
+      "align": 4,
+      "text": "Horos, son of Har[sigis], the priest of …",
+      "lines": [
+        31,
+        32
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 3,
+    "chunk_count": 3,
+    "groups": 5,
+    "cue_groups": 4,
+    "mean_greek_lines_per_group": 6.4,
+    "lines_aligned": 32,
+    "line_count": 32
+  },
+  "english": "From the village of Mecheir by Kerkeosiris, village scribe. In the ... year I have submitted through the prosallagmena the prosallagmena in accordance with the aforesaid prosopopanagogical edict, the holders of the lots of the aforesaid persons having paid in full the amount due and the equal amount of interest on the loan, which was made by our predecessors in the 40th year. To Chaeremon son of Theon, the ... metepigraphed to Protarchus son of Dionysius, from the 30 arourae formerly cultivated by Phaesius son of Haryotes and Senthis and Horus son of Petesouchus and their associates, of which the aforesaid 20 arourae were subject to a rent of 10 artabae at 1 1/2 dr. per artaba, 10 at 2 1/2 dr. per artaba, total 30 artabae at 1 1/2 dr. per artaba. To Taursiskos son of Apollonius, from Demetrios son of Herakleides, who has transferred to him from his income the 12 arourae and 1 artaba of land which he has inherited from his father, and to Apollonius son of Dionysius, from Phaesios son of Haryotos and his brother Haryotos, the 20 Horos, son of Har[sigis], the priest of …",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 3,
+  "chunk_count": 3,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

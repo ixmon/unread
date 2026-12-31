@@ -1,0 +1,185 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4064",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4064",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;14;2412",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.14.2412",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;14;2412",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4064",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 14 2412",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2412. TM 4064: https://papyri.info/hgv/4064",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4064",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Κα ……ωνι χαίρειν·\nδοθῆτι ……αρι τῶι\nἀδελφῶι χαλκοῦ ἑκατὸν\nὀγδοήκοντα γίνονται ρπ\nἔτους λε Πα κβ",
+        "sha256": "99a8e0c47bb30f396c0674a970b18489b45c30ea759c50aa40549c6d322c0be4",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2412. TM 4064: https://papyri.info/hgv/4064",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Κα ……ωνι χαίρειν·",
+          "atf": "Κα ……ωνι χαίρειν·"
+        },
+        {
+          "id": "l0002",
+          "translit": "δοθῆτι ……αρι τῶι",
+          "atf": "δοθῆτι ……αρι τῶι"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἀδελφῶι χαλκοῦ ἑκατὸν",
+          "atf": "ἀδελφῶι χαλκοῦ ἑκατὸν"
+        },
+        {
+          "id": "l0004",
+          "translit": "ὀγδοήκοντα γίνονται ρπ",
+          "atf": "ὀγδοήκοντα γίνονται ρπ"
+        },
+        {
+          "id": "l0005",
+          "translit": "ἔτους λε Πα κβ",
+          "atf": "ἔτους λε Πα κβ"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2412. TM 4064: https://papyri.info/hgv/4064",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;14;2412. TM 4064: https://papyri.info/hgv/4064",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "K[– – –]on, greetings."
+            },
+            {
+              "refs": [
+                "l0002",
+                "l0003",
+                "l0004"
+              ],
+              "text": "Give [– – –] to my brother one hundred and eighty bronze drachmas, that is, 180 dr."
+            },
+            {
+              "refs": [
+                "l0005"
+              ],
+              "text": "Year 35, Pa[– – –] 22."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "99a8e0c47bb30f396c0674a970b18489b45c30ea759c50aa40549c6d322c0be4",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "7c175048db2fa4652fcdf00ca8bf160b35e270986374aef993c09176b6571feb",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4064",
+      "url": "https://papyri.info/hgv/4064"
+    }
+  ]
+}

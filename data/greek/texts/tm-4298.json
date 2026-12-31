@@ -1,0 +1,194 @@
+{
+  "id": "tm:4298",
+  "file": "tm-4298",
+  "designation": "SB 14 12055",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4298",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4298",
+    "ddb-hybrid": "sb;14;12055",
+    "ddb-filename": "sb.14.12055",
+    "ddb-perseus": "0239;14;12055",
+    "hgv": "4298",
+    "publication": "SB 14 12055",
+    "idp_file": "DDbDP/4/4298.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;12055. TM 4298: https://papyri.info/hgv/4298",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;12055. TM 4298: https://papyri.info/hgv/4298",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;12055. TM 4298: https://papyri.info/hgv/4298",
+  "papyri_url": "https://papyri.info/ddbdp/sb;14;12055",
+  "tm_url": "https://papyri.info/hgv/4298",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/sb;14;12055",
+    "tm": "https://papyri.info/hgv/4298",
+    "trismegistos": "https://www.trismegistos.org/text/4298"
+  },
+  "greek": "… ἐπιδέξασθαι ἀπεστάλκαμεν …\n… ἐὰν οὖν ἔτι σοι χρεία ἦι σίτου …\n… πλοῖον. τὰ δὲ δείγματα καὶ τὰς ἐπιστολὰς\n…ται Σκίρτος ἐφʼ οὗ ἐπίσημον Διόνυσος\n… πολιπέσθαι ῥυθμῶι ἐν τῶι Ἀρσινοίτηι\n… περὶ Ἐπικράτην Νεχθοσῖριν\n…ησαι πρὸς σὲ τὸν σῖτον ἀσινῆ καὶ ἄδολον\n… δεῖγμα ἐσφραγισμένον\n…… τοῦ Ἀρσινοίτου εἰς τὴν\n…… τοῦ κε ἔτους ἐγ κερκούρωι\n…… πυρῶν ἀρταβ Ασ.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "… ἐπιδέξασθαι ἀπεστάλκαμεν …",
+      "translit": "… ἐπιδέξασθαι ἀπεστάλκαμεν …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "… ἐὰν οὖν ἔτι σοι χρεία ἦι σίτου …",
+      "translit": "… ἐὰν οὖν ἔτι σοι χρεία ἦι σίτου …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "… πλοῖον. τὰ δὲ δείγματα καὶ τὰς ἐπιστολὰς",
+      "translit": "… πλοῖον. τὰ δὲ δείγματα καὶ τὰς ἐπιστολὰς",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "…ται Σκίρτος ἐφʼ οὗ ἐπίσημον Διόνυσος",
+      "translit": "…ται Σκίρτος ἐφʼ οὗ ἐπίσημον Διόνυσος",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "… πολιπέσθαι ῥυθμῶι ἐν τῶι Ἀρσινοίτηι",
+      "translit": "… πολιπέσθαι ῥυθμῶι ἐν τῶι Ἀρσινοίτηι",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "… περὶ Ἐπικράτην Νεχθοσῖριν",
+      "translit": "… περὶ Ἐπικράτην Νεχθοσῖριν",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "…ησαι πρὸς σὲ τὸν σῖτον ἀσινῆ καὶ ἄδολον",
+      "translit": "…ησαι πρὸς σὲ τὸν σῖτον ἀσινῆ καὶ ἄδολον",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "… δεῖγμα ἐσφραγισμένον",
+      "translit": "… δεῖγμα ἐσφραγισμένον",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "…… τοῦ Ἀρσινοίτου εἰς τὴν",
+      "translit": "…… τοῦ Ἀρσινοίτου εἰς τὴν",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "…… τοῦ κε ἔτους ἐγ κερκούρωι",
+      "translit": "…… τοῦ κε ἔτους ἐγ κερκούρωι",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "…… πυρῶν ἀρταβ Ασ.",
+      "translit": "…… πυρῶν ἀρταβ Ασ.",
+      "align": 1
+    }
+  ],
+  "content_lines": 11,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "… we have sent … if you still need grain … a boat. The samples and the letters … Scirtos, in whose charge Dionysos … to be brought in the Arsinoite … to you, the grain, unadulterated and unaltered … sample sealed … of the Arsinoite … of the 25th year … artabas of wheat 1250.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "… we have sent … if you still need grain … a boat.",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "The samples and the letters … Scirtos, in whose charge Dionysos … to be brought in the Arsinoite … to you, the grain, unadulterated and unaltered … sample sealed … of the Arsinoite … of the 25th year … artabas of wheat 1250.",
+      "lines": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cue": 5
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 5.5,
+    "lines_aligned": 11,
+    "line_count": 11
+  },
+  "english": "… we have sent … if you still need grain … a boat. The samples and the letters … Scirtos, in whose charge Dionysos … to be brought in the Arsinoite … to you, the grain, unadulterated and unaltered … sample sealed … of the Arsinoite … of the 25th year … artabas of wheat 1250.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

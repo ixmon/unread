@@ -1,0 +1,171 @@
+{
+  "id": "tm:4947",
+  "file": "tm-4947",
+  "designation": "BGU 8 1868",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4947",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4947",
+    "ddb-hybrid": "bgu;8;1868",
+    "ddb-filename": "bgu.8.1868",
+    "ddb-perseus": "0001;8;1868",
+    "hgv": "4947",
+    "publication": "BGU 8 1868",
+    "idp_file": "DDbDP/4/4947.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1868. TM 4947: https://papyri.info/hgv/4947",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1868. TM 4947: https://papyri.info/hgv/4947",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1868. TM 4947: https://papyri.info/hgv/4947",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;8;1868",
+  "tm_url": "https://papyri.info/hgv/4947",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;8;1868",
+    "tm": "https://papyri.info/hgv/4947",
+    "trismegistos": "https://www.trismegistos.org/text/4947"
+  },
+  "greek": "…\nα……\nἐπ…\nἔχεις τρα……\nαὐτοὺς ἐπὶ σὲ καὶ περ……\nκατοικισθέντων ……\nἔχωσιν ὀσπρίων ἐκ…\nτὴν ἀπὸ τούτων τιμὴν ει…\nἑτέρων καταστολήν …",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…",
+      "translit": "…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "α……",
+      "translit": "α……",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἐπ…",
+      "translit": "ἐπ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἔχεις τρα……",
+      "translit": "ἔχεις τρα……",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "αὐτοὺς ἐπὶ σὲ καὶ περ……",
+      "translit": "αὐτοὺς ἐπὶ σὲ καὶ περ……",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "κατοικισθέντων ……",
+      "translit": "κατοικισθέντων ……",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "ἔχωσιν ὀσπρίων ἐκ…",
+      "translit": "ἔχωσιν ὀσπρίων ἐκ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "τὴν ἀπὸ τούτων τιμὴν ει…",
+      "translit": "τὴν ἀπὸ τούτων τιμὴν ει…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ἑτέρων καταστολήν …",
+      "translit": "ἑτέρων καταστολήν …",
+      "align": 0
+    }
+  ],
+  "content_lines": 9,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... you have ... them against you and ... settled ... they have ... osprion ... the price from them ... another ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... you have ... them against you and ... settled ... they have ... osprion ... the price from them ... another ...",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 9.0,
+    "lines_aligned": 9,
+    "line_count": 9
+  },
+  "english": "... you have ... them against you and ... settled ... they have ... osprion ... the price from them ... another ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

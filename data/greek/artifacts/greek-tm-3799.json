@@ -1,0 +1,305 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3799",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3799",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.tebt;1;164",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.tebt.1.164",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0206;1;164",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3799",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Tebt. 1 164",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;164. TM 3799: https://papyri.info/hgv/3799",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3799",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἀντίγραφον συγγραφῆς Αἰγυπτίας …\nμεθηρμηνευμένης …… κατὰ τὸ δυνα\nτὸν … ἐν Κερκεοσίρει τῆς Πο\nλέμωνος μερίδος τοῦ Ἀρσινοείτου νομοῦ\nἝλλην ἐνχώριος τῶν κατοίκων …\nΠετεσοῦχος ὃς καὶ Ἀμμώνιος Μεγχῆτος\nτοῦ καὶ Ἀσκληπιάδου μητρὸς …ύγχιος…\nὁμολογῶι Ἕλλην ἐνχωρίωι τ…υτου…\nΜεγχῆτι τῶι καὶ Ἀσκλπιάδει Πετεσούχου\nτοῦ καὶ Ἀμμωνίου μητρὸς Θάσιτος τῶι υἱῶι\nαπ……ς… τοῦ ψιλοῦ τόπου τῶν ἄνευ ……\nλου ἐν β σφραγῖσι τῆς μὲν πρώτης σφρ σφαγῖ\nδος νότου ἐπὶ βορρᾶ πήχεις ιϛ, λιβὸς ἐπʼ ἀπηλιώτου πήχεις ιϛ ………\nσφαγῖδος νότου ἐπὶ βορρᾶ πήχεις ϛ 𐅵, λιβὸς ἐπʼ ἀπηλιώτου πήχεις\n… κατὰ τὸ … ον μέρος ἐν\nτῇ καὶ Κερκεοσείρει τῇ καὶ Κερκεοσίρει τῆς\nΠολέμωνος μερίδος ἀπὸ νο τῆς Ἀργαίτιδος\nδιώρυγος Εὐεργέτου τοῦ Ἀρσινοείτου νομοῦ\nγιτονο τούτων δύο σφραίδων τῶν τόπων\nνότου ἴσοδος Ὥρου καὶ Πολέμωνος ἥ ἐστιν πήχεις β ἐπὶ\nμῆκος τῆς ἰσόδου καὶ ἐξόδου Τοθίους Σενθέως\nκαὶ Πόρτιος τοῦ Πόρτου βορρᾶ τῶν β σφαγίδων\nτῶν τόπων ὧν καὶ οἱ πηχισμοὶ πρόκεινται καὶ ἀπὸ\nτῆς μερονήμερον ἡμέρας μὴ ἐπελεύσεσθαι ἐπὶ σέ.\n…",
+        "sha256": "440188a00c0aae7cf7fc957c3647d25b6c6b5341c66560496623e8ee0cb42c1a",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;164. TM 3799: https://papyri.info/hgv/3799",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἀντίγραφον συγγραφῆς Αἰγυπτίας …",
+          "atf": "ἀντίγραφον συγγραφῆς Αἰγυπτίας …"
+        },
+        {
+          "id": "l0002",
+          "translit": "μεθηρμηνευμένης …… κατὰ τὸ δυνα",
+          "atf": "μεθηρμηνευμένης …… κατὰ τὸ δυνα"
+        },
+        {
+          "id": "l0003",
+          "translit": "τὸν … ἐν Κερκεοσίρει τῆς Πο",
+          "atf": "τὸν … ἐν Κερκεοσίρει τῆς Πο"
+        },
+        {
+          "id": "l0004",
+          "translit": "λέμωνος μερίδος τοῦ Ἀρσινοείτου νομοῦ",
+          "atf": "λέμωνος μερίδος τοῦ Ἀρσινοείτου νομοῦ"
+        },
+        {
+          "id": "l0005",
+          "translit": "Ἕλλην ἐνχώριος τῶν κατοίκων …",
+          "atf": "Ἕλλην ἐνχώριος τῶν κατοίκων …"
+        },
+        {
+          "id": "l0006",
+          "translit": "Πετεσοῦχος ὃς καὶ Ἀμμώνιος Μεγχῆτος",
+          "atf": "Πετεσοῦχος ὃς καὶ Ἀμμώνιος Μεγχῆτος"
+        },
+        {
+          "id": "l0007",
+          "translit": "τοῦ καὶ Ἀσκληπιάδου μητρὸς …ύγχιος…",
+          "atf": "τοῦ καὶ Ἀσκληπιάδου μητρὸς …ύγχιος…"
+        },
+        {
+          "id": "l0008",
+          "translit": "ὁμολογῶι Ἕλλην ἐνχωρίωι τ…υτου…",
+          "atf": "ὁμολογῶι Ἕλλην ἐνχωρίωι τ…υτου…"
+        },
+        {
+          "id": "l0009",
+          "translit": "Μεγχῆτι τῶι καὶ Ἀσκλπιάδει Πετεσούχου",
+          "atf": "Μεγχῆτι τῶι καὶ Ἀσκλπιάδει Πετεσούχου"
+        },
+        {
+          "id": "l0010",
+          "translit": "τοῦ καὶ Ἀμμωνίου μητρὸς Θάσιτος τῶι υἱῶι",
+          "atf": "τοῦ καὶ Ἀμμωνίου μητρὸς Θάσιτος τῶι υἱῶι"
+        },
+        {
+          "id": "l0011",
+          "translit": "απ……ς… τοῦ ψιλοῦ τόπου τῶν ἄνευ ……",
+          "atf": "απ……ς… τοῦ ψιλοῦ τόπου τῶν ἄνευ ……"
+        },
+        {
+          "id": "l0012",
+          "translit": "λου ἐν β σφραγῖσι τῆς μὲν πρώτης σφρ σφαγῖ",
+          "atf": "λου ἐν β σφραγῖσι τῆς μὲν πρώτης σφρ σφαγῖ"
+        },
+        {
+          "id": "l0013",
+          "translit": "δος νότου ἐπὶ βορρᾶ πήχεις ιϛ, λιβὸς ἐπʼ ἀπηλιώτου πήχεις ιϛ ………",
+          "atf": "δος νότου ἐπὶ βορρᾶ πήχεις ιϛ, λιβὸς ἐπʼ ἀπηλιώτου πήχεις ιϛ ………"
+        },
+        {
+          "id": "l0014",
+          "translit": "σφαγῖδος νότου ἐπὶ βορρᾶ πήχεις ϛ 𐅵, λιβὸς ἐπʼ ἀπηλιώτου πήχεις",
+          "atf": "σφαγῖδος νότου ἐπὶ βορρᾶ πήχεις ϛ 𐅵, λιβὸς ἐπʼ ἀπηλιώτου πήχεις"
+        },
+        {
+          "id": "l0015",
+          "translit": "… κατὰ τὸ … ον μέρος ἐν",
+          "atf": "… κατὰ τὸ … ον μέρος ἐν"
+        },
+        {
+          "id": "l0016",
+          "translit": "τῇ καὶ Κερκεοσείρει τῇ καὶ Κερκεοσίρει τῆς",
+          "atf": "τῇ καὶ Κερκεοσείρει τῇ καὶ Κερκεοσίρει τῆς"
+        },
+        {
+          "id": "l0017",
+          "translit": "Πολέμωνος μερίδος ἀπὸ νο τῆς Ἀργαίτιδος",
+          "atf": "Πολέμωνος μερίδος ἀπὸ νο τῆς Ἀργαίτιδος"
+        },
+        {
+          "id": "l0018",
+          "translit": "διώρυγος Εὐεργέτου τοῦ Ἀρσινοείτου νομοῦ",
+          "atf": "διώρυγος Εὐεργέτου τοῦ Ἀρσινοείτου νομοῦ"
+        },
+        {
+          "id": "l0019",
+          "translit": "γιτονο τούτων δύο σφραίδων τῶν τόπων",
+          "atf": "γιτονο τούτων δύο σφραίδων τῶν τόπων"
+        },
+        {
+          "id": "l0020",
+          "translit": "νότου ἴσοδος Ὥρου καὶ Πολέμωνος ἥ ἐστιν πήχεις β ἐπὶ",
+          "atf": "νότου ἴσοδος Ὥρου καὶ Πολέμωνος ἥ ἐστιν πήχεις β ἐπὶ"
+        },
+        {
+          "id": "l0021",
+          "translit": "μῆκος τῆς ἰσόδου καὶ ἐξόδου Τοθίους Σενθέως",
+          "atf": "μῆκος τῆς ἰσόδου καὶ ἐξόδου Τοθίους Σενθέως"
+        },
+        {
+          "id": "l0022",
+          "translit": "καὶ Πόρτιος τοῦ Πόρτου βορρᾶ τῶν β σφαγίδων",
+          "atf": "καὶ Πόρτιος τοῦ Πόρτου βορρᾶ τῶν β σφαγίδων"
+        },
+        {
+          "id": "l0023",
+          "translit": "τῶν τόπων ὧν καὶ οἱ πηχισμοὶ πρόκεινται καὶ ἀπὸ",
+          "atf": "τῶν τόπων ὧν καὶ οἱ πηχισμοὶ πρόκεινται καὶ ἀπὸ"
+        },
+        {
+          "id": "l0024",
+          "translit": "τῆς μερονήμερον ἡμέρας μὴ ἐπελεύσεσθαι ἐπὶ σέ.",
+          "atf": "τῆς μερονήμερον ἡμέρας μὴ ἐπελεύσεσθαι ἐπὶ σέ."
+        },
+        {
+          "id": "l0025",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;164. TM 3799: https://papyri.info/hgv/3799",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;164. TM 3799: https://papyri.info/hgv/3799",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005"
+              ],
+              "text": "Copy of a contract of sale of Egyptian land, translated with the help of a Greek interpreter, as far as possible, in Kerkeosiris of the Polemon district of the Arsinoite nome."
+            },
+            {
+              "refs": [
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016"
+              ],
+              "text": "I, Petesouchos also called Ammonios, son of Mechtis also called Asklepiades, mother …, acknowledge to …, Greek of the katoikoi, son of …, son of Petesouchos also called Ammonios, mother Thasitis, from the bare land of the …, in 2 parcels, in the first parcel, to the south, 16 cubits to the north, 16 cubits to the west, in the second parcel, to the south, 6 1/2 cubits to the north, … cubits to the west, according to the …, in the and Kerkeosiris also called Kerkeosiris of the Polemon district of the Arsinoite nome."
+            },
+            {
+              "refs": [
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023",
+                "l0024",
+                "l0025"
+              ],
+              "text": "Polem[on]os meris from the 50th of the Argaitid[is] diorys Euergetos of the Arsinoite nome, 2 cubits of these places, equal to the south of Horos and Polemon, that is, 2 cubits in length of the equal place and exit of Tothi[us] son of Senthis and Portios son of Portos, north of the 2 cubits of the places, of which the cubits are laid out, and from the meronemeron day, they shall not come to you."
+            }
+          ],
+          "coverage": {
+            "translated": 2,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "440188a00c0aae7cf7fc957c3647d25b6c6b5341c66560496623e8ee0cb42c1a",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "d84f0e1368b1549f62c0908883603796b3477dccfaa614f6e4359e39e63989ed",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3799",
+      "url": "https://papyri.info/hgv/3799"
+    }
+  ]
+}

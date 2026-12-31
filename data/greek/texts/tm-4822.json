@@ -1,0 +1,280 @@
+{
+  "id": "tm:4822",
+  "file": "tm-4822",
+  "designation": "BGU 8 1740",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4822",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4822",
+    "ddb-hybrid": "bgu;8;1740",
+    "ddb-filename": "bgu.8.1740",
+    "ddb-perseus": "0001;8;1740",
+    "hgv": "4822",
+    "publication": "BGU 8 1740",
+    "idp_file": "DDbDP/4/4822.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1740. TM 4822: https://papyri.info/hgv/4822",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1740. TM 4822: https://papyri.info/hgv/4822",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1740. TM 4822: https://papyri.info/hgv/4822",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;8;1740",
+  "tm_url": "https://papyri.info/hgv/4822",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;8;1740",
+    "tm": "https://papyri.info/hgv/4822",
+    "trismegistos": "https://www.trismegistos.org/text/4822"
+  },
+  "greek": "ἔτους … ὀμνύω βασιλέα …\n… Φιλο…τορα …\nκαὶ τοὺς τούτων προγόνους καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς ἄλλους\nθεοὺς πάντας καὶ πάσας\nὁ δεῖνα τοῦ δεῖνος Μακεδὼν τῶν κατοίκων ἱππέων τῶι δεῖνι … τῶν\nαὐτῶν κατοίκων ἱππέων ἐμμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρά σου πάντα\nτὰ κατὰ τὴν συγγραφήν, ἣν τέθειμαί σοι διὰ τοῦ αὐτοῦ ἀγορανομίου ἅμα τῆι χει\nρογραφίαι ταύτηι, … καθʼ ἣν παραχωρῶ σοι τὸν ὑπάρχοντά μοι περὶ … παράδεισον\n……… ἥμισυ , ἐν ὧι φοινικ…\n…εγα……, οὗ αἱ αἱ γείτνιαι δηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας\nεἴς τε τοὺς στεφάνους καὶ τἆλλα βασιλικὰ τοῦ κλήρου ἀκολούθως ταῖς διὰ τοῦ …\nοἰκονομίαις καὶ μηθὲν παρασυγγραφήσειν μήτε κακοτεχνήσειν μηδὲν τῶν\nδιὰ τῆς χιρογραφίας ταύτης γεγραμμένων, μηδὲ …\n…σασθαι σοὶ μήτε τοῖς παρὰ σοῦ ἐπὶ μηδενὸς ἄρχοντος μηδʼ ἐπὶ κριτηρίου περὶ\nτῶν κατὰ τὸν παράδεισον. ἐὰν δέ τι παραβαίνω τῶν διὰ τῆς χειρογραφίας\nταύτης γεγραμμένων, ἡ μὲν παραχώρησις κυρία ἔστω, αὐτὸς δʼ ἔνοχος\nεἴην τῶι ὅρκωι, ὁπηνίκʼ ἂν εὖ συνθῶ.\nαμεριμ…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους … ὀμνύω βασιλέα …",
+      "translit": "ἔτους … ὀμνύω βασιλέα …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "… Φιλο…τορα …",
+      "translit": "… Φιλο…τορα …",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "καὶ τοὺς τούτων προγόνους καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς ἄλλους",
+      "translit": "καὶ τοὺς τούτων προγόνους καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς ἄλλους",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "θεοὺς πάντας καὶ πάσας",
+      "translit": "θεοὺς πάντας καὶ πάσας",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ὁ δεῖνα τοῦ δεῖνος Μακεδὼν τῶν κατοίκων ἱππέων τῶι δεῖνι … τῶν",
+      "translit": "ὁ δεῖνα τοῦ δεῖνος Μακεδὼν τῶν κατοίκων ἱππέων τῶι δεῖνι … τῶν",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "αὐτῶν κατοίκων ἱππέων ἐμμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρά σου πάντα",
+      "translit": "αὐτῶν κατοίκων ἱππέων ἐμμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρά σου πάντα",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "τὰ κατὰ τὴν συγγραφήν, ἣν τέθειμαί σοι διὰ τοῦ αὐτοῦ ἀγορανομίου ἅμα τῆι χει",
+      "translit": "τὰ κατὰ τὴν συγγραφήν, ἣν τέθειμαί σοι διὰ τοῦ αὐτοῦ ἀγορανομίου ἅμα τῆι χει",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ρογραφίαι ταύτηι, … καθʼ ἣν παραχωρῶ σοι τὸν ὑπάρχοντά μοι περὶ … παράδεισον",
+      "translit": "ρογραφίαι ταύτηι, … καθʼ ἣν παραχωρῶ σοι τὸν ὑπάρχοντά μοι περὶ … παράδεισον",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "……… ἥμισυ , ἐν ὧι φοινικ…",
+      "translit": "……… ἥμισυ , ἐν ὧι φοινικ…",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "…εγα……, οὗ αἱ αἱ γείτνιαι δηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας",
+      "translit": "…εγα……, οὗ αἱ αἱ γείτνιαι δηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "εἴς τε τοὺς στεφάνους καὶ τἆλλα βασιλικὰ τοῦ κλήρου ἀκολούθως ταῖς διὰ τοῦ …",
+      "translit": "εἴς τε τοὺς στεφάνους καὶ τἆλλα βασιλικὰ τοῦ κλήρου ἀκολούθως ταῖς διὰ τοῦ …",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "οἰκονομίαις καὶ μηθὲν παρασυγγραφήσειν μήτε κακοτεχνήσειν μηδὲν τῶν",
+      "translit": "οἰκονομίαις καὶ μηθὲν παρασυγγραφήσειν μήτε κακοτεχνήσειν μηδὲν τῶν",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "διὰ τῆς χιρογραφίας ταύτης γεγραμμένων, μηδὲ …",
+      "translit": "διὰ τῆς χιρογραφίας ταύτης γεγραμμένων, μηδὲ …",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "…σασθαι σοὶ μήτε τοῖς παρὰ σοῦ ἐπὶ μηδενὸς ἄρχοντος μηδʼ ἐπὶ κριτηρίου περὶ",
+      "translit": "…σασθαι σοὶ μήτε τοῖς παρὰ σοῦ ἐπὶ μηδενὸς ἄρχοντος μηδʼ ἐπὶ κριτηρίου περὶ",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "τῶν κατὰ τὸν παράδεισον. ἐὰν δέ τι παραβαίνω τῶν διὰ τῆς χειρογραφίας",
+      "translit": "τῶν κατὰ τὸν παράδεισον. ἐὰν δέ τι παραβαίνω τῶν διὰ τῆς χειρογραφίας",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "ταύτης γεγραμμένων, ἡ μὲν παραχώρησις κυρία ἔστω, αὐτὸς δʼ ἔνοχος",
+      "translit": "ταύτης γεγραμμένων, ἡ μὲν παραχώρησις κυρία ἔστω, αὐτὸς δʼ ἔνοχος",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "εἴην τῶι ὅρκωι, ὁπηνίκʼ ἂν εὖ συνθῶ.",
+      "translit": "εἴην τῶι ὅρκωι, ὁπηνίκʼ ἂν εὖ συνθῶ.",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "αμεριμ…",
+      "translit": "αμεριμ…",
+      "align": 4
+    }
+  ],
+  "content_lines": 18,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year [x]. I, Philotoras, son of [NN], [x] years old, farmer, from the village of [NN], [x]th [cleruchy], [x]th [village], [x]th [metropolis], [x]th [nomes], swear by the king [x]. I and my ancestors and Sarapis and Isis and all the other gods and goddesses. I, the son of the son of Mak[edon], one of the katoikoi horsemen, to the son of the son of [NN], one of the katoikoi horsemen, will remain and do to you and your associates all that is written in the contract which I have made for you through the same agoranomus together with this deed, [x], in which I transfer to you the garden which belongs to me about [x] in size, [x] in which there are palm trees, [x], whose boundaries are shown in the contract, in return for which you have used for the crowns and other royal dues in accordance with the oikonomia of [x] and I will not make any additional contract or do any mischief or anything else.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "that you and your agents are not to be sued by anyone, not even by a judge, concerning the matter of the park. If I violate any of the provisions of this contract, the right of abatement shall be mine, and I shall be liable to the oath, whenever I make a good agreement.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year [x].",
+      "lines": [
+        1
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "I, Philotoras, son of [NN], [x] years old, farmer, from the village of [NN], [x]th [cleruchy], [x]th [village], [x]th [metropolis], [x]th [nomes], swear by the king [x].",
+      "lines": [
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "I and my ancestors and Sarapis and Isis and all the other gods and goddesses.",
+      "lines": [
+        3
+      ],
+      "cue": 2
+    },
+    {
+      "align": 3,
+      "text": "I, the son of the son of Mak[edon], one of the katoikoi horsemen, to the son of the son of [NN], one of the katoikoi horsemen, will remain and do to you and your associates all that is written in the contract which I have made for you through the same agoranomus together with this deed, [x], in which I transfer to you the garden which belongs to me about [x] in size, [x] in which there are palm trees, [x], whose boundaries are shown in the contract, in return for which you have used for the crowns and other royal dues in accordance with the oikonomia of [x] and I will not make any additional contract or do any mischief or anything else.",
+      "lines": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "cue": 0
+    },
+    {
+      "align": 4,
+      "text": "that you and your agents are not to be sued by anyone, not even by a judge, concerning the matter of the park. If I violate any of the provisions of this contract, the right of abatement shall be mine, and I shall be liable to the oath, whenever I make a good agreement.",
+      "lines": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 2,
+    "chunk_count": 2,
+    "groups": 5,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 3.6,
+    "lines_aligned": 18,
+    "line_count": 18
+  },
+  "english": "Year [x]. I, Philotoras, son of [NN], [x] years old, farmer, from the village of [NN], [x]th [cleruchy], [x]th [village], [x]th [metropolis], [x]th [nomes], swear by the king [x]. I and my ancestors and Sarapis and Isis and all the other gods and goddesses. I, the son of the son of Mak[edon], one of the katoikoi horsemen, to the son of the son of [NN], one of the katoikoi horsemen, will remain and do to you and your associates all that is written in the contract which I have made for you through the same agoranomus together with this deed, [x], in which I transfer to you the garden which belongs to me about [x] in size, [x] in which there are palm trees, [x], whose boundaries are shown in the contract, in return for which you have used for the crowns and other royal dues in accordance with the oikonomia of [x] and I will not make any additional contract or do any mischief or anything else. that you and your agents are not to be sued by anyone, not even by a judge, concerning the matter of the park. If I violate any of the provisions of this contract, the right of abatement shall be mine, and I shall be liable to the oath, whenever I make a good agreement.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 2,
+  "chunk_count": 2,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

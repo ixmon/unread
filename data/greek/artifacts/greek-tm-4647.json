@@ -1,0 +1,186 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4647",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4647",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1340",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1340",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1340",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4647",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1340",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1340. TM 4647: https://papyri.info/hgv/4647",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4647",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους να Ἐπεὶφ τέτάκται ἐπὶ τὴν ἐν Ἀ\nπόλλωνος πόλει τῆι μεγάληι τράπεζαν\nἀπομοίρας τοῦ αὐτοῦ ἔτους\nἈπολλώνιος Δωσιθείου\nδιακοσίας ο γίνονται σο.\nΧαρμογένης τραπεζίτης.",
+        "sha256": "217a1c66073d97ffb755a7607e8ac8d01d6895e20cab39eebe3f4874ed99269b",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1340. TM 4647: https://papyri.info/hgv/4647",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους να Ἐπεὶφ τέτάκται ἐπὶ τὴν ἐν Ἀ",
+          "atf": "ἔτους να Ἐπεὶφ τέτάκται ἐπὶ τὴν ἐν Ἀ"
+        },
+        {
+          "id": "l0002",
+          "translit": "πόλλωνος πόλει τῆι μεγάληι τράπεζαν",
+          "atf": "πόλλωνος πόλει τῆι μεγάληι τράπεζαν"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἀπομοίρας τοῦ αὐτοῦ ἔτους",
+          "atf": "ἀπομοίρας τοῦ αὐτοῦ ἔτους"
+        },
+        {
+          "id": "l0004",
+          "translit": "Ἀπολλώνιος Δωσιθείου",
+          "atf": "Ἀπολλώνιος Δωσιθείου"
+        },
+        {
+          "id": "l0005",
+          "translit": "διακοσίας ο γίνονται σο.",
+          "atf": "διακοσίας ο γίνονται σο."
+        },
+        {
+          "id": "l0006",
+          "translit": "Χαρμογένης τραπεζίτης.",
+          "atf": "Χαρμογένης τραπεζίτης."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1340. TM 4647: https://papyri.info/hgv/4647",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1340. TM 4647: https://papyri.info/hgv/4647",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005"
+              ],
+              "text": "Year 51, Epeiph, has paid to the bank in the great city of Apollonopolis for the receipts of the same year, Apollonius, son of Dosithieus, two hundred drachmas, that is, 200 drachmas."
+            },
+            {
+              "refs": [
+                "l0006"
+              ],
+              "text": "(Docketed) Char(moge)nes, banker."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "217a1c66073d97ffb755a7607e8ac8d01d6895e20cab39eebe3f4874ed99269b",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "413b0b71bd531922f50ac9ce4d4fbd9a509f4771ca9e077735ad8ad941ffa1aa",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4647",
+      "url": "https://papyri.info/hgv/4647"
+    }
+  ]
+}

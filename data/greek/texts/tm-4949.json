@@ -1,0 +1,163 @@
+{
+  "id": "tm:4949",
+  "file": "tm-4949",
+  "designation": "BGU 8 1870",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4949",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4949",
+    "ddb-hybrid": "bgu;8;1870",
+    "ddb-filename": "bgu.8.1870",
+    "ddb-perseus": "0001;8;1870",
+    "hgv": "4949",
+    "publication": "BGU 8 1870",
+    "idp_file": "DDbDP/4/4949.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1870. TM 4949: https://papyri.info/hgv/4949",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1870. TM 4949: https://papyri.info/hgv/4949",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1870. TM 4949: https://papyri.info/hgv/4949",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;8;1870",
+  "tm_url": "https://papyri.info/hgv/4949",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;8;1870",
+    "tm": "https://papyri.info/hgv/4949",
+    "trismegistos": "https://www.trismegistos.org/text/4949"
+  },
+  "greek": "Νουμηνίωι τῶι …\nτοῦ βασιλικοῦ …\nδιοικητοῦ πα…\nἐγράφη ἔτους ϛ Φαῶφι ζ\nδόντων μοι το…\nπόλιν καὶ παρ…\n… ὁμοθυμαδὸν …\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Νουμηνίωι τῶι …",
+      "translit": "Νουμηνίωι τῶι …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "τοῦ βασιλικοῦ …",
+      "translit": "τοῦ βασιλικοῦ …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "διοικητοῦ πα…",
+      "translit": "διοικητοῦ πα…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἐγράφη ἔτους ϛ Φαῶφι ζ",
+      "translit": "ἐγράφη ἔτους ϛ Φαῶφι ζ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "δόντων μοι το…",
+      "translit": "δόντων μοι το…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "πόλιν καὶ παρ…",
+      "translit": "πόλιν καὶ παρ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "… ὁμοθυμαδὸν …",
+      "translit": "… ὁμοθυμαδὸν …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "…",
+      "translit": "…",
+      "align": 0
+    }
+  ],
+  "content_lines": 8,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Numenios, son of [NN], the royal dioiketes of [NN], written in year 6, Phaophi 7, from [NN], the city and [NN], the associate.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "To Numenios, son of [NN], the royal dioiketes of [NN], written in year 6, Phaophi 7, from [NN], the city and [NN], the associate.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 8.0,
+    "lines_aligned": 8,
+    "line_count": 8
+  },
+  "english": "To Numenios, son of [NN], the royal dioiketes of [NN], written in year 6, Phaophi 7, from [NN], the city and [NN], the associate.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

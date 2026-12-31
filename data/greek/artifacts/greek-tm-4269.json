@@ -1,0 +1,333 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4269",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4269",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "sb;14;11889",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "sb.14.11889",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0239;14;11889",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4269",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "SB 14 11889",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11889. TM 4269: https://papyri.info/hgv/4269",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4269",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Πρώταρχος Ἡλιοδώρωι καὶ\nἈπολλωνίωι χαίρειν.\nἐμβάλεσθε ἐπὶ τοῦ κατὰ\nΠτολεμαίδα ὅρμου ἐκ τοῦ\nπερὶ Πόλιν ἐργαστηρίου ὥστʼ εἰς\nἈλεξάνδρειαν εἰς τὸ βασιλικὸν\nἀπὸ τῶν γενημάτων\nτοῦ κα ἔτους εἰς τὰς ὑπογεγραμ\nμενας προσαγωγίδας … ἀρταβῶν\nπυροῦ φορικοῦ μέτρωι τῶι\nπρὸς τὸ χαλκοῦν τὸ ἐφʼ ἑκάστου\nπαρακείμενον πλῆθος ὃ συν\nάγεται ἀρτάβας τετρακοσίας,\nγίνονται υ· οὗ δʼ ἂν ἐμβάλησθε\nπλήθους σύμβολον ποιήσασθε\nπρὸς τοὺς ναυκλήρους ὡς\nεἴθισται καὶ ἡμῖν ὡς ἂν ἀπαρ\nτισθῆι διασαφήσατε ἐκ\nπέμψαντες καὶ τὰ δείγματα.\nἔρρωσθε. ἔτους κα Μεσορὴ δ.\nεἰς τὴν Ἀρείου ἀγωγῆς Αω ἐφʼ ἧς\nἀρτάβαι σ\nΠοτάμων σ\nἀρτάβαι σ τοῦ αὐτοῦ ἀγωγῆς Αω ἐφʼ ἧς αὐτὸς σ γίνονται υ.\n…\n…\nσιτολόγοις Ἀπολλωνίωι καὶ\nἈνουβιάδος Ἡλιοδώρωι.",
+        "sha256": "2a0d93604e88e7d1a3f601adcb3a52c8a3cb7dd40f9a06e9c4a08b8c7cd4656c",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11889. TM 4269: https://papyri.info/hgv/4269",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Πρώταρχος Ἡλιοδώρωι καὶ",
+          "atf": "Πρώταρχος Ἡλιοδώρωι καὶ"
+        },
+        {
+          "id": "l0002",
+          "translit": "Ἀπολλωνίωι χαίρειν.",
+          "atf": "Ἀπολλωνίωι χαίρειν."
+        },
+        {
+          "id": "l0003",
+          "translit": "ἐμβάλεσθε ἐπὶ τοῦ κατὰ",
+          "atf": "ἐμβάλεσθε ἐπὶ τοῦ κατὰ"
+        },
+        {
+          "id": "l0004",
+          "translit": "Πτολεμαίδα ὅρμου ἐκ τοῦ",
+          "atf": "Πτολεμαίδα ὅρμου ἐκ τοῦ"
+        },
+        {
+          "id": "l0005",
+          "translit": "περὶ Πόλιν ἐργαστηρίου ὥστʼ εἰς",
+          "atf": "περὶ Πόλιν ἐργαστηρίου ὥστʼ εἰς"
+        },
+        {
+          "id": "l0006",
+          "translit": "Ἀλεξάνδρειαν εἰς τὸ βασιλικὸν",
+          "atf": "Ἀλεξάνδρειαν εἰς τὸ βασιλικὸν"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἀπὸ τῶν γενημάτων",
+          "atf": "ἀπὸ τῶν γενημάτων"
+        },
+        {
+          "id": "l0008",
+          "translit": "τοῦ κα ἔτους εἰς τὰς ὑπογεγραμ",
+          "atf": "τοῦ κα ἔτους εἰς τὰς ὑπογεγραμ"
+        },
+        {
+          "id": "l0009",
+          "translit": "μενας προσαγωγίδας … ἀρταβῶν",
+          "atf": "μενας προσαγωγίδας … ἀρταβῶν"
+        },
+        {
+          "id": "l0010",
+          "translit": "πυροῦ φορικοῦ μέτρωι τῶι",
+          "atf": "πυροῦ φορικοῦ μέτρωι τῶι"
+        },
+        {
+          "id": "l0011",
+          "translit": "πρὸς τὸ χαλκοῦν τὸ ἐφʼ ἑκάστου",
+          "atf": "πρὸς τὸ χαλκοῦν τὸ ἐφʼ ἑκάστου"
+        },
+        {
+          "id": "l0012",
+          "translit": "παρακείμενον πλῆθος ὃ συν",
+          "atf": "παρακείμενον πλῆθος ὃ συν"
+        },
+        {
+          "id": "l0013",
+          "translit": "άγεται ἀρτάβας τετρακοσίας,",
+          "atf": "άγεται ἀρτάβας τετρακοσίας,"
+        },
+        {
+          "id": "l0014",
+          "translit": "γίνονται υ· οὗ δʼ ἂν ἐμβάλησθε",
+          "atf": "γίνονται υ· οὗ δʼ ἂν ἐμβάλησθε"
+        },
+        {
+          "id": "l0015",
+          "translit": "πλήθους σύμβολον ποιήσασθε",
+          "atf": "πλήθους σύμβολον ποιήσασθε"
+        },
+        {
+          "id": "l0016",
+          "translit": "πρὸς τοὺς ναυκλήρους ὡς",
+          "atf": "πρὸς τοὺς ναυκλήρους ὡς"
+        },
+        {
+          "id": "l0017",
+          "translit": "εἴθισται καὶ ἡμῖν ὡς ἂν ἀπαρ",
+          "atf": "εἴθισται καὶ ἡμῖν ὡς ἂν ἀπαρ"
+        },
+        {
+          "id": "l0018",
+          "translit": "τισθῆι διασαφήσατε ἐκ",
+          "atf": "τισθῆι διασαφήσατε ἐκ"
+        },
+        {
+          "id": "l0019",
+          "translit": "πέμψαντες καὶ τὰ δείγματα.",
+          "atf": "πέμψαντες καὶ τὰ δείγματα."
+        },
+        {
+          "id": "l0020",
+          "translit": "ἔρρωσθε. ἔτους κα Μεσορὴ δ.",
+          "atf": "ἔρρωσθε. ἔτους κα Μεσορὴ δ."
+        },
+        {
+          "id": "l0021",
+          "translit": "εἰς τὴν Ἀρείου ἀγωγῆς Αω ἐφʼ ἧς",
+          "atf": "εἰς τὴν Ἀρείου ἀγωγῆς Αω ἐφʼ ἧς"
+        },
+        {
+          "id": "l0022",
+          "translit": "ἀρτάβαι σ",
+          "atf": "ἀρτάβαι σ"
+        },
+        {
+          "id": "l0023",
+          "translit": "Ποτάμων σ",
+          "atf": "Ποτάμων σ"
+        },
+        {
+          "id": "l0024",
+          "translit": "ἀρτάβαι σ τοῦ αὐτοῦ ἀγωγῆς Αω ἐφʼ ἧς αὐτὸς σ γίνονται υ.",
+          "atf": "ἀρτάβαι σ τοῦ αὐτοῦ ἀγωγῆς Αω ἐφʼ ἧς αὐτὸς σ γίνονται υ."
+        },
+        {
+          "id": "l0025",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0026",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0027",
+          "translit": "σιτολόγοις Ἀπολλωνίωι καὶ",
+          "atf": "σιτολόγοις Ἀπολλωνίωι καὶ"
+        },
+        {
+          "id": "l0028",
+          "translit": "Ἀνουβιάδος Ἡλιοδώρωι.",
+          "atf": "Ἀνουβιάδος Ἡλιοδώρωι."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11889. TM 4269: https://papyri.info/hgv/4269",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11889. TM 4269: https://papyri.info/hgv/4269",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003"
+              ],
+              "text": "Protarchus to Heliodorus and Apollonius, greeting."
+            },
+            {
+              "refs": [
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015"
+              ],
+              "text": "Load at the harbour of Ptolemais from the workshop near Polis to Alexandria at the royal dockyard from the produce of the 21st year into the above mentioned wagons ... artabae of wheat, measured by the measure for the bronze, the quantity in each case being 400 artabae, total 400."
+            },
+            {
+              "refs": [
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019"
+              ],
+              "text": "When you have loaded, make a receipt to the shipowners as usual, and send us a copy, with the samples."
+            },
+            {
+              "refs": [
+                "l0020",
+                "l0021"
+              ],
+              "text": "Farewell. The 21st year, Mesore 4."
+            },
+            {
+              "refs": [
+                "l0022",
+                "l0023",
+                "l0024",
+                "l0025",
+                "l0026",
+                "l0027",
+                "l0028"
+              ],
+              "text": "For the Areius canal, 100 artabae, for the Potamon, 100 artabae, for the same canal, 100 artabae, total 300."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "2a0d93604e88e7d1a3f601adcb3a52c8a3cb7dd40f9a06e9c4a08b8c7cd4656c",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "a95fe38b090dad75a69dc8f8430898058a297ff3dd2b7a34ed1062485799a951",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4269",
+      "url": "https://papyri.info/hgv/4269"
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3330",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3330",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;55",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.55",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;55",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3330",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 55",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;55. TM 3330: https://papyri.info/hgv/3330",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3330",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι χαίρειν Πολεμαῖος, Μακεδών, τῶν Πυθαγγέλου καὶ Πτολεμαίου τοῦ\nυἱοῦ αὐτοῦ ἐπιλάρχης, κληροῦχος. ἀδικοῦμαι ὑπὸ Πολέμωνος, Μακεδόνος, τριακονταρούρου, καὶ Ἀριστο\nμάχου. ἔχοντος γάρ μου κλῆρον παρὰ σοῦ, βασιλεῦ, περὶ κώμην Ἱερὰν νῆσον, τῆς Ἡρακλείδου\nμερίδος, ἀρουρῶν πβ 𐅵, ἐν δὲ τῶι κγ ἔτει ὄντος μου ἐν Ἀλεξανδρείαι πρὸς κρίσει καὶ οὐθενὸς ὄντος\nπαρʼ ἐμοῦ ἐπὶ τῶν τόπων, Πολέμων ὁ προγεγραμμένος, μισθωσάμενος ἐκ τοῦ βασιλικοῦ τὸ\nἡμικλήριον, οὐθενὸς ὄντος μοι πρὸς αὐτὸν συναλλάγματος, ὅλον τὸν κλῆρον κατέσπειρεν\nἐν τῶι κγ ἔτει, οὗ οἱ καρποὶ εἰς τὸ κδ ἔτος· τοῦ δὲ κδ ἔτους, οὔτε ἐκ τοῦ βασιλικοῦ οἱ προειρημένοι μεμισθω\nμένοι τὸ ἡμικλήριον, οὔτε πρὸς ἐμὲ ὄντος αὐτοῖς οὐθενὸς συναλλάγματος, κατέσπειραν\nσησάμωι καὶ σίτωι καὶ ἀπενηνεγμένοι εἰσὶν παρὰ πάντα τὰ δίκαια, συμποιοῦντος αὐτοῖς καὶ\nΦίλωνος τοῦ γενηματοφύλακος. παραγενόμενος δὲ ἐγὼ ἐξ Ἀλεξανδρείας ἀπήιτουν αὐτῶν\nἑκάτερον τὰ ἐκφόρια καθότι καὶ ἐν τοῖς πρότερον χρόνοις ἐμίσθουν ἐκφόριον ἑκάστης ἀρούρας πυρῶν ἀρτάβας δ 𐅵\nὃ γίνεται πυρῶν ἀρτάβαι τῶν δύο ἐτῶν, τοῦ μὲν ἑνὸς ἔτους ἐκφόριον τοῦ ἡμικληρίου πυρῶν ἀρτάβαι ρπε 𐅵 η,\nτοῦ δὲ κδ ἔτους, οὗ οἱ καρποὶ εἰς τὸ κε ἔτος, ἐκφόριον ὅλου τοῦ κλήρου πυρῶν ἀρτάβαι τοα δ· οὐκ ἀποδιδό\nασιν, ἀλλʼ ἀεὶ ὁμολογοῦντες ἀποδώσειν παρέλκουσί με. δέομαι οὖν σου, βασιλεῦ, προστάξαι Διο\nφάνει τῶι στρατηγῶι γράψαι Μενέλλαι τῶι ἐπιστάτηι ἀποστεῖλαι αὐτοὺς διακριθησο\nμένους· καί, ἐὰν ἦι ἃ γράφω ἀληθῆ, πραχθῆι μοι ἑκάτερος αὐτῶν τοῦ προειρημένου πλήθους\nτὸ ἐπιβάλλον ἐκφόριον ἑκατέρωι, τιμὴν ἑκάστης ἀρούρας ἀργυρίου δραχμῶν δ. περὶ δὲ τοῦ βεβιασμένους\nαὐτοὺς κατεσπαρκέναι, ἐξ ὑστέρου λήψομαι τὸ δίκαιον παρʼ αὐτῶν. τούτων γὰρ γενομένων,\n…\nἔτους κε, Λώιου κϛ, Χοίαχ ιγ.\nΠτολεμαῖος πρὸς\nΠολέμωνα καὶ Ἀρι\nστόμαχον περὶ ……ς\n……",
+        "sha256": "75814354a1da01af63a270b96f02c116785d91d16442ce515f7f480e8e236117",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;55. TM 3330: https://papyri.info/hgv/3330",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Πολεμαῖος, Μακεδών, τῶν Πυθαγγέλου καὶ Πτολεμαίου τοῦ",
+          "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Πολεμαῖος, Μακεδών, τῶν Πυθαγγέλου καὶ Πτολεμαίου τοῦ"
+        },
+        {
+          "id": "l0002",
+          "translit": "υἱοῦ αὐτοῦ ἐπιλάρχης, κληροῦχος. ἀδικοῦμαι ὑπὸ Πολέμωνος, Μακεδόνος, τριακονταρούρου, καὶ Ἀριστο",
+          "atf": "υἱοῦ αὐτοῦ ἐπιλάρχης, κληροῦχος. ἀδικοῦμαι ὑπὸ Πολέμωνος, Μακεδόνος, τριακονταρούρου, καὶ Ἀριστο"
+        },
+        {
+          "id": "l0003",
+          "translit": "μάχου. ἔχοντος γάρ μου κλῆρον παρὰ σοῦ, βασιλεῦ, περὶ κώμην Ἱερὰν νῆσον, τῆς Ἡρακλείδου",
+          "atf": "μάχου. ἔχοντος γάρ μου κλῆρον παρὰ σοῦ, βασιλεῦ, περὶ κώμην Ἱερὰν νῆσον, τῆς Ἡρακλείδου"
+        },
+        {
+          "id": "l0004",
+          "translit": "μερίδος, ἀρουρῶν πβ 𐅵, ἐν δὲ τῶι κγ ἔτει ὄντος μου ἐν Ἀλεξανδρείαι πρὸς κρίσει καὶ οὐθενὸς ὄντος",
+          "atf": "μερίδος, ἀρουρῶν πβ 𐅵, ἐν δὲ τῶι κγ ἔτει ὄντος μου ἐν Ἀλεξανδρείαι πρὸς κρίσει καὶ οὐθενὸς ὄντος"
+        },
+        {
+          "id": "l0005",
+          "translit": "παρʼ ἐμοῦ ἐπὶ τῶν τόπων, Πολέμων ὁ προγεγραμμένος, μισθωσάμενος ἐκ τοῦ βασιλικοῦ τὸ",
+          "atf": "παρʼ ἐμοῦ ἐπὶ τῶν τόπων, Πολέμων ὁ προγεγραμμένος, μισθωσάμενος ἐκ τοῦ βασιλικοῦ τὸ"
+        },
+        {
+          "id": "l0006",
+          "translit": "ἡμικλήριον, οὐθενὸς ὄντος μοι πρὸς αὐτὸν συναλλάγματος, ὅλον τὸν κλῆρον κατέσπειρεν",
+          "atf": "ἡμικλήριον, οὐθενὸς ὄντος μοι πρὸς αὐτὸν συναλλάγματος, ὅλον τὸν κλῆρον κατέσπειρεν"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἐν τῶι κγ ἔτει, οὗ οἱ καρποὶ εἰς τὸ κδ ἔτος· τοῦ δὲ κδ ἔτους, οὔτε ἐκ τοῦ βασιλικοῦ οἱ προειρημένοι μεμισθω",
+          "atf": "ἐν τῶι κγ ἔτει, οὗ οἱ καρποὶ εἰς τὸ κδ ἔτος· τοῦ δὲ κδ ἔτους, οὔτε ἐκ τοῦ βασιλικοῦ οἱ προειρημένοι μεμισθω"
+        },
+        {
+          "id": "l0008",
+          "translit": "μένοι τὸ ἡμικλήριον, οὔτε πρὸς ἐμὲ ὄντος αὐτοῖς οὐθενὸς συναλλάγματος, κατέσπειραν",
+          "atf": "μένοι τὸ ἡμικλήριον, οὔτε πρὸς ἐμὲ ὄντος αὐτοῖς οὐθενὸς συναλλάγματος, κατέσπειραν"
+        },
+        {
+          "id": "l0009",
+          "translit": "σησάμωι καὶ σίτωι καὶ ἀπενηνεγμένοι εἰσὶν παρὰ πάντα τὰ δίκαια, συμποιοῦντος αὐτοῖς καὶ",
+          "atf": "σησάμωι καὶ σίτωι καὶ ἀπενηνεγμένοι εἰσὶν παρὰ πάντα τὰ δίκαια, συμποιοῦντος αὐτοῖς καὶ"
+        },
+        {
+          "id": "l0010",
+          "translit": "Φίλωνος τοῦ γενηματοφύλακος. παραγενόμενος δὲ ἐγὼ ἐξ Ἀλεξανδρείας ἀπήιτουν αὐτῶν",
+          "atf": "Φίλωνος τοῦ γενηματοφύλακος. παραγενόμενος δὲ ἐγὼ ἐξ Ἀλεξανδρείας ἀπήιτουν αὐτῶν"
+        },
+        {
+          "id": "l0011",
+          "translit": "ἑκάτερον τὰ ἐκφόρια καθότι καὶ ἐν τοῖς πρότερον χρόνοις ἐμίσθουν ἐκφόριον ἑκάστης ἀρούρας πυρῶν ἀρτάβας δ 𐅵",
+          "atf": "ἑκάτερον τὰ ἐκφόρια καθότι καὶ ἐν τοῖς πρότερον χρόνοις ἐμίσθουν ἐκφόριον ἑκάστης ἀρούρας πυρῶν ἀρτάβας δ 𐅵"
+        },
+        {
+          "id": "l0012",
+          "translit": "ὃ γίνεται πυρῶν ἀρτάβαι τῶν δύο ἐτῶν, τοῦ μὲν ἑνὸς ἔτους ἐκφόριον τοῦ ἡμικληρίου πυρῶν ἀρτάβαι ρπε 𐅵 η,",
+          "atf": "ὃ γίνεται πυρῶν ἀρτάβαι τῶν δύο ἐτῶν, τοῦ μὲν ἑνὸς ἔτους ἐκφόριον τοῦ ἡμικληρίου πυρῶν ἀρτάβαι ρπε 𐅵 η,"
+        },
+        {
+          "id": "l0013",
+          "translit": "τοῦ δὲ κδ ἔτους, οὗ οἱ καρποὶ εἰς τὸ κε ἔτος, ἐκφόριον ὅλου τοῦ κλήρου πυρῶν ἀρτάβαι τοα δ· οὐκ ἀποδιδό",
+          "atf": "τοῦ δὲ κδ ἔτους, οὗ οἱ καρποὶ εἰς τὸ κε ἔτος, ἐκφόριον ὅλου τοῦ κλήρου πυρῶν ἀρτάβαι τοα δ· οὐκ ἀποδιδό"
+        },
+        {
+          "id": "l0014",
+          "translit": "ασιν, ἀλλʼ ἀεὶ ὁμολογοῦντες ἀποδώσειν παρέλκουσί με. δέομαι οὖν σου, βασιλεῦ, προστάξαι Διο",
+          "atf": "ασιν, ἀλλʼ ἀεὶ ὁμολογοῦντες ἀποδώσειν παρέλκουσί με. δέομαι οὖν σου, βασιλεῦ, προστάξαι Διο"
+        },
+        {
+          "id": "l0015",
+          "translit": "φάνει τῶι στρατηγῶι γράψαι Μενέλλαι τῶι ἐπιστάτηι ἀποστεῖλαι αὐτοὺς διακριθησο",
+          "atf": "φάνει τῶι στρατηγῶι γράψαι Μενέλλαι τῶι ἐπιστάτηι ἀποστεῖλαι αὐτοὺς διακριθησο"
+        },
+        {
+          "id": "l0016",
+          "translit": "μένους· καί, ἐὰν ἦι ἃ γράφω ἀληθῆ, πραχθῆι μοι ἑκάτερος αὐτῶν τοῦ προειρημένου πλήθους",
+          "atf": "μένους· καί, ἐὰν ἦι ἃ γράφω ἀληθῆ, πραχθῆι μοι ἑκάτερος αὐτῶν τοῦ προειρημένου πλήθους"
+        },
+        {
+          "id": "l0017",
+          "translit": "τὸ ἐπιβάλλον ἐκφόριον ἑκατέρωι, τιμὴν ἑκάστης ἀρούρας ἀργυρίου δραχμῶν δ. περὶ δὲ τοῦ βεβιασμένους",
+          "atf": "τὸ ἐπιβάλλον ἐκφόριον ἑκατέρωι, τιμὴν ἑκάστης ἀρούρας ἀργυρίου δραχμῶν δ. περὶ δὲ τοῦ βεβιασμένους"
+        },
+        {
+          "id": "l0018",
+          "translit": "αὐτοὺς κατεσπαρκέναι, ἐξ ὑστέρου λήψομαι τὸ δίκαιον παρʼ αὐτῶν. τούτων γὰρ γενομένων,",
+          "atf": "αὐτοὺς κατεσπαρκέναι, ἐξ ὑστέρου λήψομαι τὸ δίκαιον παρʼ αὐτῶν. τούτων γὰρ γενομένων,"
+        },
+        {
+          "id": "l0019",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0020",
+          "translit": "ἔτους κε, Λώιου κϛ, Χοίαχ ιγ.",
+          "atf": "ἔτους κε, Λώιου κϛ, Χοίαχ ιγ."
+        },
+        {
+          "id": "l0021",
+          "translit": "Πτολεμαῖος πρὸς",
+          "atf": "Πτολεμαῖος πρὸς"
+        },
+        {
+          "id": "l0022",
+          "translit": "Πολέμωνα καὶ Ἀρι",
+          "atf": "Πολέμωνα καὶ Ἀρι"
+        },
+        {
+          "id": "l0023",
+          "translit": "στόμαχον περὶ ……ς",
+          "atf": "στόμαχον περὶ ……ς"
+        },
+        {
+          "id": "l0024",
+          "translit": "……",
+          "atf": "……"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;55. TM 3330: https://papyri.info/hgv/3330",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;55. TM 3330: https://papyri.info/hgv/3330",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "To King Ptolemaios, greetings."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "I am Polemaios, a Macedonian, son of Pythagelos and Ptolemaios, epilarches, tenant farmer."
+            },
+            {
+              "refs": [
+                "l0003"
+              ],
+              "text": "I am being wronged by Polemon, a Macedonian, thirty arouras, and Aristomachos."
+            },
+            {
+              "refs": [
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "For I have a holding from you, O King, near the village of Hiera Nesus, in the Herakleides division, 22 1/2 arouras, and in the 23rd year, when I was in Alexandria for a trial and there was no one in charge of the land, Polemon, the above mentioned, having leased the half of the holding from the royal treasury, without any agreement with me, sowed the whole holding with wheat."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "In the 23rd year, the crops of which are for the 24th year;"
+            },
+            {
+              "refs": [
+                "l0008",
+                "l0009"
+              ],
+              "text": "in the 24th year, the aforementioned lessees, who have leased the half-share, neither from the royal land nor from me, their agent, have sown sesame and wheat, and they are in arrears in all respects, Philo the tax collector assisting them."
+            },
+            {
+              "refs": [
+                "l0010",
+                "l0011",
+                "l0012"
+              ],
+              "text": "I came from Alexandria and demanded of them both the rent, as they had leased in the past each aroura at the rate of 4 1/2 artabae of wheat, which amounts to 2 artabae of wheat for two years, the rent of the half-share for one year being 18 1/2 1/8 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0013"
+              ],
+              "text": "In the 24th year, the crops of which are for the 25th year, the rent of the whole holding is 1000 1/4 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "They do not pay it, but always make a promise to pay and then cheat me."
+            },
+            {
+              "refs": [
+                "l0015",
+                "l0016"
+              ],
+              "text": "I therefore beg you, O king, to order Diophanes the strategus to write to Menellai the epistatês to send them away, to be tried."
+            },
+            {
+              "refs": [
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020"
+              ],
+              "text": "And if what I write is true, let each of them pay the rent of the above-mentioned amount to me, the price of each aroura being 4 silver drachmae."
+            },
+            {
+              "refs": [
+                "l0021",
+                "l0022"
+              ],
+              "text": "As to the fact that they have been beaten up, I shall get the right from them afterwards."
+            },
+            {
+              "refs": [
+                "l0023",
+                "l0024"
+              ],
+              "text": "For if this is done, ..."
+            }
+          ],
+          "coverage": {
+            "translated": 3,
+            "total": 3
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "75814354a1da01af63a270b96f02c116785d91d16442ce515f7f480e8e236117",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "e95a99b8591462cd7f7d1d18d3c41cebf820b3feb3b798dae20c3b72edb423b1",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3330",
+      "url": "https://papyri.info/hgv/3330"
+    }
+  ]
+}

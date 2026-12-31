@@ -1,0 +1,131 @@
+{
+  "id": "tm:4985",
+  "file": "tm-4985",
+  "designation": "BGU 10 1927",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4985",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4985",
+    "ddb-hybrid": "bgu;10;1927",
+    "ddb-filename": "bgu.10.1927",
+    "ddb-perseus": "0001;10;1927",
+    "hgv": "4985",
+    "publication": "BGU 10 1927",
+    "idp_file": "DDbDP/4/4985.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1927. TM 4985: https://papyri.info/hgv/4985",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1927. TM 4985: https://papyri.info/hgv/4985",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1927. TM 4985: https://papyri.info/hgv/4985",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;10;1927",
+  "tm_url": "https://papyri.info/hgv/4985",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;10;1927",
+    "tm": "https://papyri.info/hgv/4985",
+    "trismegistos": "https://www.trismegistos.org/text/4985"
+  },
+  "greek": "ὥστε εἶναι δραχμαὶ οβ.\nσὺ οὖν καλῶς ἂν ποιήσαις\nπράξας αὐτούς.\nἔτος γ……",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ὥστε εἶναι δραχμαὶ οβ.",
+      "translit": "ὥστε εἶναι δραχμαὶ οβ.",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "σὺ οὖν καλῶς ἂν ποιήσαις",
+      "translit": "σὺ οὖν καλῶς ἂν ποιήσαις",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "πράξας αὐτούς.",
+      "translit": "πράξας αὐτούς.",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἔτος γ……",
+      "translit": "ἔτος γ……",
+      "align": 0
+    }
+  ],
+  "content_lines": 4,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Therefore you would do well to collect them. Year 3[.].",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Therefore you would do well to collect them. Year 3[.].",
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 4.0,
+    "lines_aligned": 4,
+    "line_count": 4
+  },
+  "english": "Therefore you would do well to collect them. Year 3[.].",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

@@ -1,0 +1,239 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3631",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3631",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "upz;2;229",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "upz.2.229",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0245;2;229",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3631",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "UPZ 2 229",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;229. TM 3631: https://papyri.info/hgv/3631",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3631",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Ἀπολλώνιος καὶ Βόηθος καὶ Σίμμις\nκαὶ Διόφαντος Διογένη τραπεζίτηι τοῦ\nΠερὶ Θήβας χαίρειν. ὁμολογοῦ\nμεν κεχρηματίσθαι διὰ σοῦ πὸ τῆς\nἐν Διὸς πόλει τῆι Μεγάληι τραπέζης\nτὰ ἐπεσταλμένα εἰς σύνταξιν\nἀπὸ α τοῦ Ἐπεὶφ ἕως ι ἡμερῶν δέκα\nὡς τῆς ἡμέρας Αυπ τὰ συναγόμενα\nχαλκοῦ τάλαντα δύο δραχμὰς Βω γίνεται τάλαντα β δραχμαὶ Βω.\nἔγραψεν Ἀπολλοφάνης …………ς\n… αὐτοῦ ε… ὑπὲρ\nαὐτῶν ἀξιωθεὶς διὰ τὸ φάναι ……\nἔτους ε…… ἀντισύμβολον\n…",
+        "sha256": "3c6b113a0b0a8cbf2358463fe798ab403adde023fb3440be58e831459c03c26e",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;229. TM 3631: https://papyri.info/hgv/3631",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Ἀπολλώνιος καὶ Βόηθος καὶ Σίμμις",
+          "atf": "Ἀπολλώνιος καὶ Βόηθος καὶ Σίμμις"
+        },
+        {
+          "id": "l0002",
+          "translit": "καὶ Διόφαντος Διογένη τραπεζίτηι τοῦ",
+          "atf": "καὶ Διόφαντος Διογένη τραπεζίτηι τοῦ"
+        },
+        {
+          "id": "l0003",
+          "translit": "Περὶ Θήβας χαίρειν. ὁμολογοῦ",
+          "atf": "Περὶ Θήβας χαίρειν. ὁμολογοῦ"
+        },
+        {
+          "id": "l0004",
+          "translit": "μεν κεχρηματίσθαι διὰ σοῦ πὸ τῆς",
+          "atf": "μεν κεχρηματίσθαι διὰ σοῦ πὸ τῆς"
+        },
+        {
+          "id": "l0005",
+          "translit": "ἐν Διὸς πόλει τῆι Μεγάληι τραπέζης",
+          "atf": "ἐν Διὸς πόλει τῆι Μεγάληι τραπέζης"
+        },
+        {
+          "id": "l0006",
+          "translit": "τὰ ἐπεσταλμένα εἰς σύνταξιν",
+          "atf": "τὰ ἐπεσταλμένα εἰς σύνταξιν"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἀπὸ α τοῦ Ἐπεὶφ ἕως ι ἡμερῶν δέκα",
+          "atf": "ἀπὸ α τοῦ Ἐπεὶφ ἕως ι ἡμερῶν δέκα"
+        },
+        {
+          "id": "l0008",
+          "translit": "ὡς τῆς ἡμέρας Αυπ τὰ συναγόμενα",
+          "atf": "ὡς τῆς ἡμέρας Αυπ τὰ συναγόμενα"
+        },
+        {
+          "id": "l0009",
+          "translit": "χαλκοῦ τάλαντα δύο δραχμὰς Βω γίνεται τάλαντα β δραχμαὶ Βω.",
+          "atf": "χαλκοῦ τάλαντα δύο δραχμὰς Βω γίνεται τάλαντα β δραχμαὶ Βω."
+        },
+        {
+          "id": "l0010",
+          "translit": "ἔγραψεν Ἀπολλοφάνης …………ς",
+          "atf": "ἔγραψεν Ἀπολλοφάνης …………ς"
+        },
+        {
+          "id": "l0011",
+          "translit": "… αὐτοῦ ε… ὑπὲρ",
+          "atf": "… αὐτοῦ ε… ὑπὲρ"
+        },
+        {
+          "id": "l0012",
+          "translit": "αὐτῶν ἀξιωθεὶς διὰ τὸ φάναι ……",
+          "atf": "αὐτῶν ἀξιωθεὶς διὰ τὸ φάναι ……"
+        },
+        {
+          "id": "l0013",
+          "translit": "ἔτους ε…… ἀντισύμβολον",
+          "atf": "ἔτους ε…… ἀντισύμβολον"
+        },
+        {
+          "id": "l0014",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;229. TM 3631: https://papyri.info/hgv/3631",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;229. TM 3631: https://papyri.info/hgv/3631",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003"
+              ],
+              "text": "Apollonius, Boethus, Simmis, and Diophantus to Diogenes, banker of the bank at Perithéba, greeting."
+            },
+            {
+              "refs": [
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009"
+              ],
+              "text": "We acknowledge that we have entrusted to you for us through your bank at Diospolis Magna the sum of 2000 talents 2000 drachmae, which is the sum of the daily receipts from the 1st to the 10th of Epeiph, inclusive, as follows:"
+            },
+            {
+              "refs": [
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014"
+              ],
+              "text": "2000 talents 2000 drachmae. Apollophon... wrote on their behalf, having been asked to do so by..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "3c6b113a0b0a8cbf2358463fe798ab403adde023fb3440be58e831459c03c26e",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "009003f7dfa728c0c776615f0cfb1c7209db91afaf083ef58bb961733c18a0f0",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3631",
+      "url": "https://papyri.info/hgv/3631"
+    }
+  ]
+}

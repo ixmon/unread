@@ -1,0 +1,173 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4702",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4702",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1403",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1403",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1403",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4702",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1403",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1403. TM 4702: https://papyri.info/hgv/4702",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4702",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "τέτακται εἰς τὰ πορθμικὰ\nτοῦ η ἔτους Πατοῦς Ἁρεμσύνιος\nχαλκοῦ υ γίνονται υ. ἔτους η Τῦβι ιε.",
+        "sha256": "838ef62e54e6137854c87ecfcc97036fecc7e53b2210ca5ea91c756764d532a0",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1403. TM 4702: https://papyri.info/hgv/4702",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "τέτακται εἰς τὰ πορθμικὰ",
+          "atf": "τέτακται εἰς τὰ πορθμικὰ"
+        },
+        {
+          "id": "l0002",
+          "translit": "τοῦ η ἔτους Πατοῦς Ἁρεμσύνιος",
+          "atf": "τοῦ η ἔτους Πατοῦς Ἁρεμσύνιος"
+        },
+        {
+          "id": "l0003",
+          "translit": "χαλκοῦ υ γίνονται υ. ἔτους η Τῦβι ιε.",
+          "atf": "χαλκοῦ υ γίνονται υ. ἔτους η Τῦβι ιε."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1403. TM 4702: https://papyri.info/hgv/4702",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1403. TM 4702: https://papyri.info/hgv/4702",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "(m."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "2) For the dues on passage of the 8th year, Patous, son of Harem[synis], 1/2 bronze, that is, 1/2."
+            },
+            {
+              "refs": [
+                "l0003"
+              ],
+              "text": "Year 8, Tybi 15."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "838ef62e54e6137854c87ecfcc97036fecc7e53b2210ca5ea91c756764d532a0",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "ca6cf392eb9aea13353606f1696d1b8294453eb7bd0e21715b74cad83b9cdb8d",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4702",
+      "url": "https://papyri.info/hgv/4702"
+    }
+  ]
+}

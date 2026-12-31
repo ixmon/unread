@@ -1,0 +1,357 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3709",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3709",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.tebt;1;73",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.tebt.1.73",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0206;1;73",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3709",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Tebt. 1 73",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;73. TM 3709: https://papyri.info/hgv/3709",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3709",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "παρὰ Μεγχείους κωμογραμματέως Κερκεοσίρεως. ἐν τῶι … ἔτει\nἐπιδέδωκα διὰ τῶν προσαγγελμάτων προσ\nαγγέλλωι κατὰ τὸ ἐκκείμενον τῶν φιλανθρώπων\nπροσταγμας τοὺς τῶν ὑπογεγραμμένων κλήρων κατεσχηκότες\nἀπὸ σπορίμου ἀντὶ τοῦ ἐπισταλέντος ὑπολόγου καὶ τὴν\nἴσην ἀνενηνέχθαι ἐν ψευδέσι … ὑπὸ τῶν\nπρὸ ἡμῶν τοῦ ἀπὸ τοῦ μ ἔτους.\nΧαιρήμονι Θέωνος τὰς …ιτ…… μετεπιγεγραμμένας\nΠρωτάρχωι Διονυσίου ἀπὸ τῆς πρότερον γεωργουμένης ὑπὸ\nΦαήσιος τοῦ Ἁρυώτου καὶ Σενθέως καὶ Ὥρου τοῦ Πετεσούχου\nκαὶ τῶν μετόχων ἄρουραι λ, ὧν ἦν τὸ προεπιγεγραμμένον ἐκφόριον ἀρουρῶν\nκ ἀνὰ ε ρκε, ι ἀνὰ β 𐅵 κε, γίνονται λ ἀρτάβαι ρκε,\nκαὶ ἀπὸ τῆς διὰ Πετοσίριος τοῦ Ὥρου ι ἀρτάβαι ν,\nκαὶ τῆς διὰ Πετεσούχου ι ἀρτάβαι μ, γίνονται ἄρουραι ν ἀρτάβαι σιε.\nΤαυρίσκωι…ρισκωι Ἀπολλωνίου τὰς μετεπιγεγραμμένας αὐτων ἀπὸ\nΔημητρίου τοῦ Ἡρακλείδου ἐξ ἐφόδων μεταβεβηκότος ἄρουραι ιβ ἀρτάβαι.\nἈπολλωνίωι Διονυσίου τὰς γεωργηθείσας ὑπὸ Φαήσιος …\nἉρυώτου καὶ Ἁρυώτου τοῦ ἀδελφοῦ ἀρούρας κ … ἀρτάβαι …\nγίνονται ἄρουραι π … ἀρτάβαι\nκαὶ τῶν ἐν τῶι νβ ἔτει· γίνονται\nἈθηνίωνι Ἀρχίου τὰς μετεπιγεγραμμένας αὐτῶι\nἀβρόχου ἀρούρας κ καὶ …\n…σθεως……\n………\nγίνονται …\nφυλακιτῶν ὁμοίως·\nἩρακλείδου τοῦ Ἐτφεμούνιος …\nτὸν προυπάρχοντα αυ…\nκατεσχηκέναι τῆς πρότερον γεωργηθείσης …\nὑπὸ Πετεσούχου τοῦ …ου……\nὭρου τοῦ Ἁρσιγήσιος ἱερᾶς …… χέρσου\n…",
+        "sha256": "3804e002bacc2b0ec4fcb2b4bc8407f187408823b54a2f573b7aebb5422663d1",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;73. TM 3709: https://papyri.info/hgv/3709",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "παρὰ Μεγχείους κωμογραμματέως Κερκεοσίρεως. ἐν τῶι … ἔτει",
+          "atf": "παρὰ Μεγχείους κωμογραμματέως Κερκεοσίρεως. ἐν τῶι … ἔτει"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἐπιδέδωκα διὰ τῶν προσαγγελμάτων προσ",
+          "atf": "ἐπιδέδωκα διὰ τῶν προσαγγελμάτων προσ"
+        },
+        {
+          "id": "l0003",
+          "translit": "αγγέλλωι κατὰ τὸ ἐκκείμενον τῶν φιλανθρώπων",
+          "atf": "αγγέλλωι κατὰ τὸ ἐκκείμενον τῶν φιλανθρώπων"
+        },
+        {
+          "id": "l0004",
+          "translit": "προσταγμας τοὺς τῶν ὑπογεγραμμένων κλήρων κατεσχηκότες",
+          "atf": "προσταγμας τοὺς τῶν ὑπογεγραμμένων κλήρων κατεσχηκότες"
+        },
+        {
+          "id": "l0005",
+          "translit": "ἀπὸ σπορίμου ἀντὶ τοῦ ἐπισταλέντος ὑπολόγου καὶ τὴν",
+          "atf": "ἀπὸ σπορίμου ἀντὶ τοῦ ἐπισταλέντος ὑπολόγου καὶ τὴν"
+        },
+        {
+          "id": "l0006",
+          "translit": "ἴσην ἀνενηνέχθαι ἐν ψευδέσι … ὑπὸ τῶν",
+          "atf": "ἴσην ἀνενηνέχθαι ἐν ψευδέσι … ὑπὸ τῶν"
+        },
+        {
+          "id": "l0007",
+          "translit": "πρὸ ἡμῶν τοῦ ἀπὸ τοῦ μ ἔτους.",
+          "atf": "πρὸ ἡμῶν τοῦ ἀπὸ τοῦ μ ἔτους."
+        },
+        {
+          "id": "l0008",
+          "translit": "Χαιρήμονι Θέωνος τὰς …ιτ…… μετεπιγεγραμμένας",
+          "atf": "Χαιρήμονι Θέωνος τὰς …ιτ…… μετεπιγεγραμμένας"
+        },
+        {
+          "id": "l0009",
+          "translit": "Πρωτάρχωι Διονυσίου ἀπὸ τῆς πρότερον γεωργουμένης ὑπὸ",
+          "atf": "Πρωτάρχωι Διονυσίου ἀπὸ τῆς πρότερον γεωργουμένης ὑπὸ"
+        },
+        {
+          "id": "l0010",
+          "translit": "Φαήσιος τοῦ Ἁρυώτου καὶ Σενθέως καὶ Ὥρου τοῦ Πετεσούχου",
+          "atf": "Φαήσιος τοῦ Ἁρυώτου καὶ Σενθέως καὶ Ὥρου τοῦ Πετεσούχου"
+        },
+        {
+          "id": "l0011",
+          "translit": "καὶ τῶν μετόχων ἄρουραι λ, ὧν ἦν τὸ προεπιγεγραμμένον ἐκφόριον ἀρουρῶν",
+          "atf": "καὶ τῶν μετόχων ἄρουραι λ, ὧν ἦν τὸ προεπιγεγραμμένον ἐκφόριον ἀρουρῶν"
+        },
+        {
+          "id": "l0012",
+          "translit": "κ ἀνὰ ε ρκε, ι ἀνὰ β 𐅵 κε, γίνονται λ ἀρτάβαι ρκε,",
+          "atf": "κ ἀνὰ ε ρκε, ι ἀνὰ β 𐅵 κε, γίνονται λ ἀρτάβαι ρκε,"
+        },
+        {
+          "id": "l0013",
+          "translit": "καὶ ἀπὸ τῆς διὰ Πετοσίριος τοῦ Ὥρου ι ἀρτάβαι ν,",
+          "atf": "καὶ ἀπὸ τῆς διὰ Πετοσίριος τοῦ Ὥρου ι ἀρτάβαι ν,"
+        },
+        {
+          "id": "l0014",
+          "translit": "καὶ τῆς διὰ Πετεσούχου ι ἀρτάβαι μ, γίνονται ἄρουραι ν ἀρτάβαι σιε.",
+          "atf": "καὶ τῆς διὰ Πετεσούχου ι ἀρτάβαι μ, γίνονται ἄρουραι ν ἀρτάβαι σιε."
+        },
+        {
+          "id": "l0015",
+          "translit": "Ταυρίσκωι…ρισκωι Ἀπολλωνίου τὰς μετεπιγεγραμμένας αὐτων ἀπὸ",
+          "atf": "Ταυρίσκωι…ρισκωι Ἀπολλωνίου τὰς μετεπιγεγραμμένας αὐτων ἀπὸ"
+        },
+        {
+          "id": "l0016",
+          "translit": "Δημητρίου τοῦ Ἡρακλείδου ἐξ ἐφόδων μεταβεβηκότος ἄρουραι ιβ ἀρτάβαι.",
+          "atf": "Δημητρίου τοῦ Ἡρακλείδου ἐξ ἐφόδων μεταβεβηκότος ἄρουραι ιβ ἀρτάβαι."
+        },
+        {
+          "id": "l0017",
+          "translit": "Ἀπολλωνίωι Διονυσίου τὰς γεωργηθείσας ὑπὸ Φαήσιος …",
+          "atf": "Ἀπολλωνίωι Διονυσίου τὰς γεωργηθείσας ὑπὸ Φαήσιος …"
+        },
+        {
+          "id": "l0018",
+          "translit": "Ἁρυώτου καὶ Ἁρυώτου τοῦ ἀδελφοῦ ἀρούρας κ … ἀρτάβαι …",
+          "atf": "Ἁρυώτου καὶ Ἁρυώτου τοῦ ἀδελφοῦ ἀρούρας κ … ἀρτάβαι …"
+        },
+        {
+          "id": "l0019",
+          "translit": "γίνονται ἄρουραι π … ἀρτάβαι",
+          "atf": "γίνονται ἄρουραι π … ἀρτάβαι"
+        },
+        {
+          "id": "l0020",
+          "translit": "καὶ τῶν ἐν τῶι νβ ἔτει· γίνονται",
+          "atf": "καὶ τῶν ἐν τῶι νβ ἔτει· γίνονται"
+        },
+        {
+          "id": "l0021",
+          "translit": "Ἀθηνίωνι Ἀρχίου τὰς μετεπιγεγραμμένας αὐτῶι",
+          "atf": "Ἀθηνίωνι Ἀρχίου τὰς μετεπιγεγραμμένας αὐτῶι"
+        },
+        {
+          "id": "l0022",
+          "translit": "ἀβρόχου ἀρούρας κ καὶ …",
+          "atf": "ἀβρόχου ἀρούρας κ καὶ …"
+        },
+        {
+          "id": "l0023",
+          "translit": "…σθεως……",
+          "atf": "…σθεως……"
+        },
+        {
+          "id": "l0024",
+          "translit": "………",
+          "atf": "………"
+        },
+        {
+          "id": "l0025",
+          "translit": "γίνονται …",
+          "atf": "γίνονται …"
+        },
+        {
+          "id": "l0026",
+          "translit": "φυλακιτῶν ὁμοίως·",
+          "atf": "φυλακιτῶν ὁμοίως·"
+        },
+        {
+          "id": "l0027",
+          "translit": "Ἡρακλείδου τοῦ Ἐτφεμούνιος …",
+          "atf": "Ἡρακλείδου τοῦ Ἐτφεμούνιος …"
+        },
+        {
+          "id": "l0028",
+          "translit": "τὸν προυπάρχοντα αυ…",
+          "atf": "τὸν προυπάρχοντα αυ…"
+        },
+        {
+          "id": "l0029",
+          "translit": "κατεσχηκέναι τῆς πρότερον γεωργηθείσης …",
+          "atf": "κατεσχηκέναι τῆς πρότερον γεωργηθείσης …"
+        },
+        {
+          "id": "l0030",
+          "translit": "ὑπὸ Πετεσούχου τοῦ …ου……",
+          "atf": "ὑπὸ Πετεσούχου τοῦ …ου……"
+        },
+        {
+          "id": "l0031",
+          "translit": "Ὥρου τοῦ Ἁρσιγήσιος ἱερᾶς …… χέρσου",
+          "atf": "Ὥρου τοῦ Ἁρσιγήσιος ἱερᾶς …… χέρσου"
+        },
+        {
+          "id": "l0032",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;73. TM 3709: https://papyri.info/hgv/3709",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;73. TM 3709: https://papyri.info/hgv/3709",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "From the village of Mecheir by Kerkeosiris, village scribe."
+            },
+            {
+              "refs": [
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007"
+              ],
+              "text": "In the ... year I have submitted through the prosallagmena the prosallagmena in accordance with the aforesaid prosopopanagogical edict, the holders of the lots of the aforesaid persons having paid in full the amount due and the equal amount of interest on the loan, which was made by our predecessors in the 40th year."
+            },
+            {
+              "refs": [
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012"
+              ],
+              "text": "To Chaeremon son of Theon, the ... metepigraphed to Protarchus son of Dionysius, from the 30 arourae formerly cultivated by Phaesius son of Haryotes and Senthis and Horus son of Petesouchus and their associates, of which the aforesaid 20 arourae were subject to a rent of 10 artabae at 1 1/2 dr. per artaba, 10 at 2 1/2 dr. per artaba, total 30 artabae at 1 1/2 dr. per artaba."
+            },
+            {
+              "refs": [
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023",
+                "l0024",
+                "l0025",
+                "l0026",
+                "l0027",
+                "l0028",
+                "l0029",
+                "l0030"
+              ],
+              "text": "To Taursiskos son of Apollonius, from Demetrios son of Herakleides, who has transferred to him from his income the 12 arourae and 1 artaba of land which he has inherited from his father, and to Apollonius son of Dionysius, from Phaesios son of Haryotos and his brother Haryotos, the 20"
+            },
+            {
+              "refs": [
+                "l0031",
+                "l0032"
+              ],
+              "text": "Horos, son of Har[sigis], the priest of …"
+            }
+          ],
+          "coverage": {
+            "translated": 3,
+            "total": 3
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "3804e002bacc2b0ec4fcb2b4bc8407f187408823b54a2f573b7aebb5422663d1",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "d0ce8e81318e6f65c9d959dc73e68ce874f7ce2582df89fac4c6d5eb452dcc54",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3709",
+      "url": "https://papyri.info/hgv/3709"
+    }
+  ]
+}

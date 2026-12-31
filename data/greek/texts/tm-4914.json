@@ -1,0 +1,281 @@
+{
+  "id": "tm:4914",
+  "file": "tm-4914",
+  "designation": "BGU 8 1835",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4914",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4914",
+    "ddb-hybrid": "bgu;8;1835",
+    "ddb-filename": "bgu.8.1835",
+    "ddb-perseus": "0001;8;1835",
+    "hgv": "4914",
+    "publication": "BGU 8 1835",
+    "idp_file": "DDbDP/4/4914.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1835. TM 4914: https://papyri.info/hgv/4914",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1835. TM 4914: https://papyri.info/hgv/4914",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1835. TM 4914: https://papyri.info/hgv/4914",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;8;1835",
+  "tm_url": "https://papyri.info/hgv/4914",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;8;1835",
+    "tm": "https://papyri.info/hgv/4914",
+    "trismegistos": "https://www.trismegistos.org/text/4914"
+  },
+  "greek": "stamp\nΣωτέλεισσωτελει συγγενεῖ καὶ στρατηγῶι καὶ\nἐπὶ τῶν προσόδων\nπαρὰ τῶν ἱερέων τοῦ ἐν Ἱερας\nΝησου ἱεροῦ Σεμαρποχράτου\nθεοῦ κραταιοῦ. οὐ διαλίπομεν\nκαθʼ ἡμέραν ἑκάστην εὐχόμενοι\nὑπέρ τε σοῦ καὶ τῶν τέκνων\nτάς τε θυσίας καὶ σπονδὰς καὶ\nλυχνοκαίας. νυνεὶ δὲ διʼ ἀσ\nθένειαν καὶ ὀλιανδρίαν συνέβη\nπάντας τοὺς ἀπὸ τῆς κώμης\nσὺν πανοικίᾳ ἀνακεχωρηκοτας\nεἰς ἑτέρους τόπους ἔτι ἀπὸ\nΜεσορὴ τοῦ β ἔτους, ὥστε ἡμᾶς\nεἶναι μονωτάτους ἐν τῶι ἱερῶι\nπρὸς συντήρησιν. ἐκ τοῦ τοιούτου\nτὰ …μια τὰ ἀνιερωμένα μέχρι\nτοῦ νῦν μήπω μηδέναμηδενι ἀντεσχη\nμένον …\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "stamp",
+      "translit": "stamp",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "Σωτέλεισσωτελει συγγενεῖ καὶ στρατηγῶι καὶ",
+      "translit": "Σωτέλεισσωτελει συγγενεῖ καὶ στρατηγῶι καὶ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἐπὶ τῶν προσόδων",
+      "translit": "ἐπὶ τῶν προσόδων",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "παρὰ τῶν ἱερέων τοῦ ἐν Ἱερας",
+      "translit": "παρὰ τῶν ἱερέων τοῦ ἐν Ἱερας",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Νησου ἱεροῦ Σεμαρποχράτου",
+      "translit": "Νησου ἱεροῦ Σεμαρποχράτου",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "θεοῦ κραταιοῦ. οὐ διαλίπομεν",
+      "translit": "θεοῦ κραταιοῦ. οὐ διαλίπομεν",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "καθʼ ἡμέραν ἑκάστην εὐχόμενοι",
+      "translit": "καθʼ ἡμέραν ἑκάστην εὐχόμενοι",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ὑπέρ τε σοῦ καὶ τῶν τέκνων",
+      "translit": "ὑπέρ τε σοῦ καὶ τῶν τέκνων",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "τάς τε θυσίας καὶ σπονδὰς καὶ",
+      "translit": "τάς τε θυσίας καὶ σπονδὰς καὶ",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "λυχνοκαίας. νυνεὶ δὲ διʼ ἀσ",
+      "translit": "λυχνοκαίας. νυνεὶ δὲ διʼ ἀσ",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "θένειαν καὶ ὀλιανδρίαν συνέβη",
+      "translit": "θένειαν καὶ ὀλιανδρίαν συνέβη",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "πάντας τοὺς ἀπὸ τῆς κώμης",
+      "translit": "πάντας τοὺς ἀπὸ τῆς κώμης",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "σὺν πανοικίᾳ ἀνακεχωρηκοτας",
+      "translit": "σὺν πανοικίᾳ ἀνακεχωρηκοτας",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "εἰς ἑτέρους τόπους ἔτι ἀπὸ",
+      "translit": "εἰς ἑτέρους τόπους ἔτι ἀπὸ",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "Μεσορὴ τοῦ β ἔτους, ὥστε ἡμᾶς",
+      "translit": "Μεσορὴ τοῦ β ἔτους, ὥστε ἡμᾶς",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "εἶναι μονωτάτους ἐν τῶι ἱερῶι",
+      "translit": "εἶναι μονωτάτους ἐν τῶι ἱερῶι",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "πρὸς συντήρησιν. ἐκ τοῦ τοιούτου",
+      "translit": "πρὸς συντήρησιν. ἐκ τοῦ τοιούτου",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "τὰ …μια τὰ ἀνιερωμένα μέχρι",
+      "translit": "τὰ …μια τὰ ἀνιερωμένα μέχρι",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "τοῦ νῦν μήπω μηδέναμηδενι ἀντεσχη",
+      "translit": "τοῦ νῦν μήπω μηδέναμηδενι ἀντεσχη",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "μένον …",
+      "translit": "μένον …",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "…",
+      "translit": "…",
+      "align": 2
+    }
+  ],
+  "content_lines": 21,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Soteles, his kinsman and strategus, and to the priests of the temple of Semarpocharis, the strong god, at Hiera Nesos, concerning the revenues. We do not cease to offer daily prayers for you and your children, and the sacrifices and libations and light-offerings. But now, through sickness and poverty, all the people of the village, with their families, have removed to other places since the 2nd year, so that we are the only ones in the temple to maintain it. Therefore the offerings of the past have not been paid up to the present time, and no one has yet paid them.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "To Soteles, his kinsman and strategus, and to the priests of the temple of Semarpocharis, the strong god, at Hiera Nesos, concerning the revenues.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "We do not cease to offer daily prayers for you and your children, and the sacrifices and libations and light-offerings. But now, through sickness and poverty, all the people of the village, with their families, have removed to other places since the 2nd year, so that we are the only ones in the temple to maintain it.",
+      "lines": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "Therefore the offerings of the past have not been paid up to the present time, and no one has yet paid them.",
+      "lines": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 7.0,
+    "lines_aligned": 21,
+    "line_count": 21
+  },
+  "english": "To Soteles, his kinsman and strategus, and to the priests of the temple of Semarpocharis, the strong god, at Hiera Nesos, concerning the revenues. We do not cease to offer daily prayers for you and your children, and the sacrifices and libations and light-offerings. But now, through sickness and poverty, all the people of the village, with their families, have removed to other places since the 2nd year, so that we are the only ones in the temple to maintain it. Therefore the offerings of the past have not been paid up to the present time, and no one has yet paid them.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

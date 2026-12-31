@@ -1,0 +1,298 @@
+{
+  "id": "tm:3289",
+  "file": "tm-3289",
+  "designation": "P.Enteux. 12",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3289",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3289",
+    "ddb-hybrid": "p.enteux;;12",
+    "ddb-filename": "p.enteux.12",
+    "ddb-perseus": "0106;;12",
+    "hgv": "3289",
+    "publication": "P.Enteux. 12",
+    "idp_file": "DDbDP/3/3289.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;12. TM 3289: https://papyri.info/hgv/3289",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;12. TM 3289: https://papyri.info/hgv/3289",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;12. TM 3289: https://papyri.info/hgv/3289",
+  "papyri_url": "https://papyri.info/ddbdp/p.enteux;;12",
+  "tm_url": "https://papyri.info/hgv/3289",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.enteux;;12",
+    "tm": "https://papyri.info/hgv/3289",
+    "trismegistos": "https://www.trismegistos.org/text/3289"
+  },
+  "greek": "βασιλεῖ Πτολεμαίωι χαίρειν Βίθυς, τῶν Καρδένδου τῶν πρεσβυτέρων, ἐξ Σεβεννύτου τοῦ Ἀρσινοίτου. ἀδικοῦμαι ὑπὸ\nἙλλανίκου. σοῦ γὰρ δόντος ἡμῖν, βασιλεῦ, σταθμὸν μετὰ τῶν κλήρων ὅπως ἂν ὑπὸ μηθενὸς ἀδικώμεθα μηδὲ ἐνοίκια\nἀποτίνωμεν, Ἑλλάνικος εἰσβιασάμενος εἰς τὴν οἰκίαν βίαι καὶ καθελὼν τὸν τῆς αὐλῆς τοῖχον εἰσώικισται. περὶ ὧν\nκαὶ πρότερόν σοι ἔντευξιν ἐνέβαλον, βασιλεῦ, ἣ μετηνέχθη ἐπʼ Ἀφθόνητον τὸν στρατηγόν· ὃ δὲ ἔτι καὶ νῦν οὐ βούλεται\nἐκχωρεῖν, ἀλλὰ καὶ παροινῶν με διατελεῖ. δέομαι οὖν σου βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Ἀφθονήτωι τῶι στρατηγῶι\nγράψαι …… ἀποστεῖλαι αὐτὸν ἐπʼ Ἀφθόνητον, ἵνα\nδιακριθῆι πρός με, ἐγώ τε ἐπὶ σὲ καταφυγών, βασιλεῦ, τοῦ δικαίου τύχω. εὐτύχει.\nἈγήνωρ Τιμοξένωι χαίρειν. ἀπέσταλκά σοι τῆς ἐλθούσης μοι παρʼ Ἀφθονήτου ἐντεύξεως τὸ ἀντίγραφον.\nεἴπερ παραδέδεικται αὐτῶι ἐν σταθμοδοσίαι, παράδειξον αὐτοῖς\nτὰ μέρη κατὰ τὸ πρόσταγμα. ἔτους δ, Πανήμου κγ.\nἔτους δ, Δαισίου κγ.\nΒίθυς πρὸς\nἙλλάνικον.\nπρόσταγμα βασιλέως\nἈγήνορι.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Βίθυς, τῶν Καρδένδου τῶν πρεσβυτέρων, ἐξ Σεβεννύτου τοῦ Ἀρσινοίτου. ἀδικοῦμαι ὑπὸ",
+      "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Βίθυς, τῶν Καρδένδου τῶν πρεσβυτέρων, ἐξ Σεβεννύτου τοῦ Ἀρσινοίτου. ἀδικοῦμαι ὑπὸ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "Ἑλλανίκου. σοῦ γὰρ δόντος ἡμῖν, βασιλεῦ, σταθμὸν μετὰ τῶν κλήρων ὅπως ἂν ὑπὸ μηθενὸς ἀδικώμεθα μηδὲ ἐνοίκια",
+      "translit": "Ἑλλανίκου. σοῦ γὰρ δόντος ἡμῖν, βασιλεῦ, σταθμὸν μετὰ τῶν κλήρων ὅπως ἂν ὑπὸ μηθενὸς ἀδικώμεθα μηδὲ ἐνοίκια",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἀποτίνωμεν, Ἑλλάνικος εἰσβιασάμενος εἰς τὴν οἰκίαν βίαι καὶ καθελὼν τὸν τῆς αὐλῆς τοῖχον εἰσώικισται. περὶ ὧν",
+      "translit": "ἀποτίνωμεν, Ἑλλάνικος εἰσβιασάμενος εἰς τὴν οἰκίαν βίαι καὶ καθελὼν τὸν τῆς αὐλῆς τοῖχον εἰσώικισται. περὶ ὧν",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "καὶ πρότερόν σοι ἔντευξιν ἐνέβαλον, βασιλεῦ, ἣ μετηνέχθη ἐπʼ Ἀφθόνητον τὸν στρατηγόν· ὃ δὲ ἔτι καὶ νῦν οὐ βούλεται",
+      "translit": "καὶ πρότερόν σοι ἔντευξιν ἐνέβαλον, βασιλεῦ, ἣ μετηνέχθη ἐπʼ Ἀφθόνητον τὸν στρατηγόν· ὃ δὲ ἔτι καὶ νῦν οὐ βούλεται",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ἐκχωρεῖν, ἀλλὰ καὶ παροινῶν με διατελεῖ. δέομαι οὖν σου βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Ἀφθονήτωι τῶι στρατηγῶι",
+      "translit": "ἐκχωρεῖν, ἀλλὰ καὶ παροινῶν με διατελεῖ. δέομαι οὖν σου βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Ἀφθονήτωι τῶι στρατηγῶι",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "γράψαι …… ἀποστεῖλαι αὐτὸν ἐπʼ Ἀφθόνητον, ἵνα",
+      "translit": "γράψαι …… ἀποστεῖλαι αὐτὸν ἐπʼ Ἀφθόνητον, ἵνα",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "διακριθῆι πρός με, ἐγώ τε ἐπὶ σὲ καταφυγών, βασιλεῦ, τοῦ δικαίου τύχω. εὐτύχει.",
+      "translit": "διακριθῆι πρός με, ἐγώ τε ἐπὶ σὲ καταφυγών, βασιλεῦ, τοῦ δικαίου τύχω. εὐτύχει.",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "Ἀγήνωρ Τιμοξένωι χαίρειν. ἀπέσταλκά σοι τῆς ἐλθούσης μοι παρʼ Ἀφθονήτου ἐντεύξεως τὸ ἀντίγραφον.",
+      "translit": "Ἀγήνωρ Τιμοξένωι χαίρειν. ἀπέσταλκά σοι τῆς ἐλθούσης μοι παρʼ Ἀφθονήτου ἐντεύξεως τὸ ἀντίγραφον.",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "εἴπερ παραδέδεικται αὐτῶι ἐν σταθμοδοσίαι, παράδειξον αὐτοῖς",
+      "translit": "εἴπερ παραδέδεικται αὐτῶι ἐν σταθμοδοσίαι, παράδειξον αὐτοῖς",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "τὰ μέρη κατὰ τὸ πρόσταγμα. ἔτους δ, Πανήμου κγ.",
+      "translit": "τὰ μέρη κατὰ τὸ πρόσταγμα. ἔτους δ, Πανήμου κγ.",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "ἔτους δ, Δαισίου κγ.",
+      "translit": "ἔτους δ, Δαισίου κγ.",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "Βίθυς πρὸς",
+      "translit": "Βίθυς πρὸς",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "Ἑλλάνικον.",
+      "translit": "Ἑλλάνικον.",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "πρόσταγμα βασιλέως",
+      "translit": "πρόσταγμα βασιλέως",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "Ἀγήνορι.",
+      "translit": "Ἀγήνορι.",
+      "align": 10
+    }
+  ],
+  "content_lines": 15,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "‘To King Ptolemy, greetings. I am Bithys, one of the elders of the Cardendite. I am from Sebennytus in the Arsinoite nome. I am being wronged by Hellanikus. For you, O King, have given us a measure of land with the allotment, so that we may be wronged by no one and may not pay rent, Hellanikus has forced his way into our house, and has demolished the wall of the courtyard and has made himself master of it. About which matter I have already made complaint to you, O King, which complaint was referred to Aphthonetus the strategus. But he is still unwilling to depart, and is even continually drunk with me. I therefore beg you, O King, if you think fit, to order Aphthonetus the strategus to write and send him to Aphthonetus, so that he may",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Agenor to Timoxenus, greeting. I have sent you a copy of the letter which I received from Aphthonetos. If he has shown it to you in the stathmodosia, show the portions to them according to the king’s order. Year 4, Panemos 23. Year 4, Daisios 23. Bithys to Hellanicus.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "‘To King Ptolemy, greetings. I am Bithys, one of the elders of the Cardendite. I am from Sebennytus in the Arsinoite nome.",
+      "lines": [
+        1
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "I am being wronged by Hellanikus. For you, O King, have given us a measure of land with the allotment, so that we may be wronged by no one and may not pay rent, Hellanikus has forced his way into our house, and has demolished the wall of the courtyard and has made himself master of it.",
+      "lines": [
+        2,
+        3
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "About which matter I have already made complaint to you, O King, which complaint was referred to Aphthonetus the strategus.",
+      "lines": [
+        4
+      ],
+      "cue": 2
+    },
+    {
+      "align": 3,
+      "text": "But he is still unwilling to depart, and is even continually drunk with me.",
+      "lines": [
+        5
+      ],
+      "cue": 0
+    },
+    {
+      "align": 4,
+      "text": "I therefore beg you, O King, if you think fit, to order Aphthonetus the strategus to write and send him to Aphthonetus, so that he may",
+      "lines": [
+        6
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "Agenor to Timoxenus, greeting.",
+      "lines": [
+        7
+      ],
+      "cue": 0
+    },
+    {
+      "align": 6,
+      "text": "I have sent you a copy of the letter which I received from Aphthonetos.",
+      "lines": [
+        8
+      ],
+      "cue": 2
+    },
+    {
+      "align": 7,
+      "text": "If he has shown it to you in the stathmodosia, show the portions to them according to the king’s order.",
+      "lines": [
+        9
+      ],
+      "cue": 0
+    },
+    {
+      "align": 8,
+      "text": "Year 4, Panemos 23.",
+      "lines": [
+        10
+      ],
+      "cue": 5
+    },
+    {
+      "align": 9,
+      "text": "Year 4, Daisios 23.",
+      "lines": [
+        11,
+        12,
+        13
+      ],
+      "cue": 5
+    },
+    {
+      "align": 10,
+      "text": "Bithys to Hellanicus.",
+      "lines": [
+        14,
+        15
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 2,
+    "chunk_count": 2,
+    "groups": 11,
+    "cue_groups": 6,
+    "mean_greek_lines_per_group": 1.36,
+    "lines_aligned": 15,
+    "line_count": 15
+  },
+  "english": "‘To King Ptolemy, greetings. I am Bithys, one of the elders of the Cardendite. I am from Sebennytus in the Arsinoite nome. I am being wronged by Hellanikus. For you, O King, have given us a measure of land with the allotment, so that we may be wronged by no one and may not pay rent, Hellanikus has forced his way into our house, and has demolished the wall of the courtyard and has made himself master of it. About which matter I have already made complaint to you, O King, which complaint was referred to Aphthonetus the strategus. But he is still unwilling to depart, and is even continually drunk with me. I therefore beg you, O King, if you think fit, to order Aphthonetus the strategus to write and send him to Aphthonetus, so that he may Agenor to Timoxenus, greeting. I have sent you a copy of the letter which I received from Aphthonetos. If he has shown it to you in the stathmodosia, show the portions to them according to the king’s order. Year 4, Panemos 23. Year 4, Daisios 23. Bithys to Hellanicus.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 2,
+  "chunk_count": 2,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

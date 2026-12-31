@@ -1,0 +1,259 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5441",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5441",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.tebt;3.2;888",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.tebt.3.2.888",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0206;3.2;888",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5441",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Tebt. 3 .2 888",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;888. TM 5441: https://papyri.info/hgv/5441",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5441",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "……ου τοῦ Τεῶτος.\nΜεσορὴ …… εἰς τὴν πόλιν\nἑξάχοα ια, πεντάχοα γ οἳ β 𐅵, γίνονται ιγ 𐅵, κεράμια ιδ.\nκαὶ τοῖς … ἐν Ὀξυρύγχοις\n……ωι καὶ Ἀσκληπιάδει\nἑξάχοα ι, πεντάχοα ιβ οἳ ι, γίνονται κ, κεράμια κβ.\n……τ…ηι Ὥρου κωμάρχηι Ὀξυρύγχων\nἑξάχοα ζ, πεντάχοα γ οἳ β 𐅵, γίνονται θ 𐅵, κεράμια ι.\n… Ψενμύχει Ψεγεραγέβθιος\nἑξάχουν α, πεντάχουν α, γίνονται α 𐅵 γ, κεράμια β.\n……υροις ἑξάχουν α, ἀποστατις πεντάχουν α,\nγίνεται α 𐅵 γ ἐν κεραμίοις β.\n…\nΦαῶφι",
+        "sha256": "842989b74c5d29d3fb4b8a61bded49504bf296a688ee45ee25510591a8a67963",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;888. TM 5441: https://papyri.info/hgv/5441",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "……ου τοῦ Τεῶτος.",
+          "atf": "……ου τοῦ Τεῶτος."
+        },
+        {
+          "id": "l0002",
+          "translit": "Μεσορὴ …… εἰς τὴν πόλιν",
+          "atf": "Μεσορὴ …… εἰς τὴν πόλιν"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἑξάχοα ια, πεντάχοα γ οἳ β 𐅵, γίνονται ιγ 𐅵, κεράμια ιδ.",
+          "atf": "ἑξάχοα ια, πεντάχοα γ οἳ β 𐅵, γίνονται ιγ 𐅵, κεράμια ιδ."
+        },
+        {
+          "id": "l0004",
+          "translit": "καὶ τοῖς … ἐν Ὀξυρύγχοις",
+          "atf": "καὶ τοῖς … ἐν Ὀξυρύγχοις"
+        },
+        {
+          "id": "l0005",
+          "translit": "……ωι καὶ Ἀσκληπιάδει",
+          "atf": "……ωι καὶ Ἀσκληπιάδει"
+        },
+        {
+          "id": "l0006",
+          "translit": "ἑξάχοα ι, πεντάχοα ιβ οἳ ι, γίνονται κ, κεράμια κβ.",
+          "atf": "ἑξάχοα ι, πεντάχοα ιβ οἳ ι, γίνονται κ, κεράμια κβ."
+        },
+        {
+          "id": "l0007",
+          "translit": "……τ…ηι Ὥρου κωμάρχηι Ὀξυρύγχων",
+          "atf": "……τ…ηι Ὥρου κωμάρχηι Ὀξυρύγχων"
+        },
+        {
+          "id": "l0008",
+          "translit": "ἑξάχοα ζ, πεντάχοα γ οἳ β 𐅵, γίνονται θ 𐅵, κεράμια ι.",
+          "atf": "ἑξάχοα ζ, πεντάχοα γ οἳ β 𐅵, γίνονται θ 𐅵, κεράμια ι."
+        },
+        {
+          "id": "l0009",
+          "translit": "… Ψενμύχει Ψεγεραγέβθιος",
+          "atf": "… Ψενμύχει Ψεγεραγέβθιος"
+        },
+        {
+          "id": "l0010",
+          "translit": "ἑξάχουν α, πεντάχουν α, γίνονται α 𐅵 γ, κεράμια β.",
+          "atf": "ἑξάχουν α, πεντάχουν α, γίνονται α 𐅵 γ, κεράμια β."
+        },
+        {
+          "id": "l0011",
+          "translit": "……υροις ἑξάχουν α, ἀποστατις πεντάχουν α,",
+          "atf": "……υροις ἑξάχουν α, ἀποστατις πεντάχουν α,"
+        },
+        {
+          "id": "l0012",
+          "translit": "γίνεται α 𐅵 γ ἐν κεραμίοις β.",
+          "atf": "γίνεται α 𐅵 γ ἐν κεραμίοις β."
+        },
+        {
+          "id": "l0013",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0014",
+          "translit": "Φαῶφι",
+          "atf": "Φαῶφι"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;888. TM 5441: https://papyri.info/hgv/5441",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;888. TM 5441: https://papyri.info/hgv/5441",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "‘... son of Teos."
+            },
+            {
+              "refs": [
+                "l0002",
+                "l0003"
+              ],
+              "text": "To Mesore ... for the city six hundred and eleven, five hundred and three, two and a half, total 13 1/2, 14 keramia."
+            },
+            {
+              "refs": [
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "And to ... in Oxyrhynchus ... and Asclepiades six hundred, five hundred and twelve, one, total 20, 22 keramia."
+            },
+            {
+              "refs": [
+                "l0007",
+                "l0008"
+              ],
+              "text": "To ... son of Horos, comarch of Oxyrhynchus, six hundred and seven, five hundred and three, two and a half, total 9 1/2, 1 keramion."
+            },
+            {
+              "refs": [
+                "l0009",
+                "l0010"
+              ],
+              "text": "To Psenmysis son of Psegeragebthis, six hundred and one, five hundred and one, total 1 1/2 1/3, 2 keramia."
+            },
+            {
+              "refs": [
+                "l0011",
+                "l0012"
+              ],
+              "text": "To ... six hundred and one, apostatis five hundred and one, total 1 1/2 1/3, in 2 keramia. ..."
+            },
+            {
+              "refs": [
+                "l0013",
+                "l0014"
+              ],
+              "text": "Phaophi.’"
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "842989b74c5d29d3fb4b8a61bded49504bf296a688ee45ee25510591a8a67963",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "ae19d2de5313ac895525db5eb513362a184a7f59449bcf450b7e106a1e3c3e29",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5441",
+      "url": "https://papyri.info/hgv/5441"
+    }
+  ]
+}

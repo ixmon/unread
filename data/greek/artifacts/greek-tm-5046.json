@@ -1,0 +1,187 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5046",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5046",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.dura;;34",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.dura.34",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0103;;34",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5046",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Dura 34",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.dura;;34. TM 5046: https://papyri.info/hgv/5046",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5046",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…ετυβδ……………\n…αχ………καὶ τὰ ἀγορασθέντα …\n…μ…ανορ…εογενου διὰ τοῦ χρηματιστηρίου …\n………ν αὐτὸν π…εθρα ἑπτὰ …π……\n… μηνὸς Δείου ἐν τῶι ρϙζ ε ἔτει …\n…………ν… κ…\n…ανορος …",
+        "sha256": "620b1fb46a4773a654c1d3e6b02d18d96c1892348f92d2edc9484a7683c4500b",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.dura;;34. TM 5046: https://papyri.info/hgv/5046",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…ετυβδ……………",
+          "atf": "…ετυβδ……………"
+        },
+        {
+          "id": "l0002",
+          "translit": "…αχ………καὶ τὰ ἀγορασθέντα …",
+          "atf": "…αχ………καὶ τὰ ἀγορασθέντα …"
+        },
+        {
+          "id": "l0003",
+          "translit": "…μ…ανορ…εογενου διὰ τοῦ χρηματιστηρίου …",
+          "atf": "…μ…ανορ…εογενου διὰ τοῦ χρηματιστηρίου …"
+        },
+        {
+          "id": "l0004",
+          "translit": "………ν αὐτὸν π…εθρα ἑπτὰ …π……",
+          "atf": "………ν αὐτὸν π…εθρα ἑπτὰ …π……"
+        },
+        {
+          "id": "l0005",
+          "translit": "… μηνὸς Δείου ἐν τῶι ρϙζ ε ἔτει …",
+          "atf": "… μηνὸς Δείου ἐν τῶι ρϙζ ε ἔτει …"
+        },
+        {
+          "id": "l0006",
+          "translit": "…………ν… κ…",
+          "atf": "…………ν… κ…"
+        },
+        {
+          "id": "l0007",
+          "translit": "…ανορος …",
+          "atf": "…ανορος …"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.dura;;34. TM 5046: https://papyri.info/hgv/5046",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.dura;;34. TM 5046: https://papyri.info/hgv/5046",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007"
+              ],
+              "text": "and the things bought … through the money-changer … in the same year …"
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "620b1fb46a4773a654c1d3e6b02d18d96c1892348f92d2edc9484a7683c4500b",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "f4b27584d65e88e67921762cefe1f10521036e8a9d0b4337d10fc8820ba6a2f1",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5046",
+      "url": "https://papyri.info/hgv/5046"
+    }
+  ]
+}

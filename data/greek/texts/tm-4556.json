@@ -1,0 +1,1418 @@
+{
+  "id": "tm:4556",
+  "file": "tm-4556",
+  "designation": "BGU 6 1292",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4556",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4556",
+    "ddb-hybrid": "bgu;6;1292",
+    "ddb-filename": "bgu.6.1292",
+    "ddb-perseus": "0001;6;1292",
+    "hgv": "4556",
+    "publication": "BGU 6 1292",
+    "idp_file": "DDbDP/4/4556.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1292. TM 4556: https://papyri.info/hgv/4556",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1292. TM 4556: https://papyri.info/hgv/4556",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1292. TM 4556: https://papyri.info/hgv/4556",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1292",
+  "tm_url": "https://papyri.info/hgv/4556",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1292",
+    "tm": "https://papyri.info/hgv/4556",
+    "trismegistos": "https://www.trismegistos.org/text/4556"
+  },
+  "greek": "ἔτους λγ λόγος Ὀνησίμου\nπρὸς Διογενου ὑπὲρ πυροῦ ἀρταβῶν\nΝίκων διὰ Πετεσουχος\nὑπὲρ Σαρᾶτος Μεθροτάδου\nὑπὲρ τῶν … ἀρταβῶν πυροῦ ἀρτάβαι με\nκαὶ ὑπὲρ ἡμισείου ἀρτάβας ν 𐅵\nδιὰ Πετεσουχος Λεύκωνι\nἐν τῶι λδ ἔτει ὑπὲρ Διογένους\nὥστε Ἀντιφάνης πυροῦ α\nὁμοίως ἐν τῶι λε ἔτει διὰ\nΠετεσούχου ὑπὲρ Διογένους πυροῦ ἀρτάβας σν δ\nἀπὸ τούτον οὐφίλει Διογένης ἀρτάβας ι 𐅵\nτὸ τρίτοντ τῶν ι ἀρταβῶν — ἀρτάβας γ 𐅵\nκώμης Ἐννικων πυροῦ ἀρτάβας σμϛ 𐅵\nὁμοίως ἐν τῶι α ἔτει ὑπὲρ\nτοῦ λϛ ἔτους διὰ Τεὼς\nΠαναῦτος ἐν τῶι θησαυρῶι\nΜάρων Παχῖρις ἀρτάβας ρξθ\nκαὶ διὰ Πετεσούχου Λεύκωνι ἀρτάβας ι\nὁμοίως διὰ Πετεσούχου ἀρτάβας η\nὁμοίως διὰ Τεὼς Πανᾶτος\nἐν τῶι θησαυρῶι τοῦ προφήτου ἀρτάβας λβ 𐅷\nἀπὸ τούτων Τεὼς Πανάτου α ϛ\nκαταλιπεται ἀρτάβαι λα 𐅵\nκαὶ διὰ Διογενης ἐν τῶι θησαυρῶι κώμης\nδιὰ Ὡριανὶς ὑπὲρ Ὡρος Μέλανος ἀρτάβας ε 𐅵\nὁμοίως ὑπὲρ Ὡρος Πελεπουρ\n………… ἀρτάβας γ 𐅵\nγίνονται τοῦ αεν ἔτους πυροῦ ἀρτάβαι σκζ γ 𐅵\nἐκκρούεται τὸ τρίτον τῶν ι ἀρταβῶν γ 𐅵\nἃς οὐφίλι Διογένης\nκώμης Ἐννικων πυροῦ ἀρτάβας σκγ 𐅵 γ\nγίνονται το πυροῦ ἀρτάβαι χνθ 𐅵 γ\nκαὶ χαλκοῦ λόγου Νίκων\nὥστε Διογενης ὑπὲρ Ὀνησίμου\nἔτους λε Φαῶφι ι Διογένους δραχμὰς η Αω\nια Διογένης ἀργυρίου δραχμὰς κδ ἀνὰ Αϡ γίνονται τάλαντον α Ευ\nιβ Πνεφερὼς Πετεσούχου Βω\nιδ Πνεφερὼς Ατ\nιε Πνεφερὼς Αϡ\nιϛ Πνεφερὼς Α\nιζ Πνεφερὼς Α\nιη Πετεσούχου Β\nκγ Πετεσούχουπετεηουχου Β\nλ Διογένου ὥστε Εὐφράνορι Βφ\nΤῦβι κα Πάντις ὑπὲρ\nὈνησίμου ἀργυρίου δραχμὰς κδ γίνονται τάλαντον α Εφκ\nΦαμενὼτ β Θίβρων τιμῆς χοιραων\nϛ τιμῆς χοιριτίου α ων\nια τιμῆς χοιριτίου α ϡ\nΦαρμοῦθει ιϛ Πετεσούχου\nἀργυρίου δραχμὰς μ ἀνὰ Αϡ γίνονται τάλαντα γ Αφ\nἔτους λϛ Θωῦτ … τιμῆς\nἀρακοσπόρων ὁμοίως ……νιε γίνεται τάλαντον α Βφκ\nΦαῶφι κη ……βων Β\nΜεχὶρ ιβ Πετεσοῦχος εἰς ἔρανον\nτοῦ Μελαγκόμου τάλαντον α Β\nιθ Πετεσοῦχος ἀργυρίου δραχμὰς δ Αϡν\nὁμοίως ὥστε τῶι πλι Β\nΠαχὼν κα τιμῆς χοιριτίου\n…\nχοιριτίου …σν\nΠετεσιος μισθω………\nκζ Πτολεμαὶς Πτολεμαίς\nἘπεὶφ ιϛ Πάντιτος τάλαντον α\nκζ Πάντιτος\nκη Πάντιτος Αχ\nκθ Πάντιτος τάλαντον α\nλ Πάντιτος Γκ\nΜεσορὴ ζ Θίβρων τιμῆς χοιριδίου Β Αφ\nη Πάντιτος φοε\nὁμοίως το οψε Ερπε\nιδ Πάντιτος Αρπ\nιε Πάντιτος Εσκε\nιθ Πάντιτος ἀργυρίου δραχμὰς η Αϡξ\nκ Πάντιτος …χμ\nἔτους α Θῶυτ ε Πάντιτος\nἀργυρίου δραχμὰς τ ἀνὰ Β γίνονται ……α\nΝίκιας Π…μιου …\nζ Πετοσῖρις Νικίου …ν\nκγ Πάντιτος ἀργυρίου δραχμὰς η ……\nΦαῶφι ι Πάντιτος …\nκη Πετεσοῦχος ὥστε τῷ …\nΧοιὰκ Ὀννῶφρις …\nκα Ὀννῶφρις …\nΠαχὼν α Ἀσκληπιάδης …\nἔτους β Φαμενὼθ …\nιη Ὀννῶφρις …\nκβ Ὀννῶφρις …\nκε ……\nκθ …\n…\n…\n…\n…\nκα …\nΘῶυτ …\nΧοιὰκ α… ……\nΤῦβι ε Ἰννα…ρ……\nια Διογένης εἰς θαλλὸν α… ……\nιη Ἰνναυραμ…αβη…\nκη Ὀννῶφρις … η…\nλ Ὀννῶφρις …\nΜεχὶρ δ Ὀννῶφρις …\nε Ὀννῶφρις ϛ……\nϛ Ὀννῶφρις …\nγίνονται το τάλαντ …",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους λγ λόγος Ὀνησίμου",
+      "translit": "ἔτους λγ λόγος Ὀνησίμου",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "πρὸς Διογενου ὑπὲρ πυροῦ ἀρταβῶν",
+      "translit": "πρὸς Διογενου ὑπὲρ πυροῦ ἀρταβῶν",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "Νίκων διὰ Πετεσουχος",
+      "translit": "Νίκων διὰ Πετεσουχος",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ὑπὲρ Σαρᾶτος Μεθροτάδου",
+      "translit": "ὑπὲρ Σαρᾶτος Μεθροτάδου",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ὑπὲρ τῶν … ἀρταβῶν πυροῦ ἀρτάβαι με",
+      "translit": "ὑπὲρ τῶν … ἀρταβῶν πυροῦ ἀρτάβαι με",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "καὶ ὑπὲρ ἡμισείου ἀρτάβας ν 𐅵",
+      "translit": "καὶ ὑπὲρ ἡμισείου ἀρτάβας ν 𐅵",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "διὰ Πετεσουχος Λεύκωνι",
+      "translit": "διὰ Πετεσουχος Λεύκωνι",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ἐν τῶι λδ ἔτει ὑπὲρ Διογένους",
+      "translit": "ἐν τῶι λδ ἔτει ὑπὲρ Διογένους",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ὥστε Ἀντιφάνης πυροῦ α",
+      "translit": "ὥστε Ἀντιφάνης πυροῦ α",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "ὁμοίως ἐν τῶι λε ἔτει διὰ",
+      "translit": "ὁμοίως ἐν τῶι λε ἔτει διὰ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "Πετεσούχου ὑπὲρ Διογένους πυροῦ ἀρτάβας σν δ",
+      "translit": "Πετεσούχου ὑπὲρ Διογένους πυροῦ ἀρτάβας σν δ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "ἀπὸ τούτον οὐφίλει Διογένης ἀρτάβας ι 𐅵",
+      "translit": "ἀπὸ τούτον οὐφίλει Διογένης ἀρτάβας ι 𐅵",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "τὸ τρίτοντ τῶν ι ἀρταβῶν — ἀρτάβας γ 𐅵",
+      "translit": "τὸ τρίτοντ τῶν ι ἀρταβῶν — ἀρτάβας γ 𐅵",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "κώμης Ἐννικων πυροῦ ἀρτάβας σμϛ 𐅵",
+      "translit": "κώμης Ἐννικων πυροῦ ἀρτάβας σμϛ 𐅵",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "ὁμοίως ἐν τῶι α ἔτει ὑπὲρ",
+      "translit": "ὁμοίως ἐν τῶι α ἔτει ὑπὲρ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "τοῦ λϛ ἔτους διὰ Τεὼς",
+      "translit": "τοῦ λϛ ἔτους διὰ Τεὼς",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "Παναῦτος ἐν τῶι θησαυρῶι",
+      "translit": "Παναῦτος ἐν τῶι θησαυρῶι",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "Μάρων Παχῖρις ἀρτάβας ρξθ",
+      "translit": "Μάρων Παχῖρις ἀρτάβας ρξθ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "καὶ διὰ Πετεσούχου Λεύκωνι ἀρτάβας ι",
+      "translit": "καὶ διὰ Πετεσούχου Λεύκωνι ἀρτάβας ι",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "ὁμοίως διὰ Πετεσούχου ἀρτάβας η",
+      "translit": "ὁμοίως διὰ Πετεσούχου ἀρτάβας η",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "ὁμοίως διὰ Τεὼς Πανᾶτος",
+      "translit": "ὁμοίως διὰ Τεὼς Πανᾶτος",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "ἐν τῶι θησαυρῶι τοῦ προφήτου ἀρτάβας λβ 𐅷",
+      "translit": "ἐν τῶι θησαυρῶι τοῦ προφήτου ἀρτάβας λβ 𐅷",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "ἀπὸ τούτων Τεὼς Πανάτου α ϛ",
+      "translit": "ἀπὸ τούτων Τεὼς Πανάτου α ϛ",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "καταλιπεται ἀρτάβαι λα 𐅵",
+      "translit": "καταλιπεται ἀρτάβαι λα 𐅵",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "καὶ διὰ Διογενης ἐν τῶι θησαυρῶι κώμης",
+      "translit": "καὶ διὰ Διογενης ἐν τῶι θησαυρῶι κώμης",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "διὰ Ὡριανὶς ὑπὲρ Ὡρος Μέλανος ἀρτάβας ε 𐅵",
+      "translit": "διὰ Ὡριανὶς ὑπὲρ Ὡρος Μέλανος ἀρτάβας ε 𐅵",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "ὁμοίως ὑπὲρ Ὡρος Πελεπουρ",
+      "translit": "ὁμοίως ὑπὲρ Ὡρος Πελεπουρ",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "………… ἀρτάβας γ 𐅵",
+      "translit": "………… ἀρτάβας γ 𐅵",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "γίνονται τοῦ αεν ἔτους πυροῦ ἀρτάβαι σκζ γ 𐅵",
+      "translit": "γίνονται τοῦ αεν ἔτους πυροῦ ἀρτάβαι σκζ γ 𐅵",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "ἐκκρούεται τὸ τρίτον τῶν ι ἀρταβῶν γ 𐅵",
+      "translit": "ἐκκρούεται τὸ τρίτον τῶν ι ἀρταβῶν γ 𐅵",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "ἃς οὐφίλι Διογένης",
+      "translit": "ἃς οὐφίλι Διογένης",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "κώμης Ἐννικων πυροῦ ἀρτάβας σκγ 𐅵 γ",
+      "translit": "κώμης Ἐννικων πυροῦ ἀρτάβας σκγ 𐅵 γ",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "γίνονται το πυροῦ ἀρτάβαι χνθ 𐅵 γ",
+      "translit": "γίνονται το πυροῦ ἀρτάβαι χνθ 𐅵 γ",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "καὶ χαλκοῦ λόγου Νίκων",
+      "translit": "καὶ χαλκοῦ λόγου Νίκων",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "ὥστε Διογενης ὑπὲρ Ὀνησίμου",
+      "translit": "ὥστε Διογενης ὑπὲρ Ὀνησίμου",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "ἔτους λε Φαῶφι ι Διογένους δραχμὰς η Αω",
+      "translit": "ἔτους λε Φαῶφι ι Διογένους δραχμὰς η Αω",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "37",
+      "atf": "ια Διογένης ἀργυρίου δραχμὰς κδ ἀνὰ Αϡ γίνονται τάλαντον α Ευ",
+      "translit": "ια Διογένης ἀργυρίου δραχμὰς κδ ἀνὰ Αϡ γίνονται τάλαντον α Ευ",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "38",
+      "atf": "ιβ Πνεφερὼς Πετεσούχου Βω",
+      "translit": "ιβ Πνεφερὼς Πετεσούχου Βω",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "39",
+      "atf": "ιδ Πνεφερὼς Ατ",
+      "translit": "ιδ Πνεφερὼς Ατ",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "40",
+      "atf": "ιε Πνεφερὼς Αϡ",
+      "translit": "ιε Πνεφερὼς Αϡ",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "41",
+      "atf": "ιϛ Πνεφερὼς Α",
+      "translit": "ιϛ Πνεφερὼς Α",
+      "align": 12
+    },
+    {
+      "type": "line",
+      "n": "42",
+      "atf": "ιζ Πνεφερὼς Α",
+      "translit": "ιζ Πνεφερὼς Α",
+      "align": 13
+    },
+    {
+      "type": "line",
+      "n": "43",
+      "atf": "ιη Πετεσούχου Β",
+      "translit": "ιη Πετεσούχου Β",
+      "align": 14
+    },
+    {
+      "type": "line",
+      "n": "44",
+      "atf": "κγ Πετεσούχουπετεηουχου Β",
+      "translit": "κγ Πετεσούχουπετεηουχου Β",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "45",
+      "atf": "λ Διογένου ὥστε Εὐφράνορι Βφ",
+      "translit": "λ Διογένου ὥστε Εὐφράνορι Βφ",
+      "align": 16
+    },
+    {
+      "type": "line",
+      "n": "46",
+      "atf": "Τῦβι κα Πάντις ὑπὲρ",
+      "translit": "Τῦβι κα Πάντις ὑπὲρ",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "47",
+      "atf": "Ὀνησίμου ἀργυρίου δραχμὰς κδ γίνονται τάλαντον α Εφκ",
+      "translit": "Ὀνησίμου ἀργυρίου δραχμὰς κδ γίνονται τάλαντον α Εφκ",
+      "align": 18
+    },
+    {
+      "type": "line",
+      "n": "48",
+      "atf": "Φαμενὼτ β Θίβρων τιμῆς χοιραων",
+      "translit": "Φαμενὼτ β Θίβρων τιμῆς χοιραων",
+      "align": 19
+    },
+    {
+      "type": "line",
+      "n": "49",
+      "atf": "ϛ τιμῆς χοιριτίου α ων",
+      "translit": "ϛ τιμῆς χοιριτίου α ων",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "50",
+      "atf": "ια τιμῆς χοιριτίου α ϡ",
+      "translit": "ια τιμῆς χοιριτίου α ϡ",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "51",
+      "atf": "Φαρμοῦθει ιϛ Πετεσούχου",
+      "translit": "Φαρμοῦθει ιϛ Πετεσούχου",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "52",
+      "atf": "ἀργυρίου δραχμὰς μ ἀνὰ Αϡ γίνονται τάλαντα γ Αφ",
+      "translit": "ἀργυρίου δραχμὰς μ ἀνὰ Αϡ γίνονται τάλαντα γ Αφ",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "53",
+      "atf": "ἔτους λϛ Θωῦτ … τιμῆς",
+      "translit": "ἔτους λϛ Θωῦτ … τιμῆς",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "54",
+      "atf": "ἀρακοσπόρων ὁμοίως ……νιε γίνεται τάλαντον α Βφκ",
+      "translit": "ἀρακοσπόρων ὁμοίως ……νιε γίνεται τάλαντον α Βφκ",
+      "align": 25
+    },
+    {
+      "type": "line",
+      "n": "55",
+      "atf": "Φαῶφι κη ……βων Β",
+      "translit": "Φαῶφι κη ……βων Β",
+      "align": 26
+    },
+    {
+      "type": "line",
+      "n": "56",
+      "atf": "Μεχὶρ ιβ Πετεσοῦχος εἰς ἔρανον",
+      "translit": "Μεχὶρ ιβ Πετεσοῦχος εἰς ἔρανον",
+      "align": 27
+    },
+    {
+      "type": "line",
+      "n": "57",
+      "atf": "τοῦ Μελαγκόμου τάλαντον α Β",
+      "translit": "τοῦ Μελαγκόμου τάλαντον α Β",
+      "align": 28
+    },
+    {
+      "type": "line",
+      "n": "58",
+      "atf": "ιθ Πετεσοῦχος ἀργυρίου δραχμὰς δ Αϡν",
+      "translit": "ιθ Πετεσοῦχος ἀργυρίου δραχμὰς δ Αϡν",
+      "align": 29
+    },
+    {
+      "type": "line",
+      "n": "59",
+      "atf": "ὁμοίως ὥστε τῶι πλι Β",
+      "translit": "ὁμοίως ὥστε τῶι πλι Β",
+      "align": 29
+    },
+    {
+      "type": "line",
+      "n": "60",
+      "atf": "Παχὼν κα τιμῆς χοιριτίου",
+      "translit": "Παχὼν κα τιμῆς χοιριτίου",
+      "align": 29
+    },
+    {
+      "type": "line",
+      "n": "61",
+      "atf": "…",
+      "translit": "…",
+      "align": 30
+    },
+    {
+      "type": "line",
+      "n": "62",
+      "atf": "χοιριτίου …σν",
+      "translit": "χοιριτίου …σν",
+      "align": 30
+    },
+    {
+      "type": "line",
+      "n": "63",
+      "atf": "Πετεσιος μισθω………",
+      "translit": "Πετεσιος μισθω………",
+      "align": 31
+    },
+    {
+      "type": "line",
+      "n": "64",
+      "atf": "κζ Πτολεμαὶς Πτολεμαίς",
+      "translit": "κζ Πτολεμαὶς Πτολεμαίς",
+      "align": 31
+    },
+    {
+      "type": "line",
+      "n": "65",
+      "atf": "Ἐπεὶφ ιϛ Πάντιτος τάλαντον α",
+      "translit": "Ἐπεὶφ ιϛ Πάντιτος τάλαντον α",
+      "align": 31
+    },
+    {
+      "type": "line",
+      "n": "66",
+      "atf": "κζ Πάντιτος",
+      "translit": "κζ Πάντιτος",
+      "align": 31
+    },
+    {
+      "type": "line",
+      "n": "67",
+      "atf": "κη Πάντιτος Αχ",
+      "translit": "κη Πάντιτος Αχ",
+      "align": 32
+    },
+    {
+      "type": "line",
+      "n": "68",
+      "atf": "κθ Πάντιτος τάλαντον α",
+      "translit": "κθ Πάντιτος τάλαντον α",
+      "align": 33
+    },
+    {
+      "type": "line",
+      "n": "69",
+      "atf": "λ Πάντιτος Γκ",
+      "translit": "λ Πάντιτος Γκ",
+      "align": 34
+    },
+    {
+      "type": "line",
+      "n": "70",
+      "atf": "Μεσορὴ ζ Θίβρων τιμῆς χοιριδίου Β Αφ",
+      "translit": "Μεσορὴ ζ Θίβρων τιμῆς χοιριδίου Β Αφ",
+      "align": 35
+    },
+    {
+      "type": "line",
+      "n": "71",
+      "atf": "η Πάντιτος φοε",
+      "translit": "η Πάντιτος φοε",
+      "align": 36
+    },
+    {
+      "type": "line",
+      "n": "72",
+      "atf": "ὁμοίως το οψε Ερπε",
+      "translit": "ὁμοίως το οψε Ερπε",
+      "align": 37
+    },
+    {
+      "type": "line",
+      "n": "73",
+      "atf": "ιδ Πάντιτος Αρπ",
+      "translit": "ιδ Πάντιτος Αρπ",
+      "align": 38
+    },
+    {
+      "type": "line",
+      "n": "74",
+      "atf": "ιε Πάντιτος Εσκε",
+      "translit": "ιε Πάντιτος Εσκε",
+      "align": 39
+    },
+    {
+      "type": "line",
+      "n": "75",
+      "atf": "ιθ Πάντιτος ἀργυρίου δραχμὰς η Αϡξ",
+      "translit": "ιθ Πάντιτος ἀργυρίου δραχμὰς η Αϡξ",
+      "align": 40
+    },
+    {
+      "type": "line",
+      "n": "76",
+      "atf": "κ Πάντιτος …χμ",
+      "translit": "κ Πάντιτος …χμ",
+      "align": 41
+    },
+    {
+      "type": "line",
+      "n": "77",
+      "atf": "ἔτους α Θῶυτ ε Πάντιτος",
+      "translit": "ἔτους α Θῶυτ ε Πάντιτος",
+      "align": 42
+    },
+    {
+      "type": "line",
+      "n": "78",
+      "atf": "ἀργυρίου δραχμὰς τ ἀνὰ Β γίνονται ……α",
+      "translit": "ἀργυρίου δραχμὰς τ ἀνὰ Β γίνονται ……α",
+      "align": 43
+    },
+    {
+      "type": "line",
+      "n": "79",
+      "atf": "Νίκιας Π…μιου …",
+      "translit": "Νίκιας Π…μιου …",
+      "align": 44
+    },
+    {
+      "type": "line",
+      "n": "80",
+      "atf": "ζ Πετοσῖρις Νικίου …ν",
+      "translit": "ζ Πετοσῖρις Νικίου …ν",
+      "align": 44
+    },
+    {
+      "type": "line",
+      "n": "81",
+      "atf": "κγ Πάντιτος ἀργυρίου δραχμὰς η ……",
+      "translit": "κγ Πάντιτος ἀργυρίου δραχμὰς η ……",
+      "align": 44
+    },
+    {
+      "type": "line",
+      "n": "82",
+      "atf": "Φαῶφι ι Πάντιτος …",
+      "translit": "Φαῶφι ι Πάντιτος …",
+      "align": 45
+    },
+    {
+      "type": "line",
+      "n": "83",
+      "atf": "κη Πετεσοῦχος ὥστε τῷ …",
+      "translit": "κη Πετεσοῦχος ὥστε τῷ …",
+      "align": 46
+    },
+    {
+      "type": "line",
+      "n": "84",
+      "atf": "Χοιὰκ Ὀννῶφρις …",
+      "translit": "Χοιὰκ Ὀννῶφρις …",
+      "align": 47
+    },
+    {
+      "type": "line",
+      "n": "85",
+      "atf": "κα Ὀννῶφρις …",
+      "translit": "κα Ὀννῶφρις …",
+      "align": 48
+    },
+    {
+      "type": "line",
+      "n": "86",
+      "atf": "Παχὼν α Ἀσκληπιάδης …",
+      "translit": "Παχὼν α Ἀσκληπιάδης …",
+      "align": 49
+    },
+    {
+      "type": "line",
+      "n": "87",
+      "atf": "ἔτους β Φαμενὼθ …",
+      "translit": "ἔτους β Φαμενὼθ …",
+      "align": 50
+    },
+    {
+      "type": "line",
+      "n": "88",
+      "atf": "ιη Ὀννῶφρις …",
+      "translit": "ιη Ὀννῶφρις …",
+      "align": 50
+    },
+    {
+      "type": "line",
+      "n": "89",
+      "atf": "κβ Ὀννῶφρις …",
+      "translit": "κβ Ὀννῶφρις …",
+      "align": 51
+    },
+    {
+      "type": "line",
+      "n": "90",
+      "atf": "κε ……",
+      "translit": "κε ……",
+      "align": 52
+    },
+    {
+      "type": "line",
+      "n": "91",
+      "atf": "κθ …",
+      "translit": "κθ …",
+      "align": 53
+    },
+    {
+      "type": "line",
+      "n": "92",
+      "atf": "…",
+      "translit": "…",
+      "align": 53
+    },
+    {
+      "type": "line",
+      "n": "93",
+      "atf": "…",
+      "translit": "…",
+      "align": 53
+    },
+    {
+      "type": "line",
+      "n": "94",
+      "atf": "…",
+      "translit": "…",
+      "align": 53
+    },
+    {
+      "type": "line",
+      "n": "95",
+      "atf": "…",
+      "translit": "…",
+      "align": 53
+    },
+    {
+      "type": "line",
+      "n": "96",
+      "atf": "κα …",
+      "translit": "κα …",
+      "align": 53
+    },
+    {
+      "type": "line",
+      "n": "97",
+      "atf": "Θῶυτ …",
+      "translit": "Θῶυτ …",
+      "align": 53
+    },
+    {
+      "type": "line",
+      "n": "98",
+      "atf": "Χοιὰκ α… ……",
+      "translit": "Χοιὰκ α… ……",
+      "align": 54
+    },
+    {
+      "type": "line",
+      "n": "99",
+      "atf": "Τῦβι ε Ἰννα…ρ……",
+      "translit": "Τῦβι ε Ἰννα…ρ……",
+      "align": 54
+    },
+    {
+      "type": "line",
+      "n": "100",
+      "atf": "ια Διογένης εἰς θαλλὸν α… ……",
+      "translit": "ια Διογένης εἰς θαλλὸν α… ……",
+      "align": 55
+    },
+    {
+      "type": "line",
+      "n": "101",
+      "atf": "ιη Ἰνναυραμ…αβη…",
+      "translit": "ιη Ἰνναυραμ…αβη…",
+      "align": 56
+    },
+    {
+      "type": "line",
+      "n": "102",
+      "atf": "κη Ὀννῶφρις … η…",
+      "translit": "κη Ὀννῶφρις … η…",
+      "align": 57
+    },
+    {
+      "type": "line",
+      "n": "103",
+      "atf": "λ Ὀννῶφρις …",
+      "translit": "λ Ὀννῶφρις …",
+      "align": 58
+    },
+    {
+      "type": "line",
+      "n": "104",
+      "atf": "Μεχὶρ δ Ὀννῶφρις …",
+      "translit": "Μεχὶρ δ Ὀννῶφρις …",
+      "align": 59
+    },
+    {
+      "type": "line",
+      "n": "105",
+      "atf": "ε Ὀννῶφρις ϛ……",
+      "translit": "ε Ὀννῶφρις ϛ……",
+      "align": 60
+    },
+    {
+      "type": "line",
+      "n": "106",
+      "atf": "ϛ Ὀννῶφρις …",
+      "translit": "ϛ Ὀννῶφρις …",
+      "align": 61
+    },
+    {
+      "type": "line",
+      "n": "107",
+      "atf": "γίνονται το τάλαντ …",
+      "translit": "γίνονται το τάλαντ …",
+      "align": 61
+    }
+  ],
+  "content_lines": 107,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 5,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Account of Onesimus for the 33rd year, for the account of Diogenes for wheat, 45 artabae for Nikon through Petesouchus for Saras, son of Methrotas, for the ... artabae of wheat, 45 artabae, and for the half artaba, 51 1/2 artabae, through Petesouchus to Leucos in the 34th year for Diogenes, so that Antiphanes for wheat, 1 artaba, likewise in the 35th year through Petesouchus for Diogenes, 254 artabae of wheat, from this time Diogenes owes 10 1/2 artabae, the third of the 10 artabae, 3 1/2 artabae, of the village of Ennikon, 276 1/2 artabae of wheat, likewise in the 1st year for the 36th year through Theos, son of Panaus, in the granary of Maron, son of Pachiris, 113 artabae, and through Petesouchus to Leucos, 1 artaba, likewise through Petesouchus, 8 artabae.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 5,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Likewise through Theus son of Panas in the granary of the Prophet 32 1/2 art. From these Theus son of Panas has left 1 1/6 art. Total 31 1/2 art. Likewise through Diogenes in the granary of the village through Horianis on behalf of Horus son of Melas 5 1/2 art. Likewise on behalf of Horus son of Pelepos ... 3 1/2 art. Total for the past year 207 3 1/2 art. The third of 10 art. is 3 1/2 art. which Diogenes owes to the village of Ennicus for wheat 207 1/2 art. Total 2000 1/2 art. and 1000 dr. of bronze. Therefore Diogenes on behalf of Onesimus for the 35th year Phaophi 10 8 dr. of Diogenes 1000 dr. of silver Total 1000 1/2 Eus 12 Pnepheros son of Petesouchos 2000 dr. Pnepheros son of At 1000 dr. Pnepheros son of A 1000 dr.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 2,
+      "chunk_count": 5,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "16th. Pnepherus, 1. 17th. Pnepherus, 1. 18th. Petesouchus, 2. 23rd. Petesouchus, 2. 30th. Diogenes, so that Euphranor, 2.500. Tybi 21st. Panis, on behalf of Onesimus, 24 drachmae of silver, = 1 talent 1,260. Phamenoth 2nd. Thibron, 2. 6th. For the price of pigs, 6. 11th. For the price of piglets, 1. 16th. For the price of piglets, 1. 1/2. Pharmouthi 16th. Petesouchus, 40 drachmae of silver, = 3 talents 1/2. Year 36. Thoth ... For the price of aracospora, similarly ... 1,260. Phaophi 28th. ... For the price of pigs, 2. Mecheir 12th. Petesouchus, for the tax on the Melangomus, 1 talent 2. 19th. Petesouchus, 40 drachmae of silver, = 1 talent 1/2. Similarly, so that the total is 2. Pachon 20th. For the price of piglets ... 2,500. Petesouchus, ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 3,
+      "chunk_count": 5,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "28th. Pantitos, 1,000. 29th. Pantitos, 1 talent. 30th. Pantitos, 300. Mesore 7th. Thibron, for the price of a pig, 2. 28th. Pantitos, 500. Likewise 10th. Erpeis. 11th. Pantitos, 100. 12th. Pantitos, 200. 13th. Pantitos, 800 drachmae of silver. 23rd. Pantitos, ...χμ. Year 1, Thoth 5th. Pantitos, 1,000 drachmae of silver, 200 drachmae, total ...α. Nicias, son of ...mius, ... Petosiris, son of Nicias, ... 23rd. Pantitos, 800 drachmae of silver. Phaophi 10th. Pantitos, ... Petesouchos, so that ... Choiak 21st. Onnophris, ... 22nd. Onnophris, ... Pachon 1st. Asclepiades, ... Year 2, Phamenoth, ... 18th. Onnophris, ... 22nd. Onnophris, ... 25th, ... 29th, ... 30th, ... 1st. Thoth, ... Choiak 1st, ... Tybi 5th. Innar, ... 11th. Diogenes, for the thallus, ... 18th. Innar, ... 28th. Onnophris, ... 800 drachmae of silver. 30th. Onnophris, ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 4,
+      "chunk_count": 5,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "5th. Onnophris 6 [...] 6th. Onnophris [...] Total: 1000 talents [...]",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Account of Onesimus for the 33rd year, for the account of Diogenes for wheat, 45 artabae for Nikon through Petesouchus for Saras, son of Methrotas, for the ... artabae of wheat, 45 artabae, and for the half artaba, 51 1/2 artabae, through Petesouchus to Leucos in the 34th year for Diogenes, so that Antiphanes for wheat, 1 artaba, likewise in the 35th year through Petesouchus for Diogenes, 254 artabae of wheat, from this time Diogenes owes 10 1/2 artabae, the third of the 10 artabae, 3 1/2 artabae, of the village of Ennikon, 276 1/2 artabae of wheat, likewise in the 1st year for the 36th year through Theos, son of Panaus, in the granary of Maron, son of Pachiris, 113 artabae, and through Petesouchus to Leucos, 1 artaba, likewise through Petesouchus, 8 artabae.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Likewise through Theus son of Panas in the granary of the Prophet 32 1/2 art.",
+      "lines": [
+        21,
+        22
+      ],
+      "cue": 5
+    },
+    {
+      "align": 2,
+      "text": "From these Theus son of Panas has left 1 1/6 art.",
+      "lines": [
+        23
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "Total 31 1/2 art.",
+      "lines": [
+        24
+      ],
+      "cue": 3
+    },
+    {
+      "align": 4,
+      "text": "Likewise through Diogenes in the granary of the village through Horianis on behalf of Horus son of Melas 5 1/2 art.",
+      "lines": [
+        25,
+        26,
+        27
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "Likewise on behalf of Horus son of Pelepos ... 3 1/2 art.",
+      "lines": [
+        28,
+        29
+      ],
+      "cue": 0
+    },
+    {
+      "align": 6,
+      "text": "Total for the past year 207 3 1/2 art.",
+      "lines": [
+        30
+      ],
+      "cue": 0
+    },
+    {
+      "align": 7,
+      "text": "The third of 10 art. is 3 1/2 art. which Diogenes owes to the village of Ennicus for wheat 207 1/2 art.",
+      "lines": [
+        31,
+        32,
+        33
+      ],
+      "cue": 2
+    },
+    {
+      "align": 8,
+      "text": "Total 2000 1/2 art. and 1000 dr. of bronze.",
+      "lines": [
+        34
+      ],
+      "cue": 0
+    },
+    {
+      "align": 9,
+      "text": "Therefore Diogenes on behalf of Onesimus for the 35th year Phaophi 10 8 dr. of Diogenes 1000 dr. of silver Total 1000 1/2 Eus 12 Pnepheros son of Petesouchos 2000 dr.",
+      "lines": [
+        35,
+        36,
+        37
+      ],
+      "cue": 5
+    },
+    {
+      "align": 10,
+      "text": "Pnepheros son of At 1000 dr.",
+      "lines": [
+        38
+      ],
+      "cue": 2
+    },
+    {
+      "align": 11,
+      "text": "Pnepheros son of A 1000 dr.",
+      "lines": [
+        39,
+        40
+      ],
+      "cue": 2
+    },
+    {
+      "align": 12,
+      "text": "16th. Pnepherus, 1.",
+      "lines": [
+        41
+      ],
+      "cue": 5
+    },
+    {
+      "align": 13,
+      "text": "17th. Pnepherus, 1.",
+      "lines": [
+        42
+      ],
+      "cue": 5
+    },
+    {
+      "align": 14,
+      "text": "18th. Petesouchus, 2.",
+      "lines": [
+        43
+      ],
+      "cue": 5
+    },
+    {
+      "align": 15,
+      "text": "23rd. Petesouchus, 2.",
+      "lines": [
+        44
+      ],
+      "cue": 5
+    },
+    {
+      "align": 16,
+      "text": "30th. Diogenes, so that Euphranor, 2.500.",
+      "lines": [
+        45
+      ],
+      "cue": 5
+    },
+    {
+      "align": 17,
+      "text": "Tybi 21st.",
+      "lines": [
+        46
+      ],
+      "cue": 3
+    },
+    {
+      "align": 18,
+      "text": "Panis, on behalf of Onesimus, 24 drachmae of silver, = 1 talent 1,260.",
+      "lines": [
+        47
+      ],
+      "cue": 5
+    },
+    {
+      "align": 19,
+      "text": "Phamenoth 2nd. Thibron, 2.",
+      "lines": [
+        48
+      ],
+      "cue": 2
+    },
+    {
+      "align": 20,
+      "text": "6th. For the price of pigs, 6.",
+      "lines": [
+        49
+      ],
+      "cue": 0
+    },
+    {
+      "align": 21,
+      "text": "11th. For the price of piglets, 1.",
+      "lines": [
+        50
+      ],
+      "cue": 3
+    },
+    {
+      "align": 22,
+      "text": "16th. For the price of piglets, 1. 1/2. Pharmouthi 16th.",
+      "lines": [
+        51
+      ],
+      "cue": 5
+    },
+    {
+      "align": 23,
+      "text": "Petesouchus, 40 drachmae of silver, = 3 talents 1/2.",
+      "lines": [
+        52
+      ],
+      "cue": 3
+    },
+    {
+      "align": 24,
+      "text": "Year 36. Thoth ...",
+      "lines": [
+        53
+      ],
+      "cue": 3
+    },
+    {
+      "align": 25,
+      "text": "For the price of aracospora, similarly ... 1,260.",
+      "lines": [
+        54
+      ],
+      "cue": 0
+    },
+    {
+      "align": 26,
+      "text": "Phaophi 28th. ...",
+      "lines": [
+        55
+      ],
+      "cue": 5
+    },
+    {
+      "align": 27,
+      "text": "For the price of pigs, 2. Mecheir 12th.",
+      "lines": [
+        56
+      ],
+      "cue": 3
+    },
+    {
+      "align": 28,
+      "text": "Petesouchus, for the tax on the Melangomus, 1 talent 2.",
+      "lines": [
+        57
+      ],
+      "cue": 0
+    },
+    {
+      "align": 29,
+      "text": "19th. Petesouchus, 40 drachmae of silver, = 1 talent 1/2.",
+      "lines": [
+        58,
+        59,
+        60
+      ],
+      "cue": 5
+    },
+    {
+      "align": 30,
+      "text": "Similarly, so that the total is 2.",
+      "lines": [
+        61,
+        62
+      ],
+      "cue": 0
+    },
+    {
+      "align": 31,
+      "text": "Pachon 20th. For the price of piglets ... 2,500. Petesouchus, ...",
+      "lines": [
+        63,
+        64,
+        65,
+        66
+      ],
+      "cue": 2
+    },
+    {
+      "align": 32,
+      "text": "28th. Pantitos, 1,000.",
+      "lines": [
+        67
+      ],
+      "cue": 5
+    },
+    {
+      "align": 33,
+      "text": "29th. Pantitos, 1 talent.",
+      "lines": [
+        68
+      ],
+      "cue": 5
+    },
+    {
+      "align": 34,
+      "text": "30th. Pantitos, 300.",
+      "lines": [
+        69
+      ],
+      "cue": 5
+    },
+    {
+      "align": 35,
+      "text": "Mesore 7th.",
+      "lines": [
+        70
+      ],
+      "cue": 2
+    },
+    {
+      "align": 36,
+      "text": "Thibron, for the price of a pig, 2.",
+      "lines": [
+        71
+      ],
+      "cue": 0
+    },
+    {
+      "align": 37,
+      "text": "28th. Pantitos, 500.",
+      "lines": [
+        72
+      ],
+      "cue": 0
+    },
+    {
+      "align": 38,
+      "text": "Likewise 10th.",
+      "lines": [
+        73
+      ],
+      "cue": 0
+    },
+    {
+      "align": 39,
+      "text": "Erpeis. 11th. Pantitos, 100.",
+      "lines": [
+        74
+      ],
+      "cue": 2
+    },
+    {
+      "align": 40,
+      "text": "12th. Pantitos, 200.",
+      "lines": [
+        75
+      ],
+      "cue": 2
+    },
+    {
+      "align": 41,
+      "text": "13th. Pantitos, 800 drachmae of silver.",
+      "lines": [
+        76
+      ],
+      "cue": 2
+    },
+    {
+      "align": 42,
+      "text": "23rd. Pantitos, ...χμ.",
+      "lines": [
+        77
+      ],
+      "cue": 2
+    },
+    {
+      "align": 43,
+      "text": "Year 1, Thoth 5th.",
+      "lines": [
+        78
+      ],
+      "cue": 0
+    },
+    {
+      "align": 44,
+      "text": "Pantitos, 1,000 drachmae of silver, 200 drachmae, total ...α. Nicias, son of ...mius, ...",
+      "lines": [
+        79,
+        80,
+        81
+      ],
+      "cue": 2
+    },
+    {
+      "align": 45,
+      "text": "Petosiris, son of Nicias, ...",
+      "lines": [
+        82
+      ],
+      "cue": 0
+    },
+    {
+      "align": 46,
+      "text": "23rd. Pantitos, 800 drachmae of silver.",
+      "lines": [
+        83
+      ],
+      "cue": 0
+    },
+    {
+      "align": 47,
+      "text": "Phaophi 10th. Pantitos, ...",
+      "lines": [
+        84
+      ],
+      "cue": 0
+    },
+    {
+      "align": 48,
+      "text": "Petesouchos, so that ... Choiak 21st.",
+      "lines": [
+        85
+      ],
+      "cue": 3
+    },
+    {
+      "align": 49,
+      "text": "Onnophris, ...",
+      "lines": [
+        86
+      ],
+      "cue": 0
+    },
+    {
+      "align": 50,
+      "text": "22nd. Onnophris, ... Pachon 1st.",
+      "lines": [
+        87,
+        88
+      ],
+      "cue": 2
+    },
+    {
+      "align": 51,
+      "text": "Asclepiades, ...",
+      "lines": [
+        89
+      ],
+      "cue": 0
+    },
+    {
+      "align": 52,
+      "text": "Year 2, Phamenoth, ...",
+      "lines": [
+        90
+      ],
+      "cue": 0
+    },
+    {
+      "align": 53,
+      "text": "18th. Onnophris, ... 22nd. Onnophris, ... 25th, ... 29th, ...",
+      "lines": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "cue": 3
+    },
+    {
+      "align": 54,
+      "text": "30th, ... 1st. Thoth, ... Choiak 1st, ...",
+      "lines": [
+        98,
+        99
+      ],
+      "cue": 2
+    },
+    {
+      "align": 55,
+      "text": "Tybi 5th. Innar, ... 11th. Diogenes, for the thallus, ...",
+      "lines": [
+        100
+      ],
+      "cue": 5
+    },
+    {
+      "align": 56,
+      "text": "18th. Innar, ...",
+      "lines": [
+        101
+      ],
+      "cue": 3
+    },
+    {
+      "align": 57,
+      "text": "28th. Onnophris, ...",
+      "lines": [
+        102
+      ],
+      "cue": 5
+    },
+    {
+      "align": 58,
+      "text": "800 drachmae of silver.",
+      "lines": [
+        103
+      ],
+      "cue": 0
+    },
+    {
+      "align": 59,
+      "text": "30th. Onnophris, ...",
+      "lines": [
+        104
+      ],
+      "cue": 2
+    },
+    {
+      "align": 60,
+      "text": "5th. Onnophris 6 [...] 6th.",
+      "lines": [
+        105
+      ],
+      "cue": 2
+    },
+    {
+      "align": 61,
+      "text": "Onnophris [...] Total: 1000 talents [...]",
+      "lines": [
+        106,
+        107
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 5,
+    "chunk_count": 5,
+    "groups": 62,
+    "cue_groups": 43,
+    "mean_greek_lines_per_group": 1.73,
+    "lines_aligned": 107,
+    "line_count": 107
+  },
+  "english": "Account of Onesimus for the 33rd year, for the account of Diogenes for wheat, 45 artabae for Nikon through Petesouchus for Saras, son of Methrotas, for the ... artabae of wheat, 45 artabae, and for the half artaba, 51 1/2 artabae, through Petesouchus to Leucos in the 34th year for Diogenes, so that Antiphanes for wheat, 1 artaba, likewise in the 35th year through Petesouchus for Diogenes, 254 artabae of wheat, from this time Diogenes owes 10 1/2 artabae, the third of the 10 artabae, 3 1/2 artabae, of the village of Ennikon, 276 1/2 artabae of wheat, likewise in the 1st year for the 36th year through Theos, son of Panaus, in the granary of Maron, son of Pachiris, 113 artabae, and through Petesouchus to Leucos, 1 artaba, likewise through Petesouchus, 8 artabae. Likewise through Theus son of Panas in the granary of the Prophet 32 1/2 art. From these Theus son of Panas has left 1 1/6 art. Total 31 1/2 art. Likewise through Diogenes in the granary of the village through Horianis on behalf of Horus son of Melas 5 1/2 art. Likewise on behalf of Horus son of Pelepos ... 3 1/2 art. Total for the past year 207 3 1/2 art. The third of 10 art. is 3 1/2 art. which Diogenes owes to the village of Ennicus for wheat 207 1/2 art. Total 2000 1/2 art. and 1000 dr. of bronze. Therefore Diogenes on behalf of Onesimus for the 35th year Phaophi 10 8 dr. of Diogenes 1000 dr. of silver Total 1000 1/2 Eus 12 Pnepheros son of Petesouchos 2000 dr. Pnepheros son of At 1000 dr. Pnepheros son of A 1000 dr. 16th. Pnepherus, 1. 17th. Pnepherus, 1. 18th. Petesouchus, 2. 23rd. Petesouchus, 2. 30th. Diogenes, so that Euphranor, 2.500. Tybi 21st. Panis, on behalf of Onesimus, 24 drachmae of silver, = 1 talent 1,260. Phamenoth 2nd. Thibron, 2. 6th. For the price of pigs, 6. 11th. For the price of piglets, 1. 16th. For the price of piglets, 1. 1/2. Pharmouthi 16th. Petesouchus, 40 drachmae of silver, = 3 talents 1/2. Year 36. Thoth ... For the price of aracospora, similarly ... 1,260. Phaophi 28th. ... For the price of pigs, 2. Mecheir 12th. Petesouchus, for the tax on the Melangomus, 1 talent 2. 19th. Petesouchus, 40 drachmae of silver, = 1 talent 1/2. Similarly, so that the total is 2. Pachon 20th. For the price of piglets ... 2,500. Petesouchus, ... 28th. Pantitos, 1,000. 29th. Pantitos, 1 talent. 30th. Pantitos, 300. Mesore 7th. Thibron, for the price of a pig, 2. 28th. Pantitos, 500. Likewise 10th. Erpeis. 11th. Pantitos, 100. 12th. Pantitos, 200. 13th. Pantitos, 800 drachmae of silver. 23rd. Pantitos, ...χμ. Year 1, Thoth 5th. Pantitos, 1,000 drachmae of silver, 200 drachmae, total ...α. Nicias, son of ...mius, ... Petosiris, son of Nicias, ... 23rd. Pantitos, 800 drachmae of silver. Phaophi 10th. Pantitos, ... Petesouchos, so that ... Choiak 21st. Onnophris, ... 22nd. Onnophris, ... Pachon 1st. Asclepiades, ... Year 2, Phamenoth, ... 18th. Onnophris, ... 22nd. Onnophris, ... 25th, ... 29th, ... 30th, ... 1st. Thoth, ... Choiak 1st, ... Tybi 5th. Innar, ... 11th. Diogenes, for the thallus, ... 18th. Innar, ... 28th. Onnophris, ... 800 drachmae of silver. 30th. Onnophris, ... 5th. Onnophris 6 [...] 6th. Onnophris [...] Total: 1000 talents [...]",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 5,
+  "chunk_count": 5,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

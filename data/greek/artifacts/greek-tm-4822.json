@@ -1,0 +1,273 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4822",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4822",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1740",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1740",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1740",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4822",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1740",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1740. TM 4822: https://papyri.info/hgv/4822",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4822",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους … ὀμνύω βασιλέα …\n… Φιλο…τορα …\nκαὶ τοὺς τούτων προγόνους καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς ἄλλους\nθεοὺς πάντας καὶ πάσας\nὁ δεῖνα τοῦ δεῖνος Μακεδὼν τῶν κατοίκων ἱππέων τῶι δεῖνι … τῶν\nαὐτῶν κατοίκων ἱππέων ἐμμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρά σου πάντα\nτὰ κατὰ τὴν συγγραφήν, ἣν τέθειμαί σοι διὰ τοῦ αὐτοῦ ἀγορανομίου ἅμα τῆι χει\nρογραφίαι ταύτηι, … καθʼ ἣν παραχωρῶ σοι τὸν ὑπάρχοντά μοι περὶ … παράδεισον\n……… ἥμισυ , ἐν ὧι φοινικ…\n…εγα……, οὗ αἱ αἱ γείτνιαι δηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας\nεἴς τε τοὺς στεφάνους καὶ τἆλλα βασιλικὰ τοῦ κλήρου ἀκολούθως ταῖς διὰ τοῦ …\nοἰκονομίαις καὶ μηθὲν παρασυγγραφήσειν μήτε κακοτεχνήσειν μηδὲν τῶν\nδιὰ τῆς χιρογραφίας ταύτης γεγραμμένων, μηδὲ …\n…σασθαι σοὶ μήτε τοῖς παρὰ σοῦ ἐπὶ μηδενὸς ἄρχοντος μηδʼ ἐπὶ κριτηρίου περὶ\nτῶν κατὰ τὸν παράδεισον. ἐὰν δέ τι παραβαίνω τῶν διὰ τῆς χειρογραφίας\nταύτης γεγραμμένων, ἡ μὲν παραχώρησις κυρία ἔστω, αὐτὸς δʼ ἔνοχος\nεἴην τῶι ὅρκωι, ὁπηνίκʼ ἂν εὖ συνθῶ.\nαμεριμ…",
+        "sha256": "1d1fc55be1953bda2d68ddb931155e53e30b846390b287fb7bf51145aa0d6f55",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1740. TM 4822: https://papyri.info/hgv/4822",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους … ὀμνύω βασιλέα …",
+          "atf": "ἔτους … ὀμνύω βασιλέα …"
+        },
+        {
+          "id": "l0002",
+          "translit": "… Φιλο…τορα …",
+          "atf": "… Φιλο…τορα …"
+        },
+        {
+          "id": "l0003",
+          "translit": "καὶ τοὺς τούτων προγόνους καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς ἄλλους",
+          "atf": "καὶ τοὺς τούτων προγόνους καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς ἄλλους"
+        },
+        {
+          "id": "l0004",
+          "translit": "θεοὺς πάντας καὶ πάσας",
+          "atf": "θεοὺς πάντας καὶ πάσας"
+        },
+        {
+          "id": "l0005",
+          "translit": "ὁ δεῖνα τοῦ δεῖνος Μακεδὼν τῶν κατοίκων ἱππέων τῶι δεῖνι … τῶν",
+          "atf": "ὁ δεῖνα τοῦ δεῖνος Μακεδὼν τῶν κατοίκων ἱππέων τῶι δεῖνι … τῶν"
+        },
+        {
+          "id": "l0006",
+          "translit": "αὐτῶν κατοίκων ἱππέων ἐμμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρά σου πάντα",
+          "atf": "αὐτῶν κατοίκων ἱππέων ἐμμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρά σου πάντα"
+        },
+        {
+          "id": "l0007",
+          "translit": "τὰ κατὰ τὴν συγγραφήν, ἣν τέθειμαί σοι διὰ τοῦ αὐτοῦ ἀγορανομίου ἅμα τῆι χει",
+          "atf": "τὰ κατὰ τὴν συγγραφήν, ἣν τέθειμαί σοι διὰ τοῦ αὐτοῦ ἀγορανομίου ἅμα τῆι χει"
+        },
+        {
+          "id": "l0008",
+          "translit": "ρογραφίαι ταύτηι, … καθʼ ἣν παραχωρῶ σοι τὸν ὑπάρχοντά μοι περὶ … παράδεισον",
+          "atf": "ρογραφίαι ταύτηι, … καθʼ ἣν παραχωρῶ σοι τὸν ὑπάρχοντά μοι περὶ … παράδεισον"
+        },
+        {
+          "id": "l0009",
+          "translit": "……… ἥμισυ , ἐν ὧι φοινικ…",
+          "atf": "……… ἥμισυ , ἐν ὧι φοινικ…"
+        },
+        {
+          "id": "l0010",
+          "translit": "…εγα……, οὗ αἱ αἱ γείτνιαι δηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας",
+          "atf": "…εγα……, οὗ αἱ αἱ γείτνιαι δηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας"
+        },
+        {
+          "id": "l0011",
+          "translit": "εἴς τε τοὺς στεφάνους καὶ τἆλλα βασιλικὰ τοῦ κλήρου ἀκολούθως ταῖς διὰ τοῦ …",
+          "atf": "εἴς τε τοὺς στεφάνους καὶ τἆλλα βασιλικὰ τοῦ κλήρου ἀκολούθως ταῖς διὰ τοῦ …"
+        },
+        {
+          "id": "l0012",
+          "translit": "οἰκονομίαις καὶ μηθὲν παρασυγγραφήσειν μήτε κακοτεχνήσειν μηδὲν τῶν",
+          "atf": "οἰκονομίαις καὶ μηθὲν παρασυγγραφήσειν μήτε κακοτεχνήσειν μηδὲν τῶν"
+        },
+        {
+          "id": "l0013",
+          "translit": "διὰ τῆς χιρογραφίας ταύτης γεγραμμένων, μηδὲ …",
+          "atf": "διὰ τῆς χιρογραφίας ταύτης γεγραμμένων, μηδὲ …"
+        },
+        {
+          "id": "l0014",
+          "translit": "…σασθαι σοὶ μήτε τοῖς παρὰ σοῦ ἐπὶ μηδενὸς ἄρχοντος μηδʼ ἐπὶ κριτηρίου περὶ",
+          "atf": "…σασθαι σοὶ μήτε τοῖς παρὰ σοῦ ἐπὶ μηδενὸς ἄρχοντος μηδʼ ἐπὶ κριτηρίου περὶ"
+        },
+        {
+          "id": "l0015",
+          "translit": "τῶν κατὰ τὸν παράδεισον. ἐὰν δέ τι παραβαίνω τῶν διὰ τῆς χειρογραφίας",
+          "atf": "τῶν κατὰ τὸν παράδεισον. ἐὰν δέ τι παραβαίνω τῶν διὰ τῆς χειρογραφίας"
+        },
+        {
+          "id": "l0016",
+          "translit": "ταύτης γεγραμμένων, ἡ μὲν παραχώρησις κυρία ἔστω, αὐτὸς δʼ ἔνοχος",
+          "atf": "ταύτης γεγραμμένων, ἡ μὲν παραχώρησις κυρία ἔστω, αὐτὸς δʼ ἔνοχος"
+        },
+        {
+          "id": "l0017",
+          "translit": "εἴην τῶι ὅρκωι, ὁπηνίκʼ ἂν εὖ συνθῶ.",
+          "atf": "εἴην τῶι ὅρκωι, ὁπηνίκʼ ἂν εὖ συνθῶ."
+        },
+        {
+          "id": "l0018",
+          "translit": "αμεριμ…",
+          "atf": "αμεριμ…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1740. TM 4822: https://papyri.info/hgv/4822",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1740. TM 4822: https://papyri.info/hgv/4822",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "Year [x]."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "I, Philotoras, son of [NN], [x] years old, farmer, from the village of [NN], [x]th [cleruchy], [x]th [village], [x]th [metropolis], [x]th [nomes], swear by the king [x]."
+            },
+            {
+              "refs": [
+                "l0003"
+              ],
+              "text": "I and my ancestors and Sarapis and Isis and all the other gods and goddesses."
+            },
+            {
+              "refs": [
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012"
+              ],
+              "text": "I, the son of the son of Mak[edon], one of the katoikoi horsemen, to the son of the son of [NN], one of the katoikoi horsemen, will remain and do to you and your associates all that is written in the contract which I have made for you through the same agoranomus together with this deed, [x], in which I transfer to you the garden which belongs to me about [x] in size, [x] in which there are palm trees, [x], whose boundaries are shown in the contract, in return for which you have used for the crowns and other royal dues in accordance with the oikonomia of [x] and I will not make any additional contract or do any mischief or anything else."
+            },
+            {
+              "refs": [
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018"
+              ],
+              "text": "that you and your agents are not to be sued by anyone, not even by a judge, concerning the matter of the park. If I violate any of the provisions of this contract, the right of abatement shall be mine, and I shall be liable to the oath, whenever I make a good agreement."
+            }
+          ],
+          "coverage": {
+            "translated": 2,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "1d1fc55be1953bda2d68ddb931155e53e30b846390b287fb7bf51145aa0d6f55",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "cde66bd401a3867fb63b3d029491b87bd0f4b9d39f3f17273b30af22f34b0e94",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4822",
+      "url": "https://papyri.info/hgv/4822"
+    }
+  ]
+}

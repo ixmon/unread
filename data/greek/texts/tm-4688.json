@@ -1,0 +1,178 @@
+{
+  "id": "tm:4688",
+  "file": "tm-4688",
+  "designation": "BGU 6 1389",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4688",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4688",
+    "ddb-hybrid": "bgu;6;1389",
+    "ddb-filename": "bgu.6.1389",
+    "ddb-perseus": "0001;6;1389",
+    "hgv": "4688",
+    "publication": "BGU 6 1389",
+    "idp_file": "DDbDP/4/4688.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1389. TM 4688: https://papyri.info/hgv/4688",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1389. TM 4688: https://papyri.info/hgv/4688",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1389. TM 4688: https://papyri.info/hgv/4688",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1389",
+  "tm_url": "https://papyri.info/hgv/4688",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1389",
+    "tm": "https://papyri.info/hgv/4688",
+    "trismegistos": "https://www.trismegistos.org/text/4688"
+  },
+  "greek": "…\nἔτους ε Μεσορὴ τέτακται\nἐπὶ τὴν ἐν Ἀπόλλωνος πόλει\nτῆι μεγάληι τράπεζαν πορ\nθμίδων τοῦ αὐ\nτοῦ ἔτους Ποῆρις\nἉρθώτου τριακο\nσίας τεσσαράκοντα.\nΧαρμογένης τραπεζίτης γίνονται τμ.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…",
+      "translit": "…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἔτους ε Μεσορὴ τέτακται",
+      "translit": "ἔτους ε Μεσορὴ τέτακται",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει",
+      "translit": "ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "τῆι μεγάληι τράπεζαν πορ",
+      "translit": "τῆι μεγάληι τράπεζαν πορ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "θμίδων τοῦ αὐ",
+      "translit": "θμίδων τοῦ αὐ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "τοῦ ἔτους Ποῆρις",
+      "translit": "τοῦ ἔτους Ποῆρις",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "Ἁρθώτου τριακο",
+      "translit": "Ἁρθώτου τριακο",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "σίας τεσσαράκοντα.",
+      "translit": "σίας τεσσαράκοντα.",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "Χαρμογένης τραπεζίτης γίνονται τμ.",
+      "translit": "Χαρμογένης τραπεζίτης γίνονται τμ.",
+      "align": 1
+    }
+  ],
+  "content_lines": 9,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 5, Mesore, has paid for the bank of the great bank in Apollonopolis for the same year, Poeris, son of Harthotes, three hundred and forty dr. Char[moge]nes, banker, total: 340 dr.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 5, Mesore, has paid for the bank of the great bank in Apollonopolis for the same year, Poeris, son of Harthotes, three hundred and forty dr.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Char[moge]nes, banker, total: 340 dr.",
+      "lines": [
+        9
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 4.5,
+    "lines_aligned": 9,
+    "line_count": 9
+  },
+  "english": "Year 5, Mesore, has paid for the bank of the great bank in Apollonopolis for the same year, Poeris, son of Harthotes, three hundred and forty dr. Char[moge]nes, banker, total: 340 dr.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

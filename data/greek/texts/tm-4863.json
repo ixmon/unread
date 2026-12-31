@@ -1,0 +1,279 @@
+{
+  "id": "tm:4863",
+  "file": "tm-4863",
+  "designation": "BGU 8 1782",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4863",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4863",
+    "ddb-hybrid": "bgu;8;1782",
+    "ddb-filename": "bgu.8.1782",
+    "ddb-perseus": "0001;8;1782",
+    "hgv": "4863",
+    "publication": "BGU 8 1782",
+    "idp_file": "DDbDP/4/4863.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1782. TM 4863: https://papyri.info/hgv/4863",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1782. TM 4863: https://papyri.info/hgv/4863",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1782. TM 4863: https://papyri.info/hgv/4863",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;8;1782",
+  "tm_url": "https://papyri.info/hgv/4863",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;8;1782",
+    "tm": "https://papyri.info/hgv/4863",
+    "trismegistos": "https://www.trismegistos.org/text/4863"
+  },
+  "greek": "Λεωνίδης Λεωνίδου τοῖς παρʼ Ἡλιοδώρου τοῦ συγγενοῦς\nκαὶ στρατηγοῦ καὶ ἐπὶ τῶν προσόδων τοῦ Ἡρακλεοπολίτου χαίρειν.\nἀνακεκόμικά σοι ἐγώ τε καὶ Νικήφορος καὶ Ζώσιμος ὁ παρὰ παρὰ Νουμηνίου τοῦ συγγενοῦς\nκαὶ διοικητοῦ καὶ πρὸς τῶι ἰδίωι λόγωι ἰδιόγραφον ἐπιστολῆς,\nὅπως ἀποκατασταθῆι αὐτῆι τὰ διʼ ὑμῶν …\nηγμένα· ὁμολογῶ ἀπεσχηκέναι σὺν τῆι δεῖνι\nτά τε ὀνικὰ καὶ ἱππικὰ καὶ βοικὰ κτήνη\nἐκ πλήρους, ἔτι δὲ καὶ την τὰς ε…\nπαλαιᾶς ὀλύρας καὶ κριθῆς καὶ τἆλλα τε.\nκαὶ παρεξόμεθά σοι τὰ ὑπὸ τῆς προιεμένης\nπερὶ τῶν αὐτῶν καὶ περὶ τοῦ μηδένα λόγον\nλείπεσθαι πρὸς σὲ … πρὸς ὑμᾶς ἅμα δὲ πρὸς Ἡλιόδωρον διὰ τὸ ἀπεσχηκέναι ἡμᾶς,\nπερὶ ὧν σοι καὶ ἑτέραν ἀποχὴν προείμην.\nκαὶ μηδὲν ημ αὐτὴν ἐγκαλεῖν περὶ\nμηδενὸς …… ἁπλῶς ἐνγράπτου ἢ ἀγράφου.\nἡ ἀποχὴ ἥδε κυρία\nὑπογρ\nΝικηφορ …\nκαὶ ποιῆσαι καθὼς πρόκειται",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Λεωνίδης Λεωνίδου τοῖς παρʼ Ἡλιοδώρου τοῦ συγγενοῦς",
+      "translit": "Λεωνίδης Λεωνίδου τοῖς παρʼ Ἡλιοδώρου τοῦ συγγενοῦς",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "καὶ στρατηγοῦ καὶ ἐπὶ τῶν προσόδων τοῦ Ἡρακλεοπολίτου χαίρειν.",
+      "translit": "καὶ στρατηγοῦ καὶ ἐπὶ τῶν προσόδων τοῦ Ἡρακλεοπολίτου χαίρειν.",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἀνακεκόμικά σοι ἐγώ τε καὶ Νικήφορος καὶ Ζώσιμος ὁ παρὰ παρὰ Νουμηνίου τοῦ συγγενοῦς",
+      "translit": "ἀνακεκόμικά σοι ἐγώ τε καὶ Νικήφορος καὶ Ζώσιμος ὁ παρὰ παρὰ Νουμηνίου τοῦ συγγενοῦς",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "καὶ διοικητοῦ καὶ πρὸς τῶι ἰδίωι λόγωι ἰδιόγραφον ἐπιστολῆς,",
+      "translit": "καὶ διοικητοῦ καὶ πρὸς τῶι ἰδίωι λόγωι ἰδιόγραφον ἐπιστολῆς,",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ὅπως ἀποκατασταθῆι αὐτῆι τὰ διʼ ὑμῶν …",
+      "translit": "ὅπως ἀποκατασταθῆι αὐτῆι τὰ διʼ ὑμῶν …",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "ηγμένα· ὁμολογῶ ἀπεσχηκέναι σὺν τῆι δεῖνι",
+      "translit": "ηγμένα· ὁμολογῶ ἀπεσχηκέναι σὺν τῆι δεῖνι",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "τά τε ὀνικὰ καὶ ἱππικὰ καὶ βοικὰ κτήνη",
+      "translit": "τά τε ὀνικὰ καὶ ἱππικὰ καὶ βοικὰ κτήνη",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ἐκ πλήρους, ἔτι δὲ καὶ την τὰς ε…",
+      "translit": "ἐκ πλήρους, ἔτι δὲ καὶ την τὰς ε…",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "παλαιᾶς ὀλύρας καὶ κριθῆς καὶ τἆλλα τε.",
+      "translit": "παλαιᾶς ὀλύρας καὶ κριθῆς καὶ τἆλλα τε.",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "καὶ παρεξόμεθά σοι τὰ ὑπὸ τῆς προιεμένης",
+      "translit": "καὶ παρεξόμεθά σοι τὰ ὑπὸ τῆς προιεμένης",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "περὶ τῶν αὐτῶν καὶ περὶ τοῦ μηδένα λόγον",
+      "translit": "περὶ τῶν αὐτῶν καὶ περὶ τοῦ μηδένα λόγον",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "λείπεσθαι πρὸς σὲ … πρὸς ὑμᾶς ἅμα δὲ πρὸς Ἡλιόδωρον διὰ τὸ ἀπεσχηκέναι ἡμᾶς,",
+      "translit": "λείπεσθαι πρὸς σὲ … πρὸς ὑμᾶς ἅμα δὲ πρὸς Ἡλιόδωρον διὰ τὸ ἀπεσχηκέναι ἡμᾶς,",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "περὶ ὧν σοι καὶ ἑτέραν ἀποχὴν προείμην.",
+      "translit": "περὶ ὧν σοι καὶ ἑτέραν ἀποχὴν προείμην.",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "καὶ μηδὲν ημ αὐτὴν ἐγκαλεῖν περὶ",
+      "translit": "καὶ μηδὲν ημ αὐτὴν ἐγκαλεῖν περὶ",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "μηδενὸς …… ἁπλῶς ἐνγράπτου ἢ ἀγράφου.",
+      "translit": "μηδενὸς …… ἁπλῶς ἐνγράπτου ἢ ἀγράφου.",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "ἡ ἀποχὴ ἥδε κυρία",
+      "translit": "ἡ ἀποχὴ ἥδε κυρία",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "ὑπογρ",
+      "translit": "ὑπογρ",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "Νικηφορ …",
+      "translit": "Νικηφορ …",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "καὶ ποιῆσαι καθὼς πρόκειται",
+      "translit": "καὶ ποιῆσαι καθὼς πρόκειται",
+      "align": 4
+    }
+  ],
+  "content_lines": 19,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Leonides son of Leonides to his kinsmen Heliodorus, strategus, and to the revenue officers of Herakleopolis, greeting. I, Leonides, and Nikephorus and Zosimos, son of Numenius, kinsman and dioiketes, have sent you a private letter in my own hand, to the effect that we have received from you ... I acknowledge that I have received with full payment the donkeys and horses and cattle, and also the old baskets and barley and the other things. We shall also present to you the letter which I have already sent about the same subject, and that no account shall be left with you ... and to Heliodorus, because we have received from him, about which I have already sent you another receipt. And I shall not bring any charge against him about anything ... in short, either written or unwritten. This receipt is valid.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Leonides son of Leonides to his kinsmen Heliodorus, strategus, and to the revenue officers of Herakleopolis, greeting.",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "I, Leonides, and Nikephorus and Zosimos, son of Numenius, kinsman and dioiketes, have sent you a private letter in my own hand, to the effect that we have received from you ...",
+      "lines": [
+        3,
+        4
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "I acknowledge that I have received with full payment the donkeys and horses and cattle, and also the old baskets and barley and the other things.",
+      "lines": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "We shall also present to you the letter which I have already sent about the same subject, and that no account shall be left with you ... and to Heliodorus, because we have received from him, about which I have already sent you another receipt. And I shall not bring any charge against him about anything ... in short, either written or unwritten.",
+      "lines": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "cue": 0
+    },
+    {
+      "align": 4,
+      "text": "This receipt is valid.",
+      "lines": [
+        19
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 5,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 3.8,
+    "lines_aligned": 19,
+    "line_count": 19
+  },
+  "english": "Leonides son of Leonides to his kinsmen Heliodorus, strategus, and to the revenue officers of Herakleopolis, greeting. I, Leonides, and Nikephorus and Zosimos, son of Numenius, kinsman and dioiketes, have sent you a private letter in my own hand, to the effect that we have received from you ... I acknowledge that I have received with full payment the donkeys and horses and cattle, and also the old baskets and barley and the other things. We shall also present to you the letter which I have already sent about the same subject, and that no account shall be left with you ... and to Heliodorus, because we have received from him, about which I have already sent you another receipt. And I shall not bring any charge against him about anything ... in short, either written or unwritten. This receipt is valid.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

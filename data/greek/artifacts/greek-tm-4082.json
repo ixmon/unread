@@ -1,0 +1,168 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4082",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4082",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "sb;16;12336",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "sb.16.12336",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0239;16;12336",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4082",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "SB 16 12336",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12336. TM 4082: https://papyri.info/hgv/4082",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4082",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Ἁρθώτης Ὥρου\nγίνονται τξβ\nμητρὸς Θαμούνιος",
+        "sha256": "fe1f64cbba5dafcaf4100ab6c0b8d1e08fbaf4dde399991627e2201f2a2859aa",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12336. TM 4082: https://papyri.info/hgv/4082",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Ἁρθώτης Ὥρου",
+          "atf": "Ἁρθώτης Ὥρου"
+        },
+        {
+          "id": "l0002",
+          "translit": "γίνονται τξβ",
+          "atf": "γίνονται τξβ"
+        },
+        {
+          "id": "l0003",
+          "translit": "μητρὸς Θαμούνιος",
+          "atf": "μητρὸς Θαμούνιος"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12336. TM 4082: https://papyri.info/hgv/4082",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12336. TM 4082: https://papyri.info/hgv/4082",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002"
+              ],
+              "text": "Harthotes, son of Horos, total: 762."
+            },
+            {
+              "refs": [
+                "l0003"
+              ],
+              "text": "His mother is Thamounis."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "fe1f64cbba5dafcaf4100ab6c0b8d1e08fbaf4dde399991627e2201f2a2859aa",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "098ea5404a8fb83af5429ed67136723f77fcefb59cfa8280347f95f938bc1107",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4082",
+      "url": "https://papyri.info/hgv/4082"
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5303",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5303",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.ryl;4;587",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.ryl.4.587",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0198;4;587",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5303",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Ryl. 4 587",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.ryl;4;587. TM 5303: https://papyri.info/hgv/5303",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5303",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἐδάνεισεν Παῶς Ὀννώφριος Ἀρσινοίτης Ψιλλοῦτι καὶ Πετεησίωι τοῦ αρμαιωι\nἉρμαίος τοῖς β καὶ η μητρὶ Τερπως Πετώιος Περσίνηι\nχαλκοῦ τάλαντα β Βφ συγγραφοφύλαξ Ἡρακλείδης.\nβασιλέως Πτολεμαίου θεοῦ Σωτῆρος ἔτους τριακοστοῦ ἐφʼ ἱερέως τοῦ Ἀλεξάνδρου καὶ τῶν ἄλλων τῶν\nγραφομένων ἐν Ἀλεξανδρείαι μηνὸς Δύστρου ἐνάτηι καὶ εἰκάδι, Τῦβι ἐνάτηι καὶ\nεἰκάδι ἐν Τεβτύνει τῆς Πολέμωνος μερίδος τοῦ Ἀρσινοίτου. ἐδάνεισεν\nΠαῶς Ὀννώφριος Ἀρσινοίτης Ψιλλοῦτι καὶ Πετεησίωι\nτῶι καὶ Πετεσούχωι οι δύο Ἀγαθίνου τοῦ καὶ Ἁρμάιος Περσαι\nτῆς ἐπιγονῆς καὶ τῆι τούτων μητρὶ Μεθ…… τῆι καὶ\nΤερπῶτι Διονυσίου τοῦ καὶ Πετώιος Περσίνη μετὰ κυρίου\nΨιλλοῦτος τοῦ καὶ προγεγραμμένου αὐτῆς υἱοῦ χαλκοῦ νομίσ\nματος τάλαντα δύο καὶ δραχμὰς δισχιλίας πεντακοσίας\nτόκου ὡς ἐκ δύο δραχμῶν τῇ μνᾷ τὸν μῆνα ἕκαστον. τοῦτό δʼ ἐστι\nτὸ δάνειον ὃ εἴληφαν οἱ δεδανεισμένοι παρὰ Παῶτος εν τ…\nβλαβαμμ……ν διὰ …η…… τὸ δὲ δάνειον τοῦτο καὶ τοὺς\nτόκους ἀποδότωσαν οἱ δεδανεισμένοι Παῶτι ἐμ μηνὶ Παῦνι τοῦ τρια\nκοστοῦ ἔτους. ἐὰν δὲ μὴ ἀποδῶσι καθὰ προγέγραπται\nἀποτεισάτωσαν οἱ δεδανεισμένοι Παῶτι παραχρῆμα τὸ μὲν δάνειον καὶ τοὺς τόκους\nἁπλοῦς. ἔγγυοι ἀλλήλων τοῦ δανείου τούτου πάντων\nεἰς ἔκτισιν οἱ δεδανεισμένοι, τῆς δὲ πράξεως οὔσης Παῶτι τῶι\nδεδανεικότι καὶ ἀπὸ τριῶν τῶν δεδανεισμένων καὶ ἀφʼ ἑνὸς καὶ ἀφʼ οὗ ἂν\nαἱρῆται αὐτῶν ἐκ τῶν ὑπαρχόντων αὐτοῖς· ἡ συγγραφὴ κυρία. μάρτυρες\nἩρακλείδης Ἡρακλείδου… Ἀριστόβουλος Σώτου Η………\nΜένων Μένονος …νίδης Ἀγάθινος Θιμ…ν…ν\nσυγγραφοφύλαξ Ἡρακλείδης κεχρημάτικα\nΨιλλοῦτις καὶ Πετεήσιος ὃς καὶ Πετεσοῦχος\nοἱ δύο Ἀγαθίνου τοῦ καὶ Ἁρμάιος Πέρσαι τῆς\nἐπιγονῆς καὶ ἡ τούτων μήτηρ Μεθυ… …\nἡ καὶ Τερπῶς Διονυσίου τοῦ καὶ Πετώιος Περσι\nνηι ἔχομεν τὸ δάνειον τὰ δύο τάλαντα καὶ\nδραχμὰς δισχιλίας πεντακοσίας τοῦ χαλκοῦ\nτόκων διδράχμων ὃ καὶ ἀποδώσομεν ἐν μηνὶ\nΠαῦνι τοῦ τριακοστοῦ ἔτους καὶ ἐν …\n…",
+        "sha256": "1e1997ea3a416e2a5177b49cbc4453d4e8032bfa5f30d0b0c61a617a3576a241",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.ryl;4;587. TM 5303: https://papyri.info/hgv/5303",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἐδάνεισεν Παῶς Ὀννώφριος Ἀρσινοίτης Ψιλλοῦτι καὶ Πετεησίωι τοῦ αρμαιωι",
+          "atf": "ἐδάνεισεν Παῶς Ὀννώφριος Ἀρσινοίτης Ψιλλοῦτι καὶ Πετεησίωι τοῦ αρμαιωι"
+        },
+        {
+          "id": "l0002",
+          "translit": "Ἁρμαίος τοῖς β καὶ η μητρὶ Τερπως Πετώιος Περσίνηι",
+          "atf": "Ἁρμαίος τοῖς β καὶ η μητρὶ Τερπως Πετώιος Περσίνηι"
+        },
+        {
+          "id": "l0003",
+          "translit": "χαλκοῦ τάλαντα β Βφ συγγραφοφύλαξ Ἡρακλείδης.",
+          "atf": "χαλκοῦ τάλαντα β Βφ συγγραφοφύλαξ Ἡρακλείδης."
+        },
+        {
+          "id": "l0004",
+          "translit": "βασιλέως Πτολεμαίου θεοῦ Σωτῆρος ἔτους τριακοστοῦ ἐφʼ ἱερέως τοῦ Ἀλεξάνδρου καὶ τῶν ἄλλων τῶν",
+          "atf": "βασιλέως Πτολεμαίου θεοῦ Σωτῆρος ἔτους τριακοστοῦ ἐφʼ ἱερέως τοῦ Ἀλεξάνδρου καὶ τῶν ἄλλων τῶν"
+        },
+        {
+          "id": "l0005",
+          "translit": "γραφομένων ἐν Ἀλεξανδρείαι μηνὸς Δύστρου ἐνάτηι καὶ εἰκάδι, Τῦβι ἐνάτηι καὶ",
+          "atf": "γραφομένων ἐν Ἀλεξανδρείαι μηνὸς Δύστρου ἐνάτηι καὶ εἰκάδι, Τῦβι ἐνάτηι καὶ"
+        },
+        {
+          "id": "l0006",
+          "translit": "εἰκάδι ἐν Τεβτύνει τῆς Πολέμωνος μερίδος τοῦ Ἀρσινοίτου. ἐδάνεισεν",
+          "atf": "εἰκάδι ἐν Τεβτύνει τῆς Πολέμωνος μερίδος τοῦ Ἀρσινοίτου. ἐδάνεισεν"
+        },
+        {
+          "id": "l0007",
+          "translit": "Παῶς Ὀννώφριος Ἀρσινοίτης Ψιλλοῦτι καὶ Πετεησίωι",
+          "atf": "Παῶς Ὀννώφριος Ἀρσινοίτης Ψιλλοῦτι καὶ Πετεησίωι"
+        },
+        {
+          "id": "l0008",
+          "translit": "τῶι καὶ Πετεσούχωι οι δύο Ἀγαθίνου τοῦ καὶ Ἁρμάιος Περσαι",
+          "atf": "τῶι καὶ Πετεσούχωι οι δύο Ἀγαθίνου τοῦ καὶ Ἁρμάιος Περσαι"
+        },
+        {
+          "id": "l0009",
+          "translit": "τῆς ἐπιγονῆς καὶ τῆι τούτων μητρὶ Μεθ…… τῆι καὶ",
+          "atf": "τῆς ἐπιγονῆς καὶ τῆι τούτων μητρὶ Μεθ…… τῆι καὶ"
+        },
+        {
+          "id": "l0010",
+          "translit": "Τερπῶτι Διονυσίου τοῦ καὶ Πετώιος Περσίνη μετὰ κυρίου",
+          "atf": "Τερπῶτι Διονυσίου τοῦ καὶ Πετώιος Περσίνη μετὰ κυρίου"
+        },
+        {
+          "id": "l0011",
+          "translit": "Ψιλλοῦτος τοῦ καὶ προγεγραμμένου αὐτῆς υἱοῦ χαλκοῦ νομίσ",
+          "atf": "Ψιλλοῦτος τοῦ καὶ προγεγραμμένου αὐτῆς υἱοῦ χαλκοῦ νομίσ"
+        },
+        {
+          "id": "l0012",
+          "translit": "ματος τάλαντα δύο καὶ δραχμὰς δισχιλίας πεντακοσίας",
+          "atf": "ματος τάλαντα δύο καὶ δραχμὰς δισχιλίας πεντακοσίας"
+        },
+        {
+          "id": "l0013",
+          "translit": "τόκου ὡς ἐκ δύο δραχμῶν τῇ μνᾷ τὸν μῆνα ἕκαστον. τοῦτό δʼ ἐστι",
+          "atf": "τόκου ὡς ἐκ δύο δραχμῶν τῇ μνᾷ τὸν μῆνα ἕκαστον. τοῦτό δʼ ἐστι"
+        },
+        {
+          "id": "l0014",
+          "translit": "τὸ δάνειον ὃ εἴληφαν οἱ δεδανεισμένοι παρὰ Παῶτος εν τ…",
+          "atf": "τὸ δάνειον ὃ εἴληφαν οἱ δεδανεισμένοι παρὰ Παῶτος εν τ…"
+        },
+        {
+          "id": "l0015",
+          "translit": "βλαβαμμ……ν διὰ …η…… τὸ δὲ δάνειον τοῦτο καὶ τοὺς",
+          "atf": "βλαβαμμ……ν διὰ …η…… τὸ δὲ δάνειον τοῦτο καὶ τοὺς"
+        },
+        {
+          "id": "l0016",
+          "translit": "τόκους ἀποδότωσαν οἱ δεδανεισμένοι Παῶτι ἐμ μηνὶ Παῦνι τοῦ τρια",
+          "atf": "τόκους ἀποδότωσαν οἱ δεδανεισμένοι Παῶτι ἐμ μηνὶ Παῦνι τοῦ τρια"
+        },
+        {
+          "id": "l0017",
+          "translit": "κοστοῦ ἔτους. ἐὰν δὲ μὴ ἀποδῶσι καθὰ προγέγραπται",
+          "atf": "κοστοῦ ἔτους. ἐὰν δὲ μὴ ἀποδῶσι καθὰ προγέγραπται"
+        },
+        {
+          "id": "l0018",
+          "translit": "ἀποτεισάτωσαν οἱ δεδανεισμένοι Παῶτι παραχρῆμα τὸ μὲν δάνειον καὶ τοὺς τόκους",
+          "atf": "ἀποτεισάτωσαν οἱ δεδανεισμένοι Παῶτι παραχρῆμα τὸ μὲν δάνειον καὶ τοὺς τόκους"
+        },
+        {
+          "id": "l0019",
+          "translit": "ἁπλοῦς. ἔγγυοι ἀλλήλων τοῦ δανείου τούτου πάντων",
+          "atf": "ἁπλοῦς. ἔγγυοι ἀλλήλων τοῦ δανείου τούτου πάντων"
+        },
+        {
+          "id": "l0020",
+          "translit": "εἰς ἔκτισιν οἱ δεδανεισμένοι, τῆς δὲ πράξεως οὔσης Παῶτι τῶι",
+          "atf": "εἰς ἔκτισιν οἱ δεδανεισμένοι, τῆς δὲ πράξεως οὔσης Παῶτι τῶι"
+        },
+        {
+          "id": "l0021",
+          "translit": "δεδανεικότι καὶ ἀπὸ τριῶν τῶν δεδανεισμένων καὶ ἀφʼ ἑνὸς καὶ ἀφʼ οὗ ἂν",
+          "atf": "δεδανεικότι καὶ ἀπὸ τριῶν τῶν δεδανεισμένων καὶ ἀφʼ ἑνὸς καὶ ἀφʼ οὗ ἂν"
+        },
+        {
+          "id": "l0022",
+          "translit": "αἱρῆται αὐτῶν ἐκ τῶν ὑπαρχόντων αὐτοῖς· ἡ συγγραφὴ κυρία. μάρτυρες",
+          "atf": "αἱρῆται αὐτῶν ἐκ τῶν ὑπαρχόντων αὐτοῖς· ἡ συγγραφὴ κυρία. μάρτυρες"
+        },
+        {
+          "id": "l0023",
+          "translit": "Ἡρακλείδης Ἡρακλείδου… Ἀριστόβουλος Σώτου Η………",
+          "atf": "Ἡρακλείδης Ἡρακλείδου… Ἀριστόβουλος Σώτου Η………"
+        },
+        {
+          "id": "l0024",
+          "translit": "Μένων Μένονος …νίδης Ἀγάθινος Θιμ…ν…ν",
+          "atf": "Μένων Μένονος …νίδης Ἀγάθινος Θιμ…ν…ν"
+        },
+        {
+          "id": "l0025",
+          "translit": "συγγραφοφύλαξ Ἡρακλείδης κεχρημάτικα",
+          "atf": "συγγραφοφύλαξ Ἡρακλείδης κεχρημάτικα"
+        },
+        {
+          "id": "l0026",
+          "translit": "Ψιλλοῦτις καὶ Πετεήσιος ὃς καὶ Πετεσοῦχος",
+          "atf": "Ψιλλοῦτις καὶ Πετεήσιος ὃς καὶ Πετεσοῦχος"
+        },
+        {
+          "id": "l0027",
+          "translit": "οἱ δύο Ἀγαθίνου τοῦ καὶ Ἁρμάιος Πέρσαι τῆς",
+          "atf": "οἱ δύο Ἀγαθίνου τοῦ καὶ Ἁρμάιος Πέρσαι τῆς"
+        },
+        {
+          "id": "l0028",
+          "translit": "ἐπιγονῆς καὶ ἡ τούτων μήτηρ Μεθυ… …",
+          "atf": "ἐπιγονῆς καὶ ἡ τούτων μήτηρ Μεθυ… …"
+        },
+        {
+          "id": "l0029",
+          "translit": "ἡ καὶ Τερπῶς Διονυσίου τοῦ καὶ Πετώιος Περσι",
+          "atf": "ἡ καὶ Τερπῶς Διονυσίου τοῦ καὶ Πετώιος Περσι"
+        },
+        {
+          "id": "l0030",
+          "translit": "νηι ἔχομεν τὸ δάνειον τὰ δύο τάλαντα καὶ",
+          "atf": "νηι ἔχομεν τὸ δάνειον τὰ δύο τάλαντα καὶ"
+        },
+        {
+          "id": "l0031",
+          "translit": "δραχμὰς δισχιλίας πεντακοσίας τοῦ χαλκοῦ",
+          "atf": "δραχμὰς δισχιλίας πεντακοσίας τοῦ χαλκοῦ"
+        },
+        {
+          "id": "l0032",
+          "translit": "τόκων διδράχμων ὃ καὶ ἀποδώσομεν ἐν μηνὶ",
+          "atf": "τόκων διδράχμων ὃ καὶ ἀποδώσομεν ἐν μηνὶ"
+        },
+        {
+          "id": "l0033",
+          "translit": "Παῦνι τοῦ τριακοστοῦ ἔτους καὶ ἐν …",
+          "atf": "Παῦνι τοῦ τριακοστοῦ ἔτους καὶ ἐν …"
+        },
+        {
+          "id": "l0034",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.ryl;4;587. TM 5303: https://papyri.info/hgv/5303",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.ryl;4;587. TM 5303: https://papyri.info/hgv/5303",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005"
+              ],
+              "text": "Paous, son of Onnophris, Arsinoite, has lent to Psillos and Petesios, son of Harmas, the two sons of Harmas, and to their mother Terpous, daughter of Petois, son of Persines, two and a half talents of bronze, the contract being kept by Herakleides."
+            },
+            {
+              "refs": [
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010"
+              ],
+              "text": "The 30th year of the reign of Ptolemy, son of God Soter, in the priest-hood of Alexander and of the other officials at Alexandria, on the 29th of the month Dystros, in Tybi on the 29th, in Tebtunis in the Polemon district of the Arsinoite nome."
+            },
+            {
+              "refs": [
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018"
+              ],
+              "text": "Psillous alias her son, son of the aforementioned, of bronze coinage, two talents and 2500 drachmas, at the rate of 2 drachmas per mina per month."
+            },
+            {
+              "refs": [
+                "l0019",
+                "l0020",
+                "l0021"
+              ],
+              "text": "This is the loan which the borrowers received from Paos in …,"
+            },
+            {
+              "refs": [
+                "l0022"
+              ],
+              "text": "The contract is binding. Witnesses: Herakleides, son of Herakleides, ...;"
+            },
+            {
+              "refs": [
+                "l0023"
+              ],
+              "text": "Aristoboulos, son of Sotas, ...;"
+            },
+            {
+              "refs": [
+                "l0024"
+              ],
+              "text": "Menon, son of Menon, ...;"
+            },
+            {
+              "refs": [
+                "l0025",
+                "l0026",
+                "l0027"
+              ],
+              "text": "Agathinus, son of Thimn...; Herakleides, guardian of the contract;"
+            },
+            {
+              "refs": [
+                "l0028",
+                "l0029",
+                "l0030",
+                "l0031",
+                "l0032",
+                "l0033",
+                "l0034"
+              ],
+              "text": "Psillous and Petesius, also called Petesouchus, the two sons of Agathinus, also called Harmaius, Persians of the epigone, and their mother Methy... also called Terpous, daughter of Dionysius, also called Petois, Persian of the epigone, have received the loan of two talents and 2500 drachmae of bronze, with interest at the rate of 2 drachmae, which we shall repay in the month of Pauni of the 30th year and in ..."
+            }
+          ],
+          "coverage": {
+            "translated": 3,
+            "total": 3
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "1e1997ea3a416e2a5177b49cbc4453d4e8032bfa5f30d0b0c61a617a3576a241",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "fdf07ba23ef3b85468ee2a6fd312738e316b1dd4670f4a2782f81e180d59906f",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5303",
+      "url": "https://papyri.info/hgv/5303"
+    }
+  ]
+}

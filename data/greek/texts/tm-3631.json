@@ -1,0 +1,226 @@
+{
+  "id": "tm:3631",
+  "file": "tm-3631",
+  "designation": "UPZ 2 229",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3631",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3631",
+    "ddb-hybrid": "upz;2;229",
+    "ddb-filename": "upz.2.229",
+    "ddb-perseus": "0245;2;229",
+    "hgv": "3631",
+    "publication": "UPZ 2 229",
+    "idp_file": "DDbDP/3/3631.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;229. TM 3631: https://papyri.info/hgv/3631",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;229. TM 3631: https://papyri.info/hgv/3631",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;229. TM 3631: https://papyri.info/hgv/3631",
+  "papyri_url": "https://papyri.info/ddbdp/upz;2;229",
+  "tm_url": "https://papyri.info/hgv/3631",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/upz;2;229",
+    "tm": "https://papyri.info/hgv/3631",
+    "trismegistos": "https://www.trismegistos.org/text/3631"
+  },
+  "greek": "Ἀπολλώνιος καὶ Βόηθος καὶ Σίμμις\nκαὶ Διόφαντος Διογένη τραπεζίτηι τοῦ\nΠερὶ Θήβας χαίρειν. ὁμολογοῦ\nμεν κεχρηματίσθαι διὰ σοῦ πὸ τῆς\nἐν Διὸς πόλει τῆι Μεγάληι τραπέζης\nτὰ ἐπεσταλμένα εἰς σύνταξιν\nἀπὸ α τοῦ Ἐπεὶφ ἕως ι ἡμερῶν δέκα\nὡς τῆς ἡμέρας Αυπ τὰ συναγόμενα\nχαλκοῦ τάλαντα δύο δραχμὰς Βω γίνεται τάλαντα β δραχμαὶ Βω.\nἔγραψεν Ἀπολλοφάνης …………ς\n… αὐτοῦ ε… ὑπὲρ\nαὐτῶν ἀξιωθεὶς διὰ τὸ φάναι ……\nἔτους ε…… ἀντισύμβολον\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Ἀπολλώνιος καὶ Βόηθος καὶ Σίμμις",
+      "translit": "Ἀπολλώνιος καὶ Βόηθος καὶ Σίμμις",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "καὶ Διόφαντος Διογένη τραπεζίτηι τοῦ",
+      "translit": "καὶ Διόφαντος Διογένη τραπεζίτηι τοῦ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "Περὶ Θήβας χαίρειν. ὁμολογοῦ",
+      "translit": "Περὶ Θήβας χαίρειν. ὁμολογοῦ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "μεν κεχρηματίσθαι διὰ σοῦ πὸ τῆς",
+      "translit": "μεν κεχρηματίσθαι διὰ σοῦ πὸ τῆς",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ἐν Διὸς πόλει τῆι Μεγάληι τραπέζης",
+      "translit": "ἐν Διὸς πόλει τῆι Μεγάληι τραπέζης",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "τὰ ἐπεσταλμένα εἰς σύνταξιν",
+      "translit": "τὰ ἐπεσταλμένα εἰς σύνταξιν",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "ἀπὸ α τοῦ Ἐπεὶφ ἕως ι ἡμερῶν δέκα",
+      "translit": "ἀπὸ α τοῦ Ἐπεὶφ ἕως ι ἡμερῶν δέκα",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ὡς τῆς ἡμέρας Αυπ τὰ συναγόμενα",
+      "translit": "ὡς τῆς ἡμέρας Αυπ τὰ συναγόμενα",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "χαλκοῦ τάλαντα δύο δραχμὰς Βω γίνεται τάλαντα β δραχμαὶ Βω.",
+      "translit": "χαλκοῦ τάλαντα δύο δραχμὰς Βω γίνεται τάλαντα β δραχμαὶ Βω.",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "ἔγραψεν Ἀπολλοφάνης …………ς",
+      "translit": "ἔγραψεν Ἀπολλοφάνης …………ς",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "… αὐτοῦ ε… ὑπὲρ",
+      "translit": "… αὐτοῦ ε… ὑπὲρ",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "αὐτῶν ἀξιωθεὶς διὰ τὸ φάναι ……",
+      "translit": "αὐτῶν ἀξιωθεὶς διὰ τὸ φάναι ……",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "ἔτους ε…… ἀντισύμβολον",
+      "translit": "ἔτους ε…… ἀντισύμβολον",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "…",
+      "translit": "…",
+      "align": 2
+    }
+  ],
+  "content_lines": 14,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": true,
+      "hidden": false,
+      "text": "Apollonius, Boethus, Simmis, and Diophantus to Diogenes, banker of the bank at Perithéba, greeting. We acknowledge that we have entrusted to you for us through your bank at Diospolis Magna the sum of 2000 talents 2000 drachmae, which is the sum of the daily receipts from the 1st to the 10th of Epeiph, inclusive, as follows: 2000 talents 2000 drachmae. Apollophon... wrote on their behalf, having been asked to do so by...",
+      "note": "Machine output was cut at a repetition.",
+      "display_truncated": true,
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Apollonius, Boethus, Simmis, and Diophantus to Diogenes, banker of the bank at Perithéba, greeting.",
+      "lines": [
+        1,
+        2,
+        3
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "We acknowledge that we have entrusted to you for us through your bank at Diospolis Magna the sum of 2000 talents 2000 drachmae, which is the sum of the daily receipts from the 1st to the 10th of Epeiph, inclusive, as follows:",
+      "lines": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "cue": 5
+    },
+    {
+      "align": 2,
+      "text": "2000 talents 2000 drachmae. Apollophon... wrote on their behalf, having been asked to do so by...",
+      "lines": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 3,
+    "mean_greek_lines_per_group": 4.67,
+    "lines_aligned": 14,
+    "line_count": 14
+  },
+  "english": "Apollonius, Boethus, Simmis, and Diophantus to Diogenes, banker of the bank at Perithéba, greeting. We acknowledge that we have entrusted to you for us through your bank at Diospolis Magna the sum of 2000 talents 2000 drachmae, which is the sum of the daily receipts from the 1st to the 10th of Epeiph, inclusive, as follows: 2000 talents 2000 drachmae. Apollophon... wrote on their behalf, having been asked to do so by...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

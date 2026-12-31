@@ -1,0 +1,314 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3297",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3297",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;22",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.22",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;22",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3297",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 22",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;22. TM 3297: https://papyri.info/hgv/3297",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3297",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι χαίρειν Νίκαια Νικίου, Περσίνη. ὁ ἀνήρ μου Παυσανίας ἐτελεύτησεν ἐν\nτῶι κγ ἔτει, καταλιπὼν διαθήκην τοῦ αὐτοῦ ἔτους, μηνὸς Πανήμου …, διʼ ἧς …ναιον τὸν\nἑαυτοῦ υἱὸν ἐπίτροπόμ μου καταλείπει. συμβέβηκεν οὖν καὶ τούτον τελευτῆσαι, ἔτους δ, μηνὸς\nΔαισίου Αἰγυπτίων δὲ Ἁθὺρ, συγγενῆ δέ με μηθένα ἔχειν ὃς ἐπιγραφήσεταί μου κύριος. ἵνα οὖμ μὴ παρὰ\nταύτην τὴν αἰτίαν τὰ καταλελειμμένα μοι ὑπὸ τοῦ τανδρὸς καταφθαρῆι, μὴ ἐχούσης μου κύριον\nμεθʼ οὗ τὰς περὶ τούτων οἰκονομίας θήσομαι, δέομαί σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατη\nγῶι δοθῆναί μοι κύριον Δημήτριον Θρᾶικα, τῶν Πτολεμαίου τοῦ Ἐτεωνέως τῆς … ἱππαρχίας ἑκατοντάρουρον, ὧι καὶ τὴν\nἀδελφὴν συνώικισεν ὁ Παυσανίας, καὶ περὶ τούτων ἔγγραπτα ποιήσασθαι τὸν στρατηγόν, ἵνα μοι\nὑπάρχηι ἐν χρηματισμῶι· καὶ ἐπειδή, πρεσβυτέρα τε οὖσα καὶ ἀσθενὴς γενομένη, οὐ δύναμαι\nπαραγενέσθαι εἰς Κροκοδίλων πόλιν, ἀπέσταλκα δὲ ἐπιδώσοντα τὴν ἔντευξιν Δημήτριον τὸν\nπρογεγραμμένον, γράψαι Διοφάνην Διοσκουρίδει τῶι ἐπιστάτει εἰκονογραφήσαντά με καὶ τὸν\nκύριον ὃν αἰτοῦμαι, ἀναγράψαι Διοφάνει. τούτων γὰρ γενομένων, ἔσομαι τετευχυῖα, βασιλεῦ,\nτῆς παρὰ σοῦ φιλανθρωπίας. εὐτύχει.\nΔιοσκουρίδει. παραλαβών τινας τῶν ἐκ τῆς κώμης πρεσβυτέρων εἴσελθε πρὸς τὴν Νίκαιαν ἄνθρωπον καὶ ἐὰν\n……ειων τὰς εἰκόνας διασάφησον ἡμῖν.\nἔτους δ, Δαισίου κζ, Ἁθὺρ κθ.\nἔτους δ, Δαισίου κζ,Ἁθὺρ κθ\nΝίκαια Νικίου Περσίνη\nπερὶ ὧν ἀξιοῖ",
+        "sha256": "074f9710960abc36ad73afaebc88d1a93e1c6bf420d2c8d9dd7a6afe7b2f81be",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;22. TM 3297: https://papyri.info/hgv/3297",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Νίκαια Νικίου, Περσίνη. ὁ ἀνήρ μου Παυσανίας ἐτελεύτησεν ἐν",
+          "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Νίκαια Νικίου, Περσίνη. ὁ ἀνήρ μου Παυσανίας ἐτελεύτησεν ἐν"
+        },
+        {
+          "id": "l0002",
+          "translit": "τῶι κγ ἔτει, καταλιπὼν διαθήκην τοῦ αὐτοῦ ἔτους, μηνὸς Πανήμου …, διʼ ἧς …ναιον τὸν",
+          "atf": "τῶι κγ ἔτει, καταλιπὼν διαθήκην τοῦ αὐτοῦ ἔτους, μηνὸς Πανήμου …, διʼ ἧς …ναιον τὸν"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἑαυτοῦ υἱὸν ἐπίτροπόμ μου καταλείπει. συμβέβηκεν οὖν καὶ τούτον τελευτῆσαι, ἔτους δ, μηνὸς",
+          "atf": "ἑαυτοῦ υἱὸν ἐπίτροπόμ μου καταλείπει. συμβέβηκεν οὖν καὶ τούτον τελευτῆσαι, ἔτους δ, μηνὸς"
+        },
+        {
+          "id": "l0004",
+          "translit": "Δαισίου Αἰγυπτίων δὲ Ἁθὺρ, συγγενῆ δέ με μηθένα ἔχειν ὃς ἐπιγραφήσεταί μου κύριος. ἵνα οὖμ μὴ παρὰ",
+          "atf": "Δαισίου Αἰγυπτίων δὲ Ἁθὺρ, συγγενῆ δέ με μηθένα ἔχειν ὃς ἐπιγραφήσεταί μου κύριος. ἵνα οὖμ μὴ παρὰ"
+        },
+        {
+          "id": "l0005",
+          "translit": "ταύτην τὴν αἰτίαν τὰ καταλελειμμένα μοι ὑπὸ τοῦ τανδρὸς καταφθαρῆι, μὴ ἐχούσης μου κύριον",
+          "atf": "ταύτην τὴν αἰτίαν τὰ καταλελειμμένα μοι ὑπὸ τοῦ τανδρὸς καταφθαρῆι, μὴ ἐχούσης μου κύριον"
+        },
+        {
+          "id": "l0006",
+          "translit": "μεθʼ οὗ τὰς περὶ τούτων οἰκονομίας θήσομαι, δέομαί σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατη",
+          "atf": "μεθʼ οὗ τὰς περὶ τούτων οἰκονομίας θήσομαι, δέομαί σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατη"
+        },
+        {
+          "id": "l0007",
+          "translit": "γῶι δοθῆναί μοι κύριον Δημήτριον Θρᾶικα, τῶν Πτολεμαίου τοῦ Ἐτεωνέως τῆς … ἱππαρχίας ἑκατοντάρουρον, ὧι καὶ τὴν",
+          "atf": "γῶι δοθῆναί μοι κύριον Δημήτριον Θρᾶικα, τῶν Πτολεμαίου τοῦ Ἐτεωνέως τῆς … ἱππαρχίας ἑκατοντάρουρον, ὧι καὶ τὴν"
+        },
+        {
+          "id": "l0008",
+          "translit": "ἀδελφὴν συνώικισεν ὁ Παυσανίας, καὶ περὶ τούτων ἔγγραπτα ποιήσασθαι τὸν στρατηγόν, ἵνα μοι",
+          "atf": "ἀδελφὴν συνώικισεν ὁ Παυσανίας, καὶ περὶ τούτων ἔγγραπτα ποιήσασθαι τὸν στρατηγόν, ἵνα μοι"
+        },
+        {
+          "id": "l0009",
+          "translit": "ὑπάρχηι ἐν χρηματισμῶι· καὶ ἐπειδή, πρεσβυτέρα τε οὖσα καὶ ἀσθενὴς γενομένη, οὐ δύναμαι",
+          "atf": "ὑπάρχηι ἐν χρηματισμῶι· καὶ ἐπειδή, πρεσβυτέρα τε οὖσα καὶ ἀσθενὴς γενομένη, οὐ δύναμαι"
+        },
+        {
+          "id": "l0010",
+          "translit": "παραγενέσθαι εἰς Κροκοδίλων πόλιν, ἀπέσταλκα δὲ ἐπιδώσοντα τὴν ἔντευξιν Δημήτριον τὸν",
+          "atf": "παραγενέσθαι εἰς Κροκοδίλων πόλιν, ἀπέσταλκα δὲ ἐπιδώσοντα τὴν ἔντευξιν Δημήτριον τὸν"
+        },
+        {
+          "id": "l0011",
+          "translit": "προγεγραμμένον, γράψαι Διοφάνην Διοσκουρίδει τῶι ἐπιστάτει εἰκονογραφήσαντά με καὶ τὸν",
+          "atf": "προγεγραμμένον, γράψαι Διοφάνην Διοσκουρίδει τῶι ἐπιστάτει εἰκονογραφήσαντά με καὶ τὸν"
+        },
+        {
+          "id": "l0012",
+          "translit": "κύριον ὃν αἰτοῦμαι, ἀναγράψαι Διοφάνει. τούτων γὰρ γενομένων, ἔσομαι τετευχυῖα, βασιλεῦ,",
+          "atf": "κύριον ὃν αἰτοῦμαι, ἀναγράψαι Διοφάνει. τούτων γὰρ γενομένων, ἔσομαι τετευχυῖα, βασιλεῦ,"
+        },
+        {
+          "id": "l0013",
+          "translit": "τῆς παρὰ σοῦ φιλανθρωπίας. εὐτύχει.",
+          "atf": "τῆς παρὰ σοῦ φιλανθρωπίας. εὐτύχει."
+        },
+        {
+          "id": "l0014",
+          "translit": "Διοσκουρίδει. παραλαβών τινας τῶν ἐκ τῆς κώμης πρεσβυτέρων εἴσελθε πρὸς τὴν Νίκαιαν ἄνθρωπον καὶ ἐὰν",
+          "atf": "Διοσκουρίδει. παραλαβών τινας τῶν ἐκ τῆς κώμης πρεσβυτέρων εἴσελθε πρὸς τὴν Νίκαιαν ἄνθρωπον καὶ ἐὰν"
+        },
+        {
+          "id": "l0015",
+          "translit": "……ειων τὰς εἰκόνας διασάφησον ἡμῖν.",
+          "atf": "……ειων τὰς εἰκόνας διασάφησον ἡμῖν."
+        },
+        {
+          "id": "l0016",
+          "translit": "ἔτους δ, Δαισίου κζ, Ἁθὺρ κθ.",
+          "atf": "ἔτους δ, Δαισίου κζ, Ἁθὺρ κθ."
+        },
+        {
+          "id": "l0017",
+          "translit": "ἔτους δ, Δαισίου κζ,Ἁθὺρ κθ",
+          "atf": "ἔτους δ, Δαισίου κζ,Ἁθὺρ κθ"
+        },
+        {
+          "id": "l0018",
+          "translit": "Νίκαια Νικίου Περσίνη",
+          "atf": "Νίκαια Νικίου Περσίνη"
+        },
+        {
+          "id": "l0019",
+          "translit": "περὶ ὧν ἀξιοῖ",
+          "atf": "περὶ ὧν ἀξιοῖ"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;22. TM 3297: https://papyri.info/hgv/3297",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;22. TM 3297: https://papyri.info/hgv/3297",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "To King Ptolemy, greetings."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "My husband Pausanias died in the 23rd year, leaving a will of the same year, on the 20th of Panemos, by which he appointed his son as my guardian."
+            },
+            {
+              "refs": [
+                "l0003",
+                "l0004"
+              ],
+              "text": "It has happened that he too died in the 4th year, in the month of Daisios, on the Egyptian Hathyr. I have no relative who will be my guardian."
+            },
+            {
+              "refs": [
+                "l0005",
+                "l0006"
+              ],
+              "text": "In order that the property left by my husband may not be destroyed for this reason, since I have no guardian with whom I can manage these affairs, I ask you, King, to order Diophanes, the strategos, to appoint me a guardian."
+            },
+            {
+              "refs": [
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010"
+              ],
+              "text": "I request that my lord Demetrios, son of Thracias, of the cavalry of Ptolemaeus, son of Eteoneus, of the hundredth, to whom Pausanias has assigned his sister as his wife, may be allowed to make a written contract about these matters with the strategus, in order that I may have a right to the property;"
+            },
+            {
+              "refs": [
+                "l0011"
+              ],
+              "text": "and since, being an old woman and having become weak, I am unable to go to the city of Crocodilopolis, and having sent Demetrios, the above-mentioned, to present the petition, I request that Diophane, daughter of Dioscuris, the superintendent, may paint me and register the person whom I request, Diophanes."
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "For if this is done, I shall be well provided, O King, with the kindness which you have shown me."
+            },
+            {
+              "refs": [
+                "l0013"
+              ],
+              "text": "Farewell."
+            },
+            {
+              "refs": [
+                "l0014",
+                "l0015"
+              ],
+              "text": "To Dioscurides. Having received some elders from the village, he went to Nikia and if he has any news of the statues, let him inform us."
+            },
+            {
+              "refs": [
+                "l0016"
+              ],
+              "text": "The 4th year, Daisios 27, Hathyr 29."
+            },
+            {
+              "refs": [
+                "l0017"
+              ],
+              "text": "The 4th year, Daisios 27, Hathyr 29."
+            },
+            {
+              "refs": [
+                "l0018",
+                "l0019"
+              ],
+              "text": "Nikia, daughter of Nikias, son of Persine, about whom he wishes."
+            }
+          ],
+          "coverage": {
+            "translated": 3,
+            "total": 3
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "074f9710960abc36ad73afaebc88d1a93e1c6bf420d2c8d9dd7a6afe7b2f81be",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "aae0f5b73da5a878dc25386c0b04359e9afd047c9919645e067363dc521ca7db",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3297",
+      "url": "https://papyri.info/hgv/3297"
+    }
+  ]
+}

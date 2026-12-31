@@ -1,0 +1,175 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5448",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5448",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.tebt;3.2;910",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.tebt.3.2.910",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0206;3.2;910",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5448",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Tebt. 3 .2 910",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;910. TM 5448: https://papyri.info/hgv/5448",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5448",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…ν τῶν Πολυκράτου πεντηκόνταρχος Ἑρμοδώρῳερμοδωρου\n… Διοφάντου καὶ Ἐκσακῶνος καὶ Ἑρμάηις καλῶς ποιή\nσεις … πυροῦ ἑκάστην ἀρτάβην ἐγ δραχμῶν πεντακοσίων\n… τὴν Καλλικράτου ταρπεζαν ἢ ὡς α…αγομε…\n…σω. ἔτους ιθ Μεσορὴ κα.",
+        "sha256": "e72f42ffa10a4141a1d038e39597aa2c36189af689a9dc322a554ebf9b7ecd57",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;910. TM 5448: https://papyri.info/hgv/5448",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…ν τῶν Πολυκράτου πεντηκόνταρχος Ἑρμοδώρῳερμοδωρου",
+          "atf": "…ν τῶν Πολυκράτου πεντηκόνταρχος Ἑρμοδώρῳερμοδωρου"
+        },
+        {
+          "id": "l0002",
+          "translit": "… Διοφάντου καὶ Ἐκσακῶνος καὶ Ἑρμάηις καλῶς ποιή",
+          "atf": "… Διοφάντου καὶ Ἐκσακῶνος καὶ Ἑρμάηις καλῶς ποιή"
+        },
+        {
+          "id": "l0003",
+          "translit": "σεις … πυροῦ ἑκάστην ἀρτάβην ἐγ δραχμῶν πεντακοσίων",
+          "atf": "σεις … πυροῦ ἑκάστην ἀρτάβην ἐγ δραχμῶν πεντακοσίων"
+        },
+        {
+          "id": "l0004",
+          "translit": "… τὴν Καλλικράτου ταρπεζαν ἢ ὡς α…αγομε…",
+          "atf": "… τὴν Καλλικράτου ταρπεζαν ἢ ὡς α…αγομε…"
+        },
+        {
+          "id": "l0005",
+          "translit": "…σω. ἔτους ιθ Μεσορὴ κα.",
+          "atf": "…σω. ἔτους ιθ Μεσορὴ κα."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;910. TM 5448: https://papyri.info/hgv/5448",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;910. TM 5448: https://papyri.info/hgv/5448",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005"
+              ],
+              "text": "... of the fifty men of Polycrates to Hermodorus ... of Diophantus and Eksakon and Hermas ... you will do well ... wheat at the rate of five hundred drachmas per artaba ... of Kallikratos ... or ..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "e72f42ffa10a4141a1d038e39597aa2c36189af689a9dc322a554ebf9b7ecd57",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "d154c1e85575c236a00cb53d970bde9962ee956fe6e889644c5b2b00b9b3282d",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5448",
+      "url": "https://papyri.info/hgv/5448"
+    }
+  ]
+}

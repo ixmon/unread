@@ -1,0 +1,155 @@
+{
+  "id": "tm:5046",
+  "file": "tm-5046",
+  "designation": "P.Dura 34",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5046",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5046",
+    "ddb-hybrid": "p.dura;;34",
+    "ddb-filename": "p.dura.34",
+    "ddb-perseus": "0103;;34",
+    "hgv": "5046",
+    "publication": "P.Dura 34",
+    "idp_file": "DDbDP/5/5046.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.dura;;34. TM 5046: https://papyri.info/hgv/5046",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.dura;;34. TM 5046: https://papyri.info/hgv/5046",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.dura;;34. TM 5046: https://papyri.info/hgv/5046",
+  "papyri_url": "https://papyri.info/ddbdp/p.dura;;34",
+  "tm_url": "https://papyri.info/hgv/5046",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.dura;;34",
+    "tm": "https://papyri.info/hgv/5046",
+    "trismegistos": "https://www.trismegistos.org/text/5046"
+  },
+  "greek": "…ετυβδ……………\n…αχ………καὶ τὰ ἀγορασθέντα …\n…μ…ανορ…εογενου διὰ τοῦ χρηματιστηρίου …\n………ν αὐτὸν π…εθρα ἑπτὰ …π……\n… μηνὸς Δείου ἐν τῶι ρϙζ ε ἔτει …\n…………ν… κ…\n…ανορος …",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…ετυβδ……………",
+      "translit": "…ετυβδ……………",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "…αχ………καὶ τὰ ἀγορασθέντα …",
+      "translit": "…αχ………καὶ τὰ ἀγορασθέντα …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "…μ…ανορ…εογενου διὰ τοῦ χρηματιστηρίου …",
+      "translit": "…μ…ανορ…εογενου διὰ τοῦ χρηματιστηρίου …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "………ν αὐτὸν π…εθρα ἑπτὰ …π……",
+      "translit": "………ν αὐτὸν π…εθρα ἑπτὰ …π……",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "… μηνὸς Δείου ἐν τῶι ρϙζ ε ἔτει …",
+      "translit": "… μηνὸς Δείου ἐν τῶι ρϙζ ε ἔτει …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "…………ν… κ…",
+      "translit": "…………ν… κ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "…ανορος …",
+      "translit": "…ανορος …",
+      "align": 0
+    }
+  ],
+  "content_lines": 7,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "and the things bought … through the money-changer … in the same year …",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "and the things bought … through the money-changer … in the same year …",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 7.0,
+    "lines_aligned": 7,
+    "line_count": 7
+  },
+  "english": "and the things bought … through the money-changer … in the same year …",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

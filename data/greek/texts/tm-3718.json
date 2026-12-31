@@ -1,0 +1,701 @@
+{
+  "id": "tm:3718",
+  "file": "tm-3718",
+  "designation": "P.Tebt. 1 82",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3718",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3718",
+    "ddb-hybrid": "chrest.wilck;;232",
+    "ddb-filename": "chrest.wilck.232",
+    "ddb-perseus": "0008;;232",
+    "hgv": "3718",
+    "publication": "P.Tebt. 1 82",
+    "idp_file": "DDbDP/3/3718.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/chrest.wilck;;232. TM 3718: https://papyri.info/hgv/3718",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/chrest.wilck;;232. TM 3718: https://papyri.info/hgv/3718",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/chrest.wilck;;232. TM 3718: https://papyri.info/hgv/3718",
+  "papyri_url": "https://papyri.info/ddbdp/chrest.wilck;;232",
+  "tm_url": "https://papyri.info/hgv/3718",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/chrest.wilck;;232",
+    "tm": "https://papyri.info/hgv/3718",
+    "trismegistos": "https://www.trismegistos.org/text/3718"
+  },
+  "greek": "ἔτους β Φαρμοῦθι ιε, Μαγδωλην ἱερᾶς καὶ κληρουχικῆς\nσυνωψισμενην πρὸς τὰ ἐγνωμένα ἐξ ἐπισκέψεως.\nἱερᾶς γῆς Σουχούχου θεοῦ μεγάλου μεγάλου αἱ συνλελογισμέναι τῶι λόγωι\nτῆς ἀμπελίτιδος χέρσου ρν, ὧν ἐστιν·\nΧαρίτιον Ἀρτεμιδώρου ε.\nἴσον. ἐπισκέψεως β γύου χέρσου ε, ἴσον.\nἈνίκητος Ἀριστίππου δ.\nἐπισκέψεως ε γύου ε, ὧν φυ ἐλαι δ, λη συ δ, χέρσου 𐅵 δ, πλείω α.\nἈμμώνιος Ταυρίνου ιε.\nἐπισκέψεως δ γύου τῆς εἰς Εὔβιον ἀμπελοφόρου ε 𐅵 δ ιϛ λβ.\nΜάρων Ἰσχυρίωνος ιε.\nἐπισκέψεως δ γύου ε ϛ η ιϛ, ὧν κα ἐλαιοφόρου β 𐅵, χέρσου γ 𐅵 η ιϛ, ἄλλου τόπου ἀμπελίτιδος ἐγμεμισθωμένης η 𐅵 δ η,\nἄλλης χέρσου 𐅵 η ιϛ, γίνονται ιε 𐅵 δ, πλείω 𐅵 δ.\nἙρμόφιλος Θέωνος ιε.\nβ γύου ἀπὸ τῶν εἰς Θέωνα ἀπὸ λη χέρσου ι, ἐλάσσω ε.\nΠετενεφιγῆς Πετενεφιείους κβ.\nἐπισκέψεως ε γύου ζ 𐅵, ὧν χέρσου γ 𐅵, πυρῶι δ,\nϛ γύου τῆς εἰς Ὀρσενοῦφιν Ἰναρῶτος ἀμπελίτιδος ε η ιϛ, ὧν κδ ιϛ, χέρσου α 𐅵 δ, ἀμπελίτιδος γ ἐτῶν α, τρυ β δ η.\nκαὶ τῆς εἰς Πετεῆσιν Ὥρου ἀμπελίτιδος β δ η ιϛ, ὧν κδ ιϛ, κα ἐλ φο ιϛ, ἀμπελίτιδος γ ἐτῶν ιϛ, δ ἐτῶν 𐅵, χέρσου α 𐅵 δ.\nκαὶ τῆς εἰς Πετεῆσιν Ψενοβάστιος β 𐅵 ιϛ λβ ξδ, ὧν κδ ιϛ, ἐγμεμισθωμένης β 𐅵 λβ ξδ.\nγίνονται κ ιϛ. καὶ τῆς εἰς Νεκτένιβις Πανοῦπις ἀμπελίτιδος β ιϛ λβ, ὧν κδ ιϛ, ἀμπελίτιδος β ἐτῶν δ, γ ἐτῶν δ, α ἐτοῦς 𐅵, χέρσου α λβ.\nἩρακλείδης Ἡρακλείδου ιε, ὧν κα ἐλαιῶνος γ 𐅵 δ, χόρτωι η,\nχέρσου γ δ. ἐπισκέψεως β γύου ιζ δ η ιϛ λβ, ὧν χέρσου β δ η ιϛ λβ,\nκα ἐλ φο ε δ η, χόρτωι θ 𐅵 η, πλείω β δ η ιϛ λβ.\nἈπολλώνιος Ποσειδωνίου ε.\nἐπισκέψεως α γύου γ 𐅵 η ιϛ λβ, ὧν χέρσου α, κα ἐλ ἐσπαρ παρε κ β 𐅵 η ιϛ λβ.\nΔιονύσιος Πτολεμαίου η …\nἸσιδώρα Μικίωνος η …\nΘέων Θέωνος κη …\nἐπισκέψεως βα γύου λη χέρσου, πλείω ι, ὧν Ἑρμόφιλος Θέωνος ἀπο…\nἩρώδης Εὐνίκου δ …\nΠετενεφιγῆς Πετενεφιείους πυρῶι γ …\nἐπισκέψεως δ γύου χόρτωι γ, ἴσον.\nὈλύμπιος Μικίωνος χέρσου ζ …\nἐπισκέψεως ϛ γύου χέρσου γ 𐅵, ἄλλου τόπου ἐν τῶι Ἡρώωι γ 𐅵.\nγίνονται ρν, ὧν ἐσπαρμέναι ια, ὧν πυρῶι γ, χόρτωι η, γίνονται ια, ἐπισκέψεως.\nἐλασσόνων ἱερῶν τῶν ἐν τῆι κώμηι θεῶν· …\nἰβίων τροφῆς διʼ Ὀρσενούφιος καὶ τῶν μετόχων ἐν αἰγιαλῶι … γ. ἴσον. ἐπισκέψεως β γύου ἐμβρόχου γ, ἴσον.\nὈρσενούφιος θεοῦ τῆς κώμης διʼ Ὀρσενούφιος τοῦ\nἸναρῶτος πυρῶι ι. ἐπισκέψεως ϛ γύου ι, ὧν σπόρος πυρῶι β 𐅵, χέρσου ζ 𐅵.\nἄλλου ἰβιῶνος διὰ Σενύχιοςσε…υχιος καὶ τῶν μετόχων ζ …\nπροσηγμένης β. ἐπισκέψεως δ γύου χόρτωι θ δ η ϛ, πλείω β δ η ιϛ.\nγίνονται ἱερᾶς ἄρουραι ρο, ὧν ἀμπελίτιδος ρν, κα κ.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους β Φαρμοῦθι ιε, Μαγδωλην ἱερᾶς καὶ κληρουχικῆς",
+      "translit": "ἔτους β Φαρμοῦθι ιε, Μαγδωλην ἱερᾶς καὶ κληρουχικῆς",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "συνωψισμενην πρὸς τὰ ἐγνωμένα ἐξ ἐπισκέψεως.",
+      "translit": "συνωψισμενην πρὸς τὰ ἐγνωμένα ἐξ ἐπισκέψεως.",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἱερᾶς γῆς Σουχούχου θεοῦ μεγάλου μεγάλου αἱ συνλελογισμέναι τῶι λόγωι",
+      "translit": "ἱερᾶς γῆς Σουχούχου θεοῦ μεγάλου μεγάλου αἱ συνλελογισμέναι τῶι λόγωι",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "τῆς ἀμπελίτιδος χέρσου ρν, ὧν ἐστιν·",
+      "translit": "τῆς ἀμπελίτιδος χέρσου ρν, ὧν ἐστιν·",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Χαρίτιον Ἀρτεμιδώρου ε.",
+      "translit": "Χαρίτιον Ἀρτεμιδώρου ε.",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "ἴσον. ἐπισκέψεως β γύου χέρσου ε, ἴσον.",
+      "translit": "ἴσον. ἐπισκέψεως β γύου χέρσου ε, ἴσον.",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "Ἀνίκητος Ἀριστίππου δ.",
+      "translit": "Ἀνίκητος Ἀριστίππου δ.",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ἐπισκέψεως ε γύου ε, ὧν φυ ἐλαι δ, λη συ δ, χέρσου 𐅵 δ, πλείω α.",
+      "translit": "ἐπισκέψεως ε γύου ε, ὧν φυ ἐλαι δ, λη συ δ, χέρσου 𐅵 δ, πλείω α.",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "Ἀμμώνιος Ταυρίνου ιε.",
+      "translit": "Ἀμμώνιος Ταυρίνου ιε.",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "ἐπισκέψεως δ γύου τῆς εἰς Εὔβιον ἀμπελοφόρου ε 𐅵 δ ιϛ λβ.",
+      "translit": "ἐπισκέψεως δ γύου τῆς εἰς Εὔβιον ἀμπελοφόρου ε 𐅵 δ ιϛ λβ.",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "Μάρων Ἰσχυρίωνος ιε.",
+      "translit": "Μάρων Ἰσχυρίωνος ιε.",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "ἐπισκέψεως δ γύου ε ϛ η ιϛ, ὧν κα ἐλαιοφόρου β 𐅵, χέρσου γ 𐅵 η ιϛ, ἄλλου τόπου ἀμπελίτιδος ἐγμεμισθωμένης η 𐅵 δ η,",
+      "translit": "ἐπισκέψεως δ γύου ε ϛ η ιϛ, ὧν κα ἐλαιοφόρου β 𐅵, χέρσου γ 𐅵 η ιϛ, ἄλλου τόπου ἀμπελίτιδος ἐγμεμισθωμένης η 𐅵 δ η,",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "ἄλλης χέρσου 𐅵 η ιϛ, γίνονται ιε 𐅵 δ, πλείω 𐅵 δ.",
+      "translit": "ἄλλης χέρσου 𐅵 η ιϛ, γίνονται ιε 𐅵 δ, πλείω 𐅵 δ.",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "Ἑρμόφιλος Θέωνος ιε.",
+      "translit": "Ἑρμόφιλος Θέωνος ιε.",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "β γύου ἀπὸ τῶν εἰς Θέωνα ἀπὸ λη χέρσου ι, ἐλάσσω ε.",
+      "translit": "β γύου ἀπὸ τῶν εἰς Θέωνα ἀπὸ λη χέρσου ι, ἐλάσσω ε.",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "Πετενεφιγῆς Πετενεφιείους κβ.",
+      "translit": "Πετενεφιγῆς Πετενεφιείους κβ.",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "ἐπισκέψεως ε γύου ζ 𐅵, ὧν χέρσου γ 𐅵, πυρῶι δ,",
+      "translit": "ἐπισκέψεως ε γύου ζ 𐅵, ὧν χέρσου γ 𐅵, πυρῶι δ,",
+      "align": 12
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "ϛ γύου τῆς εἰς Ὀρσενοῦφιν Ἰναρῶτος ἀμπελίτιδος ε η ιϛ, ὧν κδ ιϛ, χέρσου α 𐅵 δ, ἀμπελίτιδος γ ἐτῶν α, τρυ β δ η.",
+      "translit": "ϛ γύου τῆς εἰς Ὀρσενοῦφιν Ἰναρῶτος ἀμπελίτιδος ε η ιϛ, ὧν κδ ιϛ, χέρσου α 𐅵 δ, ἀμπελίτιδος γ ἐτῶν α, τρυ β δ η.",
+      "align": 12
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "καὶ τῆς εἰς Πετεῆσιν Ὥρου ἀμπελίτιδος β δ η ιϛ, ὧν κδ ιϛ, κα ἐλ φο ιϛ, ἀμπελίτιδος γ ἐτῶν ιϛ, δ ἐτῶν 𐅵, χέρσου α 𐅵 δ.",
+      "translit": "καὶ τῆς εἰς Πετεῆσιν Ὥρου ἀμπελίτιδος β δ η ιϛ, ὧν κδ ιϛ, κα ἐλ φο ιϛ, ἀμπελίτιδος γ ἐτῶν ιϛ, δ ἐτῶν 𐅵, χέρσου α 𐅵 δ.",
+      "align": 13
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "καὶ τῆς εἰς Πετεῆσιν Ψενοβάστιος β 𐅵 ιϛ λβ ξδ, ὧν κδ ιϛ, ἐγμεμισθωμένης β 𐅵 λβ ξδ.",
+      "translit": "καὶ τῆς εἰς Πετεῆσιν Ψενοβάστιος β 𐅵 ιϛ λβ ξδ, ὧν κδ ιϛ, ἐγμεμισθωμένης β 𐅵 λβ ξδ.",
+      "align": 14
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "γίνονται κ ιϛ. καὶ τῆς εἰς Νεκτένιβις Πανοῦπις ἀμπελίτιδος β ιϛ λβ, ὧν κδ ιϛ, ἀμπελίτιδος β ἐτῶν δ, γ ἐτῶν δ, α ἐτοῦς 𐅵, χέρσου α λβ.",
+      "translit": "γίνονται κ ιϛ. καὶ τῆς εἰς Νεκτένιβις Πανοῦπις ἀμπελίτιδος β ιϛ λβ, ὧν κδ ιϛ, ἀμπελίτιδος β ἐτῶν δ, γ ἐτῶν δ, α ἐτοῦς 𐅵, χέρσου α λβ.",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "Ἡρακλείδης Ἡρακλείδου ιε, ὧν κα ἐλαιῶνος γ 𐅵 δ, χόρτωι η,",
+      "translit": "Ἡρακλείδης Ἡρακλείδου ιε, ὧν κα ἐλαιῶνος γ 𐅵 δ, χόρτωι η,",
+      "align": 16
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "χέρσου γ δ. ἐπισκέψεως β γύου ιζ δ η ιϛ λβ, ὧν χέρσου β δ η ιϛ λβ,",
+      "translit": "χέρσου γ δ. ἐπισκέψεως β γύου ιζ δ η ιϛ λβ, ὧν χέρσου β δ η ιϛ λβ,",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "κα ἐλ φο ε δ η, χόρτωι θ 𐅵 η, πλείω β δ η ιϛ λβ.",
+      "translit": "κα ἐλ φο ε δ η, χόρτωι θ 𐅵 η, πλείω β δ η ιϛ λβ.",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "Ἀπολλώνιος Ποσειδωνίου ε.",
+      "translit": "Ἀπολλώνιος Ποσειδωνίου ε.",
+      "align": 18
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "ἐπισκέψεως α γύου γ 𐅵 η ιϛ λβ, ὧν χέρσου α, κα ἐλ ἐσπαρ παρε κ β 𐅵 η ιϛ λβ.",
+      "translit": "ἐπισκέψεως α γύου γ 𐅵 η ιϛ λβ, ὧν χέρσου α, κα ἐλ ἐσπαρ παρε κ β 𐅵 η ιϛ λβ.",
+      "align": 19
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "Διονύσιος Πτολεμαίου η …",
+      "translit": "Διονύσιος Πτολεμαίου η …",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "Ἰσιδώρα Μικίωνος η …",
+      "translit": "Ἰσιδώρα Μικίωνος η …",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "Θέων Θέωνος κη …",
+      "translit": "Θέων Θέωνος κη …",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "ἐπισκέψεως βα γύου λη χέρσου, πλείω ι, ὧν Ἑρμόφιλος Θέωνος ἀπο…",
+      "translit": "ἐπισκέψεως βα γύου λη χέρσου, πλείω ι, ὧν Ἑρμόφιλος Θέωνος ἀπο…",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "Ἡρώδης Εὐνίκου δ …",
+      "translit": "Ἡρώδης Εὐνίκου δ …",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "Πετενεφιγῆς Πετενεφιείους πυρῶι γ …",
+      "translit": "Πετενεφιγῆς Πετενεφιείους πυρῶι γ …",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "ἐπισκέψεως δ γύου χόρτωι γ, ἴσον.",
+      "translit": "ἐπισκέψεως δ γύου χόρτωι γ, ἴσον.",
+      "align": 25
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "Ὀλύμπιος Μικίωνος χέρσου ζ …",
+      "translit": "Ὀλύμπιος Μικίωνος χέρσου ζ …",
+      "align": 25
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "ἐπισκέψεως ϛ γύου χέρσου γ 𐅵, ἄλλου τόπου ἐν τῶι Ἡρώωι γ 𐅵.",
+      "translit": "ἐπισκέψεως ϛ γύου χέρσου γ 𐅵, ἄλλου τόπου ἐν τῶι Ἡρώωι γ 𐅵.",
+      "align": 26
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "γίνονται ρν, ὧν ἐσπαρμέναι ια, ὧν πυρῶι γ, χόρτωι η, γίνονται ια, ἐπισκέψεως.",
+      "translit": "γίνονται ρν, ὧν ἐσπαρμέναι ια, ὧν πυρῶι γ, χόρτωι η, γίνονται ια, ἐπισκέψεως.",
+      "align": 27
+    },
+    {
+      "type": "line",
+      "n": "37",
+      "atf": "ἐλασσόνων ἱερῶν τῶν ἐν τῆι κώμηι θεῶν· …",
+      "translit": "ἐλασσόνων ἱερῶν τῶν ἐν τῆι κώμηι θεῶν· …",
+      "align": 28
+    },
+    {
+      "type": "line",
+      "n": "38",
+      "atf": "ἰβίων τροφῆς διʼ Ὀρσενούφιος καὶ τῶν μετόχων ἐν αἰγιαλῶι … γ. ἴσον. ἐπισκέψεως β γύου ἐμβρόχου γ, ἴσον.",
+      "translit": "ἰβίων τροφῆς διʼ Ὀρσενούφιος καὶ τῶν μετόχων ἐν αἰγιαλῶι … γ. ἴσον. ἐπισκέψεως β γύου ἐμβρόχου γ, ἴσον.",
+      "align": 28
+    },
+    {
+      "type": "line",
+      "n": "39",
+      "atf": "Ὀρσενούφιος θεοῦ τῆς κώμης διʼ Ὀρσενούφιος τοῦ",
+      "translit": "Ὀρσενούφιος θεοῦ τῆς κώμης διʼ Ὀρσενούφιος τοῦ",
+      "align": 29
+    },
+    {
+      "type": "line",
+      "n": "40",
+      "atf": "Ἰναρῶτος πυρῶι ι. ἐπισκέψεως ϛ γύου ι, ὧν σπόρος πυρῶι β 𐅵, χέρσου ζ 𐅵.",
+      "translit": "Ἰναρῶτος πυρῶι ι. ἐπισκέψεως ϛ γύου ι, ὧν σπόρος πυρῶι β 𐅵, χέρσου ζ 𐅵.",
+      "align": 30
+    },
+    {
+      "type": "line",
+      "n": "41",
+      "atf": "ἄλλου ἰβιῶνος διὰ Σενύχιοςσε…υχιος καὶ τῶν μετόχων ζ …",
+      "translit": "ἄλλου ἰβιῶνος διὰ Σενύχιοςσε…υχιος καὶ τῶν μετόχων ζ …",
+      "align": 31
+    },
+    {
+      "type": "line",
+      "n": "42",
+      "atf": "προσηγμένης β. ἐπισκέψεως δ γύου χόρτωι θ δ η ϛ, πλείω β δ η ιϛ.",
+      "translit": "προσηγμένης β. ἐπισκέψεως δ γύου χόρτωι θ δ η ϛ, πλείω β δ η ιϛ.",
+      "align": 32
+    },
+    {
+      "type": "line",
+      "n": "43",
+      "atf": "γίνονται ἱερᾶς ἄρουραι ρο, ὧν ἀμπελίτιδος ρν, κα κ.",
+      "translit": "γίνονται ἱερᾶς ἄρουραι ρο, ὧν ἀμπελίτιδος ρν, κα κ.",
+      "align": 33
+    }
+  ],
+  "content_lines": 43,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 4,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 2, Pharmouthi 15. Magdole, priestess and tenant, to the effect of the inspection. The 1000000th part of the land of the temple of Souchouchus, the great god, great, according to the reckoning of the vineyard of the dry land, 120. Of which: Charition, son of Artemidorus, 5. Inspection, 2nd, 3000th part of the dry land, 5. Aniketos, son of Aristippus, 4. Inspection, 5th, 5000th part of the dry land, of which 2000 are olive-bearing, 3000 1/2 1/8 1/16, dry land 1/2 1/4 1/16, more than 1. Ammonius, son of Taourinus, 15. Inspection, 4th, 1000000th part of the vine-bearing land of Eubius, 1/2 1/4 1/16 1/32 1/64. Maron, son of Ischyrion, 15. Inspection, 4th, 5000th part of the dry land, 6000 1/2 1/8 1/16, of which 2000 are olive-bearing, 1/2 1/4 1/8 1/16, dry land 3000 1/2 1/8 1/16, another parcel of dry land leased for 8000 1/2 1/4 1/8, another parcel of dry land 1/2 1/8 1/16, total 15 1/2 1/4, more than 1/2 1/4.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 4,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "‘Hermophilus son of Theon, 15. 2 1/28 artabae from the land belonging to Theon from 38 1/2 artabae of land, less 5. Petenephiges son of Petenephieus, 22. For inspection 5 1/28 artabae of land, 7 1/2 artabae of wheat, of which 3 1/2 artabae of land, 4 artabae of barley, 6 1/2 artabae of the land belonging to Orsenouphis son of Inaros, 5 1/8 1/16 artabae of grapes, of which 24 1/16 artabae, 1 1/2 1/4 artabae of land, 3 artabae of grapes, 1 year old. Total 22 1/2 1/4 1/8 artabae. And of the land belonging to Petesis son of Horos 2 1/4 1/8 1/16 artabae of grapes, of which 24 1/16 artabae, 21 1/2 1/4 1/16 artabae, 3 artabae of grapes, 16 years old, 4 1/2 years old, 1 1/2 1/4 artabae of land. And of the land belonging to Petesis son of Psenobastis 2 1/2 1/16 1/32 1/64 artabae, of which 24 1/16 artabae, leased 2 1/2 1/16 1/32 1/64 artabae. Total 20 1/16 artabae. And of the land belonging to Nektenibis daughter of Panoupis 2 1/16 1/32 artabae of grapes, of which 24 1/16 artabae, 2 artabae of grapes, 4 years old, 3 years old, 1 1/2 years old, 1 1/2 artabae of land.’",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 2,
+      "chunk_count": 4,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Heraclides son of Heraclides, 15, of which 11 are olive trees, 3 1/2 1/4 1/4, 8 meadows, 3 1/4 choers, 4 1/2 1/8 1/16 1/32 1/64 arourae of land. Inspection of 2 1/3 1/17 1/8 1/16 1/32 1/64 arourae of land, of which 2 1/4 1/8 1/16 1/32 1/64 arourae are land, 11 1/2 1/4 1/8 1/16 1/32 1/64 arourae of meadow, 2 1/4 1/8 1/16 1/32 1/64 arourae more. Apollonius son of Poseidonius, 5. Inspection of 1 1/3 1/8 1/16 1/32 1/64 arourae of land, of which 1 aroura is land, 11 1/2 1/4 1/8 1/16 1/32 1/64 arourae of meadow, 2 1/4 1/8 1/16 1/32 1/64 arourae more. Dionysius son of Ptolemaeus, 8. Isidora daughter of Micion, 8. Theon son of Theon, 28. Inspection of 21 1/2 1/4 1/8 arourae of land, 3 1/4 choers, 10 more, of which Hermophilus son of Theon has... Herodes son of Eunicus, 4. Petenephiges son of Petenephieus, 3 arourae of wheat. Inspection of 4 arourae of land, 3 arourae of meadow, equal. Olympius son of Micion, 7 1/2 1/8 arourae of land. Inspection of 6 arourae of land, 3 1/2 1/8 arourae of land, in another place in the Heron arourae 3 1/2 1/8.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 3,
+      "chunk_count": 4,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "The less sacred lands of the gods in the village: ... of the ibion of the food of Orsenouphis and his associates on the beach ... 1/3. Total. 2nd inspection 3 bushels of embrochus, total. Orsenouphis, son of the god of the village, through Orsenouphis, son of Inaros, 10 bushels of wheat. 6th inspection 10 bushels of wheat, of which the seed is 2 1/2 bushels of wheat, 7 1/2 bushels of barley. Another ibion through Seny... and his associates 7 ... Total. 2nd inspection 4 bushels of wheat, 9 1/4 1/8 1/6, more than 2 1/4 1/8 1/16. Total 100 arourae of sacred lands, of which 80 are for vines, 20 for cereals.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 2, Pharmouthi 15. Magdole, priestess and tenant, to the effect of the inspection.",
+      "lines": [
+        1
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "The 1000000th part of the land of the temple of Souchouchus, the great god, great, according to the reckoning of the vineyard of the dry land, 120.",
+      "lines": [
+        2,
+        3
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "Of which: Charition, son of Artemidorus, 5. Inspection, 2nd, 3000th part of the dry land, 5.",
+      "lines": [
+        4,
+        5
+      ],
+      "cue": 2
+    },
+    {
+      "align": 3,
+      "text": "Aniketos, son of Aristippus, 4.",
+      "lines": [
+        6,
+        7
+      ],
+      "cue": 2
+    },
+    {
+      "align": 4,
+      "text": "Inspection, 5th, 5000th part of the dry land, of which 2000 are olive-bearing, 3000 1/2 1/8 1/16, dry land 1/2 1/4 1/16, more than 1.",
+      "lines": [
+        8
+      ],
+      "cue": 0
+    },
+    {
+      "align": 5,
+      "text": "Ammonius, son of Taourinus, 15.",
+      "lines": [
+        9
+      ],
+      "cue": 5
+    },
+    {
+      "align": 6,
+      "text": "Inspection, 4th, 1000000th part of the vine-bearing land of Eubius, 1/2 1/4 1/16 1/32 1/64.",
+      "lines": [
+        10
+      ],
+      "cue": 3
+    },
+    {
+      "align": 7,
+      "text": "Maron, son of Ischyrion, 15.",
+      "lines": [
+        11
+      ],
+      "cue": 5
+    },
+    {
+      "align": 8,
+      "text": "Inspection, 4th, 5000th part of the dry land, 6000 1/2 1/8 1/16, of which 2000 are olive-bearing, 1/2 1/4 1/8 1/16, dry land 3000 1/2 1/8 1/16, another parcel of dry land leased for 8000 1/2 1/4 1/8, another parcel of dry land 1/2 1/8 1/16, total 15 1/2 1/4, more than 1/2 1/4.",
+      "lines": [
+        12,
+        13
+      ],
+      "cue": 3
+    },
+    {
+      "align": 9,
+      "text": "‘Hermophilus son of Theon, 15.",
+      "lines": [
+        14
+      ],
+      "cue": 5
+    },
+    {
+      "align": 10,
+      "text": "2 1/28 artabae from the land belonging to Theon from 38 1/2 artabae of land, less 5.",
+      "lines": [
+        15
+      ],
+      "cue": 5
+    },
+    {
+      "align": 11,
+      "text": "Petenephiges son of Petenephieus, 22.",
+      "lines": [
+        16
+      ],
+      "cue": 5
+    },
+    {
+      "align": 12,
+      "text": "For inspection 5 1/28 artabae of land, 7 1/2 artabae of wheat, of which 3 1/2 artabae of land, 4 artabae of barley, 6 1/2 artabae of the land belonging to Orsenouphis son of Inaros, 5 1/8 1/16 artabae of grapes, of which 24 1/16 artabae, 1 1/2 1/4 artabae of land, 3 artabae of grapes, 1 year old.",
+      "lines": [
+        17,
+        18
+      ],
+      "cue": 5
+    },
+    {
+      "align": 13,
+      "text": "Total 22 1/2 1/4 1/8 artabae. And of the land belonging to Petesis son of Horos 2 1/4 1/8 1/16 artabae of grapes, of which 24 1/16 artabae, 21 1/2 1/4 1/16 artabae, 3 artabae of grapes, 16 years old, 4 1/2 years old, 1 1/2 1/4 artabae of land.",
+      "lines": [
+        19
+      ],
+      "cue": 3
+    },
+    {
+      "align": 14,
+      "text": "And of the land belonging to Petesis son of Psenobastis 2 1/2 1/16 1/32 1/64 artabae, of which 24 1/16 artabae, leased 2 1/2 1/16 1/32 1/64 artabae.",
+      "lines": [
+        20
+      ],
+      "cue": 5
+    },
+    {
+      "align": 15,
+      "text": "Total 20 1/16 artabae. And of the land belonging to Nektenibis daughter of Panoupis 2 1/16 1/32 artabae of grapes, of which 24 1/16 artabae, 2 artabae of grapes, 4 years old, 3 years old, 1 1/2 years old, 1 1/2 artabae of land.’",
+      "lines": [
+        21
+      ],
+      "cue": 5
+    },
+    {
+      "align": 16,
+      "text": "Heraclides son of Heraclides, 15, of which 11 are olive trees, 3 1/2 1/4 1/4, 8 meadows, 3 1/4 choers, 4 1/2 1/8 1/16 1/32 1/64 arourae of land.",
+      "lines": [
+        22
+      ],
+      "cue": 3
+    },
+    {
+      "align": 17,
+      "text": "Inspection of 2 1/3 1/17 1/8 1/16 1/32 1/64 arourae of land, of which 2 1/4 1/8 1/16 1/32 1/64 arourae are land, 11 1/2 1/4 1/8 1/16 1/32 1/64 arourae of meadow, 2 1/4 1/8 1/16 1/32 1/64 arourae more.",
+      "lines": [
+        23,
+        24
+      ],
+      "cue": 3
+    },
+    {
+      "align": 18,
+      "text": "Apollonius son of Poseidonius, 5.",
+      "lines": [
+        25
+      ],
+      "cue": 2
+    },
+    {
+      "align": 19,
+      "text": "Inspection of 1 1/3 1/8 1/16 1/32 1/64 arourae of land, of which 1 aroura is land, 11 1/2 1/4 1/8 1/16 1/32 1/64 arourae of meadow, 2 1/4 1/8 1/16 1/32 1/64 arourae more.",
+      "lines": [
+        26
+      ],
+      "cue": 3
+    },
+    {
+      "align": 20,
+      "text": "Dionysius son of Ptolemaeus, 8.",
+      "lines": [
+        27
+      ],
+      "cue": 2
+    },
+    {
+      "align": 21,
+      "text": "Isidora daughter of Micion, 8.",
+      "lines": [
+        28
+      ],
+      "cue": 2
+    },
+    {
+      "align": 22,
+      "text": "Theon son of Theon, 28. Inspection of 21 1/2 1/4 1/8 arourae of land, 3 1/4 choers, 10 more, of which Hermophilus son of Theon has...",
+      "lines": [
+        29
+      ],
+      "cue": 5
+    },
+    {
+      "align": 23,
+      "text": "Herodes son of Eunicus, 4.",
+      "lines": [
+        30
+      ],
+      "cue": 0
+    },
+    {
+      "align": 24,
+      "text": "Petenephiges son of Petenephieus, 3 arourae of wheat. Inspection of 4 arourae of land, 3 arourae of meadow, equal.",
+      "lines": [
+        31,
+        32
+      ],
+      "cue": 2
+    },
+    {
+      "align": 25,
+      "text": "Olympius son of Micion, 7 1/2 1/8 arourae of land.",
+      "lines": [
+        33,
+        34
+      ],
+      "cue": 2
+    },
+    {
+      "align": 26,
+      "text": "Inspection of 6 arourae of land, 3 1/2 1/8 arourae of land, in another place in the Heron arourae 3 1/2 1/8.",
+      "lines": [
+        35
+      ],
+      "cue": 0
+    },
+    {
+      "align": 27,
+      "text": "The less sacred lands of the gods in the village:",
+      "lines": [
+        36
+      ],
+      "cue": 0
+    },
+    {
+      "align": 28,
+      "text": "of the ibion of the food of Orsenouphis and his associates on the beach 1/3. Total.",
+      "lines": [
+        37,
+        38
+      ],
+      "cue": 2
+    },
+    {
+      "align": 29,
+      "text": "2nd inspection 3 bushels of embrochus, total.",
+      "lines": [
+        39
+      ],
+      "cue": 0
+    },
+    {
+      "align": 30,
+      "text": "Orsenouphis, son of the god of the village, through Orsenouphis, son of Inaros, 10 bushels of wheat. 6th inspection 10 bushels of wheat, of which the seed is 2 1/2 bushels of wheat, 7 1/2 bushels of barley.",
+      "lines": [
+        40
+      ],
+      "cue": 5
+    },
+    {
+      "align": 31,
+      "text": "Another ibion through Seny... and his associates 7 ... Total.",
+      "lines": [
+        41
+      ],
+      "cue": 0
+    },
+    {
+      "align": 32,
+      "text": "2nd inspection 4 bushels of wheat, 9 1/4 1/8 1/6, more than 2 1/4 1/8 1/16.",
+      "lines": [
+        42
+      ],
+      "cue": 3
+    },
+    {
+      "align": 33,
+      "text": "Total 100 arourae of sacred lands, of which 80 are for vines, 20 for cereals.",
+      "lines": [
+        43
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 4,
+    "chunk_count": 4,
+    "groups": 34,
+    "cue_groups": 27,
+    "mean_greek_lines_per_group": 1.26,
+    "lines_aligned": 43,
+    "line_count": 43
+  },
+  "english": "Year 2, Pharmouthi 15. Magdole, priestess and tenant, to the effect of the inspection. The 1000000th part of the land of the temple of Souchouchus, the great god, great, according to the reckoning of the vineyard of the dry land, 120. Of which: Charition, son of Artemidorus, 5. Inspection, 2nd, 3000th part of the dry land, 5. Aniketos, son of Aristippus, 4. Inspection, 5th, 5000th part of the dry land, of which 2000 are olive-bearing, 3000 1/2 1/8 1/16, dry land 1/2 1/4 1/16, more than 1. Ammonius, son of Taourinus, 15. Inspection, 4th, 1000000th part of the vine-bearing land of Eubius, 1/2 1/4 1/16 1/32 1/64. Maron, son of Ischyrion, 15. Inspection, 4th, 5000th part of the dry land, 6000 1/2 1/8 1/16, of which 2000 are olive-bearing, 1/2 1/4 1/8 1/16, dry land 3000 1/2 1/8 1/16, another parcel of dry land leased for 8000 1/2 1/4 1/8, another parcel of dry land 1/2 1/8 1/16, total 15 1/2 1/4, more than 1/2 1/4. ‘Hermophilus son of Theon, 15. 2 1/28 artabae from the land belonging to Theon from 38 1/2 artabae of land, less 5. Petenephiges son of Petenephieus, 22. For inspection 5 1/28 artabae of land, 7 1/2 artabae of wheat, of which 3 1/2 artabae of land, 4 artabae of barley, 6 1/2 artabae of the land belonging to Orsenouphis son of Inaros, 5 1/8 1/16 artabae of grapes, of which 24 1/16 artabae, 1 1/2 1/4 artabae of land, 3 artabae of grapes, 1 year old. Total 22 1/2 1/4 1/8 artabae. And of the land belonging to Petesis son of Horos 2 1/4 1/8 1/16 artabae of grapes, of which 24 1/16 artabae, 21 1/2 1/4 1/16 artabae, 3 artabae of grapes, 16 years old, 4 1/2 years old, 1 1/2 1/4 artabae of land. And of the land belonging to Petesis son of Psenobastis 2 1/2 1/16 1/32 1/64 artabae, of which 24 1/16 artabae, leased 2 1/2 1/16 1/32 1/64 artabae. Total 20 1/16 artabae. And of the land belonging to Nektenibis daughter of Panoupis 2 1/16 1/32 artabae of grapes, of which 24 1/16 artabae, 2 artabae of grapes, 4 years old, 3 years old, 1 1/2 years old, 1 1/2 artabae of land.’ Heraclides son of Heraclides, 15, of which 11 are olive trees, 3 1/2 1/4 1/4, 8 meadows, 3 1/4 choers, 4 1/2 1/8 1/16 1/32 1/64 arourae of land. Inspection of 2 1/3 1/17 1/8 1/16 1/32 1/64 arourae of land, of which 2 1/4 1/8 1/16 1/32 1/64 arourae are land, 11 1/2 1/4 1/8 1/16 1/32 1/64 arourae of meadow, 2 1/4 1/8 1/16 1/32 1/64 arourae more. Apollonius son of Poseidonius, 5. Inspection of 1 1/3 1/8 1/16 1/32 1/64 arourae of land, of which 1 aroura is land, 11 1/2 1/4 1/8 1/16 1/32 1/64 arourae of meadow, 2 1/4 1/8 1/16 1/32 1/64 arourae more. Dionysius son of Ptolemaeus, 8. Isidora daughter of Micion, 8. Theon son of Theon, 28. Inspection of 21 1/2 1/4 1/8 arourae of land, 3 1/4 choers, 10 more, of which Hermophilus son of Theon has... Herodes son of Eunicus, 4. Petenephiges son of Petenephieus, 3 arourae of wheat. Inspection of 4 arourae of land, 3 arourae of meadow, equal. Olympius son of Micion, 7 1/2 1/8 arourae of land. Inspection of 6 arourae of land, 3 1/2 1/8 arourae of land, in another place in the Heron arourae 3 1/2 1/8. The less sacred lands of the gods in the village: of the ibion of the food of Orsenouphis and his associates on the beach 1/3. Total. 2nd inspection 3 bushels of embrochus, total. Orsenouphis, son of the god of the village, through Orsenouphis, son of Inaros, 10 bushels of wheat. 6th inspection 10 bushels of wheat, of which the seed is 2 1/2 bushels of wheat, 7 1/2 bushels of barley. Another ibion through Seny... and his associates 7 ... Total. 2nd inspection 4 bushels of wheat, 9 1/4 1/8 1/6, more than 2 1/4 1/8 1/16. Total 100 arourae of sacred lands, of which 80 are for vines, 20 for cereals.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 4,
+  "chunk_count": 4,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

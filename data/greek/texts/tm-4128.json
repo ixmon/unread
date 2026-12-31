@@ -1,0 +1,138 @@
+{
+  "id": "tm:4128",
+  "file": "tm-4128",
+  "designation": "SB 16 12502",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4128",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4128",
+    "ddb-hybrid": "sb;16;12502",
+    "ddb-filename": "sb.16.12502",
+    "ddb-perseus": "0239;16;12502",
+    "hgv": "4128",
+    "publication": "SB 16 12502",
+    "idp_file": "DDbDP/4/4128.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12502. TM 4128: https://papyri.info/hgv/4128",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12502. TM 4128: https://papyri.info/hgv/4128",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;16;12502. TM 4128: https://papyri.info/hgv/4128",
+  "papyri_url": "https://papyri.info/ddbdp/sb;16;12502",
+  "tm_url": "https://papyri.info/hgv/4128",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/sb;16;12502",
+    "tm": "https://papyri.info/hgv/4128",
+    "trismegistos": "https://www.trismegistos.org/text/4128"
+  },
+  "greek": "…\nἔτους κδ Παῦνι ι\nΛέωγ ἁλικῆς συγ δραχμῆς ἥμισυ\nὀβολὸς.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…",
+      "translit": "…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἔτους κδ Παῦνι ι",
+      "translit": "ἔτους κδ Παῦνι ι",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "Λέωγ ἁλικῆς συγ δραχμῆς ἥμισυ",
+      "translit": "Λέωγ ἁλικῆς συγ δραχμῆς ἥμισυ",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ὀβολὸς.",
+      "translit": "ὀβολὸς.",
+      "align": 1
+    }
+  ],
+  "content_lines": 4,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 24, Payni 10. Leog, son of Halices, 3 1/2 drachmas, 1 obol.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 24, Payni 10.",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Leog, son of Halices, 3 1/2 drachmas, 1 obol.",
+      "lines": [
+        3,
+        4
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 2.0,
+    "lines_aligned": 4,
+    "line_count": 4
+  },
+  "english": "Year 24, Payni 10. Leog, son of Halices, 3 1/2 drachmas, 1 obol.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

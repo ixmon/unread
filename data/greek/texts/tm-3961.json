@@ -1,0 +1,202 @@
+{
+  "id": "tm:3961",
+  "file": "tm-3961",
+  "designation": "P.Strasb. 7 681",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3961",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3961",
+    "ddb-hybrid": "p.stras;7;681",
+    "ddb-filename": "p.stras.7.681",
+    "ddb-perseus": "0205;7;681",
+    "hgv": "3961",
+    "publication": "P.Strasb. 7 681",
+    "idp_file": "DDbDP/3/3961.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.stras;7;681. TM 3961: https://papyri.info/hgv/3961",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.stras;7;681. TM 3961: https://papyri.info/hgv/3961",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.stras;7;681. TM 3961: https://papyri.info/hgv/3961",
+  "papyri_url": "https://papyri.info/ddbdp/p.stras;7;681",
+  "tm_url": "https://papyri.info/hgv/3961",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.stras;7;681",
+    "tm": "https://papyri.info/hgv/3961",
+    "trismegistos": "https://www.trismegistos.org/text/3961"
+  },
+  "greek": "…\nεἰς Ψε κ…σαν κ………οχε ἐν ……\nνων ἐν τῆι αὐλῆι μετὰ Μεγχέους …\nἐπιπηδήσας Μεγχῆς Στοτοήτιος …\nτιος καὶ Νεχθνῖβις Πετοσίριος ……\nὁμοίως τῶν ἐπὶ ὄνων τὰς ῥάβδους ἔχοντ …\nἐμοῦ τε καὶ Μεγχέους τοῦ καὶ ………\nπάντας οὐκ διαγ καὶ ὁπείους ἄρχοντας ε……\nἀπηγμένους ὧν τὰ ὀνόματα ……\nτοῦ τὴν ἐπίθεσιν πεποιημένου ἀδελφο …\nΠετοβάστις Πετεχῶντος καὶ Πετεχῶν Πε……\n…………ε…σ…………ν καὶ Τεσενοῦφις …",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…",
+      "translit": "…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "εἰς Ψε κ…σαν κ………οχε ἐν ……",
+      "translit": "εἰς Ψε κ…σαν κ………οχε ἐν ……",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "νων ἐν τῆι αὐλῆι μετὰ Μεγχέους …",
+      "translit": "νων ἐν τῆι αὐλῆι μετὰ Μεγχέους …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἐπιπηδήσας Μεγχῆς Στοτοήτιος …",
+      "translit": "ἐπιπηδήσας Μεγχῆς Στοτοήτιος …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "τιος καὶ Νεχθνῖβις Πετοσίριος ……",
+      "translit": "τιος καὶ Νεχθνῖβις Πετοσίριος ……",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "ὁμοίως τῶν ἐπὶ ὄνων τὰς ῥάβδους ἔχοντ …",
+      "translit": "ὁμοίως τῶν ἐπὶ ὄνων τὰς ῥάβδους ἔχοντ …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "ἐμοῦ τε καὶ Μεγχέους τοῦ καὶ ………",
+      "translit": "ἐμοῦ τε καὶ Μεγχέους τοῦ καὶ ………",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "πάντας οὐκ διαγ καὶ ὁπείους ἄρχοντας ε……",
+      "translit": "πάντας οὐκ διαγ καὶ ὁπείους ἄρχοντας ε……",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ἀπηγμένους ὧν τὰ ὀνόματα ……",
+      "translit": "ἀπηγμένους ὧν τὰ ὀνόματα ……",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "τοῦ τὴν ἐπίθεσιν πεποιημένου ἀδελφο …",
+      "translit": "τοῦ τὴν ἐπίθεσιν πεποιημένου ἀδελφο …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "Πετοβάστις Πετεχῶντος καὶ Πετεχῶν Πε……",
+      "translit": "Πετοβάστις Πετεχῶντος καὶ Πετεχῶν Πε……",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "…………ε…σ…………ν καὶ Τεσενοῦφις …",
+      "translit": "…………ε…σ…………ν καὶ Τεσενοῦφις …",
+      "align": 1
+    }
+  ],
+  "content_lines": 12,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... to Pses ... in ... in the courtyard with Mecheus ... lying on the ground, Mecheus son of Stotoetis ... and Nechtnebisis son of Petosiris ... likewise the men with the rods on donkeys ... me and Mecheus alias ... all of us not having passed through and the overseers ... led away whose names ... the brother who committed the attack ... Petobastis son of Petechon and Petechon son of ... and Tesenouphis ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... to Pses ... in ... in the courtyard with Mecheus ... lying on the ground, Mecheus son of Stotoetis ... and Nechtnebisis son of Petosiris ... likewise the men with the rods on donkeys ... me and Mecheus alias ... all of us not having passed through and the overseers ... led away whose names ... the brother who committed the attack ...",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Petobastis son of Petechon and Petechon son of ... and Tesenouphis ...",
+      "lines": [
+        11,
+        12
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 6.0,
+    "lines_aligned": 12,
+    "line_count": 12
+  },
+  "english": "... to Pses ... in ... in the courtyard with Mecheus ... lying on the ground, Mecheus son of Stotoetis ... and Nechtnebisis son of Petosiris ... likewise the men with the rods on donkeys ... me and Mecheus alias ... all of us not having passed through and the overseers ... led away whose names ... the brother who committed the attack ... Petobastis son of Petechon and Petechon son of ... and Tesenouphis ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

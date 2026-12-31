@@ -1,0 +1,131 @@
+{
+  "id": "tm:3770",
+  "file": "tm-3770",
+  "designation": "P.Tebt. 1 134",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3770",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3770",
+    "ddb-hybrid": "p.tebt;1;134",
+    "ddb-filename": "p.tebt.1.134",
+    "ddb-perseus": "0206;1;134",
+    "hgv": "3770",
+    "publication": "P.Tebt. 1 134",
+    "idp_file": "DDbDP/3/3770.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;134. TM 3770: https://papyri.info/hgv/3770",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;134. TM 3770: https://papyri.info/hgv/3770",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;134. TM 3770: https://papyri.info/hgv/3770",
+  "papyri_url": "https://papyri.info/ddbdp/p.tebt;1;134",
+  "tm_url": "https://papyri.info/hgv/3770",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.tebt;1;134",
+    "tm": "https://papyri.info/hgv/3770",
+    "trismegistos": "https://www.trismegistos.org/text/3770"
+  },
+  "greek": "…\nσυγγενὴς καὶ στρατηγὸς τῆς …\nμητροπόλεως\nκωμογραμματεύς",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…",
+      "translit": "…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "συγγενὴς καὶ στρατηγὸς τῆς …",
+      "translit": "συγγενὴς καὶ στρατηγὸς τῆς …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "μητροπόλεως",
+      "translit": "μητροπόλεως",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "κωμογραμματεύς",
+      "translit": "κωμογραμματεύς",
+      "align": 0
+    }
+  ],
+  "content_lines": 4,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "[...] kinsman and strategos of the [... of the] metropolis, village scribe.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "[...] kinsman and strategos of the [... of the] metropolis, village scribe.",
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 4.0,
+    "lines_aligned": 4,
+    "line_count": 4
+  },
+  "english": "[...] kinsman and strategos of the [... of the] metropolis, village scribe.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

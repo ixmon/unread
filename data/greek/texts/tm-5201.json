@@ -1,0 +1,192 @@
+{
+  "id": "tm:5201",
+  "file": "tm-5201",
+  "designation": "P.Hib. 2 242",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5201",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5201",
+    "ddb-hybrid": "p.hib;2;242",
+    "ddb-filename": "p.hib.2.242",
+    "ddb-perseus": "0135;2;242",
+    "hgv": "5201",
+    "publication": "P.Hib. 2 242",
+    "idp_file": "DDbDP/5/5201.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;242. TM 5201: https://papyri.info/hgv/5201",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;242. TM 5201: https://papyri.info/hgv/5201",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;242. TM 5201: https://papyri.info/hgv/5201",
+  "papyri_url": "https://papyri.info/ddbdp/p.hib;2;242",
+  "tm_url": "https://papyri.info/hgv/5201",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.hib;2;242",
+    "tm": "https://papyri.info/hgv/5201",
+    "trismegistos": "https://www.trismegistos.org/text/5201"
+  },
+  "greek": "πρὸς Ἀπολλώνιον ……ανεπ…\nπαρατηρεῖ σε νῦν καὶ τὰ γνήσια… οὐκ\nἀγνοεῖν ὃν τρόπον ἀνακεχωρήκασιν οἱ\nγεωργοὶ εἰς τὸν Ἡρακλεοπολίτην πρὶν σὲ\nπαραγενέσθαι. …… τοῖς γειν…\nἐπὶ πᾶσι τοῖς δικαίοις ἀν…\nἐπιστέλλων μὴ λίαν ε……\nτυνχάνω πεπομφὼς …\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "πρὸς Ἀπολλώνιον ……ανεπ…",
+      "translit": "πρὸς Ἀπολλώνιον ……ανεπ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "παρατηρεῖ σε νῦν καὶ τὰ γνήσια… οὐκ",
+      "translit": "παρατηρεῖ σε νῦν καὶ τὰ γνήσια… οὐκ",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἀγνοεῖν ὃν τρόπον ἀνακεχωρήκασιν οἱ",
+      "translit": "ἀγνοεῖν ὃν τρόπον ἀνακεχωρήκασιν οἱ",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "γεωργοὶ εἰς τὸν Ἡρακλεοπολίτην πρὶν σὲ",
+      "translit": "γεωργοὶ εἰς τὸν Ἡρακλεοπολίτην πρὶν σὲ",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "παραγενέσθαι. …… τοῖς γειν…",
+      "translit": "παραγενέσθαι. …… τοῖς γειν…",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "ἐπὶ πᾶσι τοῖς δικαίοις ἀν…",
+      "translit": "ἐπὶ πᾶσι τοῖς δικαίοις ἀν…",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "ἐπιστέλλων μὴ λίαν ε……",
+      "translit": "ἐπιστέλλων μὴ λίαν ε……",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "τυνχάνω πεπομφὼς …",
+      "translit": "τυνχάνω πεπομφὼς …",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "…",
+      "translit": "…",
+      "align": 3
+    }
+  ],
+  "content_lines": 9,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Apollonius ... I now see that the true ... do not know in what way the farmers have withdrawn to the Herakleopolite before your arrival. ... to the ... in all ways ... I write you not to be too ... I have sent ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "To Apollonius ...",
+      "lines": [
+        1
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "I now see that the true ... do not know in what way the farmers have withdrawn to the Herakleopolite before your arrival. ... to the ... in all ways ...",
+      "lines": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "I write you not to be too ...",
+      "lines": [
+        7
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "I have sent ...",
+      "lines": [
+        8,
+        9
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 4,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 2.25,
+    "lines_aligned": 9,
+    "line_count": 9
+  },
+  "english": "To Apollonius ... I now see that the true ... do not know in what way the farmers have withdrawn to the Herakleopolite before your arrival. ... to the ... in all ways ... I write you not to be too ... I have sent ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

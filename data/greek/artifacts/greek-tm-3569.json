@@ -1,0 +1,185 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3569",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3569",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "upz;2;168",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "upz.2.168",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0245;2;168",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3569",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "UPZ 2 168",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;168. TM 3569: https://papyri.info/hgv/3569",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3569",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Ἡρακλείδης ὁ παρʼ Ἀμμωνίου τοῦ πρὸς τῆι ἀναγραφῆι κεχρημάτικα ἔτους μθ Χοίαχ ιϛ.\nἔτους μθ Χοίαχ ιθ τέτακται ἐπὶ τὴν ἐν Διὸς πόλει τῆι Μεγάληι τράπεζαν, ἐφʼ ἧς Εἰρηναῖος, εἰς τὴν δεκάτην τοῦ ἐγκυκλίου κατὰ τὴν παρὰ Προίτου καὶ Ἁρυώθου διαγραφήν, ὑφʼ ἣν ὑπογράφει Ἀπολλώνιος ὁ ἀντιγραφεὺς, Ὧρος Ὥρου τέλος διαιρέσεως ἀπὸ οἰκίας περιειλημμένης\nκαὶ τῶν ἐν ταύτηι οἴκων ὠικοδομημένων καὶ δεδοκωμένων καὶ τεθυρωμένων ἐκ τοῦ ἀπὸ νότου καὶ βορρᾶ μέρους καὶ προστάδος καὶ αὐλῆς ἐκ τοῦ ἀπὸ λιβὸς μέρους καὶ τῶν συνκυρόντων πάντων τὸ ζ μέρος κατὰ τὴν ἐν τῆι διαιρέσει διαστολὴν ἐν τῶι\nἀπὸ νότου μέρει Διὸς πόλεως τῆς Μεγάλης ἀπὸ λιβὸς τοῦ Ἡρακλείους δρόμου, ἧς ἔθεντο αὐτῶι Χονοπρῆς Ἁρσιήσιος, Ἀμενώθης Τεεφίβιος, Ψενχῶσις Τεεφίβιος, Μεντομῆς Ἑριέως, Πανᾶς Πεχύτου, Νεχούθης ὁ μέγας Ἁσῶτος, χαλκοῦ ταλάντου α\nτέλος οὗ ἀλλαγὴ ἑξακοσίας γίνονται χ. Εἰρηναῖος τραπεζίτης.",
+        "sha256": "94d4a6a0a926a89844246d44908266ef51070dfadbef85000676d64a9423c09d",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;168. TM 3569: https://papyri.info/hgv/3569",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Ἡρακλείδης ὁ παρʼ Ἀμμωνίου τοῦ πρὸς τῆι ἀναγραφῆι κεχρημάτικα ἔτους μθ Χοίαχ ιϛ.",
+          "atf": "Ἡρακλείδης ὁ παρʼ Ἀμμωνίου τοῦ πρὸς τῆι ἀναγραφῆι κεχρημάτικα ἔτους μθ Χοίαχ ιϛ."
+        },
+        {
+          "id": "l0002",
+          "translit": "ἔτους μθ Χοίαχ ιθ τέτακται ἐπὶ τὴν ἐν Διὸς πόλει τῆι Μεγάληι τράπεζαν, ἐφʼ ἧς Εἰρηναῖος, εἰς τὴν δεκάτην τοῦ ἐγκυκλίου κατὰ τὴν παρὰ Προίτου καὶ Ἁρυώθου διαγραφήν, ὑφʼ ἣν ὑπογράφει Ἀπολλώνιος ὁ ἀντιγραφεὺς, Ὧρος Ὥρου τέλος διαιρέσεως ἀπὸ οἰκίας περιειλημμένης",
+          "atf": "ἔτους μθ Χοίαχ ιθ τέτακται ἐπὶ τὴν ἐν Διὸς πόλει τῆι Μεγάληι τράπεζαν, ἐφʼ ἧς Εἰρηναῖος, εἰς τὴν δεκάτην τοῦ ἐγκυκλίου κατὰ τὴν παρὰ Προίτου καὶ Ἁρυώθου διαγραφήν, ὑφʼ ἣν ὑπογράφει Ἀπολλώνιος ὁ ἀντιγραφεὺς, Ὧρος Ὥρου τέλος διαιρέσεως ἀπὸ οἰκίας περιειλημμένης"
+        },
+        {
+          "id": "l0003",
+          "translit": "καὶ τῶν ἐν ταύτηι οἴκων ὠικοδομημένων καὶ δεδοκωμένων καὶ τεθυρωμένων ἐκ τοῦ ἀπὸ νότου καὶ βορρᾶ μέρους καὶ προστάδος καὶ αὐλῆς ἐκ τοῦ ἀπὸ λιβὸς μέρους καὶ τῶν συνκυρόντων πάντων τὸ ζ μέρος κατὰ τὴν ἐν τῆι διαιρέσει διαστολὴν ἐν τῶι",
+          "atf": "καὶ τῶν ἐν ταύτηι οἴκων ὠικοδομημένων καὶ δεδοκωμένων καὶ τεθυρωμένων ἐκ τοῦ ἀπὸ νότου καὶ βορρᾶ μέρους καὶ προστάδος καὶ αὐλῆς ἐκ τοῦ ἀπὸ λιβὸς μέρους καὶ τῶν συνκυρόντων πάντων τὸ ζ μέρος κατὰ τὴν ἐν τῆι διαιρέσει διαστολὴν ἐν τῶι"
+        },
+        {
+          "id": "l0004",
+          "translit": "ἀπὸ νότου μέρει Διὸς πόλεως τῆς Μεγάλης ἀπὸ λιβὸς τοῦ Ἡρακλείους δρόμου, ἧς ἔθεντο αὐτῶι Χονοπρῆς Ἁρσιήσιος, Ἀμενώθης Τεεφίβιος, Ψενχῶσις Τεεφίβιος, Μεντομῆς Ἑριέως, Πανᾶς Πεχύτου, Νεχούθης ὁ μέγας Ἁσῶτος, χαλκοῦ ταλάντου α",
+          "atf": "ἀπὸ νότου μέρει Διὸς πόλεως τῆς Μεγάλης ἀπὸ λιβὸς τοῦ Ἡρακλείους δρόμου, ἧς ἔθεντο αὐτῶι Χονοπρῆς Ἁρσιήσιος, Ἀμενώθης Τεεφίβιος, Ψενχῶσις Τεεφίβιος, Μεντομῆς Ἑριέως, Πανᾶς Πεχύτου, Νεχούθης ὁ μέγας Ἁσῶτος, χαλκοῦ ταλάντου α"
+        },
+        {
+          "id": "l0005",
+          "translit": "τέλος οὗ ἀλλαγὴ ἑξακοσίας γίνονται χ. Εἰρηναῖος τραπεζίτης.",
+          "atf": "τέλος οὗ ἀλλαγὴ ἑξακοσίας γίνονται χ. Εἰρηναῖος τραπεζίτης."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;168. TM 3569: https://papyri.info/hgv/3569",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;168. TM 3569: https://papyri.info/hgv/3569",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003"
+              ],
+              "text": "Heraclides, son of Ammonius, has paid for the year 49, Choiak 16, for the bank in Diospolis Magna, to which Eirenaios, in the tenth circle, according to the registration of Proitos and Haryothos, under which Apollonius, the copyist, is registered, has received from Horos, son of Horos, the 1/6th part of a house, enclosed and built and inhabited and dedicated, and from the southern and northern parts and the yard and the courtyard from the western part and all appurtenances, according to the division in the contract,"
+            },
+            {
+              "refs": [
+                "l0004"
+              ],
+              "text": "From the southern quarter of Diospolis Magna, from the west of the Heraclian racecourse, which they assigned to him, Chonopres, son of Harseis, A[m]enothes, son of Teephibis, Psenchosis, son of Teephibis, Mentom[es], son of Herieus, Panas, son of Pechytus, Nechothes, son of Hasos, one talent of bronze, 600 drachmae in total."
+            },
+            {
+              "refs": [
+                "l0005"
+              ],
+              "text": "Eirenaios, banker."
+            }
+          ],
+          "coverage": {
+            "translated": 2,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "94d4a6a0a926a89844246d44908266ef51070dfadbef85000676d64a9423c09d",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "ac1438c2f4445785147703ca7f564b78eff555e9613d795e3dc090309f0ff97b",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3569",
+      "url": "https://papyri.info/hgv/3569"
+    }
+  ]
+}

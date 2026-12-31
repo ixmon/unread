@@ -1,0 +1,583 @@
+{
+  "id": "tm:3751",
+  "file": "tm-3751",
+  "designation": "P.Tebt. 1 115",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3751",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3751",
+    "ddb-hybrid": "p.tebt;1;115",
+    "ddb-filename": "p.tebt.1.115",
+    "ddb-perseus": "0206;1;115",
+    "hgv": "3751",
+    "publication": "P.Tebt. 1 115",
+    "idp_file": "DDbDP/3/3751.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;115. TM 3751: https://papyri.info/hgv/3751",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;115. TM 3751: https://papyri.info/hgv/3751",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;115. TM 3751: https://papyri.info/hgv/3751",
+  "papyri_url": "https://papyri.info/ddbdp/p.tebt;1;115",
+  "tm_url": "https://papyri.info/hgv/3751",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.tebt;1;115",
+    "tm": "https://papyri.info/hgv/3751",
+    "trismegistos": "https://www.trismegistos.org/text/3751"
+  },
+  "greek": "ἔτους β, πρὸς Ὧρον λόγον.\nἀπὸ ἀρουρῶν ιζ, ὧν\nἀναπαύματα η ἀνὰ η 𐅵 γίνονται πυροῦ ξη,\nἐπικαλάμεια ε ἀνὰ ε γίνονται πυροῦ κε,\nγίνονται ἐκφόριν πυροῦ ϙγ.\nΠαῦνι ζ, μετρῆσαι εἰς τὸ βασιλικὸν ξα,\nκαὶ Ἡλιοδώρῳ πυροῦ λ, νωτοφόροις πυροῦ γ αἳ πυροῦ λ γ,\nδοχῆς Ἀρτεμειδώρῳ εἰς πρᾶσιν πυροῦ 𐅵,\nγίνονται τὸ πᾶν πυροῦ ϙα 𐅵 γ.\nΣοκεαβόνθις θεοῦ γῆς ἀνάπαυμα δ,\nφακοῦ ἀρούρας β ἀνὰ ε γίνονται φακοῦ ι,\nτήλη β ἀνὰ ε γίνονται τήλη ι. γίνονται τοῦ β ἔτους λόγος.\nὁμοίως τοῦ γ ἐτου λόγος. ἀπὸ ἀρουρῶν ιζ, ὧν\nφασηλους ιζ, λοιπαὶ σπόρος πυρῶι ι, ὧν\nἀνάπαυμα δ ἀνὰ η 𐅵 γίνονται πυροῦ λδ,\nκαὶ ἐπικαλάμεα ϛ ἀνὰ ε γίνονται πυροῦ λ,\nγίνονται ἐκφόριν πυροῦ ξδ.\nΠαχὼν κγ, μετρῆσαι εἰς τὸ βασιλεικὸν\nπυροῦ νδ, ὁμοίως πυροῦ β, γίνονται πυροῦ νϛ,\nπαστοφόροις πυροῦ γ, εἱερεῖ Σουκνεβτύνιος 𐅵, Ἑρμούθι ϛ,\nγίνονται πυροῦ γ 𐅷, γίνονται νθ 𐅷,\nνωτοφόροις πυροῦ 𐅵 γ, χερισταῖς πυροῦ 𐅵 γ, γίνονται πυροῦ α 𐅷,\nγίνονται τὸ πᾶν πυροῦ ξα γ, τὸ γεγονὼς λῖμμα πυροῦ δ αἳ ξα 𐅷.\nΣουκεαβόνθις θεοῦ γῆς δ.\nλοιπαὶ πυροῦ γ 𐅵 δ φασήλου ιζ.\nδ ἔτους. ζ ἀνὰ η 𐅵 ἀρτάβαι νθ 𐅵,\nδ ἀνὰ ϛ ἀρτάβαι κδ,\nγίνονται πυροῦ πγ 𐅵, ὧν δανείου ιε,\nβασιλεῖ ν, γίνονται ξε, λοιπαὶ ιη 𐅵.\nἸμούθηι παστοφόρωι γ,\nΣοκνεβτύνει β 𐅵,\nἱερεῖ Τεβτύνεως 𐅵,\nγίνονται ϛ, γίνονται οα, λοιπαὶ ιβ 𐅵.\nκαὶ ἐπικαλάμεια ϛ, ὧν\nἀράκου β ἀνὰ ε ι,\nφακοῦ δ ἀνὰ ε κ,\nγίνονται λ, ὧν ἀράκου ι φακοῦ κ,\nγίνονται πυροῦ ιβ 𐅵 ἀράκου ι φάκου κ,\nγίνονται μβ 𐅵.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους β, πρὸς Ὧρον λόγον.",
+      "translit": "ἔτους β, πρὸς Ὧρον λόγον.",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἀπὸ ἀρουρῶν ιζ, ὧν",
+      "translit": "ἀπὸ ἀρουρῶν ιζ, ὧν",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἀναπαύματα η ἀνὰ η 𐅵 γίνονται πυροῦ ξη,",
+      "translit": "ἀναπαύματα η ἀνὰ η 𐅵 γίνονται πυροῦ ξη,",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ἐπικαλάμεια ε ἀνὰ ε γίνονται πυροῦ κε,",
+      "translit": "ἐπικαλάμεια ε ἀνὰ ε γίνονται πυροῦ κε,",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "γίνονται ἐκφόριν πυροῦ ϙγ.",
+      "translit": "γίνονται ἐκφόριν πυροῦ ϙγ.",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Παῦνι ζ, μετρῆσαι εἰς τὸ βασιλικὸν ξα,",
+      "translit": "Παῦνι ζ, μετρῆσαι εἰς τὸ βασιλικὸν ξα,",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "καὶ Ἡλιοδώρῳ πυροῦ λ, νωτοφόροις πυροῦ γ αἳ πυροῦ λ γ,",
+      "translit": "καὶ Ἡλιοδώρῳ πυροῦ λ, νωτοφόροις πυροῦ γ αἳ πυροῦ λ γ,",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "δοχῆς Ἀρτεμειδώρῳ εἰς πρᾶσιν πυροῦ 𐅵,",
+      "translit": "δοχῆς Ἀρτεμειδώρῳ εἰς πρᾶσιν πυροῦ 𐅵,",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "γίνονται τὸ πᾶν πυροῦ ϙα 𐅵 γ.",
+      "translit": "γίνονται τὸ πᾶν πυροῦ ϙα 𐅵 γ.",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "Σοκεαβόνθις θεοῦ γῆς ἀνάπαυμα δ,",
+      "translit": "Σοκεαβόνθις θεοῦ γῆς ἀνάπαυμα δ,",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "φακοῦ ἀρούρας β ἀνὰ ε γίνονται φακοῦ ι,",
+      "translit": "φακοῦ ἀρούρας β ἀνὰ ε γίνονται φακοῦ ι,",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "τήλη β ἀνὰ ε γίνονται τήλη ι. γίνονται τοῦ β ἔτους λόγος.",
+      "translit": "τήλη β ἀνὰ ε γίνονται τήλη ι. γίνονται τοῦ β ἔτους λόγος.",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "ὁμοίως τοῦ γ ἐτου λόγος. ἀπὸ ἀρουρῶν ιζ, ὧν",
+      "translit": "ὁμοίως τοῦ γ ἐτου λόγος. ἀπὸ ἀρουρῶν ιζ, ὧν",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "φασηλους ιζ, λοιπαὶ σπόρος πυρῶι ι, ὧν",
+      "translit": "φασηλους ιζ, λοιπαὶ σπόρος πυρῶι ι, ὧν",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "ἀνάπαυμα δ ἀνὰ η 𐅵 γίνονται πυροῦ λδ,",
+      "translit": "ἀνάπαυμα δ ἀνὰ η 𐅵 γίνονται πυροῦ λδ,",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "καὶ ἐπικαλάμεα ϛ ἀνὰ ε γίνονται πυροῦ λ,",
+      "translit": "καὶ ἐπικαλάμεα ϛ ἀνὰ ε γίνονται πυροῦ λ,",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "γίνονται ἐκφόριν πυροῦ ξδ.",
+      "translit": "γίνονται ἐκφόριν πυροῦ ξδ.",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "Παχὼν κγ, μετρῆσαι εἰς τὸ βασιλεικὸν",
+      "translit": "Παχὼν κγ, μετρῆσαι εἰς τὸ βασιλεικὸν",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "πυροῦ νδ, ὁμοίως πυροῦ β, γίνονται πυροῦ νϛ,",
+      "translit": "πυροῦ νδ, ὁμοίως πυροῦ β, γίνονται πυροῦ νϛ,",
+      "align": 12
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "παστοφόροις πυροῦ γ, εἱερεῖ Σουκνεβτύνιος 𐅵, Ἑρμούθι ϛ,",
+      "translit": "παστοφόροις πυροῦ γ, εἱερεῖ Σουκνεβτύνιος 𐅵, Ἑρμούθι ϛ,",
+      "align": 13
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "γίνονται πυροῦ γ 𐅷, γίνονται νθ 𐅷,",
+      "translit": "γίνονται πυροῦ γ 𐅷, γίνονται νθ 𐅷,",
+      "align": 14
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "νωτοφόροις πυροῦ 𐅵 γ, χερισταῖς πυροῦ 𐅵 γ, γίνονται πυροῦ α 𐅷,",
+      "translit": "νωτοφόροις πυροῦ 𐅵 γ, χερισταῖς πυροῦ 𐅵 γ, γίνονται πυροῦ α 𐅷,",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "γίνονται τὸ πᾶν πυροῦ ξα γ, τὸ γεγονὼς λῖμμα πυροῦ δ αἳ ξα 𐅷.",
+      "translit": "γίνονται τὸ πᾶν πυροῦ ξα γ, τὸ γεγονὼς λῖμμα πυροῦ δ αἳ ξα 𐅷.",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "Σουκεαβόνθις θεοῦ γῆς δ.",
+      "translit": "Σουκεαβόνθις θεοῦ γῆς δ.",
+      "align": 16
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "λοιπαὶ πυροῦ γ 𐅵 δ φασήλου ιζ.",
+      "translit": "λοιπαὶ πυροῦ γ 𐅵 δ φασήλου ιζ.",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "δ ἔτους. ζ ἀνὰ η 𐅵 ἀρτάβαι νθ 𐅵,",
+      "translit": "δ ἔτους. ζ ἀνὰ η 𐅵 ἀρτάβαι νθ 𐅵,",
+      "align": 18
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "δ ἀνὰ ϛ ἀρτάβαι κδ,",
+      "translit": "δ ἀνὰ ϛ ἀρτάβαι κδ,",
+      "align": 19
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "γίνονται πυροῦ πγ 𐅵, ὧν δανείου ιε,",
+      "translit": "γίνονται πυροῦ πγ 𐅵, ὧν δανείου ιε,",
+      "align": 19
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "βασιλεῖ ν, γίνονται ξε, λοιπαὶ ιη 𐅵.",
+      "translit": "βασιλεῖ ν, γίνονται ξε, λοιπαὶ ιη 𐅵.",
+      "align": 19
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "Ἰμούθηι παστοφόρωι γ,",
+      "translit": "Ἰμούθηι παστοφόρωι γ,",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "Σοκνεβτύνει β 𐅵,",
+      "translit": "Σοκνεβτύνει β 𐅵,",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "ἱερεῖ Τεβτύνεως 𐅵,",
+      "translit": "ἱερεῖ Τεβτύνεως 𐅵,",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "γίνονται ϛ, γίνονται οα, λοιπαὶ ιβ 𐅵.",
+      "translit": "γίνονται ϛ, γίνονται οα, λοιπαὶ ιβ 𐅵.",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "καὶ ἐπικαλάμεια ϛ, ὧν",
+      "translit": "καὶ ἐπικαλάμεια ϛ, ὧν",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "ἀράκου β ἀνὰ ε ι,",
+      "translit": "ἀράκου β ἀνὰ ε ι,",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "φακοῦ δ ἀνὰ ε κ,",
+      "translit": "φακοῦ δ ἀνὰ ε κ,",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "37",
+      "atf": "γίνονται λ, ὧν ἀράκου ι φακοῦ κ,",
+      "translit": "γίνονται λ, ὧν ἀράκου ι φακοῦ κ,",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "38",
+      "atf": "γίνονται πυροῦ ιβ 𐅵 ἀράκου ι φάκου κ,",
+      "translit": "γίνονται πυροῦ ιβ 𐅵 ἀράκου ι φάκου κ,",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "39",
+      "atf": "γίνονται μβ 𐅵.",
+      "translit": "γίνονται μβ 𐅵.",
+      "align": 22
+    }
+  ],
+  "content_lines": 39,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 2, for the account of the harvest. From 17 arouras, of which 8 are fallow, at the rate of 8 1/2, total 68 bushels of wheat; 5 epikelema at the rate of 5, total 25 bushels of wheat; total for the rent 93 bushels of wheat. On the 7th of Payni, to measure 60 bushels for the royal granary, and to Heliodorus 30 bushels of wheat, and 3 notophori, total 30 bushels of wheat, and to Artemidorus for sale 1/2 bushel of wheat, total in all 91 1/2 bushels of wheat. On the 29th of Sokêabothis, for the god of the land, 4 arouras of fallow, at the rate of 2, total 10 bushels of phacol; 2 tele at the rate of 2, total 10 bushels of phacol. Total for the 2nd year. Similarly for the 3rd year. From 17 arouras, of which 17 are phaseloi, the remaining 10 arouras are sown with wheat, of which 4 are fallow, at the rate of 8 1/2, total 74 bushels of wheat, and 6 epikelema at the rate of 5, total 30 bushels of wheat; total for the rent 104 bushels of wheat.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Pachon 23. To measure into the royal granary 54 art. of wheat, likewise 2 art. of wheat, total 56 art. of wheat. To the pastophoroi 3 art. of wheat. The priest Sucnebtynis 1/2 art. of wheat, Hermouthi 6, total 3 1/2 art. of wheat, total 59 1/2 art. of wheat. To the notophoroi 1/2 art. of wheat 3, to the choris 1/2 art. of wheat 3, total 1 1/2 art. of wheat, total 61 1/2 art. of wheat. The shortfall of 4 art. of wheat 1/1000 is 61 1/2 art. of wheat. Sucneabonthis, son of Theos, 4 art. of land. Remainder 3 1/2 art. of wheat 4 1/1000 phaselos. Year 4. 7 art. of wheat 8 1/2 art. of artabae 59 1/2, 4 art. of wheat 6 art. of artabae 24, total 73 1/2 art. of wheat, of which 15 art. are for a loan, to the king 50, total 65, remainder 18 1/2 art. of wheat. To Imouthis, pastophoros, 3 art. of wheat, to Soknebtynis, 2 1/2 art. of wheat, to the priest of Tebtynis 1/2 art. of wheat, total 6, total 71, remainder 12 1/2 art. of wheat. And for the epicalamae 6, of which 2 art. of barley 5, 4 art. of phacol 5,",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 2,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "of 100 ar. of wheat 10 ph. of barley 20, total 122 1/2 ar. of wheat 10 ph. of barley 20, total 122 1/2.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 2, for the account of the harvest.",
+      "lines": [
+        1
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "From 17 arouras, of which 8 are fallow, at the rate of 8 1/2, total 68 bushels of wheat;",
+      "lines": [
+        2,
+        3
+      ],
+      "cue": 3
+    },
+    {
+      "align": 2,
+      "text": "5 epikelema at the rate of 5, total 25 bushels of wheat;",
+      "lines": [
+        4
+      ],
+      "cue": 3
+    },
+    {
+      "align": 3,
+      "text": "total for the rent 93 bushels of wheat.",
+      "lines": [
+        5
+      ],
+      "cue": 0
+    },
+    {
+      "align": 4,
+      "text": "On the 7th of Payni, to measure 60 bushels for the royal granary, and to Heliodorus 30 bushels of wheat, and 3 notophori, total 30 bushels of wheat, and to Artemidorus for sale 1/2 bushel of wheat, total in all 91 1/2 bushels of wheat.",
+      "lines": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "cue": 5
+    },
+    {
+      "align": 5,
+      "text": "On the 29th of Sokêabothis, for the god of the land, 4 arouras of fallow, at the rate of 2, total 10 bushels of phacol;",
+      "lines": [
+        10,
+        11
+      ],
+      "cue": 3
+    },
+    {
+      "align": 6,
+      "text": "2 tele at the rate of 2, total 10 bushels of phacol.",
+      "lines": [
+        12
+      ],
+      "cue": 3
+    },
+    {
+      "align": 7,
+      "text": "Total for the 2nd year.",
+      "lines": [
+        13
+      ],
+      "cue": 0
+    },
+    {
+      "align": 8,
+      "text": "Similarly for the 3rd year.",
+      "lines": [
+        14
+      ],
+      "cue": 0
+    },
+    {
+      "align": 9,
+      "text": "From 17 arouras, of which 17 are phaseloi, the remaining 10 arouras are sown with wheat, of which 4 are fallow, at the rate of 8 1/2, total 74 bushels of wheat, and 6 epikelema at the rate of 5, total 30 bushels of wheat;",
+      "lines": [
+        15,
+        16
+      ],
+      "cue": 3
+    },
+    {
+      "align": 10,
+      "text": "total for the rent 104 bushels of wheat.",
+      "lines": [
+        17
+      ],
+      "cue": 0
+    },
+    {
+      "align": 11,
+      "text": "Pachon 23.",
+      "lines": [
+        18
+      ],
+      "cue": 5
+    },
+    {
+      "align": 12,
+      "text": "To measure into the royal granary 54 art. of wheat, likewise 2 art. of wheat, total 56 art. of wheat.",
+      "lines": [
+        19
+      ],
+      "cue": 3
+    },
+    {
+      "align": 13,
+      "text": "To the pastophoroi 3 art. of wheat.",
+      "lines": [
+        20
+      ],
+      "cue": 0
+    },
+    {
+      "align": 14,
+      "text": "The priest Sucnebtynis 1/2 art. of wheat, Hermouthi 6, total 3 1/2 art. of wheat, total 59 1/2 art. of wheat.",
+      "lines": [
+        21
+      ],
+      "cue": 3
+    },
+    {
+      "align": 15,
+      "text": "To the notophoroi 1/2 art. of wheat 3, to the choris 1/2 art. of wheat 3, total 1 1/2 art. of wheat, total 61 1/2 art. of wheat.",
+      "lines": [
+        22,
+        23
+      ],
+      "cue": 3
+    },
+    {
+      "align": 16,
+      "text": "The shortfall of 4 art. of wheat 1/1000 is 61 1/2 art. of wheat.",
+      "lines": [
+        24
+      ],
+      "cue": 0
+    },
+    {
+      "align": 17,
+      "text": "Sucneabonthis, son of Theos, 4 art. of land.",
+      "lines": [
+        25
+      ],
+      "cue": 0
+    },
+    {
+      "align": 18,
+      "text": "Remainder 3 1/2 art. of wheat 4 1/1000 phaselos. Year 4.",
+      "lines": [
+        26
+      ],
+      "cue": 0
+    },
+    {
+      "align": 19,
+      "text": "7 art. of wheat 8 1/2 art. of artabae 59 1/2, 4 art. of wheat 6 art. of artabae 24, total 73 1/2 art. of wheat, of which 15 art. are for a loan, to the king 50, total 65, remainder 18 1/2 art. of wheat.",
+      "lines": [
+        27,
+        28,
+        29
+      ],
+      "cue": 3
+    },
+    {
+      "align": 20,
+      "text": "To Imouthis, pastophoros, 3 art. of wheat, to Soknebtynis, 2 1/2 art. of wheat, to the priest of Tebtynis 1/2 art. of wheat, total 6, total 71, remainder 12 1/2 art. of wheat.",
+      "lines": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "cue": 5
+    },
+    {
+      "align": 21,
+      "text": "And for the epicalamae 6, of which 2 art. of barley 5, 4 art. of phacol 5,",
+      "lines": [
+        35,
+        36
+      ],
+      "cue": 0
+    },
+    {
+      "align": 22,
+      "text": "of 100 ar. of wheat 10 ph. of barley 20, total 122 1/2 ar. of wheat 10 ph. of barley 20, total 122 1/2.",
+      "lines": [
+        37,
+        38,
+        39
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 3,
+    "chunk_count": 3,
+    "groups": 23,
+    "cue_groups": 13,
+    "mean_greek_lines_per_group": 1.7,
+    "lines_aligned": 39,
+    "line_count": 39
+  },
+  "english": "Year 2, for the account of the harvest. From 17 arouras, of which 8 are fallow, at the rate of 8 1/2, total 68 bushels of wheat; 5 epikelema at the rate of 5, total 25 bushels of wheat; total for the rent 93 bushels of wheat. On the 7th of Payni, to measure 60 bushels for the royal granary, and to Heliodorus 30 bushels of wheat, and 3 notophori, total 30 bushels of wheat, and to Artemidorus for sale 1/2 bushel of wheat, total in all 91 1/2 bushels of wheat. On the 29th of Sokêabothis, for the god of the land, 4 arouras of fallow, at the rate of 2, total 10 bushels of phacol; 2 tele at the rate of 2, total 10 bushels of phacol. Total for the 2nd year. Similarly for the 3rd year. From 17 arouras, of which 17 are phaseloi, the remaining 10 arouras are sown with wheat, of which 4 are fallow, at the rate of 8 1/2, total 74 bushels of wheat, and 6 epikelema at the rate of 5, total 30 bushels of wheat; total for the rent 104 bushels of wheat. Pachon 23. To measure into the royal granary 54 art. of wheat, likewise 2 art. of wheat, total 56 art. of wheat. To the pastophoroi 3 art. of wheat. The priest Sucnebtynis 1/2 art. of wheat, Hermouthi 6, total 3 1/2 art. of wheat, total 59 1/2 art. of wheat. To the notophoroi 1/2 art. of wheat 3, to the choris 1/2 art. of wheat 3, total 1 1/2 art. of wheat, total 61 1/2 art. of wheat. The shortfall of 4 art. of wheat 1/1000 is 61 1/2 art. of wheat. Sucneabonthis, son of Theos, 4 art. of land. Remainder 3 1/2 art. of wheat 4 1/1000 phaselos. Year 4. 7 art. of wheat 8 1/2 art. of artabae 59 1/2, 4 art. of wheat 6 art. of artabae 24, total 73 1/2 art. of wheat, of which 15 art. are for a loan, to the king 50, total 65, remainder 18 1/2 art. of wheat. To Imouthis, pastophoros, 3 art. of wheat, to Soknebtynis, 2 1/2 art. of wheat, to the priest of Tebtynis 1/2 art. of wheat, total 6, total 71, remainder 12 1/2 art. of wheat. And for the epicalamae 6, of which 2 art. of barley 5, 4 art. of phacol 5, of 100 ar. of wheat 10 ph. of barley 20, total 122 1/2 ar. of wheat 10 ph. of barley 20, total 122 1/2.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 3,
+  "chunk_count": 3,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

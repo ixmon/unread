@@ -1,0 +1,938 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5427",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5427",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.tebt;3.2;860",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.tebt.3.2.860",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0206;3.2;860",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5427",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Tebt. 3 .2 860",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;860. TM 5427: https://papyri.info/hgv/5427",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5427",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "τοπογραμμ ……\nπαρʼ Ἀγαθοκλέους αρ…\nἀπὸ τῶν προσηγμένων …\nἐκπεπτωκότων …\nεἰσῆκται διὰ ……\nεἰς μὲν τὴν ……\nφακοῦ κα 𐅵 δ, ὀλύρας ψϙα 𐅵 δ …\nὥστʼ εἶναι ὀλύραςολυρων …\nκαὶ εἰς τὴν ……\nκαὶ παρὰ φυλακιτῶν …\nκαὶ παρὰ ποταμοφυλάκων …\nκαὶ εἰς τὸ φυλακιτικὸν …\nἀπόδομα σπερμάτων …\nκαὶ εἰς τὰ γενήματα …\n…υ…υ………\n…\n… Ἀπολλωνίωι τῶι παρὰ Δωρίωνος ………\n…ῶυς Καλέους τῆς Σωσιβίου δωρεᾶς νομῶν τιμὴν ἀρταβῶν ὀλύρας η δ Βυοε,\n…ς Ἁρυώτου τῆς Σωσιβίου δωρεᾶς νομῶν τιμὴν ἀρταβῶν ὀλύρας η 𐅵 δ Βχκε,\n…ῆρις Πεσκήσιος καὶ Κεφάλων ὁμοίως …\n…ος Πετοσίριος τῆς Σωσιβίου δωρεᾶς μισθώσεως λβ ἔτους ψν,\n… Ὀννώφριος ……κ νομῶν Ψεβθονπενούφεως ……α …\n…ας…υ, οὗ κλῆρος περὶ Θμόιτος ἐποίκιον, χωματικοῦ ξ,\n………ς ὁμοίως χωματικοῦ ξ,\n……θησιν ὁμοίως χωματικοῦ ξ, γίνονται ρπ.\n… ιε\n… ιε\n… ιε\n… ιε\n… ιε\n…\n…\n… χαλκοῦ τάλαντα η δραχμαὶ υνε,\n……… καὶ χαλκοῦ χωματικοῦ …\n… Δημητρίου τῶν πρότερον φυλακιτῶν διαρταβίας πε γ ιβ,\n…… β γ,\n…… διαρταβίας τοβ,\n……ει υνη 𐅵 γ ιβ,\n… Ασκϛ 𐅵 γ.\n………ιος σιτολόγου ὧν οὐ προεῖται ἡμῖν\n…να…εισ……τοστη πυροῦ ιε ϛ,\n… κριθῆς ν 𐅷, εἰς δὲ πυρὸν λ γ ιβ,\n… πυρῶν Ασξα ϛ.\n…\n……εου ὀλύρας γ …,\n…ις Πετοσίριος ὀλύρας θ γ,\n… Πετοσίριος ὀλύρας α 𐅵 γ,\nἉροννῆσις ……… ὀλύρας ιε,\nΔημήτριος Ἴστρου ὀλύρας ζ 𐅵,\nκα, Κεφάλων Ὀαφρέους μισθώσεως πυροῦ ζ, ὀλύρας λϛ,\n…οκλεους· ὑπὲρ αὐτῆς κ Πετοσῖρις …… φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,\nἉρβελλῆς Πάιτος τῶν πρότερον φυλακιτῶν φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,\nΤοθοῆς …αρῶτος φυλακίτης Νόκμου, οὗ κλῆρος περὶ τὴν αὐτήν, φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,\nΦαλοῦς Φατρέους φυλακίτης τῆς αὐτῆς, οὗ κλῆρος περὶ τὴν αὐτήν, φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,\nΝεχθενῖβις Ὀννώφριος φυλακίτης ὁμοίως φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,\nἉροννῶφρις Ὀννώφριος ὑπὲρ Ἀθεμμέως μισθώσεως πυροῦ ε,\n…\n……\n…νος μισθώσεως ὀλύρας ρ,\n… Σισόιτος μισθώσεως ὀλύρας ρ,\n… ὑπὲρ αὐτῆς Ἁρμιῦσις μισθώσεως ὀλύρας η 𐅵 γ, γίνονται Ατζ 𐅵 γ.\n…\nΧοίαχ ιϛ, Τιλώθεως· Πετοσῖρις Πετοσίριος φυλακιτικοῦ λβ ἔτους φυλακιτικοῦ 𐅵 γ,\nἉρπαῆσις Πετοσίριος φυλακίτης τῆς αὐτῆς φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ, γίνεται α 𐅷.\nΚόβα· ὑπὲρ Σωσιβίου δωρεᾶς Ἀμεννεὺς Χαιάπιος νομῶν ὀλύρας β 𐅵,\nΠάτρων Πάτρωνος νομῶν ὀλύρας γ,\nΠέλυξ νομῶν ὀλύρας ϛ.\nΚόβα· ὑπὲρ αὐτῆς Ἁρμιῦσις Ἀρτέμωνος ὑπὲρ Ἀύγχιος σιτοσπόρου ἀμπελῶνος πυροῦ β,\nΓεμούνεως· ιγ, Πετοσῖρις Παάπιος φυλακίτης τῆς αὐτῆς φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,\nΠετοσῖρις Παασφῆτος καὶ οἱ ἐκ τῆς δωρεᾶς κτηνοτρόφοι νομῶν ὀλύρας γ ιβ,\nιδ, Ἅρπαλος ὑπὲρ Σωσιβίου δωρεᾶς πυροῦ …\nιε, ἐν… εἰς τὴν διαρταβίαν τῶν ἀμπελώνων\nΠε… Ποήριος πυροῦ β,\nὯρος Ἰμούθου πυροῦ β,\nΖηνόφιλος Ζηνοφίλου πυροῦ θ,\nΔιονύσιος Σαραπίωνος ὑπὲρ Ἀνδρομάχου πυροῦ ι,\nΠτολεμαῖος Ἀμμωνίου πυροῦ α,\n… Σοκοσίριος πυροῦ α,\nἈνδρόνικος ὑπὲρ Σεύθου πυροῦ β,\nἈνδρόνικος Ἀνδρόμαχος ὑπὲρ Λιχῆτος πυροῦ η,\nἈνδρόνικος Ἀμμωνίου πυροῦ ια,\n…ης Δημητρίου πυροῦ δ,\n… Ἁρώπτιος πυροῦ β,\n…ς Ὀαφρῆςοφφρης πυροῦ α 𐅵,\n…μέρσις ὁμοίως …\n…\n…\nκθ, Σηνοβάστις Πετῶυτος σιτοσπόρου ἀμπελῶνος λβ ἔτους διαρταβίας πυροῦ ε,\nκ Ὧρος Φαλοῦτος καὶ οἱ μέτοχοι ὁμοίως πυροῦ β,\nἸβιὼν Ἀρσάμου· Ψεναμοῦνις καὶ οἱ μέτοχοι μισθώσεως πυροῦ α 𐅵,\nὯρος Σεμθέως σιτοσπόρου ἀμπελῶνος περὶ Ψελεμάχιν διαρταβίας λβ ἔτους …\nΤῦβι β, ἐν Ψεβθονπενούφει·\nΜοσχίων Μένωνος φυλακίτης τῆς αὐτῆς φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,\nὯρος ὑπὲρ Σεμθέως τοῦ Φαμέους ποταμοφύλακος φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ.\nΔωρόθεος ὑπὲρ Νεχθανούπιος ποταμοφύλακος φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,\nἈπολλώνιος Πετενιήσιος ὑπὲρ Βορέου φυλακίτου Τοεμήσεος φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ.\nΣωσιβίου δωρεᾶς· ε, Ὧρος ………\n…",
+        "sha256": "731f10ff25c2b12bc0e5e463d28ef2caec294689d2e249ddf0402387558339c0",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;860. TM 5427: https://papyri.info/hgv/5427",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "τοπογραμμ ……",
+          "atf": "τοπογραμμ ……"
+        },
+        {
+          "id": "l0002",
+          "translit": "παρʼ Ἀγαθοκλέους αρ…",
+          "atf": "παρʼ Ἀγαθοκλέους αρ…"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἀπὸ τῶν προσηγμένων …",
+          "atf": "ἀπὸ τῶν προσηγμένων …"
+        },
+        {
+          "id": "l0004",
+          "translit": "ἐκπεπτωκότων …",
+          "atf": "ἐκπεπτωκότων …"
+        },
+        {
+          "id": "l0005",
+          "translit": "εἰσῆκται διὰ ……",
+          "atf": "εἰσῆκται διὰ ……"
+        },
+        {
+          "id": "l0006",
+          "translit": "εἰς μὲν τὴν ……",
+          "atf": "εἰς μὲν τὴν ……"
+        },
+        {
+          "id": "l0007",
+          "translit": "φακοῦ κα 𐅵 δ, ὀλύρας ψϙα 𐅵 δ …",
+          "atf": "φακοῦ κα 𐅵 δ, ὀλύρας ψϙα 𐅵 δ …"
+        },
+        {
+          "id": "l0008",
+          "translit": "ὥστʼ εἶναι ὀλύραςολυρων …",
+          "atf": "ὥστʼ εἶναι ὀλύραςολυρων …"
+        },
+        {
+          "id": "l0009",
+          "translit": "καὶ εἰς τὴν ……",
+          "atf": "καὶ εἰς τὴν ……"
+        },
+        {
+          "id": "l0010",
+          "translit": "καὶ παρὰ φυλακιτῶν …",
+          "atf": "καὶ παρὰ φυλακιτῶν …"
+        },
+        {
+          "id": "l0011",
+          "translit": "καὶ παρὰ ποταμοφυλάκων …",
+          "atf": "καὶ παρὰ ποταμοφυλάκων …"
+        },
+        {
+          "id": "l0012",
+          "translit": "καὶ εἰς τὸ φυλακιτικὸν …",
+          "atf": "καὶ εἰς τὸ φυλακιτικὸν …"
+        },
+        {
+          "id": "l0013",
+          "translit": "ἀπόδομα σπερμάτων …",
+          "atf": "ἀπόδομα σπερμάτων …"
+        },
+        {
+          "id": "l0014",
+          "translit": "καὶ εἰς τὰ γενήματα …",
+          "atf": "καὶ εἰς τὰ γενήματα …"
+        },
+        {
+          "id": "l0015",
+          "translit": "…υ…υ………",
+          "atf": "…υ…υ………"
+        },
+        {
+          "id": "l0016",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0017",
+          "translit": "… Ἀπολλωνίωι τῶι παρὰ Δωρίωνος ………",
+          "atf": "… Ἀπολλωνίωι τῶι παρὰ Δωρίωνος ………"
+        },
+        {
+          "id": "l0018",
+          "translit": "…ῶυς Καλέους τῆς Σωσιβίου δωρεᾶς νομῶν τιμὴν ἀρταβῶν ὀλύρας η δ Βυοε,",
+          "atf": "…ῶυς Καλέους τῆς Σωσιβίου δωρεᾶς νομῶν τιμὴν ἀρταβῶν ὀλύρας η δ Βυοε,"
+        },
+        {
+          "id": "l0019",
+          "translit": "…ς Ἁρυώτου τῆς Σωσιβίου δωρεᾶς νομῶν τιμὴν ἀρταβῶν ὀλύρας η 𐅵 δ Βχκε,",
+          "atf": "…ς Ἁρυώτου τῆς Σωσιβίου δωρεᾶς νομῶν τιμὴν ἀρταβῶν ὀλύρας η 𐅵 δ Βχκε,"
+        },
+        {
+          "id": "l0020",
+          "translit": "…ῆρις Πεσκήσιος καὶ Κεφάλων ὁμοίως …",
+          "atf": "…ῆρις Πεσκήσιος καὶ Κεφάλων ὁμοίως …"
+        },
+        {
+          "id": "l0021",
+          "translit": "…ος Πετοσίριος τῆς Σωσιβίου δωρεᾶς μισθώσεως λβ ἔτους ψν,",
+          "atf": "…ος Πετοσίριος τῆς Σωσιβίου δωρεᾶς μισθώσεως λβ ἔτους ψν,"
+        },
+        {
+          "id": "l0022",
+          "translit": "… Ὀννώφριος ……κ νομῶν Ψεβθονπενούφεως ……α …",
+          "atf": "… Ὀννώφριος ……κ νομῶν Ψεβθονπενούφεως ……α …"
+        },
+        {
+          "id": "l0023",
+          "translit": "…ας…υ, οὗ κλῆρος περὶ Θμόιτος ἐποίκιον, χωματικοῦ ξ,",
+          "atf": "…ας…υ, οὗ κλῆρος περὶ Θμόιτος ἐποίκιον, χωματικοῦ ξ,"
+        },
+        {
+          "id": "l0024",
+          "translit": "………ς ὁμοίως χωματικοῦ ξ,",
+          "atf": "………ς ὁμοίως χωματικοῦ ξ,"
+        },
+        {
+          "id": "l0025",
+          "translit": "……θησιν ὁμοίως χωματικοῦ ξ, γίνονται ρπ.",
+          "atf": "……θησιν ὁμοίως χωματικοῦ ξ, γίνονται ρπ."
+        },
+        {
+          "id": "l0026",
+          "translit": "… ιε",
+          "atf": "… ιε"
+        },
+        {
+          "id": "l0027",
+          "translit": "… ιε",
+          "atf": "… ιε"
+        },
+        {
+          "id": "l0028",
+          "translit": "… ιε",
+          "atf": "… ιε"
+        },
+        {
+          "id": "l0029",
+          "translit": "… ιε",
+          "atf": "… ιε"
+        },
+        {
+          "id": "l0030",
+          "translit": "… ιε",
+          "atf": "… ιε"
+        },
+        {
+          "id": "l0031",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0032",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0033",
+          "translit": "… χαλκοῦ τάλαντα η δραχμαὶ υνε,",
+          "atf": "… χαλκοῦ τάλαντα η δραχμαὶ υνε,"
+        },
+        {
+          "id": "l0034",
+          "translit": "……… καὶ χαλκοῦ χωματικοῦ …",
+          "atf": "……… καὶ χαλκοῦ χωματικοῦ …"
+        },
+        {
+          "id": "l0035",
+          "translit": "… Δημητρίου τῶν πρότερον φυλακιτῶν διαρταβίας πε γ ιβ,",
+          "atf": "… Δημητρίου τῶν πρότερον φυλακιτῶν διαρταβίας πε γ ιβ,"
+        },
+        {
+          "id": "l0036",
+          "translit": "…… β γ,",
+          "atf": "…… β γ,"
+        },
+        {
+          "id": "l0037",
+          "translit": "…… διαρταβίας τοβ,",
+          "atf": "…… διαρταβίας τοβ,"
+        },
+        {
+          "id": "l0038",
+          "translit": "……ει υνη 𐅵 γ ιβ,",
+          "atf": "……ει υνη 𐅵 γ ιβ,"
+        },
+        {
+          "id": "l0039",
+          "translit": "… Ασκϛ 𐅵 γ.",
+          "atf": "… Ασκϛ 𐅵 γ."
+        },
+        {
+          "id": "l0040",
+          "translit": "………ιος σιτολόγου ὧν οὐ προεῖται ἡμῖν",
+          "atf": "………ιος σιτολόγου ὧν οὐ προεῖται ἡμῖν"
+        },
+        {
+          "id": "l0041",
+          "translit": "…να…εισ……τοστη πυροῦ ιε ϛ,",
+          "atf": "…να…εισ……τοστη πυροῦ ιε ϛ,"
+        },
+        {
+          "id": "l0042",
+          "translit": "… κριθῆς ν 𐅷, εἰς δὲ πυρὸν λ γ ιβ,",
+          "atf": "… κριθῆς ν 𐅷, εἰς δὲ πυρὸν λ γ ιβ,"
+        },
+        {
+          "id": "l0043",
+          "translit": "… πυρῶν Ασξα ϛ.",
+          "atf": "… πυρῶν Ασξα ϛ."
+        },
+        {
+          "id": "l0044",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0045",
+          "translit": "……εου ὀλύρας γ …,",
+          "atf": "……εου ὀλύρας γ …,"
+        },
+        {
+          "id": "l0046",
+          "translit": "…ις Πετοσίριος ὀλύρας θ γ,",
+          "atf": "…ις Πετοσίριος ὀλύρας θ γ,"
+        },
+        {
+          "id": "l0047",
+          "translit": "… Πετοσίριος ὀλύρας α 𐅵 γ,",
+          "atf": "… Πετοσίριος ὀλύρας α 𐅵 γ,"
+        },
+        {
+          "id": "l0048",
+          "translit": "Ἁροννῆσις ……… ὀλύρας ιε,",
+          "atf": "Ἁροννῆσις ……… ὀλύρας ιε,"
+        },
+        {
+          "id": "l0049",
+          "translit": "Δημήτριος Ἴστρου ὀλύρας ζ 𐅵,",
+          "atf": "Δημήτριος Ἴστρου ὀλύρας ζ 𐅵,"
+        },
+        {
+          "id": "l0050",
+          "translit": "κα, Κεφάλων Ὀαφρέους μισθώσεως πυροῦ ζ, ὀλύρας λϛ,",
+          "atf": "κα, Κεφάλων Ὀαφρέους μισθώσεως πυροῦ ζ, ὀλύρας λϛ,"
+        },
+        {
+          "id": "l0051",
+          "translit": "…οκλεους· ὑπὲρ αὐτῆς κ Πετοσῖρις …… φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,",
+          "atf": "…οκλεους· ὑπὲρ αὐτῆς κ Πετοσῖρις …… φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,"
+        },
+        {
+          "id": "l0052",
+          "translit": "Ἁρβελλῆς Πάιτος τῶν πρότερον φυλακιτῶν φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,",
+          "atf": "Ἁρβελλῆς Πάιτος τῶν πρότερον φυλακιτῶν φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,"
+        },
+        {
+          "id": "l0053",
+          "translit": "Τοθοῆς …αρῶτος φυλακίτης Νόκμου, οὗ κλῆρος περὶ τὴν αὐτήν, φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,",
+          "atf": "Τοθοῆς …αρῶτος φυλακίτης Νόκμου, οὗ κλῆρος περὶ τὴν αὐτήν, φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,"
+        },
+        {
+          "id": "l0054",
+          "translit": "Φαλοῦς Φατρέους φυλακίτης τῆς αὐτῆς, οὗ κλῆρος περὶ τὴν αὐτήν, φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,",
+          "atf": "Φαλοῦς Φατρέους φυλακίτης τῆς αὐτῆς, οὗ κλῆρος περὶ τὴν αὐτήν, φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,"
+        },
+        {
+          "id": "l0055",
+          "translit": "Νεχθενῖβις Ὀννώφριος φυλακίτης ὁμοίως φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,",
+          "atf": "Νεχθενῖβις Ὀννώφριος φυλακίτης ὁμοίως φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,"
+        },
+        {
+          "id": "l0056",
+          "translit": "Ἁροννῶφρις Ὀννώφριος ὑπὲρ Ἀθεμμέως μισθώσεως πυροῦ ε,",
+          "atf": "Ἁροννῶφρις Ὀννώφριος ὑπὲρ Ἀθεμμέως μισθώσεως πυροῦ ε,"
+        },
+        {
+          "id": "l0057",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0058",
+          "translit": "……",
+          "atf": "……"
+        },
+        {
+          "id": "l0059",
+          "translit": "…νος μισθώσεως ὀλύρας ρ,",
+          "atf": "…νος μισθώσεως ὀλύρας ρ,"
+        },
+        {
+          "id": "l0060",
+          "translit": "… Σισόιτος μισθώσεως ὀλύρας ρ,",
+          "atf": "… Σισόιτος μισθώσεως ὀλύρας ρ,"
+        },
+        {
+          "id": "l0061",
+          "translit": "… ὑπὲρ αὐτῆς Ἁρμιῦσις μισθώσεως ὀλύρας η 𐅵 γ, γίνονται Ατζ 𐅵 γ.",
+          "atf": "… ὑπὲρ αὐτῆς Ἁρμιῦσις μισθώσεως ὀλύρας η 𐅵 γ, γίνονται Ατζ 𐅵 γ."
+        },
+        {
+          "id": "l0062",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0063",
+          "translit": "Χοίαχ ιϛ, Τιλώθεως· Πετοσῖρις Πετοσίριος φυλακιτικοῦ λβ ἔτους φυλακιτικοῦ 𐅵 γ,",
+          "atf": "Χοίαχ ιϛ, Τιλώθεως· Πετοσῖρις Πετοσίριος φυλακιτικοῦ λβ ἔτους φυλακιτικοῦ 𐅵 γ,"
+        },
+        {
+          "id": "l0064",
+          "translit": "Ἁρπαῆσις Πετοσίριος φυλακίτης τῆς αὐτῆς φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ, γίνεται α 𐅷.",
+          "atf": "Ἁρπαῆσις Πετοσίριος φυλακίτης τῆς αὐτῆς φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ, γίνεται α 𐅷."
+        },
+        {
+          "id": "l0065",
+          "translit": "Κόβα· ὑπὲρ Σωσιβίου δωρεᾶς Ἀμεννεὺς Χαιάπιος νομῶν ὀλύρας β 𐅵,",
+          "atf": "Κόβα· ὑπὲρ Σωσιβίου δωρεᾶς Ἀμεννεὺς Χαιάπιος νομῶν ὀλύρας β 𐅵,"
+        },
+        {
+          "id": "l0066",
+          "translit": "Πάτρων Πάτρωνος νομῶν ὀλύρας γ,",
+          "atf": "Πάτρων Πάτρωνος νομῶν ὀλύρας γ,"
+        },
+        {
+          "id": "l0067",
+          "translit": "Πέλυξ νομῶν ὀλύρας ϛ.",
+          "atf": "Πέλυξ νομῶν ὀλύρας ϛ."
+        },
+        {
+          "id": "l0068",
+          "translit": "Κόβα· ὑπὲρ αὐτῆς Ἁρμιῦσις Ἀρτέμωνος ὑπὲρ Ἀύγχιος σιτοσπόρου ἀμπελῶνος πυροῦ β,",
+          "atf": "Κόβα· ὑπὲρ αὐτῆς Ἁρμιῦσις Ἀρτέμωνος ὑπὲρ Ἀύγχιος σιτοσπόρου ἀμπελῶνος πυροῦ β,"
+        },
+        {
+          "id": "l0069",
+          "translit": "Γεμούνεως· ιγ, Πετοσῖρις Παάπιος φυλακίτης τῆς αὐτῆς φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,",
+          "atf": "Γεμούνεως· ιγ, Πετοσῖρις Παάπιος φυλακίτης τῆς αὐτῆς φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,"
+        },
+        {
+          "id": "l0070",
+          "translit": "Πετοσῖρις Παασφῆτος καὶ οἱ ἐκ τῆς δωρεᾶς κτηνοτρόφοι νομῶν ὀλύρας γ ιβ,",
+          "atf": "Πετοσῖρις Παασφῆτος καὶ οἱ ἐκ τῆς δωρεᾶς κτηνοτρόφοι νομῶν ὀλύρας γ ιβ,"
+        },
+        {
+          "id": "l0071",
+          "translit": "ιδ, Ἅρπαλος ὑπὲρ Σωσιβίου δωρεᾶς πυροῦ …",
+          "atf": "ιδ, Ἅρπαλος ὑπὲρ Σωσιβίου δωρεᾶς πυροῦ …"
+        },
+        {
+          "id": "l0072",
+          "translit": "ιε, ἐν… εἰς τὴν διαρταβίαν τῶν ἀμπελώνων",
+          "atf": "ιε, ἐν… εἰς τὴν διαρταβίαν τῶν ἀμπελώνων"
+        },
+        {
+          "id": "l0073",
+          "translit": "Πε… Ποήριος πυροῦ β,",
+          "atf": "Πε… Ποήριος πυροῦ β,"
+        },
+        {
+          "id": "l0074",
+          "translit": "Ὧρος Ἰμούθου πυροῦ β,",
+          "atf": "Ὧρος Ἰμούθου πυροῦ β,"
+        },
+        {
+          "id": "l0075",
+          "translit": "Ζηνόφιλος Ζηνοφίλου πυροῦ θ,",
+          "atf": "Ζηνόφιλος Ζηνοφίλου πυροῦ θ,"
+        },
+        {
+          "id": "l0076",
+          "translit": "Διονύσιος Σαραπίωνος ὑπὲρ Ἀνδρομάχου πυροῦ ι,",
+          "atf": "Διονύσιος Σαραπίωνος ὑπὲρ Ἀνδρομάχου πυροῦ ι,"
+        },
+        {
+          "id": "l0077",
+          "translit": "Πτολεμαῖος Ἀμμωνίου πυροῦ α,",
+          "atf": "Πτολεμαῖος Ἀμμωνίου πυροῦ α,"
+        },
+        {
+          "id": "l0078",
+          "translit": "… Σοκοσίριος πυροῦ α,",
+          "atf": "… Σοκοσίριος πυροῦ α,"
+        },
+        {
+          "id": "l0079",
+          "translit": "Ἀνδρόνικος ὑπὲρ Σεύθου πυροῦ β,",
+          "atf": "Ἀνδρόνικος ὑπὲρ Σεύθου πυροῦ β,"
+        },
+        {
+          "id": "l0080",
+          "translit": "Ἀνδρόνικος Ἀνδρόμαχος ὑπὲρ Λιχῆτος πυροῦ η,",
+          "atf": "Ἀνδρόνικος Ἀνδρόμαχος ὑπὲρ Λιχῆτος πυροῦ η,"
+        },
+        {
+          "id": "l0081",
+          "translit": "Ἀνδρόνικος Ἀμμωνίου πυροῦ ια,",
+          "atf": "Ἀνδρόνικος Ἀμμωνίου πυροῦ ια,"
+        },
+        {
+          "id": "l0082",
+          "translit": "…ης Δημητρίου πυροῦ δ,",
+          "atf": "…ης Δημητρίου πυροῦ δ,"
+        },
+        {
+          "id": "l0083",
+          "translit": "… Ἁρώπτιος πυροῦ β,",
+          "atf": "… Ἁρώπτιος πυροῦ β,"
+        },
+        {
+          "id": "l0084",
+          "translit": "…ς Ὀαφρῆςοφφρης πυροῦ α 𐅵,",
+          "atf": "…ς Ὀαφρῆςοφφρης πυροῦ α 𐅵,"
+        },
+        {
+          "id": "l0085",
+          "translit": "…μέρσις ὁμοίως …",
+          "atf": "…μέρσις ὁμοίως …"
+        },
+        {
+          "id": "l0086",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0087",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0088",
+          "translit": "κθ, Σηνοβάστις Πετῶυτος σιτοσπόρου ἀμπελῶνος λβ ἔτους διαρταβίας πυροῦ ε,",
+          "atf": "κθ, Σηνοβάστις Πετῶυτος σιτοσπόρου ἀμπελῶνος λβ ἔτους διαρταβίας πυροῦ ε,"
+        },
+        {
+          "id": "l0089",
+          "translit": "κ Ὧρος Φαλοῦτος καὶ οἱ μέτοχοι ὁμοίως πυροῦ β,",
+          "atf": "κ Ὧρος Φαλοῦτος καὶ οἱ μέτοχοι ὁμοίως πυροῦ β,"
+        },
+        {
+          "id": "l0090",
+          "translit": "Ἰβιὼν Ἀρσάμου· Ψεναμοῦνις καὶ οἱ μέτοχοι μισθώσεως πυροῦ α 𐅵,",
+          "atf": "Ἰβιὼν Ἀρσάμου· Ψεναμοῦνις καὶ οἱ μέτοχοι μισθώσεως πυροῦ α 𐅵,"
+        },
+        {
+          "id": "l0091",
+          "translit": "Ὧρος Σεμθέως σιτοσπόρου ἀμπελῶνος περὶ Ψελεμάχιν διαρταβίας λβ ἔτους …",
+          "atf": "Ὧρος Σεμθέως σιτοσπόρου ἀμπελῶνος περὶ Ψελεμάχιν διαρταβίας λβ ἔτους …"
+        },
+        {
+          "id": "l0092",
+          "translit": "Τῦβι β, ἐν Ψεβθονπενούφει·",
+          "atf": "Τῦβι β, ἐν Ψεβθονπενούφει·"
+        },
+        {
+          "id": "l0093",
+          "translit": "Μοσχίων Μένωνος φυλακίτης τῆς αὐτῆς φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,",
+          "atf": "Μοσχίων Μένωνος φυλακίτης τῆς αὐτῆς φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,"
+        },
+        {
+          "id": "l0094",
+          "translit": "Ὧρος ὑπὲρ Σεμθέως τοῦ Φαμέους ποταμοφύλακος φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ.",
+          "atf": "Ὧρος ὑπὲρ Σεμθέως τοῦ Φαμέους ποταμοφύλακος φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ."
+        },
+        {
+          "id": "l0095",
+          "translit": "Δωρόθεος ὑπὲρ Νεχθανούπιος ποταμοφύλακος φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,",
+          "atf": "Δωρόθεος ὑπὲρ Νεχθανούπιος ποταμοφύλακος φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ,"
+        },
+        {
+          "id": "l0096",
+          "translit": "Ἀπολλώνιος Πετενιήσιος ὑπὲρ Βορέου φυλακίτου Τοεμήσεος φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ.",
+          "atf": "Ἀπολλώνιος Πετενιήσιος ὑπὲρ Βορέου φυλακίτου Τοεμήσεος φυλακιτικοῦ λβ ἔτους πυροῦ 𐅵 γ."
+        },
+        {
+          "id": "l0097",
+          "translit": "Σωσιβίου δωρεᾶς· ε, Ὧρος ………",
+          "atf": "Σωσιβίου δωρεᾶς· ε, Ὧρος ………"
+        },
+        {
+          "id": "l0098",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;860. TM 5427: https://papyri.info/hgv/5427",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;860. TM 5427: https://papyri.info/hgv/5427",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "Topography of ... from Agathokles ... from the produce of ... which have been exported ... has been brought in through ... into the ..."
+            },
+            {
+              "refs": [
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014"
+              ],
+              "text": "1 1/4 art. of lentils, 79 1/4 art. of barley, so that there are 79 1/4 art. of barley ... and into the ... and from the guards ... and from the river guards ... and into the guard-house ... for the payment of seed ... and into the produce ..."
+            },
+            {
+              "refs": [
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022"
+              ],
+              "text": "... to Apollonius from Dorianus ... of Kales, son of Sosibius, for the price of the dues on the nomoi 8 1/4 art. of barley, ... of Haryotes, son of Sosibius, for the price of the dues on the nomoi 8 1/4 art. of barley, ... of Pescesis and Cephalon likewise ... of Petosiris, son of Sosibius, for the rent of the dues on the nomoi of the 32nd year 79 ... of Onnophris ... of the nomoi of Psbthonpenouphis ..."
+            },
+            {
+              "refs": [
+                "l0023",
+                "l0024",
+                "l0025",
+                "l0026",
+                "l0027",
+                "l0028",
+                "l0029",
+                "l0030",
+                "l0031"
+              ],
+              "text": "[...] of which the inheritance is about Thmois, a village, [...] of the dike-tax 60 [...] of the dike-tax 60 [...] of the dike-tax 60, total 160 [...] of bronze 8 talents 51 dr."
+            },
+            {
+              "refs": [
+                "l0032",
+                "l0033",
+                "l0034",
+                "l0035",
+                "l0036",
+                "l0037"
+              ],
+              "text": "[...] and of bronze of the dike-tax [...] of Demetrios, former tax-collector, 25 1/3 1/12, [...] 1/3, [...] of the dike-tax 20, [...] 51 1/2 1/3 1/12, [...] 1/3."
+            },
+            {
+              "refs": [
+                "l0038",
+                "l0039",
+                "l0040",
+                "l0041",
+                "l0042"
+              ],
+              "text": "[...] of the sitologos, of which we do not have the list [...] of wheat 15 1/6, [...] of barley 50 1/2, but for wheat 30 1/12, [...] of wheat 1260 1/6."
+            },
+            {
+              "refs": [
+                "l0043",
+                "l0044",
+                "l0045",
+                "l0046",
+                "l0047",
+                "l0048",
+                "l0049",
+                "l0050"
+              ],
+              "text": "[...] of the [...] of Petosiris, 3 of the [...] of Petosiris, 1 1/2 of the [...] of Haronnesis [...] of the [...] of Demetrios, son of Istrus, 7 1/2 of the [...] of Kephalon, son of Oaphres, for the rent of wheat 7, 36 of the [...]"
+            },
+            {
+              "refs": [
+                "l0051"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
+                "l0052",
+                "l0053",
+                "l0054",
+                "l0055",
+                "l0056",
+                "l0057",
+                "l0058"
+              ],
+              "text": "Petosiris ... for the tax on police protection in the 32nd year 1/2 1/3 artabas of wheat, Harbellis son of Paetus, one of the police-taxpayers, for the tax on police protection in the 32nd year 1/2 1/3 artabas of wheat, Tothoes ... son of Haros, police-taxpayer of Nokmus, whose allotment is the same, for the tax on police protection in the 32nd year 1/2 1/3 artabas of wheat, Phalos son of Phatres, police-taxpayer of the same, whose allotment is the same, for the tax on police protection in the 32nd year 1/2 1/3 artabas of wheat, Nekhtenibis son of Onnophris, police-taxpayer likewise for the tax on police protection in the 32nd year 1/2 1/3 artabas of wheat, Haronnophris son of Onnophris, on behalf of Athemeus, for the tax on rent 5 artabas of wheat, ..."
+            },
+            {
+              "refs": [
+                "l0059"
+              ],
+              "text": "for the tax on rent 100 artabas of barley,"
+            },
+            {
+              "refs": [
+                "l0060"
+              ],
+              "text": "son of Sisois for the tax on rent 100 artabas of barley,"
+            },
+            {
+              "refs": [
+                "l0061",
+                "l0062"
+              ],
+              "text": "on behalf of her, Harmiysis for the tax on rent 8 1/2 1/3 artabas of barley, total 1250 1/2 1/3 artabas"
+            },
+            {
+              "refs": [
+                "l0063"
+              ],
+              "text": "Choiach 16. Tilothes."
+            },
+            {
+              "refs": [
+                "l0064"
+              ],
+              "text": "Petosiris son of Petosiris, phylakitikos of the 32nd year, 1/2 1/3 artabas of wheat. Harpaesis son of Petosiris, phylakitês of the same phylakitikos of the 32nd year, 1/2 1/3 artabas of wheat."
+            },
+            {
+              "refs": [
+                "l0065",
+                "l0066"
+              ],
+              "text": "Total 1 1/7 artabas. Koba. For Sosibius, the gift of Amenneus son of Chaepius, 2 1/2 artabas of wheat of the dues of the nomoi."
+            },
+            {
+              "refs": [
+                "l0067"
+              ],
+              "text": "Patron son of Patron, 3 artabas of wheat of the dues of the nomoi. Pelyx, 6 artabas of wheat of the dues of the nomoi."
+            },
+            {
+              "refs": [
+                "l0068"
+              ],
+              "text": "Koba. For her, Harmiysis daughter of Artemon, for Aynchis, 2 artabas of wheat of the seed of the vine."
+            },
+            {
+              "refs": [
+                "l0069"
+              ],
+              "text": "Gemuneus. 13. Petosiris son of Paapis, phylakitês of the same phylakitikos of the 32nd year, 1/2 1/3 artabas of wheat."
+            },
+            {
+              "refs": [
+                "l0070"
+              ],
+              "text": "Petosiris son of Paasphes and the herdsman of the gift, 3 1/2 artabas of wheat of the dues of the nomoi."
+            },
+            {
+              "refs": [
+                "l0071"
+              ],
+              "text": "14. Harpalus for the gift of Sosibius, ... artabas of wheat."
+            },
+            {
+              "refs": [
+                "l0072",
+                "l0073"
+              ],
+              "text": "15. For the tax on the vineyards ... artabas of wheat."
+            },
+            {
+              "refs": [
+                "l0074"
+              ],
+              "text": "Horus, son of Imouthes, 2 artabae of wheat;"
+            },
+            {
+              "refs": [
+                "l0075"
+              ],
+              "text": "Zenophilus, son of Zenophilus, 9 artabae of wheat;"
+            },
+            {
+              "refs": [
+                "l0076"
+              ],
+              "text": "Dionysius, son of Sarapion, on behalf of Andromachus, 10 artabae of wheat;"
+            },
+            {
+              "refs": [
+                "l0077"
+              ],
+              "text": "Ptolemaeus, son of Ammonius, 1 artaba of wheat;"
+            },
+            {
+              "refs": [
+                "l0078"
+              ],
+              "text": "... son of Socirius, 1 artaba of wheat;"
+            },
+            {
+              "refs": [
+                "l0079"
+              ],
+              "text": "Andronicus, on behalf of Seuthes, 2 artabae of wheat;"
+            },
+            {
+              "refs": [
+                "l0080"
+              ],
+              "text": "Andronicus, son of Andromachus, on behalf of Liches, 8 artabae of wheat;"
+            },
+            {
+              "refs": [
+                "l0081"
+              ],
+              "text": "Andronicus, son of Ammonius, 11 artabae of wheat;"
+            },
+            {
+              "refs": [
+                "l0082",
+                "l0083"
+              ],
+              "text": "... son of Demetrios, 4 artabae of wheat;"
+            },
+            {
+              "refs": [
+                "l0084",
+                "l0085",
+                "l0086",
+                "l0087"
+              ],
+              "text": "... son of Harop... 2 artabae of wheat; ... son of Oaphres, 1 1/2 artabae of wheat; ...mer... likewise ...; ...; ...; 29th."
+            },
+            {
+              "refs": [
+                "l0088"
+              ],
+              "text": "Senobastis, son of Petous, 5 artabae of wheat of the produce of a vineyard in the 32nd year;"
+            },
+            {
+              "refs": [
+                "l0089"
+              ],
+              "text": "Horus, son of Phalous, and his associates likewise, 2 artabae of wheat;"
+            },
+            {
+              "refs": [
+                "l0090"
+              ],
+              "text": "Ibios, son of Arsamas, and Psenamounis and his associates, 1 1/2 artabae of wheat of the rent of a vineyard;"
+            },
+            {
+              "refs": [
+                "l0091"
+              ],
+              "text": "Horus, son of Semtheus, 5 artabae of wheat of the produce of a vineyard near Pselémachis in the 32nd year;"
+            },
+            {
+              "refs": [
+                "l0092"
+              ],
+              "text": "Tybi 2, in Psébtho."
+            },
+            {
+              "refs": [
+                "l0093"
+              ],
+              "text": "Moschion, son of Menon, guard of the same guard-house, year 32, 1/2 1/3 of a pyros;"
+            },
+            {
+              "refs": [
+                "l0094"
+              ],
+              "text": "Horos, on behalf of Semtheus, son of Phamis, river-guard, guard-house, year 32, 1/2 1/3 of a pyros;"
+            },
+            {
+              "refs": [
+                "l0095"
+              ],
+              "text": "Dorotheus, on behalf of Nechthanoupis, river-guard, guard-house, year 32, 1/2 1/3 of a pyros;"
+            },
+            {
+              "refs": [
+                "l0096"
+              ],
+              "text": "Apollonius, son of Petenies, on behalf of Boreus, guard of Toemesis, guard-house, year 32, 1/2 1/3 of a pyros."
+            },
+            {
+              "refs": [
+                "l0097"
+              ],
+              "text": "Sosibios, for the donation: 5."
+            },
+            {
+              "refs": [
+                "l0098"
+              ],
+              "text": "Horos …"
+            }
+          ],
+          "coverage": {
+            "translated": 6,
+            "total": 6
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "731f10ff25c2b12bc0e5e463d28ef2caec294689d2e249ddf0402387558339c0",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "b7a540f83300c2738ea550ce0e4520074fb1b78f1aa8f6cee3c76a7155450de7",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5427",
+      "url": "https://papyri.info/hgv/5427"
+    }
+  ]
+}

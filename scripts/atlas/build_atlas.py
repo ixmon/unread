@@ -135,6 +135,7 @@ class Atlas:
         for t in self.top_types:
             self._index_type(t, [], None)
         self.arts = cfg["articles"]
+        self.deity_links = self._load_deity_links(content)
         self.by_slug = {a["slug"]: a for a in self.arts}
         self.collections = cfg.get("collections", [])
         self.unknown: list[str] = []
@@ -209,6 +210,42 @@ class Atlas:
                 if i in first:
                     fail(f"URL clash at {self.R}{i}/: {first[i]} and {kind} (see _doc.slug_rule)")
                 first[i] = kind
+
+    @staticmethod
+    def _load_deity_links(content: Path) -> list[dict]:
+        path = content / "deity-links.json"
+        if not path.is_file():
+            return []
+        data = json.loads(path.read_text(encoding="utf-8"))
+        rows = data.get("links") if isinstance(data, dict) else data
+        return [r for r in (rows or []) if isinstance(r, dict)]
+
+    def deity_links_html(self, slug: str) -> str:
+        """Structured cross-culture table. Empty when no row names this slug or the other article is missing."""
+        known = {a["slug"] for a in self.arts}
+        rows = []
+        for link in self.deity_links:
+            src, dst = link.get("from"), link.get("to")
+            if slug not in (src, dst):
+                continue
+            other = dst if src == slug else src
+            if other not in known or src not in known or dst not in known:
+                continue
+            rel = escape(str(link.get("relation") or "related"))
+            note = escape(str(link.get("note") or ""))
+            rows.append(
+                f'<tr><td><a href="{self.url(other)}">{escape(other)}</a></td>'
+                f"<td>{rel}</td><td>{note}</td></tr>"
+            )
+        if not rows:
+            return ""
+        return (
+            '<section class="deity-links" aria-labelledby="deity-links-h">'
+            '<h2 id="deity-links-h">Cross-culture links</h2>'
+            "<table><thead><tr><th>Article</th><th>Relation</th><th>Note</th></tr></thead><tbody>"
+            + "".join(rows)
+            + "</tbody></table></section>"
+        )
 
     def url(self, *segs: str) -> str:
         segs = [s for s in segs if s]
@@ -692,6 +729,10 @@ def main():
         idx.append([e["label"], e.get("kind", "Tablet"), e["href"]])
     idx.append(["Collections", "Tablet collections", A.url("collections")])
     idx.append(["Written traditions from Sumer to Gutenberg", "Survey", A.url("traditions")])
+    for tid, tr in A.trads.items():
+        n = sum(1 for x in A.arts if A.matches(x, ("tradition", tid)))
+        kind = A.n_articles(n) if n else "Tradition · articles not published yet"
+        idx.append([tr["label"], kind, A.url(tid)])
 
     def page_shell(title, desc, url, body, kind="website"):
         h = header_src
@@ -713,6 +754,21 @@ def main():
                     continue  # the root page
                 arts = [x for x in A.arts if A.matches(x, f) and A.under(x, node)]
                 if not arts:
+                    if f and f[0] == "tradition" and node is None:
+                        tr = A.trads[f[1]]
+                        url = A.url(f[1])
+                        body = (
+                            f'<div class="section-kicker">{escape(A.brand)}</div>\n'
+                            f'<h1 class="sec" id="browse-h">{escape(tr["label"])}</h1>\n'
+                            f'{A.crumbs([(A.brand, R), (tr["label"], None)])}\n'
+                            f'<p class="browse-intro">{escape(tr.get("blurb") or "")}</p>\n'
+                            f'<p class="browse-intro">No encyclopedia articles for this tradition are published on this site yet.</p>'
+                        )
+                        write(out, url, R, page_shell(
+                            f'{tr["label"]} · {A.brand} · Unread Atlas',
+                            tr.get("blurb") or f'{tr["label"]} in the {A.brand}.',
+                            url, body), A)
+                        written += 1
                     continue
                 base = ([f[1]] if f else []) + ([node["id"]] if node else [])
                 children = node["children"] if node else A.top_types
@@ -839,6 +895,11 @@ def main():
                 fail(f"{slug}: no crumbs")
             t = A.rewrite_links(t, slug)
             t = t.replace("Sumeripedia", A.brand)
+            extra = A.deity_links_html(slug) if slug not in {"sources", "traditions"} else ""
+            if extra:
+                t, n_ins = re.subn(r"</article>", extra + "\n    </article>", t, count=1)
+                if n_ins != 1:
+                    fail(f"{slug}: no article close for deity links")
             write(out, url, R, t, A)
 
     # ---- root

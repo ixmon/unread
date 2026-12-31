@@ -1,0 +1,192 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4676",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4676",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1377",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1377",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1377",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4676",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1377",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1377. TM 4676: https://papyri.info/hgv/4676",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4676",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους λδ Ἐπεὶφ ϛ τέτακται\nἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν ἐφʼ ἧς Ἡρακλείδης\nτρίτης περιστερώνων Παθυρίτου Ζμιν…εχ…ως\nκαὶ Σενθώτης χαλκοῦ χιλίας τετρα\nκοσίας ἑβδομήκοντα πέντε\nγίνονται Αυοε. Ἡρακλείδης τραπεζίτης.\n…",
+        "sha256": "215fe307fb1bbc1f7b5356d71f9cc3418a4b329a0626d595a6287904a689c9ef",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1377. TM 4676: https://papyri.info/hgv/4676",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους λδ Ἐπεὶφ ϛ τέτακται",
+          "atf": "ἔτους λδ Ἐπεὶφ ϛ τέτακται"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν ἐφʼ ἧς Ἡρακλείδης",
+          "atf": "ἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν ἐφʼ ἧς Ἡρακλείδης"
+        },
+        {
+          "id": "l0003",
+          "translit": "τρίτης περιστερώνων Παθυρίτου Ζμιν…εχ…ως",
+          "atf": "τρίτης περιστερώνων Παθυρίτου Ζμιν…εχ…ως"
+        },
+        {
+          "id": "l0004",
+          "translit": "καὶ Σενθώτης χαλκοῦ χιλίας τετρα",
+          "atf": "καὶ Σενθώτης χαλκοῦ χιλίας τετρα"
+        },
+        {
+          "id": "l0005",
+          "translit": "κοσίας ἑβδομήκοντα πέντε",
+          "atf": "κοσίας ἑβδομήκοντα πέντε"
+        },
+        {
+          "id": "l0006",
+          "translit": "γίνονται Αυοε. Ἡρακλείδης τραπεζίτης.",
+          "atf": "γίνονται Αυοε. Ἡρακλείδης τραπεζίτης."
+        },
+        {
+          "id": "l0007",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1377. TM 4676: https://papyri.info/hgv/4676",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1377. TM 4676: https://papyri.info/hgv/4676",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "Year 34, Epeiph 6, has paid to the bank in Hermonthis, on which Heraclides is the third pigeon of Pathyritus, Zmin... and Senthis, one thousand four hundred and seventy five bronze drachmas, that is 1475 drachmas."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "Heraclides, banker."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "215fe307fb1bbc1f7b5356d71f9cc3418a4b329a0626d595a6287904a689c9ef",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "e4e485f76fb56523f422c61df9df83467ee20528956966f1db4689d7e7bff613",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4676",
+      "url": "https://papyri.info/hgv/4676"
+    }
+  ]
+}

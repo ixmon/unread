@@ -1,0 +1,364 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4820",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4820",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1738",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1738",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1738",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4820",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1738",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1738. TM 4820: https://papyri.info/hgv/4820",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4820",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "κβ Χαιρήμων καὶ ἄλλος Ἀπολλωνιου χειρογραφία.\nἔτους δεκάτου μηνὸς Δίου Θωὺθ δευτέρᾳ καὶ εἰκάδι ἐν Ἡρακλέ\nους πόλει τῆι ὑπὲρ Μέμφιν. ὀμνύομεν βασιλέα Πτολεμαῖον\nκαὶ βασίλισσαν Κλεοπάτραν τὴν καὶ Τρύφαιναν θεοὺς Φιλοπά\nτορας καὶ Φιλαδέλφους καὶ θεὰν Φιλομήτορα καὶ θεὸν Σωτῆρα\nκαὶ θεὰν Εὐέργετιν καὶ θεὸν Εὐεργέτην καὶ θεὸν Νέον Φιλο\nπάτορα καὶ θεὸν Εὐπάτορα καὶ θεοὺς Ἐπιφανεῖς καὶ θεοὺς\nΦιλοπάτορας καὶ θεοὺς Εὐεργέτας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς\nΣωτῆρας καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς ἄλλους θεοὺς πάντας\nκαὶ πάσας\nΧαιρήμων Ἡρακλείδου Μακεδὼν τῶν κατοίκων ἱππέων\nκαὶ ὁ υἱὸς Ἡρακλείδης Μακεδὼν διάδοχος τοῦ πατρικοῦ\nκλήρου Ἀπολλωνίῳ Εὐβούλου Μακεδόνι τῶν κατοίκων\nἱππέων ἐμμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρὰ σοῦ\nπάντα τὰ κατὰ τὴν τοῦ ὁμολογίου συγγραφὴν ἣν τεθεί\nμεθά σοι διὰ τοῦ αὐτοῦ ἀγορανομίου ἅμα τῆι χειρογραφίαι\nταύτηι ἀναφερομένηι, καθʼ ἣν ἀνωμολογήμεθα ὁ μὲν\nἡμῶν Χαιρήμων τοῦ ὑπάρχοντος αὐτῶι περὶ …\nσταθμοῦ τόπων … εὐδοκεῖν τῇ μετεπιγραφῇ,\nτὸν δὲ ἕτερον συνευδοκεῖν τῆι παραχωρήσει καὶ πᾶσιν ἃ\nδηλοῦνται διὰ τῆς συγγραφῆς, καὶ μηδὲ παρασυγγρα\nφήσειν μηδὲ κακοτεχνήσειν τι τῶν διὰ τῆς συγγρα\nφῆς ἢ τῶν ἐν τῇ χειρογραφίᾳ ταύτῃ γεγραμμένων\nμήτε κρίσιν μηδὲ δίκην μηδένα ἡμῶν γράφεσ\nθαί σοι μηδὲ τοῖς παρὰ σοῦ ἐπὶ μηδενὸς ἄρχοντος\nμηδʼ ἐπὶ κριτηρίου περί τινος ἁπλῶς τῶν κατὰ τοὺς\nτόπους. ἐὰν δέ τι παραβαίνωμεν τῶν διὰ τῆς συγγραφῆς\nἢ τῶν ἐν τῆι χειρογραφίᾳ ταύτῃ γεγραμμένων, ἡ μὲν\nπαραχώρησις κυρία ἔστω καὶ ἡ πρᾶξις ἔστω σοί τε καὶ\nτοῖς παρὰ σοῦ τῶν καθʼ ἡμῶν ἐπιτείμων ἀκολού\nθως τῆι συγγραφῆι, αὐτοὶ δʼ ἔνοχοι εἴημεν τῷ ὅρκῳ\nὁπηνίκʼ ἂν εὐθυνθῶμεν.\nΧαιρήμων\nἈπολλωνίωι χειρογραφία",
+        "sha256": "573ce12263901e7a09d3f75ffa844e9e3e742aec696470bb3256457e1e6c5043",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1738. TM 4820: https://papyri.info/hgv/4820",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "κβ Χαιρήμων καὶ ἄλλος Ἀπολλωνιου χειρογραφία.",
+          "atf": "κβ Χαιρήμων καὶ ἄλλος Ἀπολλωνιου χειρογραφία."
+        },
+        {
+          "id": "l0002",
+          "translit": "ἔτους δεκάτου μηνὸς Δίου Θωὺθ δευτέρᾳ καὶ εἰκάδι ἐν Ἡρακλέ",
+          "atf": "ἔτους δεκάτου μηνὸς Δίου Θωὺθ δευτέρᾳ καὶ εἰκάδι ἐν Ἡρακλέ"
+        },
+        {
+          "id": "l0003",
+          "translit": "ους πόλει τῆι ὑπὲρ Μέμφιν. ὀμνύομεν βασιλέα Πτολεμαῖον",
+          "atf": "ους πόλει τῆι ὑπὲρ Μέμφιν. ὀμνύομεν βασιλέα Πτολεμαῖον"
+        },
+        {
+          "id": "l0004",
+          "translit": "καὶ βασίλισσαν Κλεοπάτραν τὴν καὶ Τρύφαιναν θεοὺς Φιλοπά",
+          "atf": "καὶ βασίλισσαν Κλεοπάτραν τὴν καὶ Τρύφαιναν θεοὺς Φιλοπά"
+        },
+        {
+          "id": "l0005",
+          "translit": "τορας καὶ Φιλαδέλφους καὶ θεὰν Φιλομήτορα καὶ θεὸν Σωτῆρα",
+          "atf": "τορας καὶ Φιλαδέλφους καὶ θεὰν Φιλομήτορα καὶ θεὸν Σωτῆρα"
+        },
+        {
+          "id": "l0006",
+          "translit": "καὶ θεὰν Εὐέργετιν καὶ θεὸν Εὐεργέτην καὶ θεὸν Νέον Φιλο",
+          "atf": "καὶ θεὰν Εὐέργετιν καὶ θεὸν Εὐεργέτην καὶ θεὸν Νέον Φιλο"
+        },
+        {
+          "id": "l0007",
+          "translit": "πάτορα καὶ θεὸν Εὐπάτορα καὶ θεοὺς Ἐπιφανεῖς καὶ θεοὺς",
+          "atf": "πάτορα καὶ θεὸν Εὐπάτορα καὶ θεοὺς Ἐπιφανεῖς καὶ θεοὺς"
+        },
+        {
+          "id": "l0008",
+          "translit": "Φιλοπάτορας καὶ θεοὺς Εὐεργέτας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς",
+          "atf": "Φιλοπάτορας καὶ θεοὺς Εὐεργέτας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς"
+        },
+        {
+          "id": "l0009",
+          "translit": "Σωτῆρας καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς ἄλλους θεοὺς πάντας",
+          "atf": "Σωτῆρας καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς ἄλλους θεοὺς πάντας"
+        },
+        {
+          "id": "l0010",
+          "translit": "καὶ πάσας",
+          "atf": "καὶ πάσας"
+        },
+        {
+          "id": "l0011",
+          "translit": "Χαιρήμων Ἡρακλείδου Μακεδὼν τῶν κατοίκων ἱππέων",
+          "atf": "Χαιρήμων Ἡρακλείδου Μακεδὼν τῶν κατοίκων ἱππέων"
+        },
+        {
+          "id": "l0012",
+          "translit": "καὶ ὁ υἱὸς Ἡρακλείδης Μακεδὼν διάδοχος τοῦ πατρικοῦ",
+          "atf": "καὶ ὁ υἱὸς Ἡρακλείδης Μακεδὼν διάδοχος τοῦ πατρικοῦ"
+        },
+        {
+          "id": "l0013",
+          "translit": "κλήρου Ἀπολλωνίῳ Εὐβούλου Μακεδόνι τῶν κατοίκων",
+          "atf": "κλήρου Ἀπολλωνίῳ Εὐβούλου Μακεδόνι τῶν κατοίκων"
+        },
+        {
+          "id": "l0014",
+          "translit": "ἱππέων ἐμμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρὰ σοῦ",
+          "atf": "ἱππέων ἐμμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρὰ σοῦ"
+        },
+        {
+          "id": "l0015",
+          "translit": "πάντα τὰ κατὰ τὴν τοῦ ὁμολογίου συγγραφὴν ἣν τεθεί",
+          "atf": "πάντα τὰ κατὰ τὴν τοῦ ὁμολογίου συγγραφὴν ἣν τεθεί"
+        },
+        {
+          "id": "l0016",
+          "translit": "μεθά σοι διὰ τοῦ αὐτοῦ ἀγορανομίου ἅμα τῆι χειρογραφίαι",
+          "atf": "μεθά σοι διὰ τοῦ αὐτοῦ ἀγορανομίου ἅμα τῆι χειρογραφίαι"
+        },
+        {
+          "id": "l0017",
+          "translit": "ταύτηι ἀναφερομένηι, καθʼ ἣν ἀνωμολογήμεθα ὁ μὲν",
+          "atf": "ταύτηι ἀναφερομένηι, καθʼ ἣν ἀνωμολογήμεθα ὁ μὲν"
+        },
+        {
+          "id": "l0018",
+          "translit": "ἡμῶν Χαιρήμων τοῦ ὑπάρχοντος αὐτῶι περὶ …",
+          "atf": "ἡμῶν Χαιρήμων τοῦ ὑπάρχοντος αὐτῶι περὶ …"
+        },
+        {
+          "id": "l0019",
+          "translit": "σταθμοῦ τόπων … εὐδοκεῖν τῇ μετεπιγραφῇ,",
+          "atf": "σταθμοῦ τόπων … εὐδοκεῖν τῇ μετεπιγραφῇ,"
+        },
+        {
+          "id": "l0020",
+          "translit": "τὸν δὲ ἕτερον συνευδοκεῖν τῆι παραχωρήσει καὶ πᾶσιν ἃ",
+          "atf": "τὸν δὲ ἕτερον συνευδοκεῖν τῆι παραχωρήσει καὶ πᾶσιν ἃ"
+        },
+        {
+          "id": "l0021",
+          "translit": "δηλοῦνται διὰ τῆς συγγραφῆς, καὶ μηδὲ παρασυγγρα",
+          "atf": "δηλοῦνται διὰ τῆς συγγραφῆς, καὶ μηδὲ παρασυγγρα"
+        },
+        {
+          "id": "l0022",
+          "translit": "φήσειν μηδὲ κακοτεχνήσειν τι τῶν διὰ τῆς συγγρα",
+          "atf": "φήσειν μηδὲ κακοτεχνήσειν τι τῶν διὰ τῆς συγγρα"
+        },
+        {
+          "id": "l0023",
+          "translit": "φῆς ἢ τῶν ἐν τῇ χειρογραφίᾳ ταύτῃ γεγραμμένων",
+          "atf": "φῆς ἢ τῶν ἐν τῇ χειρογραφίᾳ ταύτῃ γεγραμμένων"
+        },
+        {
+          "id": "l0024",
+          "translit": "μήτε κρίσιν μηδὲ δίκην μηδένα ἡμῶν γράφεσ",
+          "atf": "μήτε κρίσιν μηδὲ δίκην μηδένα ἡμῶν γράφεσ"
+        },
+        {
+          "id": "l0025",
+          "translit": "θαί σοι μηδὲ τοῖς παρὰ σοῦ ἐπὶ μηδενὸς ἄρχοντος",
+          "atf": "θαί σοι μηδὲ τοῖς παρὰ σοῦ ἐπὶ μηδενὸς ἄρχοντος"
+        },
+        {
+          "id": "l0026",
+          "translit": "μηδʼ ἐπὶ κριτηρίου περί τινος ἁπλῶς τῶν κατὰ τοὺς",
+          "atf": "μηδʼ ἐπὶ κριτηρίου περί τινος ἁπλῶς τῶν κατὰ τοὺς"
+        },
+        {
+          "id": "l0027",
+          "translit": "τόπους. ἐὰν δέ τι παραβαίνωμεν τῶν διὰ τῆς συγγραφῆς",
+          "atf": "τόπους. ἐὰν δέ τι παραβαίνωμεν τῶν διὰ τῆς συγγραφῆς"
+        },
+        {
+          "id": "l0028",
+          "translit": "ἢ τῶν ἐν τῆι χειρογραφίᾳ ταύτῃ γεγραμμένων, ἡ μὲν",
+          "atf": "ἢ τῶν ἐν τῆι χειρογραφίᾳ ταύτῃ γεγραμμένων, ἡ μὲν"
+        },
+        {
+          "id": "l0029",
+          "translit": "παραχώρησις κυρία ἔστω καὶ ἡ πρᾶξις ἔστω σοί τε καὶ",
+          "atf": "παραχώρησις κυρία ἔστω καὶ ἡ πρᾶξις ἔστω σοί τε καὶ"
+        },
+        {
+          "id": "l0030",
+          "translit": "τοῖς παρὰ σοῦ τῶν καθʼ ἡμῶν ἐπιτείμων ἀκολού",
+          "atf": "τοῖς παρὰ σοῦ τῶν καθʼ ἡμῶν ἐπιτείμων ἀκολού"
+        },
+        {
+          "id": "l0031",
+          "translit": "θως τῆι συγγραφῆι, αὐτοὶ δʼ ἔνοχοι εἴημεν τῷ ὅρκῳ",
+          "atf": "θως τῆι συγγραφῆι, αὐτοὶ δʼ ἔνοχοι εἴημεν τῷ ὅρκῳ"
+        },
+        {
+          "id": "l0032",
+          "translit": "ὁπηνίκʼ ἂν εὐθυνθῶμεν.",
+          "atf": "ὁπηνίκʼ ἂν εὐθυνθῶμεν."
+        },
+        {
+          "id": "l0033",
+          "translit": "Χαιρήμων",
+          "atf": "Χαιρήμων"
+        },
+        {
+          "id": "l0034",
+          "translit": "Ἀπολλωνίωι χειρογραφία",
+          "atf": "Ἀπολλωνίωι χειρογραφία"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1738. TM 4820: https://papyri.info/hgv/4820",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1738. TM 4820: https://papyri.info/hgv/4820",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003"
+              ],
+              "text": "Year ten, month Dios, Thoth, the twenty second, in the city of Herakleus, above Memphis."
+            },
+            {
+              "refs": [
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012"
+              ],
+              "text": "We swear by the king Ptolemaios and the queen Cleopatra also called Tryphaena, the gods Philopator and Philadelphus and the goddess Philometor and the god Soter and the goddess Euergetis and the god Euergetes and the god Neon Philopator and the goddess Eupator and the gods Epiphaneis and the gods Philopator and the gods Euergetes and the gods Adelphoi and the gods Soteres and Sarapis and Isis and all the other gods and goddesses."
+            },
+            {
+              "refs": [
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023",
+                "l0024",
+                "l0025"
+              ],
+              "text": "that you and your associates will do and perform all the things according to the contract written with you by the same agoranomus, which is referred to in this deed, in which we mutually agreed that Chaeremon, son of the aforementioned, about the … of the places …, is willing to the transfer, and the other is willing to the transfer and all that is indicated in the contract, and that he will not make any supplementary contract or do any fraud in accordance with the contract or in accordance with the things written in this deed, and that no lawsuit or trial will be brought against us by you or your associates against any official,"
+            },
+            {
+              "refs": [
+                "l0026",
+                "l0027",
+                "l0028",
+                "l0029",
+                "l0030",
+                "l0031",
+                "l0032",
+                "l0033",
+                "l0034"
+              ],
+              "text": "If we violate any of the provisions of the contract or of the terms written in this deed, the right of withdrawal shall be valid and the performance shall be valid for you and for those in your power, in accordance with the contract, and we shall be liable for the oath, whenever we are called to account. (Docketed)"
+            }
+          ],
+          "coverage": {
+            "translated": 3,
+            "total": 3
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "573ce12263901e7a09d3f75ffa844e9e3e742aec696470bb3256457e1e6c5043",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "424481a82b9bbc2e9e684bc7b3a2322de886ec5572d9849d3624eab6c9b70b95",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4820",
+      "url": "https://papyri.info/hgv/4820"
+    }
+  ]
+}

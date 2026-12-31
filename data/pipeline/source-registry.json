@@ -489,6 +489,66 @@
         "Mesopotamia"
       ],
       "notes": "The article's edited text of BM.109141 is the CC BY material. The eBL library page for the same tablet is a different source and stays blocked."
+    },
+    {
+      "id": "ua:src:papyri-dclp",
+      "name": "Duke Databank of Literary Papyri (DCLP) via papyri.info",
+      "type": "corpus",
+      "url": "https://papyri.info/",
+      "publisher": "Duke Collaboratory for Classics Computing (DC3) / papyri.info",
+      "license": {
+        "id": "CC-BY-3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "text": "idp.data README: this data is made available under a Creative Commons Attribution 3.0 License, with copyright and attribution to the respective projects.",
+        "verified": true,
+        "verified_on": "2026-12-06"
+      },
+      "attribution": "Duke Databank of Literary Papyri (DCLP), CC BY 3.0, via papyri.info",
+      "allowed_use": [
+        "eval",
+        "display",
+        "link"
+      ],
+      "status": "approved",
+      "retrieved": "2026-12-29",
+      "snapshot": {
+        "path": "papyri MT import JSONL",
+        "note": "Literary papyrus source records supplied with the Greek machine-translation slice. The full idp.data checkout is not stored in this repo."
+      },
+      "languages": ["grc"],
+      "cultures": ["Greco-Roman Egypt"],
+      "notes": "CC BY 3.0 display and link. Training stays off for this import until a record-level licence line is checked.",
+      "citation": {
+        "text": "Duke Databank of Literary Papyri (DCLP), in Papyri.info. CC BY 3.0.",
+        "url": "https://papyri.info/"
+      }
+    },
+    {
+      "id": "ua:src:unread-greek-mt",
+      "name": "Unread Atlas Greek LoRA v1 machine drafts",
+      "type": "model",
+      "url": "https://unreadatlas.com/",
+      "publisher": "Unread Atlas",
+      "license": {
+        "id": "CC-BY-3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "text": "Machine English drafted from papyri.info DDbDP and DCLP source text, which is CC BY 3.0.",
+        "verified": true,
+        "verified_on": "2026-12-29"
+      },
+      "attribution": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist. Source text © papyri.info DDbDP/DCLP, CC BY 3.0.",
+      "allowed_use": [
+        "display",
+        "link"
+      ],
+      "status": "display-only",
+      "retrieved": "2026-12-29",
+      "snapshot": {
+        "path": "papyri MT import JSONL",
+        "note": "Chunked machine drafts. Eval-excluded and not for training."
+      },
+      "languages": ["en", "grc"],
+      "notes": "Machine translations are eval-excluded and not for training."
     }
   ]
 }

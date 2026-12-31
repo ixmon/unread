@@ -1,0 +1,318 @@
+{
+  "id": "tm:3345",
+  "file": "tm-3345",
+  "designation": "P.Enteux. 70",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3345",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3345",
+    "ddb-hybrid": "p.enteux;;70",
+    "ddb-filename": "p.enteux.70",
+    "ddb-perseus": "0106;;70",
+    "hgv": "3345",
+    "publication": "P.Enteux. 70",
+    "idp_file": "DDbDP/3/3345.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;70. TM 3345: https://papyri.info/hgv/3345",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;70. TM 3345: https://papyri.info/hgv/3345",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;70. TM 3345: https://papyri.info/hgv/3345",
+  "papyri_url": "https://papyri.info/ddbdp/p.enteux;;70",
+  "tm_url": "https://papyri.info/hgv/3345",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.enteux;;70",
+    "tm": "https://papyri.info/hgv/3345",
+    "trismegistos": "https://www.trismegistos.org/text/3345"
+  },
+  "greek": "βασιλεῖ Πτολεμαίωι χαίρειν Πτολεμαῖος, Μακεδὼν τ…… ἀδικοῦμαι\nὑπὸ Ὥρου ἰσιονόμου καὶ Θοτορταίου καὶ Παθει… καὶ Παλουτ…… κατοικούντων ……ν…… Ἀρσι\nνοίτου νομοῦ. τηρήσαντές με τῆι γ τοῦ …εμι…\nὅρκον ευ…ας……οτει…\nνεμομ…ην συνδιώξαντες α…εχο……\nπικοῖς δι…… ἐνευροκόπησαν ταῦτα …των…\nπαραπορευομένοις τισὶν εἰς τὰ Ὀξόρυγχα ἔδωκαν …κόψαι τη……μνι…ν…\nἐν τῶι πεδίωι· ὕστερον δὲ αὐτὴν εὕρομεν ὑπὸ τῶν κυνῶν καὶ τῶν κοράκων διαβεβρωμένην,\nἣν καὶ τοῖς φυλακίταις καὶ ἄλλοις πλέοσιν ἐπεδείξαμεν. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δοκεῖ,\nπροστάξαι Διοφάνει τῶι στρατηγῶι γράψαι Μοσχίωνι τῶι ἐν Ὀξορύγχοις ἐπιστάτηι ἀποστεῖ\nλαι τοὺς ἐγκεκλημένους ὑπό μου πρὸς αὐτόν, ἵνα ἐπισκέψηται περὶ τούτων καί, ἐὰν ἦι\nτὰ διὰ τῆς ἐντεύξεως ἀληθῆ, πραχθῆναι αὐτοὺς παραχρῆμα καὶ ἀποδοῦναί μοι\nτὴν προδεδηλωμένην τιμὴν. τούτου γὰρ γενομένου, βασιλεῦ, ἐπὶ σὲ καταφυγών,\nτὸν κοινὸν εὐεργέτην καὶ βοηθόν, τεύξομαι τῆς παρὰ σου βοηθείας.\nεὐτύχει.\nΜοσχίωνι. μάλιστα διάλυσον αὐτούς· εἰ δὲ μή, ἀπόστειλον ὅπως ἐπὶ τοῦ κοινοδικίου διακριθῶσιν.\nἔτους α, Γορπιαίου κη, Τῦβι ιβ.\nἔτους α, Γορπιαίου κη, Τῦβι ιβ.\nΠτολεμαῖος πρὸς ωρον ἰσιο\nνόμον καὶ τοὺς … περὶ\nἱερείων.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Πτολεμαῖος, Μακεδὼν τ…… ἀδικοῦμαι",
+      "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Πτολεμαῖος, Μακεδὼν τ…… ἀδικοῦμαι",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ὑπὸ Ὥρου ἰσιονόμου καὶ Θοτορταίου καὶ Παθει… καὶ Παλουτ…… κατοικούντων ……ν…… Ἀρσι",
+      "translit": "ὑπὸ Ὥρου ἰσιονόμου καὶ Θοτορταίου καὶ Παθει… καὶ Παλουτ…… κατοικούντων ……ν…… Ἀρσι",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "νοίτου νομοῦ. τηρήσαντές με τῆι γ τοῦ …εμι…",
+      "translit": "νοίτου νομοῦ. τηρήσαντές με τῆι γ τοῦ …εμι…",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ὅρκον ευ…ας……οτει…",
+      "translit": "ὅρκον ευ…ας……οτει…",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "νεμομ…ην συνδιώξαντες α…εχο……",
+      "translit": "νεμομ…ην συνδιώξαντες α…εχο……",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "πικοῖς δι…… ἐνευροκόπησαν ταῦτα …των…",
+      "translit": "πικοῖς δι…… ἐνευροκόπησαν ταῦτα …των…",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "παραπορευομένοις τισὶν εἰς τὰ Ὀξόρυγχα ἔδωκαν …κόψαι τη……μνι…ν…",
+      "translit": "παραπορευομένοις τισὶν εἰς τὰ Ὀξόρυγχα ἔδωκαν …κόψαι τη……μνι…ν…",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ἐν τῶι πεδίωι· ὕστερον δὲ αὐτὴν εὕρομεν ὑπὸ τῶν κυνῶν καὶ τῶν κοράκων διαβεβρωμένην,",
+      "translit": "ἐν τῶι πεδίωι· ὕστερον δὲ αὐτὴν εὕρομεν ὑπὸ τῶν κυνῶν καὶ τῶν κοράκων διαβεβρωμένην,",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ἣν καὶ τοῖς φυλακίταις καὶ ἄλλοις πλέοσιν ἐπεδείξαμεν. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δοκεῖ,",
+      "translit": "ἣν καὶ τοῖς φυλακίταις καὶ ἄλλοις πλέοσιν ἐπεδείξαμεν. δέομαι οὖν σου, βασιλεῦ, εἴ σοι δοκεῖ,",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "προστάξαι Διοφάνει τῶι στρατηγῶι γράψαι Μοσχίωνι τῶι ἐν Ὀξορύγχοις ἐπιστάτηι ἀποστεῖ",
+      "translit": "προστάξαι Διοφάνει τῶι στρατηγῶι γράψαι Μοσχίωνι τῶι ἐν Ὀξορύγχοις ἐπιστάτηι ἀποστεῖ",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "λαι τοὺς ἐγκεκλημένους ὑπό μου πρὸς αὐτόν, ἵνα ἐπισκέψηται περὶ τούτων καί, ἐὰν ἦι",
+      "translit": "λαι τοὺς ἐγκεκλημένους ὑπό μου πρὸς αὐτόν, ἵνα ἐπισκέψηται περὶ τούτων καί, ἐὰν ἦι",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "τὰ διὰ τῆς ἐντεύξεως ἀληθῆ, πραχθῆναι αὐτοὺς παραχρῆμα καὶ ἀποδοῦναί μοι",
+      "translit": "τὰ διὰ τῆς ἐντεύξεως ἀληθῆ, πραχθῆναι αὐτοὺς παραχρῆμα καὶ ἀποδοῦναί μοι",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "τὴν προδεδηλωμένην τιμὴν. τούτου γὰρ γενομένου, βασιλεῦ, ἐπὶ σὲ καταφυγών,",
+      "translit": "τὴν προδεδηλωμένην τιμὴν. τούτου γὰρ γενομένου, βασιλεῦ, ἐπὶ σὲ καταφυγών,",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "τὸν κοινὸν εὐεργέτην καὶ βοηθόν, τεύξομαι τῆς παρὰ σου βοηθείας.",
+      "translit": "τὸν κοινὸν εὐεργέτην καὶ βοηθόν, τεύξομαι τῆς παρὰ σου βοηθείας.",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "εὐτύχει.",
+      "translit": "εὐτύχει.",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "Μοσχίωνι. μάλιστα διάλυσον αὐτούς· εἰ δὲ μή, ἀπόστειλον ὅπως ἐπὶ τοῦ κοινοδικίου διακριθῶσιν.",
+      "translit": "Μοσχίωνι. μάλιστα διάλυσον αὐτούς· εἰ δὲ μή, ἀπόστειλον ὅπως ἐπὶ τοῦ κοινοδικίου διακριθῶσιν.",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "ἔτους α, Γορπιαίου κη, Τῦβι ιβ.",
+      "translit": "ἔτους α, Γορπιαίου κη, Τῦβι ιβ.",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "ἔτους α, Γορπιαίου κη, Τῦβι ιβ.",
+      "translit": "ἔτους α, Γορπιαίου κη, Τῦβι ιβ.",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "Πτολεμαῖος πρὸς ωρον ἰσιο",
+      "translit": "Πτολεμαῖος πρὸς ωρον ἰσιο",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "νόμον καὶ τοὺς … περὶ",
+      "translit": "νόμον καὶ τοὺς … περὶ",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "ἱερείων.",
+      "translit": "ἱερείων.",
+      "align": 6
+    }
+  ],
+  "content_lines": 21,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Ptolemy, king, greeting. I, Ptolemy, a Macedonian, am being wronged by Horos, son of Isionomus, and Thotor, and Pathis, and Palous, who live in the Arsinoite nome. They kept me under surveillance for three days, and when I swore an oath, they pursued me with their guards and cut me in two, and then, as I was passing along, they gave me to the executioners at Oxyrhynchus to be cut up in the plain. Afterwards we found her torn to pieces by dogs and ravens, and we showed her to the guards and to many others. I therefore beg you, O king, if you think fit, to order Diophanes, the strategus, to write to Moschion, the epistates at Oxyrhynchus, to send me to you.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 2,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Moschion. Resolve the matter as far as possible; if not, send them to the common tribunal. Date.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "To Ptolemy, king, greeting.",
+      "lines": [
+        1
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "I, Ptolemy, a Macedonian, am being wronged by Horos, son of Isionomus, and Thotor, and Pathis, and Palous, who live in the Arsinoite nome.",
+      "lines": [
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "They kept me under surveillance for three days, and when I swore an oath, they pursued me with their guards and cut me in two, and then, as I was passing along, they gave me to the executioners at Oxyrhynchus to be cut up in the plain.",
+      "lines": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "Afterwards we found her torn to pieces by dogs and ravens, and we showed her to the guards and to many others.",
+      "lines": [
+        8
+      ],
+      "cue": 0
+    },
+    {
+      "align": 4,
+      "text": "I therefore beg you, O king, if you think fit, to order Diophanes, the strategus, to write to Moschion, the epistates at Oxyrhynchus, to send me to you.",
+      "lines": [
+        9,
+        10
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "To Moschion. Resolve the matter as far as possible; if not, send them to the common tribunal.",
+      "lines": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "cue": 2
+    },
+    {
+      "align": 6,
+      "text": "Date.",
+      "lines": [
+        20,
+        21
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 2,
+    "chunk_count": 2,
+    "groups": 7,
+    "cue_groups": 4,
+    "mean_greek_lines_per_group": 3.0,
+    "lines_aligned": 21,
+    "line_count": 21
+  },
+  "english": "To Ptolemy, king, greeting. I, Ptolemy, a Macedonian, am being wronged by Horos, son of Isionomus, and Thotor, and Pathis, and Palous, who live in the Arsinoite nome. They kept me under surveillance for three days, and when I swore an oath, they pursued me with their guards and cut me in two, and then, as I was passing along, they gave me to the executioners at Oxyrhynchus to be cut up in the plain. Afterwards we found her torn to pieces by dogs and ravens, and we showed her to the guards and to many others. I therefore beg you, O king, if you think fit, to order Diophanes, the strategus, to write to Moschion, the epistates at Oxyrhynchus, to send me to you. To Moschion. Resolve the matter as far as possible; if not, send them to the common tribunal. Date.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 2,
+  "chunk_count": 2,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

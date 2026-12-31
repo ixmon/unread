@@ -74,6 +74,25 @@ async function loadCatalog() {
   const res = await fetch(`${DATA_BASE}/catalog.json`);
   if (!res.ok) throw new Error("catalog.json missing — run scripts/build_catalog.py");
   state.catalog = await res.json();
+  state.cuneiformCatalogCount = state.catalog.count || (state.catalog.items || []).length;
+  try {
+    state.greekSlice = window.UnreadGreekCorpus ? await UnreadGreekCorpus.loadSlice(DATA_BASE) : null;
+  } catch (e) {
+    console.warn("greek slice:", e);
+    state.greekSlice = null;
+  }
+  if (state.greekSlice) {
+    const seen = new Set((state.catalog.items || []).map((i) => i.id));
+    for (const it of state.greekSlice.catalog.items || []) {
+      if (!seen.has(it.id)) state.catalog.items.push(it);
+    }
+    for (const m of state.greekSlice.manifest || []) {
+      if (m.id && !(state._packagedIds || []).includes(m.id)) {
+        state._packagedIds = state._packagedIds || [];
+        state._packagedIds.push(m.id);
+      }
+    }
+  }
   try {
     await FontMap.load("fonts/fonts.json");
   } catch (e) {
@@ -86,7 +105,7 @@ async function loadCatalog() {
   const mathN = state.catalog.math?.count || state.catalog.items.filter((i) => i.math_hunt).length;
   // Featured-set sizes for the Stats page (corpus figures there come from corpus_stats.json)
   state.featuredCounts = { epic: epicN, remedies: herbN, omens: omenN, math: mathN };
-  const items = state.catalog.items || [];
+  const items = (state.catalog.items || []).filter((i) => !isGreekishItem(i));
   state.translationListCounts = {
     unread: items.filter((i) => i.translation_status === "no_open_english").length,
     noEnglish: items.filter((i) => !i.open_english).length,
@@ -155,6 +174,7 @@ async function loadCatalog() {
     if (kind) state.mathKind = kind;
   }
   applyFilters();
+  expandMapToCorpus(state.catalog.items);
 }
 
 function renderKindChips() {
@@ -197,6 +217,15 @@ function renderKindChips() {
 }
 
 async function loadText(id) {
+  if (window.UnreadGreekCorpus && (state.greekSlice || /^tm:/i.test(id))) {
+    try {
+      if (!state.greekSlice) state.greekSlice = await UnreadGreekCorpus.loadSlice(DATA_BASE);
+      const greek = await UnreadGreekCorpus.loadText(state.greekSlice, id);
+      if (greek) return greek;
+    } catch (e) {
+      console.warn("greek text:", e);
+    }
+  }
   // 1) packaged sample (data/texts/<id>.json, only ~50 of them)
   if (!state._packagedIds?.length || state._packagedIds.includes(id)) {
     try {
@@ -793,7 +822,7 @@ function renderLinesGrid(body, text, keys, wantAtf) {
     const sc = surfStart.has(i) ? " lg-surf-start" : "";
     const mark = atfNotesMarker(r._notes);
     html.push(`<div class="lg-cell lg-ln${sc}" data-i="${i}" style="grid-row:${g};grid-column:1">${mark}${tag}<span class="ln-n">${escapeHtml(r.n)}</span></div>`);
-    if (atfOn) html.push(`<div class="lg-cell lg-atf${sc}" data-i="${i}" style="grid-row:${g};grid-column:${atfCol}">${escapeHtml(r.atf)}</div>`);
+    if (atfOn) html.push(`<div class="lg-cell lg-atf${sc}${isGreekText(text) ? " greek-text leiden-line" : ""}" data-i="${i}" style="grid-row:${g};grid-column:${atfCol}">${sourceLineHtml(text, r.atf)}</div>`);
     g++;
   });
   const itemHtml = (it, showLabel) =>
@@ -978,6 +1007,14 @@ function populateFilterOptions() {
   ensurePeriodCustomOption();
   fillSelect("#filter-language", langs);
   fillSelect("#filter-site", sites.slice(0, 60));
+  const traditions = uniqueSorted(items.map((i) => i.tradition).filter(Boolean));
+  const recordTypes = uniqueSorted(items.map((i) => i.record_type).filter(Boolean));
+  const tradRow = $("#filter-tradition-row");
+  const typeRow = $("#filter-record-type-row");
+  if (tradRow) tradRow.hidden = !traditions.length;
+  if (typeRow) typeRow.hidden = !recordTypes.length;
+  if (traditions.length) fillSelect("#filter-tradition", traditions);
+  if (recordTypes.length) fillSelect("#filter-record-type", recordTypes);
   // Hub may have booted from URL before <option>s existed — re-apply now.
   try { window.UnreadHub?.writeToDom?.(window.UnreadHub.get()); } catch (_) {}
 }
@@ -999,6 +1036,8 @@ function applyFilters() {
   const genre = $("#filter-genre").value;
   const period = $("#filter-period").value;
   const language = $("#filter-language").value;
+  const tradition = $("#filter-tradition")?.value || "";
+  const recordType = $("#filter-record-type")?.value || "";
   const site = $("#filter-site").value;
   const minLines = Number($("#filter-min-lines").value) || 0;
   const hideOpenEnglish = $("#filter-hide-known").checked;
@@ -1052,8 +1091,10 @@ function applyFilters() {
       if (r[1] < state.timelineFrom || r[0] > state.timelineTo) return false;
     }
     if (language && item.language !== language) return false;
+    if (tradition && item.tradition !== tradition) return false;
+    if (recordType && (item.record_type || "artifact") !== recordType) return false;
     if (site && item.site !== site && item.provenience !== site) return false;
-    if (item.content_lines < lineFloor) return false;
+    if (!isGreekishItem(item) && item.content_lines < lineFloor) return false;
     // Hide works that already have open digital English (RINAP/ETCSL/CDLI…)
     // In epic hunt, still hide open_project ETCSLish when this is checked
     if (hideOpenEnglish && item.open_english) return false;
@@ -1066,7 +1107,7 @@ function applyFilters() {
     if (onlyPackaged && !packaged.has(item.id)) return false;
     if (q) {
       const markers = item.epic_markers ? Object.keys(item.epic_markers).join(" ") : "";
-      const hay = `${item.id} ${item.designation} ${item.genre} ${item.subgenre} ${item.language} ${item.period} ${item.provenience} ${item.site || ""} ${markers} ${item.omen_blurb || ""} ${item.math_blurb || ""} ${item.omen_kind || ""} ${item.math_kind || ""}`.toLowerCase();
+      const hay = `${item.id} ${item.designation} ${item.genre} ${item.subgenre} ${item.language} ${item.period} ${item.provenience} ${item.site || ""} ${markers} ${item.omen_blurb || ""} ${item.math_blurb || ""} ${item.omen_kind || ""} ${item.math_kind || ""} ${item.search || ""} ${item.tm_id || ""}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -1129,6 +1170,22 @@ function applyFilters() {
   }
   const mode = modes.length ? ` · ${modes.join(" + ")}` : "";
   const rc = $("#results-count"); if (rc) rc.textContent = `${state.filtered.length} works${mode}`;
+  renderUnpinnedGreekBrowse();
+}
+
+function renderUnpinnedGreekBrowse() {
+  const el = $("#preview-panel");
+  if (!el || state.view !== "map" || state.selectedId) return;
+  const greek = (state.filtered || []).filter((it) => isGreekishItem(it) && !hasKnownFindspot(it));
+  const tradition = $("#filter-tradition")?.value || "";
+  const recordType = $("#filter-record-type")?.value || "";
+  const language = $("#filter-language")?.value || "";
+  if (!greek.length || !(tradition || recordType || language === "Greek")) return;
+  const rows = greek.slice(0, 40).map((it) =>
+    `<article class="list-hit" data-open="${escapeAttr(it.id)}"><div><a class="id" href="map.html?id=${encodeURIComponent(it.id)}" data-open="${escapeAttr(it.id)}">${escapeHtml(it.id)}</a> <span class="title">${escapeHtml(it.designation || it.id)}</span></div><div class="meta">${escapeHtml([it.language, it.genre].filter(Boolean).join(" · "))}</div></article>`
+  ).join("");
+  el.classList.remove("is-closed");
+  el.innerHTML = `<div class="greek-browse-list"><p>${greek.length} Greek papyrus record(s) have no map pin. Open one to read the source and the machine draft.</p>${rows}</div>`;
 }
 
 function statusChip(item) {
@@ -1575,9 +1632,9 @@ function renderReader() {
     pending.classList.toggle("failed", !!p.failed);
     $("#reader-pending-title span:last-child").textContent = p.failed
       ? `Couldn't load ${p.id}`
-      : `Loading tablet ${p.id}…`;
+      : `${/^tm:/i.test(p.id) ? "Loading papyrus" : "Loading tablet"} ${p.id}…`;
     $("#reader-pending-msg").textContent = p.failed
-      ? "The tablet may not exist, or the server didn't respond. Check the ID, or try again."
+      ? `${/^tm:/i.test(p.id) ? "The papyrus" : "The tablet"} may not exist, or the server didn't respond. Check the ID, or try again.`
       : "";
     $("#reader-pending-actions").hidden = !p.failed;
     return;
@@ -1598,6 +1655,14 @@ function renderReader() {
     for (const k of Object.keys(catItem)) {
       if (text[k] == null || text[k] === "") text[k] = catItem[k];
     }
+  }
+  if (recordDisplayBlocked(text)) {
+    empty.style.display = "none";
+    shell.style.display = "flex";
+    $("#reader-meta").innerHTML = window.UnreadGreekReader ? UnreadGreekReader.licenseBadge(text.rights || text.lines_rights || text.metadata_rights) : "";
+    const linesBody = $("#lines-body") || $("#atf-body");
+    if (linesBody) linesBody.innerHTML = `<p class="greek-unconfigured">This record is not licensed for display on this site.</p>`;
+    return;
   }
   $("#reader-meta").innerHTML = [
     escapeHtml(text.id),
@@ -1632,9 +1697,13 @@ function renderReader() {
       .join(" ");
   }
 
-  // Panel visibility
+  const greekOpen = isGreekText(text);
+
+  // Panel visibility. Greek records show one source column; the ATF column would repeat it.
   const panels = state.readerPanels;
-  const n = [panels.english, panels.atf, panels.cuneiform, panels.meta].filter(Boolean).length;
+  const showAtf = !greekOpen && panels.atf;
+  const showSource = greekOpen ? (panels.cuneiform || panels.atf) : panels.cuneiform;
+  const n = [panels.english, showAtf, showSource, panels.meta].filter(Boolean).length;
   const body = $("#reader-body");
   body.classList.remove("cols-2", "cols-3", "cols-4");
   if (n === 2) body.classList.add("cols-2");
@@ -1645,7 +1714,7 @@ function renderReader() {
   const aligned = isAlignedText(text) && (panels.english || panels.atf);
   $("#col-lines").style.display = aligned ? "flex" : "none";
   $("#col-english").style.display = !aligned && panels.english ? "flex" : "none";
-  $("#col-atf").style.display = !aligned && panels.atf ? "flex" : "none";
+  $("#col-atf").style.display = !aligned && showAtf ? "flex" : "none";
   body.classList.toggle("custom-cols", aligned);
   if (aligned) {
     const k = panels.english ? visibleTrCols(text).length : 0;
@@ -1655,14 +1724,16 @@ function renderReader() {
     if (panels.meta) w.push("minmax(0,0.9fr)");
     body.style.setProperty("--reader-cols", w.join(" "));
   }
-  $("#col-cuneiform").style.display = panels.cuneiform ? "flex" : "none";
+  $("#col-cuneiform").style.display = showSource ? "flex" : "none";
   $("#col-meta").style.display = panels.meta ? "flex" : "none";
 
   renderEnglishCol(text); // aligned API tablets: renders the lines column instead
   renderTrSlides(text);
   renderReaderChips(text);
+  syncReaderChrome(text);
   if (!aligned) renderAtfCol(text);
   renderCuneiformCol(text);
+  if (greekOpen) alignGreekParallel();
   if (panels.meta) {
     renderMetaCol(text);
     maybeFetchCdliMeta(text);
@@ -1748,13 +1819,24 @@ function renderMetaCol(text) {
 
       <h3>Identity</h3>
       <dl class="meta-dl">
-        ${metaRow("CDLI ID", text.id)}
+        ${metaRow(/^P\d+$/i.test(text.id) ? "CDLI ID" : "Identifier", (() => {
+          const parsed = window.UnreadGreekReader ? UnreadGreekReader.parseIdentifier(text.id) : null;
+          const scheme = parsed && parsed.scheme !== "unknown" && parsed.scheme !== "cdli" ? ` · ${parsed.scheme}` : "";
+          return `${text.id}${scheme}`;
+        })())}
         ${metaRow("Designation", text.designation)}
-        ${metaRow(
+        ${isGreekText(text)
+          ? metaRow("papyri.info", text.papyri_url ? `<a href="${escapeAttr(text.papyri_url)}" target="_blank" rel="noopener">${escapeHtml(text.papyri_url)}</a>` : null, { html: true })
+            + metaRow("TM", text.tm_url ? `<a href="${escapeAttr(text.tm_url)}" target="_blank" rel="noopener">${escapeHtml(text.tm_url)}</a>` : null, { html: true })
+            + metaRow("Attribution", text.attribution)
+          : metaRow(
           "CDLI page",
           cdliUrl ? `<a href="${escapeAttr(cdliUrl)}" target="_blank" rel="noopener">${escapeHtml(cdliUrl)}</a>` : null,
           { html: true }
         )}
+        ${text.rights || text.lines_rights || text.metadata_rights
+          ? metaRow("Licence", window.UnreadGreekReader ? UnreadGreekReader.licenseBadge(text.rights || text.lines_rights || text.metadata_rights) : (text.rights || text.lines_rights || text.metadata_rights).license, { html: !!window.UnreadGreekReader })
+          : ""}
         ${metaRow("Museum no.", text.museum_no)}
         ${metaRow("Collection", text.collection)}
       </dl>
@@ -1777,9 +1859,20 @@ function renderMetaCol(text) {
         ${metaRow("Publication history", text.publication_history)}
         ${metaRow("Publication date", text.publication_date)}
         ${metaRow("Author (edition)", text.author)}
-        ${metaRow("ATF source", text.atf_source)}
-        ${metaRow("Translation source (CDLI)", text.translation_source)}
+        ${isGreekText(text) ? "" : metaRow("ATF source", text.atf_source)}
+        ${isGreekText(text) ? "" : metaRow("Translation source (CDLI)", text.translation_source)}
       </dl>
+
+      ${isGreekText(text) ? `<h3>Credits</h3>
+      <dl class="meta-dl">
+        ${metaRow("Attribution", text.attribution)}
+        ${metaRow("Licence", text.licence === "CC-BY-3.0" ? "CC BY 3.0" : text.licence)}
+        ${metaRow("papyri.info", text.papyri_url ? `<a href="${escapeAttr(text.papyri_url)}" target="_blank" rel="noopener">${escapeHtml(text.papyri_url)}</a>` : null, { html: true })}
+        ${metaRow("TM", text.tm_url ? `<a href="${escapeAttr(text.tm_url)}" target="_blank" rel="noopener">TM ${escapeHtml(text.tm_id || "")}</a>` : null, { html: true })}
+        ${metaRow("Machine draft", text.machine_label || (text.translation_meta && text.translation_meta.label))}
+        ${metaRow("Model", text.translation_meta && text.translation_meta.model)}
+        ${metaRow("Use", text.eval_excluded || text.not_for_training ? "Eval-excluded; not for training" : null)}
+      </dl>` : ""}
 
       <h3>This reader</h3>
       <dl class="meta-dl">
@@ -1787,8 +1880,8 @@ function renderMetaCol(text) {
         ${metaRow("Open English?", text.open_english ? "Yes (known digital project)" : "No open English found")}
         ${metaRow("Print edition likely?", text.print_edition_likely ? "Yes" : "No / unknown")}
         ${metaRow("Font face", fontDescription())}
-        ${metaRow("ATF content lines", text.content_lines)}
-        ${metaRow("ATF chars (approx.)", text.chars)}
+        ${metaRow(isGreekText(text) ? "Greek lines" : "ATF content lines", text.content_lines)}
+        ${metaRow(isGreekText(text) ? "Greek chars (approx.)" : "ATF chars (approx.)", text.chars)}
         ${metaRow(
           "English lines",
           Array.isArray(text.english) ? `${text.english.length}${text.content_lines ? ` / ${text.content_lines}` : ""}` : text.english ? "prose" : "none"
@@ -1943,6 +2036,13 @@ function renderEnglishCol(text) {
       mach.note = text._englishProvenance;
     }
     renderLinesCol(text);
+    return;
+  }
+
+  if (isGreekText(text) && window.UnreadGreekCorpus && (text.english_segments || text.english || text.machine_chunks)) {
+    body.innerHTML = UnreadGreekCorpus.englishHtml(text, escapeHtml) || `<div class="english-prose"><p class="en-text"></p></div>`;
+    bindLineHover(body);
+    alignGreekParallel();
     return;
   }
 
@@ -2143,15 +2243,18 @@ function renderAtfCol(text) {
     const mark = atfNotesMarker(line._notes);
     html += `<div class="line-row${sc}" data-i="${i}" data-atf="${escapeAttr(line.atf)}">
         <span class="ln">${mark}${tag}<span class="ln-n">${escapeHtml(line.n)}</span></span>
-        <span class="atf">${escapeHtml(line.atf)}</span>
+        <span class="atf${isGreekText(text) ? " greek-text leiden-line" : ""}">${sourceLineHtml(text, line.atf)}</span>
       </div>`;
     i += 1;
   }
-  body.innerHTML = `<div class="atf-lines">${html}</div>`;
+  body.innerHTML = `<div class="atf-lines${isGreekText(text) ? " greek-text" : ""}">${html}</div>`;
   bindLineHover(body);
 }
 
 function fontDescription() {
+  if (isGreekText(state.currentText)) {
+    return "Noto Serif (polytonic Greek subset), by The Noto Project Authors";
+  }
   const f = FontMap.info(state.font);
   if (!f) return state.font || null;
   const auto = FontMap.info(state.fontAuto);
@@ -2168,9 +2271,53 @@ function fontAbbr(name) {
   const w = String(name || "").replace(/[()]/g, " ").split(/[\s_-]+/).filter(Boolean);
   return w.length > 1 ? w.map((x) => x[0]).join("").toUpperCase().slice(0, 4) : String(name || "").slice(0, 4);
 }
+function syncReaderChrome(text) {
+  const greek = isGreekText(text);
+  const content = (text.lines || []).filter((l) => l.type === "line");
+  const atfChip = document.querySelector('.pchip[data-panel="atf"]');
+  const cuChip = document.querySelector('.pchip[data-panel="cuneiform"]');
+  if (atfChip) {
+    atfChip.hidden = greek;
+    const name = atfChip.querySelector(".pchip-name");
+    const sub = atfChip.querySelector(".pchip-sub");
+    if (name) name.textContent = "ATF";
+    if (sub && !greek) sub.textContent = content.length ? "transliteration" : text.atf ? "withheld" : "none";
+  }
+  if (cuChip) {
+    const name = cuChip.querySelector(".pchip-name");
+    const sub = cuChip.querySelector(".pchip-sub");
+    if (name) name.textContent = greek ? "Greek" : "Cuneiform";
+    if (sub) sub.textContent = greek ? (content.length ? "text" : "none") : content.length ? "Unicode" : "none";
+  }
+  const atfHead = $("#col-atf .col-head");
+  if (atfHead && atfHead.children[0]) atfHead.children[0].textContent = "ATF";
+  if (atfHead && atfHead.children[1]) atfHead.children[1].textContent = "transliteration";
+  const cuHead = $("#col-cuneiform .cu-head > span");
+  if (cuHead) cuHead.textContent = greek ? "Greek" : "Cuneiform";
+  const fontCog = $("#btn-font-cog");
+  if (fontCog) {
+    fontCog.hidden = false;
+    fontCog.setAttribute("aria-label", greek ? "Choose Greek font" : "Choose cuneiform font");
+    fontCog.title = greek ? "Greek font" : "Cuneiform font";
+  }
+  const fontName = $("#cu-font-name");
+  if (fontName) fontName.hidden = false;
+  if (!document.body.dataset.readerTitle) document.body.dataset.readerTitle = document.title;
+  document.title = greek
+    ? `${text.designation || text.id} · Greek papyrus · Unread Atlas`
+    : document.body.dataset.readerTitle;
+  updateFontLabel();
+}
+
 function updateFontLabel() {
   const host = $("#cu-font-name");
   if (!host) return;
+  if (isGreekText(state.currentText)) {
+    host.querySelector(".cu-font-full").textContent = "Noto Serif";
+    host.querySelector(".cu-font-abbr").textContent = "NS";
+    host.title = "Font: Noto Serif, polytonic Greek";
+    return;
+  }
   const ov = FontMap.override();
   const f = FontMap.info(state.font) || {};
   const fam = f.family || state.font || "";
@@ -2180,6 +2327,10 @@ function updateFontLabel() {
   host.title = ov ? `Font: ${fam}${f.label ? ` (${f.label})` : ""}` : `Font: automatic by period — ${fam}`;
 }
 function applyFontChoice(id) {
+  if (isGreekText(state.currentText)) {
+    updateFontLabel();
+    return;
+  }
   FontMap.setOverride(id); // session only, as before
   state.font = id || state.fontAuto || "NotoSansCuneiform";
   updateFontLabel();
@@ -2197,6 +2348,23 @@ function closeFontModal() {
 }
 function openFontModal() {
   closeFontModal();
+  if (isGreekText(state.currentText)) {
+    const m = document.createElement("div");
+    m.id = "font-modal";
+    m.className = "font-modal-backdrop";
+    m.innerHTML = `<div class="font-modal" role="dialog" aria-modal="true" aria-labelledby="font-modal-h">
+      <div class="font-modal-head"><h3 id="font-modal-h">Greek font</h3><button type="button" class="font-modal-x" aria-label="Close">✕</button></div>
+      <div class="font-modal-body" role="radiogroup" aria-labelledby="font-modal-h">
+        <label class="font-opt"><input type="radio" name="ua-font" value="noto-serif" checked><span class="font-opt-name">Noto Serif</span><span class="font-opt-sub">polytonic Greek subset · The Noto Project Authors</span></label>
+      </div>
+      <p class="font-modal-note">Greek text is drawn in Noto Serif. <a href="credits.html#fonts">Font credits</a></p>
+    </div>`;
+    document.body.appendChild(m);
+    m.addEventListener("click", (e) => { if (e.target === m) closeFontModal(); });
+    m.querySelector(".font-modal-x").addEventListener("click", closeFontModal);
+    m.querySelector("input")?.focus();
+    return;
+  }
   const cur = FontMap.override();
   const auto = FontMap.info(state.fontAuto) || {};
   const opt = (id, name, sub) =>
@@ -2223,6 +2391,20 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape" && $("#font
 async function renderCuneiformCol(text) {
   const body = $("#cuneiform-body");
   const lines = (text.lines || []).filter((l) => l.type === "line");
+  if (isGreekText(text)) {
+    const groups = [];
+    lines.forEach((l, i) => {
+      const g = l.align == null ? "" : String(l.align);
+      const row = `<div class="line-row" data-i="${i}" data-g="${escapeAttr(g)}"><span class="ln">${escapeHtml(l.n)}</span><span class="cunei">${sourceLineHtml(text, l.atf || l.translit || "")}</span></div>`;
+      const last = groups[groups.length - 1];
+      if (last && last.g === g) last.rows.push(row);
+      else groups.push({ g, rows: [row] });
+    });
+    body.innerHTML = `<div class="cuneiform-lines greek-text greek-parallel">${groups.map((grp) => `<div class="greek-gr-group" data-g="${escapeAttr(grp.g)}">${grp.rows.join("")}</div>`).join("")}</div>`;
+    bindLineHover(body);
+    alignGreekParallel();
+    return;
+  }
   FontMap.ensure(state.font);
   const fontStyle = `font-family:${FontMap.stack(state.font)}`;
 
@@ -2271,9 +2453,18 @@ async function renderCuneiformCol(text) {
 }
 
 function bindLineHover(container) {
-  container.querySelectorAll(".line-row[data-i], .line-en[data-i], .lg-cell[data-i], .lg-cell[data-s]").forEach((el) => {
-    el.addEventListener("mouseenter", () => (el.dataset.s != null ? highlightLine(+el.dataset.s, +el.dataset.e) : highlightLine(el.dataset.i)));
-    el.addEventListener("mouseleave", () => highlightLine(null));
+  container.querySelectorAll(".line-row[data-i], .line-en[data-i], .lg-cell[data-i], .lg-cell[data-s], .greek-en-seg[data-g]").forEach((el) => {
+    el.addEventListener("mouseenter", () => {
+      if (el.dataset.g != null && el.dataset.g !== "") highlightGroup(el.dataset.g);
+      else if (el.dataset.s != null) highlightLine(+el.dataset.s, +el.dataset.e);
+      else highlightLine(el.dataset.i);
+    });
+    el.addEventListener("mouseleave", () => {
+      if (!window.matchMedia("(hover: none)").matches) highlightLine(null);
+    });
+    el.addEventListener("click", () => {
+      if (el.dataset.g != null && el.dataset.g !== "") highlightGroup(el.dataset.g);
+    });
   });
   // ATF note markers: tap toggles the CSS tip (hover/focus already covered)
   container.querySelectorAll(".atf-note-mark").forEach((btn) => {
@@ -2292,8 +2483,54 @@ function bindLineHover(container) {
  * Highlight row i (or rows i..e) in every column. Passage cells (ORACC paragraphs spanning rows s..e) light up
  * whenever any row they cover is hovered, and hovering a passage lights every row it covers.
  */
+let greekScrollLock = false;
+function alignGreekParallel() {
+  const text = state.currentText;
+  const en = $("#english-body");
+  const gr = $("#cuneiform-body");
+  if (!text || !isGreekText(text) || !en || !gr) return;
+  const enSegs = [...en.querySelectorAll(".greek-en-seg")];
+  const grGroups = [...gr.querySelectorAll(".greek-gr-group")];
+  enSegs.forEach((el) => { el.style.minHeight = ""; });
+  grGroups.forEach((el) => { el.style.minHeight = ""; });
+  const paired = !NARROW_Q.matches
+    && $("#col-english")?.style.display !== "none"
+    && $("#col-cuneiform")?.style.display !== "none"
+    && enSegs.length
+    && grGroups.length;
+  if (paired) {
+    const byAlign = new Map(grGroups.map((el) => [el.dataset.g, el]));
+    enSegs.forEach((seg) => {
+      const group = byAlign.get(seg.dataset.g);
+      if (!group) return;
+      const h = Math.max(seg.getBoundingClientRect().height, group.getBoundingClientRect().height);
+      seg.style.minHeight = `${Math.ceil(h)}px`;
+      group.style.minHeight = `${Math.ceil(h)}px`;
+    });
+  }
+  if (!en.dataset.greekScroll) {
+    en.dataset.greekScroll = "1";
+    gr.dataset.greekScroll = "1";
+    const sync = (from, to) => {
+      if (greekScrollLock || NARROW_Q.matches || !isGreekText(state.currentText)) return;
+      greekScrollLock = true;
+      to.scrollTop = from.scrollTop;
+      greekScrollLock = false;
+    };
+    en.addEventListener("scroll", () => sync(en, gr));
+    gr.addEventListener("scroll", () => sync(gr, en));
+  }
+}
+if (document.fonts?.ready) document.fonts.ready.then(() => alignGreekParallel());
+window.addEventListener("resize", () => alignGreekParallel());
+
+function highlightGroup(g) {
+  $$(".line-row.hl, .line-en.hl, .lg-cell.hl, .greek-en-seg.hl").forEach((el) => el.classList.remove("hl"));
+  if (g == null || g === "") return;
+  $$(`[data-g="${CSS.escape(String(g))}"]`).forEach((el) => el.classList.add("hl"));
+}
 function highlightLine(i, e) {
-  $$(".line-row.hl, .line-en.hl, .lg-cell.hl").forEach((el) => el.classList.remove("hl"));
+  $$(".line-row.hl, .line-en.hl, .lg-cell.hl, .greek-en-seg.hl").forEach((el) => el.classList.remove("hl"));
   if (i == null) return;
   const s = +i, end = e == null ? s : +e;
   for (let k = s; k <= end; k++) $$(`[data-i="${k}"]`).forEach((el) => el.classList.add("hl"));
@@ -2396,11 +2633,59 @@ function initMap() {
   });
   new Credits().addTo(state.map);
 
-  // Fit Mesopotamia + Anatolia
+  // Fit Mesopotamia + Anatolia. expandMapToCorpus() widens this when later records
+  // carry find-spots in Greece, Sicily, Egypt or Asia Minor.
   state.map.fitBounds([
     [28, 34],
     [42, 52],
   ]);
+}
+
+const MAP_DEFAULT_BOUNDS = [[28, 34], [42, 52]];
+function isGreekishItem(it) {
+  if (!it) return false;
+  if (it.tradition === "greece" || it.tradition === "greek") return true;
+  const lang = String(it.language || "").toLowerCase();
+  return lang === "grc" || lang === "el" || lang.includes("greek");
+}
+function expandMapToCorpus(items) {
+  if (!state.map) return;
+  // Current cuneiform find-spots already include a few points outside the default frame.
+  // Keep today's Mesopotamia + Anatolia view unless Greek (or other staged-tradition) coords exist.
+  const greekPts = [];
+  for (const it of items || []) {
+    if (!isGreekishItem(it)) continue;
+    const lat = Number(it.lat), lon = Number(it.lon);
+    if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+    greekPts.push([lat, lon]);
+  }
+  if (!greekPts.length) {
+    state.map.fitBounds(MAP_DEFAULT_BOUNDS);
+    return;
+  }
+  let minLat = 28, maxLat = 42, minLon = 34, maxLon = 52;
+  for (const [lat, lon] of greekPts) {
+    if (lat < minLat) minLat = lat;
+    if (lat > maxLat) maxLat = lat;
+    if (lon < minLon) minLon = lon;
+    if (lon > maxLon) maxLon = lon;
+  }
+  state.map.fitBounds([[minLat, minLon], [maxLat, maxLon]], { padding: [24, 24], maxZoom: 6 });
+}
+function isGreekText(text) {
+  if (!text) return false;
+  if (isGreekishItem(text)) return true;
+  const sample = (text.lines || []).slice(0, 8).map((l) => l.atf || l.translit || l.text || "").join(" ");
+  return !!(window.UnreadQueryDetect && UnreadQueryDetect.detectScript(sample) === "greek");
+}
+function sourceLineHtml(text, raw) {
+  if (isGreekText(text) && window.UnreadGreekReader) return UnreadGreekReader.renderLeiden(raw || "");
+  return escapeHtml(raw);
+}
+function recordDisplayBlocked(text) {
+  const rights = text && (text.rights || text.lines_rights || text.metadata_rights);
+  if (!rights || !window.UnreadGreekReader) return false;
+  return UnreadGreekReader.evalOnly(rights) || !UnreadGreekReader.canDisplay(rights);
 }
 
 // Find-spots we should not pin: placeholder coordinates from upstream metadata, or no usable
@@ -3245,11 +3530,13 @@ async function UnreadHubListSearch(s) {
   const period = (s?.period || "").trim();
   const site = (s?.site || "").trim();
   const language = (s?.language || "").trim();
+  const tradition = (s?.tradition || "").trim();
+  const recordType = (s?.recordType || "").trim();
   const yearFrom = s?.yearFrom != null && Number.isFinite(Number(s.yearFrom)) ? Number(s.yearFrom) : null;
   const yearTo = s?.yearTo != null && Number.isFinite(Number(s.yearTo)) ? Number(s.yearTo) : null;
   const page = Math.max(1, parseInt(s?.page, 10) || 1);
   const limit = 20;
-  const hasFilter = !!(genre || period || site || language || (yearFrom != null && yearTo != null));
+  const hasFilter = !!(genre || period || site || language || tradition || recordType || (yearFrom != null && yearTo != null));
   if (!q && !hasFilter) {
     if (_listSearchAbort) { try { _listSearchAbort.abort(); } catch (_) {} _listSearchAbort = null; }
     if (results) results.innerHTML = "";
@@ -3273,13 +3560,30 @@ async function UnreadHubListSearch(s) {
     if (period && period !== "__custom__") params.set("period", period);
     if (site) params.set("site", site);
     if (language) params.set("lang", language);
-    const r = await fetch("/api/search?" + params.toString(), {
-      headers: { Accept: "application/json" },
-      signal: ctl?.signal,
-    });
-    if (!r.ok) throw new Error("HTTP " + r.status);
-    const data = await r.json();
+    if (!state.greekSlice && window.UnreadGreekCorpus) {
+      try { state.greekSlice = await UnreadGreekCorpus.loadSlice(DATA_BASE); } catch (_) { state.greekSlice = null; }
+    }
+    const greekAll = window.UnreadGreekCorpus
+      ? UnreadGreekCorpus.searchSlice(state.greekSlice, q, { language, genre, tradition, recordType })
+      : [];
+    const greekPages = Math.max(1, Math.ceil(greekAll.length / limit) || 1);
+    const greekHits = greekAll.slice((Math.min(page, greekPages) - 1) * limit, Math.min(page, greekPages) * limit);
+    let data = null;
+    let apiError = null;
+    try {
+      const r = await fetch("/api/search?" + params.toString(), {
+        headers: { Accept: "application/json" },
+        signal: ctl?.signal,
+      });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      data = await r.json();
+    } catch (err) {
+      if (err?.name === "AbortError") throw err;
+      apiError = err;
+    }
     if (seq !== _listSearchSeq) return; // stale
+    if (!data && !greekAll.length) throw apiError || new Error("search unavailable");
+    if (!data) data = { hits: [], total: 0, pages: 1 };
     let hits = data.hits || data.results || [];
     // Optional client filter when Custom year range is active and API has no year params
     if (yearFrom != null && yearTo != null && !(period && period !== "__custom__")) {
@@ -3293,7 +3597,8 @@ async function UnreadHubListSearch(s) {
     }
     const total = data.total ?? hits.length;
     const capped = !!data.total_is_capped;
-    const pages = Math.max(1, data.pages || Math.ceil(total / limit) || 1);
+    const apiPages = Math.max(1, data.pages || Math.ceil(total / limit) || 1);
+    const pages = Math.max(apiPages, greekAll.length ? greekPages : 1);
     const cur = Math.min(page, pages);
     const from = total ? (cur - 1) * limit + 1 : 0;
     const to = total ? Math.min(cur * limit, (cur - 1) * limit + hits.length) : 0;
@@ -3311,20 +3616,40 @@ async function UnreadHubListSearch(s) {
       else if (yearFrom != null && yearTo != null) bits.push(`Years: ${formatYear(yearFrom)}–${formatYear(yearTo)}`);
       if (site) bits.push(`Site: ${site}`);
       if (language) bits.push(`Language: ${language}`);
-      const rangeTxt = total ? `results ${from.toLocaleString()}–${to.toLocaleString()} of ${totalLabel}` : "no results";
+      if (tradition) bits.push(`Tradition: ${tradition}`);
+      if (recordType) bits.push(`Record type: ${recordType}`);
+      const rangeTxt = total
+        ? `results ${from.toLocaleString()}–${to.toLocaleString()} of ${totalLabel}`
+        : greekAll.length
+          ? `${greekAll.length} Greek papyrus result(s)`
+          : "no results";
       crumb.innerHTML = `<span class="crumb-path">${bits.map((b, i) =>
         i === 0 ? `<span class="crumb-root">${escapeHtml(b)}</span>` : ` <span class="crumb-sep" aria-hidden="true">›</span> <span>${escapeHtml(b)}</span>`
       ).join("")}</span>` +
         ` <span class="crumb-sep" aria-hidden="true">—</span> <span class="crumb-range">${escapeHtml(rangeTxt)}</span>`;
     }
     if (results) {
-      results.innerHTML = hits.map((h) => {
+      const greekHtml = greekHits.length
+        ? `<div class="greek-list-hits"><p class="snip-kind">Greek papyri · ${greekAll.length}</p>${greekHits.map((h) => {
+            const snip = h.snippet ? `<div class="snip"><span class="snip-kind">Machine draft</span> ${escapeHtml(h.snippet)}</div>` : "";
+            return `<article class="list-hit" data-open="${escapeAttr(h.id)}"><div><a class="id" href="map.html?id=${encodeURIComponent(h.id)}" data-open="${escapeAttr(h.id)}">${escapeHtml(h.id)}</a> <span class="title">${escapeHtml(h.designation || h.id)}</span></div><div class="meta">${escapeHtml([h.language, h.genre].filter(Boolean).join(" · "))}</div>${snip}</article>`;
+          }).join("")}</div>`
+        : "";
+      const apiHtml = hits.map((h) => {
         const id = h.id || h.tablet_id || "";
         const title = h.title || h.designation || id;
         const meta = [h.period, h.site || h.provenience].filter(Boolean).join(" · ");
         const snip = listSnippetHtml(h, q);
         return `<article class="list-hit"><div><a class="id" href="map.html?id=${encodeURIComponent(id)}" data-open="${escapeAttr(id)}">${escapeHtml(id)}</a> <span class="title">${escapeHtml(title)}</span></div><div class="meta">${escapeHtml(meta)}</div>${snip}</article>`;
-      }).join("") || `<p class="search-empty">No matches.</p>`;
+      }).join("");
+      results.innerHTML = greekHtml + (apiHtml || (greekHtml ? "" : `<p class="search-empty">No matches.</p>`));
+    }
+    if (apiError && status && greekAll.length) {
+      status.textContent = `${greekAll.length} Greek papyrus result(s). Cuneiform search is unavailable here.`;
+    } else if (status && greekAll.length && total) {
+      status.textContent = `${status.textContent} · ${greekAll.length} Greek papyrus result(s)`;
+    } else if (status && greekAll.length && !total) {
+      status.textContent = `${greekAll.length} Greek papyrus result(s)`;
     }
     if (pager) pager.innerHTML = listPagerHtml(cur, pages, capped);
   } catch (err) {
@@ -3501,8 +3826,8 @@ function bindEvents() {
     if (window.UnreadHub?.fromFilters) window.UnreadHub.fromFilters();
     else applyFilters();
   };
-  ["filter-genre", "filter-period", "filter-language", "filter-site"].forEach((id) => {
-    $(`#${id}`).addEventListener("change", hubFilter);
+  ["filter-genre", "filter-period", "filter-language", "filter-site", "filter-tradition", "filter-record-type"].forEach((id) => {
+    $(`#${id}`)?.addEventListener("change", hubFilter);
   });
   $("#filter-min-lines")?.addEventListener("input", () => {
     const v = $("#min-lines-val");
@@ -3765,6 +4090,21 @@ function loadCorpusStats() {
   return _corpusStats;
 }
 
+function statsOptionalBreakdown(cs, f) {
+  const kinds = cs.breakdown || cs.by_record_type || null;
+  const trad = cs.traditions || cs.by_tradition || null;
+  if (!kinds && !trad) return "";
+  const kindLabels = { tablets: "tablets", papyri: "papyri", inscriptions: "inscriptions", literary_works: "literary works", "literary works": "literary works" };
+  const kindRows = kinds
+    ? Object.entries(kinds).map(([k, n]) => `<tr><td class="num">${f(typeof n === "number" ? n : n?.count)}</td><td>${escapeHtml(kindLabels[k] || k)}</td></tr>`).join("")
+    : "";
+  const tradRows = trad
+    ? Object.entries(trad).map(([k, n]) => `<tr><td class="num">${f(typeof n === "number" ? n : n?.count)}</td><td>${escapeHtml(k)}</td></tr>`).join("")
+    : "";
+  return `${kindRows ? `<h3>By record type</h3><table class="stats-table stats-main"><tbody>${kindRows}</tbody></table>` : ""}
+      ${tradRows ? `<h3>By tradition</h3><table class="stats-table stats-main"><tbody>${tradRows}</tbody></table>` : ""}`;
+}
+
 // ─── Stats view (?view=stats): every corpus figure from corpus_stats.json, labelled by what it counts ───
 function renderStats() {
   const body = $("#stats-body");
@@ -3793,7 +4133,8 @@ function renderStats() {
     const fc = state.featuredCounts;
     body.innerHTML = `
       <h3>The catalogue</h3>
-      <p class="stats-note">A <b>tablet</b> is one physical object, counted once even when several projects list it. Percentages are of all ${f(cs.tablets)} catalogued tablets.</p>
+      <p class="stats-note">A <b>tablet</b> is one physical object, counted once even when several projects list it. Percentages are of all ${f(cs.tablets)} catalogued tablets. Greek literary works, papyri and inscriptions are staged separately and are not included in these figures.</p>
+      ${statsOptionalBreakdown(cs, f)}
       <table class="stats-table stats-main"><tbody>
         ${row(cs.tablets, "<b>tablets catalogued</b>", "every tablet with a record in at least one source", false)}
         ${row(cs.with_text, "with a transliteration (ATF text) online")}

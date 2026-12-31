@@ -1,0 +1,154 @@
+{
+  "id": "tm:4719",
+  "file": "tm-4719",
+  "designation": "BGU 6 1422",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4719",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4719",
+    "ddb-hybrid": "bgu;6;1422",
+    "ddb-filename": "bgu.6.1422",
+    "ddb-perseus": "0001;6;1422",
+    "hgv": "4719",
+    "publication": "BGU 6 1422",
+    "idp_file": "DDbDP/4/4719.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1422. TM 4719: https://papyri.info/hgv/4719",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1422. TM 4719: https://papyri.info/hgv/4719",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1422. TM 4719: https://papyri.info/hgv/4719",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1422",
+  "tm_url": "https://papyri.info/hgv/4719",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1422",
+    "tm": "https://papyri.info/hgv/4719",
+    "trismegistos": "https://www.trismegistos.org/text/4719"
+  },
+  "greek": "ἔτους κθ Ἐπεὶφ παρα\nδέχεται τιμὴν ἐλαίων\nφορτικῶν ἄνω τόπου Πατκῶ\nτος τουτου κη ἔτους\nδραχμὰς ἓξ 𐅵 γίνονται ϛ 𐅵.\nἉρνοῦφις.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους κθ Ἐπεὶφ παρα",
+      "translit": "ἔτους κθ Ἐπεὶφ παρα",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "δέχεται τιμὴν ἐλαίων",
+      "translit": "δέχεται τιμὴν ἐλαίων",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "φορτικῶν ἄνω τόπου Πατκῶ",
+      "translit": "φορτικῶν ἄνω τόπου Πατκῶ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "τος τουτου κη ἔτους",
+      "translit": "τος τουτου κη ἔτους",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "δραχμὰς ἓξ 𐅵 γίνονται ϛ 𐅵.",
+      "translit": "δραχμὰς ἓξ 𐅵 γίνονται ϛ 𐅵.",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Ἁρνοῦφις.",
+      "translit": "Ἁρνοῦφις.",
+      "align": 1
+    }
+  ],
+  "content_lines": 6,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 29, Epeiph, receives for the price of oil freight charges for the upper top of the area of Patk[os] for this 28th year six and a half drachmas, that is, 6 1/2 drachmas. Har[nou]phis.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 29, Epeiph, receives for the price of oil freight charges for the upper top of the area of Patk[os] for this 28th year six and a half drachmas, that is, 6 1/2 drachmas.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Har[nou]phis.",
+      "lines": [
+        6
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 3.0,
+    "lines_aligned": 6,
+    "line_count": 6
+  },
+  "english": "Year 29, Epeiph, receives for the price of oil freight charges for the upper top of the area of Patk[os] for this 28th year six and a half drachmas, that is, 6 1/2 drachmas. Har[nou]phis.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

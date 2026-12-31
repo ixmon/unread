@@ -1,0 +1,263 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5084",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5084",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.erasm;2;50",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.erasm.2.50",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0107;2;50",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5084",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Erasm. 2 50",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.erasm;2;50. TM 5084: https://papyri.info/hgv/5084",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5084",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους λβ Παχώνι ια, πυροῦ ἀρτάβας Ακϛ 𐅵\nἔτους λβ Παχώνι ια. ὁμολο\nγεῖ Κεφάλων ναύκληρος\nτῆς Εὐβούλου κερκουροσκάφης ἀγωγῆς Δ\nἐμβεβλῆσθαι ἐπὶ τοῦ κὰ\nτὴν Καινὴν ὡρμουν\nὥτʼ εἰς Ἀλεξάνδρειαν\nεἰς τὸ βασιλικὸν ἀπὸ τῶν\nγενημάτων τοῦ λβ ἔτους\nπαρὰ Θέωνος τοῦ σιτο\nλογουτος τὸ περὶ Ὀξυρυγ\nκον ἐργαστήρειον πυροῦ\nφορικοῦ ἀρτάβας χιλίας\nεἴκοσι ἕξ 𐅵, γίνονται Ακϛ 𐅵\nμέτρῳ δοχικῷ το συμβεβλη\nμένῳ πρὸς τὸ χαλκοῦν καὶ\nσκυτάλῃσκυ…αλη δικαίᾳ καὶ οὐ\nθέν σοι ἐνκαλῶ.",
+        "sha256": "f46a9dbe6257c7a58ea50c4ed044099b55e9c12495c1e345238131483015fac4",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.erasm;2;50. TM 5084: https://papyri.info/hgv/5084",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους λβ Παχώνι ια, πυροῦ ἀρτάβας Ακϛ 𐅵",
+          "atf": "ἔτους λβ Παχώνι ια, πυροῦ ἀρτάβας Ακϛ 𐅵"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἔτους λβ Παχώνι ια. ὁμολο",
+          "atf": "ἔτους λβ Παχώνι ια. ὁμολο"
+        },
+        {
+          "id": "l0003",
+          "translit": "γεῖ Κεφάλων ναύκληρος",
+          "atf": "γεῖ Κεφάλων ναύκληρος"
+        },
+        {
+          "id": "l0004",
+          "translit": "τῆς Εὐβούλου κερκουροσκάφης ἀγωγῆς Δ",
+          "atf": "τῆς Εὐβούλου κερκουροσκάφης ἀγωγῆς Δ"
+        },
+        {
+          "id": "l0005",
+          "translit": "ἐμβεβλῆσθαι ἐπὶ τοῦ κὰ",
+          "atf": "ἐμβεβλῆσθαι ἐπὶ τοῦ κὰ"
+        },
+        {
+          "id": "l0006",
+          "translit": "τὴν Καινὴν ὡρμουν",
+          "atf": "τὴν Καινὴν ὡρμουν"
+        },
+        {
+          "id": "l0007",
+          "translit": "ὥτʼ εἰς Ἀλεξάνδρειαν",
+          "atf": "ὥτʼ εἰς Ἀλεξάνδρειαν"
+        },
+        {
+          "id": "l0008",
+          "translit": "εἰς τὸ βασιλικὸν ἀπὸ τῶν",
+          "atf": "εἰς τὸ βασιλικὸν ἀπὸ τῶν"
+        },
+        {
+          "id": "l0009",
+          "translit": "γενημάτων τοῦ λβ ἔτους",
+          "atf": "γενημάτων τοῦ λβ ἔτους"
+        },
+        {
+          "id": "l0010",
+          "translit": "παρὰ Θέωνος τοῦ σιτο",
+          "atf": "παρὰ Θέωνος τοῦ σιτο"
+        },
+        {
+          "id": "l0011",
+          "translit": "λογουτος τὸ περὶ Ὀξυρυγ",
+          "atf": "λογουτος τὸ περὶ Ὀξυρυγ"
+        },
+        {
+          "id": "l0012",
+          "translit": "κον ἐργαστήρειον πυροῦ",
+          "atf": "κον ἐργαστήρειον πυροῦ"
+        },
+        {
+          "id": "l0013",
+          "translit": "φορικοῦ ἀρτάβας χιλίας",
+          "atf": "φορικοῦ ἀρτάβας χιλίας"
+        },
+        {
+          "id": "l0014",
+          "translit": "εἴκοσι ἕξ 𐅵, γίνονται Ακϛ 𐅵",
+          "atf": "εἴκοσι ἕξ 𐅵, γίνονται Ακϛ 𐅵"
+        },
+        {
+          "id": "l0015",
+          "translit": "μέτρῳ δοχικῷ το συμβεβλη",
+          "atf": "μέτρῳ δοχικῷ το συμβεβλη"
+        },
+        {
+          "id": "l0016",
+          "translit": "μένῳ πρὸς τὸ χαλκοῦν καὶ",
+          "atf": "μένῳ πρὸς τὸ χαλκοῦν καὶ"
+        },
+        {
+          "id": "l0017",
+          "translit": "σκυτάλῃσκυ…αλη δικαίᾳ καὶ οὐ",
+          "atf": "σκυτάλῃσκυ…αλη δικαίᾳ καὶ οὐ"
+        },
+        {
+          "id": "l0018",
+          "translit": "θέν σοι ἐνκαλῶ.",
+          "atf": "θέν σοι ἐνκαλῶ."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.erasm;2;50. TM 5084: https://papyri.info/hgv/5084",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.erasm;2;50. TM 5084: https://papyri.info/hgv/5084",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "The 32nd year, Pachon 11, 1661/2 artabae of wheat."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "The 32nd year, Pachon 11."
+            },
+            {
+              "refs": [
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018"
+              ],
+              "text": "Kephalon, shipowner of Eubulon, agrees that he has loaded on board the royal ship at the harbour of Kaisen for Alexandria from the produce of the 32nd year from Theon, sitologus, at the granary at Oxyrhynchus, 1206 1/2 artabae of wheat, total 1661 1/2 artabae, by the measure of the dochi, which has been weighed on the balance and with the scytale, in accordance with the law, and I make no complaint against you."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "f46a9dbe6257c7a58ea50c4ed044099b55e9c12495c1e345238131483015fac4",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "fe3a2e0f6e384d46d9a389ff6982d0c5ea98f6965fee8f7bfdd4e56e3b36c5e3",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5084",
+      "url": "https://papyri.info/hgv/5084"
+    }
+  ]
+}

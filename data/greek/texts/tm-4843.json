@@ -1,0 +1,238 @@
+{
+  "id": "tm:4843",
+  "file": "tm-4843",
+  "designation": "BGU 8 1762",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4843",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4843",
+    "ddb-hybrid": "bgu;8;1762",
+    "ddb-filename": "bgu.8.1762",
+    "ddb-perseus": "0001;8;1762",
+    "hgv": "4843",
+    "publication": "BGU 8 1762",
+    "idp_file": "DDbDP/4/4843.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1762. TM 4843: https://papyri.info/hgv/4843",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1762. TM 4843: https://papyri.info/hgv/4843",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1762. TM 4843: https://papyri.info/hgv/4843",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;8;1762",
+  "tm_url": "https://papyri.info/hgv/4843",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;8;1762",
+    "tm": "https://papyri.info/hgv/4843",
+    "trismegistos": "https://www.trismegistos.org/text/4843"
+  },
+  "greek": "…\nεἰς ε…παρος παρα……\nποιησαμένου ἀνέλυσαν. τῆι δʼ ἐχομένηι πλείονες μᾶλλον …\nκατήντησαν ἐπὶ τὴν τοῦ ν……γει…… πύλην καὶ ἐπεβοῶντο τὰς\nβασιλίσσας καὶ δυνάμεις. τοῦ δὲ στρατηγοῦ σὺν Χαιρέαι τῶι εἰσαγωγεῖ καὶ\nτοῖς παρεπιδημοῦσιν ἀπʼ Ἀλεξανδρείας καταντήσαντες πάλιν ἔμαθον\nἕτερα πλεῖστα ἀδικήματα ὑπὸ τῶν περὶ τὸν Ἑρμαΐσκον εἰς ἕνα καὶ\nἕκαστον συντελούμενα. ἐνείσταντο δὲ μηδενὸς ἀντιλήμψεσθαι μήτε τῶν\nἰδιωτικῶν μήτε τῶν βασιλικῶν, εἰ μὴ τοῦ στρατηγοῦ προσανενεγκόντος\nἐπὶ τὰς βασιλίσσας καὶ τὸν διοικητὴν ἀνειρχθῶσι ἀπὸ τοῦ νομοῦ οἱ περὶ τὸν\nἙρμαΐσκον. καὶ τοῦ στρατηγοῦ καὶ τῶν ἄλλων ἐπὶ πλεῖον παρακαλεσάντων\nκαὶ ἀναδεξαμένων τὰ ὑποδεδειγμένα προσανοίσειν, οὕτως ἀνέλυσαν. διʼ ὃ\nἀναφέρομεν.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…",
+      "translit": "…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "εἰς ε…παρος παρα……",
+      "translit": "εἰς ε…παρος παρα……",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ποιησαμένου ἀνέλυσαν. τῆι δʼ ἐχομένηι πλείονες μᾶλλον …",
+      "translit": "ποιησαμένου ἀνέλυσαν. τῆι δʼ ἐχομένηι πλείονες μᾶλλον …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "κατήντησαν ἐπὶ τὴν τοῦ ν……γει…… πύλην καὶ ἐπεβοῶντο τὰς",
+      "translit": "κατήντησαν ἐπὶ τὴν τοῦ ν……γει…… πύλην καὶ ἐπεβοῶντο τὰς",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "βασιλίσσας καὶ δυνάμεις. τοῦ δὲ στρατηγοῦ σὺν Χαιρέαι τῶι εἰσαγωγεῖ καὶ",
+      "translit": "βασιλίσσας καὶ δυνάμεις. τοῦ δὲ στρατηγοῦ σὺν Χαιρέαι τῶι εἰσαγωγεῖ καὶ",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "τοῖς παρεπιδημοῦσιν ἀπʼ Ἀλεξανδρείας καταντήσαντες πάλιν ἔμαθον",
+      "translit": "τοῖς παρεπιδημοῦσιν ἀπʼ Ἀλεξανδρείας καταντήσαντες πάλιν ἔμαθον",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "ἕτερα πλεῖστα ἀδικήματα ὑπὸ τῶν περὶ τὸν Ἑρμαΐσκον εἰς ἕνα καὶ",
+      "translit": "ἕτερα πλεῖστα ἀδικήματα ὑπὸ τῶν περὶ τὸν Ἑρμαΐσκον εἰς ἕνα καὶ",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ἕκαστον συντελούμενα. ἐνείσταντο δὲ μηδενὸς ἀντιλήμψεσθαι μήτε τῶν",
+      "translit": "ἕκαστον συντελούμενα. ἐνείσταντο δὲ μηδενὸς ἀντιλήμψεσθαι μήτε τῶν",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ἰδιωτικῶν μήτε τῶν βασιλικῶν, εἰ μὴ τοῦ στρατηγοῦ προσανενεγκόντος",
+      "translit": "ἰδιωτικῶν μήτε τῶν βασιλικῶν, εἰ μὴ τοῦ στρατηγοῦ προσανενεγκόντος",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "ἐπὶ τὰς βασιλίσσας καὶ τὸν διοικητὴν ἀνειρχθῶσι ἀπὸ τοῦ νομοῦ οἱ περὶ τὸν",
+      "translit": "ἐπὶ τὰς βασιλίσσας καὶ τὸν διοικητὴν ἀνειρχθῶσι ἀπὸ τοῦ νομοῦ οἱ περὶ τὸν",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "Ἑρμαΐσκον. καὶ τοῦ στρατηγοῦ καὶ τῶν ἄλλων ἐπὶ πλεῖον παρακαλεσάντων",
+      "translit": "Ἑρμαΐσκον. καὶ τοῦ στρατηγοῦ καὶ τῶν ἄλλων ἐπὶ πλεῖον παρακαλεσάντων",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "καὶ ἀναδεξαμένων τὰ ὑποδεδειγμένα προσανοίσειν, οὕτως ἀνέλυσαν. διʼ ὃ",
+      "translit": "καὶ ἀναδεξαμένων τὰ ὑποδεδειγμένα προσανοίσειν, οὕτως ἀνέλυσαν. διʼ ὃ",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "ἀναφέρομεν.",
+      "translit": "ἀναφέρομεν.",
+      "align": 5
+    }
+  ],
+  "content_lines": 13,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... having made a motion, they dissolved. But the present time they have done more ... and have gone to the gate of the ... and have shouted out the royal women and the forces. But the strategus with Chaireas the introducer and those who were with him from Alexandria, having gone down again, learned that there had been many other wrongdoings by the party of Hermaïskos, which were being done in one and each case. And they were unable to get any redress, either of private or of royal rights, unless the strategus should bring the royal women and the dioiketes to trial, and the party of Hermaïskos should be brought from the nome. And the strategus and the others having invited and accepted the motion, they dissolved. Wherefore we refer to you.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... having made a motion, they dissolved. But the present time they have done more",
+      "lines": [
+        1,
+        2,
+        3
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "and have gone to the gate of the",
+      "lines": [
+        4
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "and have shouted out the royal women and the forces",
+      "lines": [
+        5
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "But the strategus with Chaireas the introducer and those who were with him from Alexandria, having gone down again, learned that there had been many other wrongdoings by the party of Hermaïskos, which were being done in one and each case.",
+      "lines": [
+        6,
+        7,
+        8
+      ],
+      "cue": 2
+    },
+    {
+      "align": 4,
+      "text": "And they were unable to get any redress, either of private or of royal rights, unless the strategus should bring the royal women and the dioiketes to trial, and the party of Hermaïskos should be brought from the nome. And the strategus and the others having invited and accepted the motion, they dissolved.",
+      "lines": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "cue": 0
+    },
+    {
+      "align": 5,
+      "text": "Wherefore we refer to you.",
+      "lines": [
+        13
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 6,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 2.17,
+    "lines_aligned": 13,
+    "line_count": 13
+  },
+  "english": "... having made a motion, they dissolved. But the present time they have done more and have gone to the gate of the and have shouted out the royal women and the forces But the strategus with Chaireas the introducer and those who were with him from Alexandria, having gone down again, learned that there had been many other wrongdoings by the party of Hermaïskos, which were being done in one and each case. And they were unable to get any redress, either of private or of royal rights, unless the strategus should bring the royal women and the dioiketes to trial, and the party of Hermaïskos should be brought from the nome. And the strategus and the others having invited and accepted the motion, they dissolved. Wherefore we refer to you.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

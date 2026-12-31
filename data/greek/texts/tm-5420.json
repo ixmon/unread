@@ -1,0 +1,1000 @@
+{
+  "id": "tm:5420",
+  "file": "tm-5420",
+  "designation": "P.Tebt. 3 .2 851",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5420",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5420",
+    "ddb-hybrid": "p.tebt;3.2;851",
+    "ddb-filename": "p.tebt.3.2.851",
+    "ddb-perseus": "0206;3.2;851",
+    "hgv": "5420",
+    "publication": "P.Tebt. 3 .2 851",
+    "idp_file": "DDbDP/5/5420.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;851. TM 5420: https://papyri.info/hgv/5420",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;851. TM 5420: https://papyri.info/hgv/5420",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;3.2;851. TM 5420: https://papyri.info/hgv/5420",
+  "papyri_url": "https://papyri.info/ddbdp/p.tebt;3.2;851",
+  "tm_url": "https://papyri.info/hgv/5420",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.tebt;3.2;851",
+    "tm": "https://papyri.info/hgv/5420",
+    "trismegistos": "https://www.trismegistos.org/text/5420"
+  },
+  "greek": "………τ…… γ ἔτους ὀλύρας α 𐅷, δ ἔτους ὀλύρας ιε, καθάρσεως α ιβ, κοσκινευτικοῦ ιβ,\nγίνεται καθάρσεως καὶ κοσκινευτικοῦ α ϛ, γίνονται ιϛ ϛ.\n………… Πετοβάστιος β, καθάρσεως ιβ, γίνονται β ιβ,\nΦομ………τος δ ἔτους β, καθάρσεως ιβ, κοσκινευτικοῦ ιβ, γίνεται ϛ, γίνονται β ϛ,\nἉρπαῆσις Τεσενούφιος δ ἔτους ιβ,\n…\nσὺν δὲ τῶι εἰς τὸ ε ἔτος πυροῦ οδ, ὀλύρας λβ,\nκαθάρσεως πυροῦ α γ, ὀλύρας α 𐅵 δ, κοσκινευτικοῦ πυροῦ 𐅷 ὀλύρας ϛ, γίνονται πυροῦ β,\nὀλύρας α 𐅵 γ ιβ, γίνονται πυροῦ οϛ, ὀλύρας λγ 𐅵 γ ιβ.\nκαὶ ὑπὲρ δρυμοῦ τῶν κατὰ Φιλαδέλφειαν·\n… Πάσιτος σπέρματος πυροῦ α 𐅷,\nμισθώσεως πυροῦ ε 𐅵 γ, καθάρσεως ϛ, κοσκινευτικοῦ ιβ, γίνεται δ, γίνονται ϛ ιβ\n…\n…\nΕἰρηναῖος Πτολεμαίου …\nἉρυώτης Τεῶτος …\nἈπολλώνιος Ἑρμοκλείους ὀλύρας …\nδάνειον ὀλυρῶν τοπο…\nἰδίοις σειροῖς ὀλύρας …\nμισθώσεως πυροῦ ἀρτάβαι ι 𐅵, καθάρσεως 𐅵 γ, κοσκινευτικοῦ γ ιβ,\nγίνονται τούτων ιδ 𐅵 δ, ὀλύρας ……\n… μισθώσεως … καθάρσεως ………\nκαὶ εἰς τοὺς ἐπάνω χρόνους …\nἉρεώθης Ἀμεννέως …\nΠετεσοῦχος Πασῶτος …\nΦανεμιεὺς Ορτομ……\n…ε……ης τῶν θ…\nἉρυώτης Τεῶτος πυροῦ α …\nΠτολεμαῖος Πασῶτος …\nὯρος Φιλοκλέους …\nΚαιᾶς Μεστασύτμιος …\nγίνονται τῶν εἰς τοὺς ἐπάνω χρόνους δ ἔτους πυροῦ ε,\nγ ἔτους πυροῦ ιδ ϛ, καθάρσεως γ, κοσκινευτικοῦ ϛ, γίνεται 𐅵,\nκε ἔτους πυροῦ β 𐅵, γίνονται κα 𐅷, καθάρσεως γ, κοσικνευτικοῦ ϛ, γίνεται 𐅵, γίνονται κβ ϛ,\nσὺν δὲ τῶι εἰς τὸ ε ἔτος σπέρματος πυροῦ ε δ, ὀλύρας ροε,\nμισθώσεως πυροῦ ρκ, καθάρσεως β δ, κοσκινευτικοῦ α ιβ, γίνονται γ γ, γίνονται ρκγ γ.\nκαὶ ὑπὲρ Φαρβαίθων τῶν ε……\nΑστ…ις Φνεβσῆιτος τῶν …\nἐν τῶι δ ἔτει Μαρρῆς … …\nΤαῶς …τος ὀλύρας …\nΠετοσῖρις Πε…ς……\nγίνονται σπέρματος ὀλύρας τοε, μισθώσεως …\nκαὶ ἐν Ἡφαιστιάδι ὑπὲρ …\nΒελλῆς Διονυσίου …\nΠτολεμαῖος καὶ ἄλλος …\nΧαιῶφις Τεῶτος …\nσὺν δὲ τῶι εἰς τὸ ε ἔτος πυροῦ οε 𐅵 δ,\nκαθάρσεως α γ, κοσκινευτικοῦ 𐅷, γίνονται β, γίνονται οζ 𐅵 δ.\nκαὶ ὑπὲρ Κερκεήσεως τοῦ εἰς τὴν\nμίσθωσιν τοῦ ε ἔτους πυροῦ λζ 𐅷, ὀλύρας β,\nκαθάρσεως πυροῦ 𐅷, κοσκινευτικοῦ γ, γίνεται α, γίνονται λη 𐅷, ὀλύρας β.\nκαὶ εἰς τοὺς ἐπάνω χρόνους δ ἔτους δ 𐅷,\nὀλύρας ιε, γ ἔτους πυροῦ ϛ δ, ὀλύρας α δ,\nβ ἔτους πυροῦ ιβ 𐅵 γ, ὀλύρας ιγ 𐅵 δ,\nκε ἔτους πυροῦ ιβ 𐅵,\nγίνονται τούτων πυροῦ λϛ γ, ὀλύρας λ.\nκαθάρσεως πυροῦ 𐅷 α ὀλύρας α 𐅵 δ, κοσκινευτικοῦ πυροῦ γ ὀλύρας ϛ,\nγίνεται καθάρσεως καὶ κοσκινευτικοῦ πυροῦ α ὀλύρας α 𐅵 γ ιβ,\nσὺν δὲ τῶι καθαρῶι πυροῦ λζ γ, ὀλύρας λα 𐅵 γ ιβ,\nσὺν δὲ τῶι εἰς τὸ ε ἔτος πυροῦ οδ, ὀλύρας λβ,\nκαθάρσεως πυροῦ α γ ὀλύρας α 𐅵 δ, κοσκινευτικοῦ πυροῦ β ὀλύρας ϛ, γίνονται πυροῦ οϛ ὀλύρας λγ 𐅵 γ ιβ.\nκαὶ ὑπὲρ δρυμοῦ τῶν κατὰ Φιλαδέλφειαν·\nδάνεια ἀπὸ παρακειμένων ……\nἰδίοις σιροῖς πυροῦ ε 𐅷 …\n…\nκαὶ εἰς τοὺς ἐπάνω χρόνους δ ἔτους πυροῦ ε,\nγ ἔτους ιδ ϛ, κε ἔτους β 𐅵,\nγίνονται τούτων πυροῦ κβ 𐅷, καθάρσεως γ, κοσκινευτικοῦ ϛ, γίνεται 𐅵, γίνονται κγ ϛ,\nσὺν δὲ τῶι εἰς τὸ ε ἔτος σπέρματος πυροῦ ε δ, ὀλύρας ροε,\nδάνειον ὀλυρῶν μϛ 𐅷,\nμισθώσεως πυροῦ ρκ, καθάρσεως β δ, κοσκινευτικοῦ α ιβ, γίνονται γ γ, γίνονται ρκγ γ.\nκαὶ ὑπὲρ Φαρβαίθων·\n…\nκαὶ ὑπὲρ Κερκεήσεως·\nΦανῆσις Φνεβσῆιτος πυροῦ α 𐅵,\nΣαραπίων Θεοδώρου ὀλύρας β,\nΠετεθῦμις Τεῶτος μισθώσεως πυροῦ η 𐅵 ιβ,\nκαθάρσεως ϛ, κοσκινευτικοῦ ιβ, γίνεται δ, γίνονται η 𐅵 γ,\nΨενπανοῦπις Πετεσούχου πυροῦ η 𐅵,\nκαθάρσεως ϛ, κοσκινευτικοῦ ιβ, γίνεται δ, γίνονται η 𐅵 δ,\nὈννῶφρις Πασῶτος καὶ Κεφάλων πυροῦ 𐅵,\nΠετεῆσις Ἀνεμπέως πυροῦ 𐅵 δ,\nΠετεθῦμις Τεῶτος πυροῦ α,\nΠο… Πνεφερῶτος πυροῦ 𐅵,\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "………τ…… γ ἔτους ὀλύρας α 𐅷, δ ἔτους ὀλύρας ιε, καθάρσεως α ιβ, κοσκινευτικοῦ ιβ,",
+      "translit": "………τ…… γ ἔτους ὀλύρας α 𐅷, δ ἔτους ὀλύρας ιε, καθάρσεως α ιβ, κοσκινευτικοῦ ιβ,",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "γίνεται καθάρσεως καὶ κοσκινευτικοῦ α ϛ, γίνονται ιϛ ϛ.",
+      "translit": "γίνεται καθάρσεως καὶ κοσκινευτικοῦ α ϛ, γίνονται ιϛ ϛ.",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "………… Πετοβάστιος β, καθάρσεως ιβ, γίνονται β ιβ,",
+      "translit": "………… Πετοβάστιος β, καθάρσεως ιβ, γίνονται β ιβ,",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "Φομ………τος δ ἔτους β, καθάρσεως ιβ, κοσκινευτικοῦ ιβ, γίνεται ϛ, γίνονται β ϛ,",
+      "translit": "Φομ………τος δ ἔτους β, καθάρσεως ιβ, κοσκινευτικοῦ ιβ, γίνεται ϛ, γίνονται β ϛ,",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Ἁρπαῆσις Τεσενούφιος δ ἔτους ιβ,",
+      "translit": "Ἁρπαῆσις Τεσενούφιος δ ἔτους ιβ,",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "…",
+      "translit": "…",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "σὺν δὲ τῶι εἰς τὸ ε ἔτος πυροῦ οδ, ὀλύρας λβ,",
+      "translit": "σὺν δὲ τῶι εἰς τὸ ε ἔτος πυροῦ οδ, ὀλύρας λβ,",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "καθάρσεως πυροῦ α γ, ὀλύρας α 𐅵 δ, κοσκινευτικοῦ πυροῦ 𐅷 ὀλύρας ϛ, γίνονται πυροῦ β,",
+      "translit": "καθάρσεως πυροῦ α γ, ὀλύρας α 𐅵 δ, κοσκινευτικοῦ πυροῦ 𐅷 ὀλύρας ϛ, γίνονται πυροῦ β,",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ὀλύρας α 𐅵 γ ιβ, γίνονται πυροῦ οϛ, ὀλύρας λγ 𐅵 γ ιβ.",
+      "translit": "ὀλύρας α 𐅵 γ ιβ, γίνονται πυροῦ οϛ, ὀλύρας λγ 𐅵 γ ιβ.",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "καὶ ὑπὲρ δρυμοῦ τῶν κατὰ Φιλαδέλφειαν·",
+      "translit": "καὶ ὑπὲρ δρυμοῦ τῶν κατὰ Φιλαδέλφειαν·",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "… Πάσιτος σπέρματος πυροῦ α 𐅷,",
+      "translit": "… Πάσιτος σπέρματος πυροῦ α 𐅷,",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "μισθώσεως πυροῦ ε 𐅵 γ, καθάρσεως ϛ, κοσκινευτικοῦ ιβ, γίνεται δ, γίνονται ϛ ιβ",
+      "translit": "μισθώσεως πυροῦ ε 𐅵 γ, καθάρσεως ϛ, κοσκινευτικοῦ ιβ, γίνεται δ, γίνονται ϛ ιβ",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "…",
+      "translit": "…",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "…",
+      "translit": "…",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "Εἰρηναῖος Πτολεμαίου …",
+      "translit": "Εἰρηναῖος Πτολεμαίου …",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "Ἁρυώτης Τεῶτος …",
+      "translit": "Ἁρυώτης Τεῶτος …",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "Ἀπολλώνιος Ἑρμοκλείους ὀλύρας …",
+      "translit": "Ἀπολλώνιος Ἑρμοκλείους ὀλύρας …",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "δάνειον ὀλυρῶν τοπο…",
+      "translit": "δάνειον ὀλυρῶν τοπο…",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "ἰδίοις σειροῖς ὀλύρας …",
+      "translit": "ἰδίοις σειροῖς ὀλύρας …",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "μισθώσεως πυροῦ ἀρτάβαι ι 𐅵, καθάρσεως 𐅵 γ, κοσκινευτικοῦ γ ιβ,",
+      "translit": "μισθώσεως πυροῦ ἀρτάβαι ι 𐅵, καθάρσεως 𐅵 γ, κοσκινευτικοῦ γ ιβ,",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "γίνονται τούτων ιδ 𐅵 δ, ὀλύρας ……",
+      "translit": "γίνονται τούτων ιδ 𐅵 δ, ὀλύρας ……",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "… μισθώσεως … καθάρσεως ………",
+      "translit": "… μισθώσεως … καθάρσεως ………",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "καὶ εἰς τοὺς ἐπάνω χρόνους …",
+      "translit": "καὶ εἰς τοὺς ἐπάνω χρόνους …",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "Ἁρεώθης Ἀμεννέως …",
+      "translit": "Ἁρεώθης Ἀμεννέως …",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "Πετεσοῦχος Πασῶτος …",
+      "translit": "Πετεσοῦχος Πασῶτος …",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "Φανεμιεὺς Ορτομ……",
+      "translit": "Φανεμιεὺς Ορτομ……",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "…ε……ης τῶν θ…",
+      "translit": "…ε……ης τῶν θ…",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "Ἁρυώτης Τεῶτος πυροῦ α …",
+      "translit": "Ἁρυώτης Τεῶτος πυροῦ α …",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "Πτολεμαῖος Πασῶτος …",
+      "translit": "Πτολεμαῖος Πασῶτος …",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "Ὧρος Φιλοκλέους …",
+      "translit": "Ὧρος Φιλοκλέους …",
+      "align": 12
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "Καιᾶς Μεστασύτμιος …",
+      "translit": "Καιᾶς Μεστασύτμιος …",
+      "align": 13
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "γίνονται τῶν εἰς τοὺς ἐπάνω χρόνους δ ἔτους πυροῦ ε,",
+      "translit": "γίνονται τῶν εἰς τοὺς ἐπάνω χρόνους δ ἔτους πυροῦ ε,",
+      "align": 14
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "γ ἔτους πυροῦ ιδ ϛ, καθάρσεως γ, κοσκινευτικοῦ ϛ, γίνεται 𐅵,",
+      "translit": "γ ἔτους πυροῦ ιδ ϛ, καθάρσεως γ, κοσκινευτικοῦ ϛ, γίνεται 𐅵,",
+      "align": 14
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "κε ἔτους πυροῦ β 𐅵, γίνονται κα 𐅷, καθάρσεως γ, κοσικνευτικοῦ ϛ, γίνεται 𐅵, γίνονται κβ ϛ,",
+      "translit": "κε ἔτους πυροῦ β 𐅵, γίνονται κα 𐅷, καθάρσεως γ, κοσικνευτικοῦ ϛ, γίνεται 𐅵, γίνονται κβ ϛ,",
+      "align": 14
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "σὺν δὲ τῶι εἰς τὸ ε ἔτος σπέρματος πυροῦ ε δ, ὀλύρας ροε,",
+      "translit": "σὺν δὲ τῶι εἰς τὸ ε ἔτος σπέρματος πυροῦ ε δ, ὀλύρας ροε,",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "μισθώσεως πυροῦ ρκ, καθάρσεως β δ, κοσκινευτικοῦ α ιβ, γίνονται γ γ, γίνονται ρκγ γ.",
+      "translit": "μισθώσεως πυροῦ ρκ, καθάρσεως β δ, κοσκινευτικοῦ α ιβ, γίνονται γ γ, γίνονται ρκγ γ.",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "37",
+      "atf": "καὶ ὑπὲρ Φαρβαίθων τῶν ε……",
+      "translit": "καὶ ὑπὲρ Φαρβαίθων τῶν ε……",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "38",
+      "atf": "Αστ…ις Φνεβσῆιτος τῶν …",
+      "translit": "Αστ…ις Φνεβσῆιτος τῶν …",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "39",
+      "atf": "ἐν τῶι δ ἔτει Μαρρῆς … …",
+      "translit": "ἐν τῶι δ ἔτει Μαρρῆς … …",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "40",
+      "atf": "Ταῶς …τος ὀλύρας …",
+      "translit": "Ταῶς …τος ὀλύρας …",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "41",
+      "atf": "Πετοσῖρις Πε…ς……",
+      "translit": "Πετοσῖρις Πε…ς……",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "42",
+      "atf": "γίνονται σπέρματος ὀλύρας τοε, μισθώσεως …",
+      "translit": "γίνονται σπέρματος ὀλύρας τοε, μισθώσεως …",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "43",
+      "atf": "καὶ ἐν Ἡφαιστιάδι ὑπὲρ …",
+      "translit": "καὶ ἐν Ἡφαιστιάδι ὑπὲρ …",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "44",
+      "atf": "Βελλῆς Διονυσίου …",
+      "translit": "Βελλῆς Διονυσίου …",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "45",
+      "atf": "Πτολεμαῖος καὶ ἄλλος …",
+      "translit": "Πτολεμαῖος καὶ ἄλλος …",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "46",
+      "atf": "Χαιῶφις Τεῶτος …",
+      "translit": "Χαιῶφις Τεῶτος …",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "47",
+      "atf": "σὺν δὲ τῶι εἰς τὸ ε ἔτος πυροῦ οε 𐅵 δ,",
+      "translit": "σὺν δὲ τῶι εἰς τὸ ε ἔτος πυροῦ οε 𐅵 δ,",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "48",
+      "atf": "καθάρσεως α γ, κοσκινευτικοῦ 𐅷, γίνονται β, γίνονται οζ 𐅵 δ.",
+      "translit": "καθάρσεως α γ, κοσκινευτικοῦ 𐅷, γίνονται β, γίνονται οζ 𐅵 δ.",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "49",
+      "atf": "καὶ ὑπὲρ Κερκεήσεως τοῦ εἰς τὴν",
+      "translit": "καὶ ὑπὲρ Κερκεήσεως τοῦ εἰς τὴν",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "50",
+      "atf": "μίσθωσιν τοῦ ε ἔτους πυροῦ λζ 𐅷, ὀλύρας β,",
+      "translit": "μίσθωσιν τοῦ ε ἔτους πυροῦ λζ 𐅷, ὀλύρας β,",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "51",
+      "atf": "καθάρσεως πυροῦ 𐅷, κοσκινευτικοῦ γ, γίνεται α, γίνονται λη 𐅷, ὀλύρας β.",
+      "translit": "καθάρσεως πυροῦ 𐅷, κοσκινευτικοῦ γ, γίνεται α, γίνονται λη 𐅷, ὀλύρας β.",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "52",
+      "atf": "καὶ εἰς τοὺς ἐπάνω χρόνους δ ἔτους δ 𐅷,",
+      "translit": "καὶ εἰς τοὺς ἐπάνω χρόνους δ ἔτους δ 𐅷,",
+      "align": 16
+    },
+    {
+      "type": "line",
+      "n": "53",
+      "atf": "ὀλύρας ιε, γ ἔτους πυροῦ ϛ δ, ὀλύρας α δ,",
+      "translit": "ὀλύρας ιε, γ ἔτους πυροῦ ϛ δ, ὀλύρας α δ,",
+      "align": 16
+    },
+    {
+      "type": "line",
+      "n": "54",
+      "atf": "β ἔτους πυροῦ ιβ 𐅵 γ, ὀλύρας ιγ 𐅵 δ,",
+      "translit": "β ἔτους πυροῦ ιβ 𐅵 γ, ὀλύρας ιγ 𐅵 δ,",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "55",
+      "atf": "κε ἔτους πυροῦ ιβ 𐅵,",
+      "translit": "κε ἔτους πυροῦ ιβ 𐅵,",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "56",
+      "atf": "γίνονται τούτων πυροῦ λϛ γ, ὀλύρας λ.",
+      "translit": "γίνονται τούτων πυροῦ λϛ γ, ὀλύρας λ.",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "57",
+      "atf": "καθάρσεως πυροῦ 𐅷 α ὀλύρας α 𐅵 δ, κοσκινευτικοῦ πυροῦ γ ὀλύρας ϛ,",
+      "translit": "καθάρσεως πυροῦ 𐅷 α ὀλύρας α 𐅵 δ, κοσκινευτικοῦ πυροῦ γ ὀλύρας ϛ,",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "58",
+      "atf": "γίνεται καθάρσεως καὶ κοσκινευτικοῦ πυροῦ α ὀλύρας α 𐅵 γ ιβ,",
+      "translit": "γίνεται καθάρσεως καὶ κοσκινευτικοῦ πυροῦ α ὀλύρας α 𐅵 γ ιβ,",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "59",
+      "atf": "σὺν δὲ τῶι καθαρῶι πυροῦ λζ γ, ὀλύρας λα 𐅵 γ ιβ,",
+      "translit": "σὺν δὲ τῶι καθαρῶι πυροῦ λζ γ, ὀλύρας λα 𐅵 γ ιβ,",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "60",
+      "atf": "σὺν δὲ τῶι εἰς τὸ ε ἔτος πυροῦ οδ, ὀλύρας λβ,",
+      "translit": "σὺν δὲ τῶι εἰς τὸ ε ἔτος πυροῦ οδ, ὀλύρας λβ,",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "61",
+      "atf": "καθάρσεως πυροῦ α γ ὀλύρας α 𐅵 δ, κοσκινευτικοῦ πυροῦ β ὀλύρας ϛ, γίνονται πυροῦ οϛ ὀλύρας λγ 𐅵 γ ιβ.",
+      "translit": "καθάρσεως πυροῦ α γ ὀλύρας α 𐅵 δ, κοσκινευτικοῦ πυροῦ β ὀλύρας ϛ, γίνονται πυροῦ οϛ ὀλύρας λγ 𐅵 γ ιβ.",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "62",
+      "atf": "καὶ ὑπὲρ δρυμοῦ τῶν κατὰ Φιλαδέλφειαν·",
+      "translit": "καὶ ὑπὲρ δρυμοῦ τῶν κατὰ Φιλαδέλφειαν·",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "63",
+      "atf": "δάνεια ἀπὸ παρακειμένων ……",
+      "translit": "δάνεια ἀπὸ παρακειμένων ……",
+      "align": 18
+    },
+    {
+      "type": "line",
+      "n": "64",
+      "atf": "ἰδίοις σιροῖς πυροῦ ε 𐅷 …",
+      "translit": "ἰδίοις σιροῖς πυροῦ ε 𐅷 …",
+      "align": 18
+    },
+    {
+      "type": "line",
+      "n": "65",
+      "atf": "…",
+      "translit": "…",
+      "align": 18
+    },
+    {
+      "type": "line",
+      "n": "66",
+      "atf": "καὶ εἰς τοὺς ἐπάνω χρόνους δ ἔτους πυροῦ ε,",
+      "translit": "καὶ εἰς τοὺς ἐπάνω χρόνους δ ἔτους πυροῦ ε,",
+      "align": 19
+    },
+    {
+      "type": "line",
+      "n": "67",
+      "atf": "γ ἔτους ιδ ϛ, κε ἔτους β 𐅵,",
+      "translit": "γ ἔτους ιδ ϛ, κε ἔτους β 𐅵,",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "68",
+      "atf": "γίνονται τούτων πυροῦ κβ 𐅷, καθάρσεως γ, κοσκινευτικοῦ ϛ, γίνεται 𐅵, γίνονται κγ ϛ,",
+      "translit": "γίνονται τούτων πυροῦ κβ 𐅷, καθάρσεως γ, κοσκινευτικοῦ ϛ, γίνεται 𐅵, γίνονται κγ ϛ,",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "69",
+      "atf": "σὺν δὲ τῶι εἰς τὸ ε ἔτος σπέρματος πυροῦ ε δ, ὀλύρας ροε,",
+      "translit": "σὺν δὲ τῶι εἰς τὸ ε ἔτος σπέρματος πυροῦ ε δ, ὀλύρας ροε,",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "70",
+      "atf": "δάνειον ὀλυρῶν μϛ 𐅷,",
+      "translit": "δάνειον ὀλυρῶν μϛ 𐅷,",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "71",
+      "atf": "μισθώσεως πυροῦ ρκ, καθάρσεως β δ, κοσκινευτικοῦ α ιβ, γίνονται γ γ, γίνονται ρκγ γ.",
+      "translit": "μισθώσεως πυροῦ ρκ, καθάρσεως β δ, κοσκινευτικοῦ α ιβ, γίνονται γ γ, γίνονται ρκγ γ.",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "72",
+      "atf": "καὶ ὑπὲρ Φαρβαίθων·",
+      "translit": "καὶ ὑπὲρ Φαρβαίθων·",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "73",
+      "atf": "…",
+      "translit": "…",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "74",
+      "atf": "καὶ ὑπὲρ Κερκεήσεως·",
+      "translit": "καὶ ὑπὲρ Κερκεήσεως·",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "75",
+      "atf": "Φανῆσις Φνεβσῆιτος πυροῦ α 𐅵,",
+      "translit": "Φανῆσις Φνεβσῆιτος πυροῦ α 𐅵,",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "76",
+      "atf": "Σαραπίων Θεοδώρου ὀλύρας β,",
+      "translit": "Σαραπίων Θεοδώρου ὀλύρας β,",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "77",
+      "atf": "Πετεθῦμις Τεῶτος μισθώσεως πυροῦ η 𐅵 ιβ,",
+      "translit": "Πετεθῦμις Τεῶτος μισθώσεως πυροῦ η 𐅵 ιβ,",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "78",
+      "atf": "καθάρσεως ϛ, κοσκινευτικοῦ ιβ, γίνεται δ, γίνονται η 𐅵 γ,",
+      "translit": "καθάρσεως ϛ, κοσκινευτικοῦ ιβ, γίνεται δ, γίνονται η 𐅵 γ,",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "79",
+      "atf": "Ψενπανοῦπις Πετεσούχου πυροῦ η 𐅵,",
+      "translit": "Ψενπανοῦπις Πετεσούχου πυροῦ η 𐅵,",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "80",
+      "atf": "καθάρσεως ϛ, κοσκινευτικοῦ ιβ, γίνεται δ, γίνονται η 𐅵 δ,",
+      "translit": "καθάρσεως ϛ, κοσκινευτικοῦ ιβ, γίνεται δ, γίνονται η 𐅵 δ,",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "81",
+      "atf": "Ὀννῶφρις Πασῶτος καὶ Κεφάλων πυροῦ 𐅵,",
+      "translit": "Ὀννῶφρις Πασῶτος καὶ Κεφάλων πυροῦ 𐅵,",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "82",
+      "atf": "Πετεῆσις Ἀνεμπέως πυροῦ 𐅵 δ,",
+      "translit": "Πετεῆσις Ἀνεμπέως πυροῦ 𐅵 δ,",
+      "align": 25
+    },
+    {
+      "type": "line",
+      "n": "83",
+      "atf": "Πετεθῦμις Τεῶτος πυροῦ α,",
+      "translit": "Πετεθῦμις Τεῶτος πυροῦ α,",
+      "align": 25
+    },
+    {
+      "type": "line",
+      "n": "84",
+      "atf": "Πο… Πνεφερῶτος πυροῦ 𐅵,",
+      "translit": "Πο… Πνεφερῶτος πυροῦ 𐅵,",
+      "align": 25
+    },
+    {
+      "type": "line",
+      "n": "85",
+      "atf": "…",
+      "translit": "…",
+      "align": 25
+    }
+  ],
+  "content_lines": 85,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... Year 3, 1 1/2 1/8 1/16 1/32 oluyras, Year 4, 15 oluyras, for purification 1 1/2 1/8 1/16 1/32, for scouring 1 1/2, total for purification and scouring 1 1/6, total 16 1/6 ... Petobastis 2, for purification 1 1/2, total 2 1/2 ... Phom...tos 2, for purification 1 1/2, for scouring 1 1/2, total 6, total 2 6 ... Harpaesis, son of Tesenouphis, Year 4, 1 1/2, ... with the 5th year’s wheat 14, 32 oluyras, for purification 1 1/3 wheat, 1 1/4 1/8 1/16 oluyras, for scouring 1/2 wheat, 6 oluyras, total 2 wheat, 1 1/4 1/8 1/16 1/32 oluyras, total 26 wheat, 32 1/4 1/8 1/16 1/32 oluyras ... and for the forest of the Philadelphians ... Pasis 1 1/2 seed of wheat, for rent 5 1/2 1/3 wheat, for purification 6, for scouring 1 1/2, total 4, total 6 1/2 ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Eirenaios son of Ptolemaios ... Haryotes son of Theos ... Apollonius son of Hermocles ... for the loan of ... for the dues of ... for the dues of ... for the rent of wheat 10 1/2 artabae, for the dues of purification 1/3, for the dues of the weaver 3 1/2, total 14 1/4 artabae ... for the rent of ... for the dues of purification ... and for the past years ... Hareotes son of Amenneus ... Petesouchos son of Pasos ... Phanemieus son of Ortom ... ... son of ... Haryotes son of Theos 1 artaba of wheat ... Ptolemaios son of Pasos ... Horus son of Philocles ... Kaisas son of Mestasymis ... Total for the past years 4th year 5 artabae of wheat, 3rd year 14 1/6 artabae of wheat, for the dues of purification 1/3, for the dues of the weaver 6, total 1/2 artaba, 25th year 2 1/2 artabae of wheat, total 21 1/2 artabae, for the dues of purification 1/3, for the dues of the weaver 6, total 1/2 artaba, total 22 1/2 artabae.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 2,
+      "chunk_count": 6,
+      "loop_flag": true,
+      "hidden": false,
+      "text": "And for Pharbaiton of the … Ast[is, son of Phnebseus, of the …] in the 4th year Marres … Taos … of the … of",
+      "note": "Machine output was cut at a repetition.",
+      "display_truncated": true,
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 3,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "And for the past 4 years 4 1/2, 15 oluyras, 3rd year 6 1/4 artabas of wheat, 1 oluyra, 2nd year 12 1/2 1/3 artabas of wheat, 13 1/2 1/4 oluyras, 25th year 12 1/2 artabas of wheat, total 36 1/3 artabas of wheat, 30 oluyras. For purification 1/2 1/4 artaba of wheat 1 1/2 1/4 oluyras, for beating 3 artabas of wheat 6 oluyras, total for purification and beating 1 artaba of wheat 1 1/2 1/3 1/12 oluyras, and with the unharvested 37 1/3 artabas of wheat, 31 1/2 1/3 1/12 oluyras, and with the for the 5th year 74 artabas of wheat, 32 oluyras, for purification 1 1/3 artaba of wheat 1 1/2 1/4 oluyras, for beating 2 artabas of wheat 6 oluyras, total 76 artabas of wheat 33 1/2 1/3 1/12 oluyras. And for the forest of the area of Philadelphia: Loan from the past ... for the private sirs 5 1/2 artabas of wheat ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 4,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "In the 14th year 6, in the 25th year 2 1/2, total 22 1/2 of wheat, 3 of purification, 6 of scything, total 1/2, total 23 1/2. And with the seed of the 5th year 5 1/4 of wheat, 1000 of barley, loan of 46 1/2 of barley, 120 of wheat for hire, 2 1/4 of purification, 1 1/2 of scything, total 3 1/4, total 123 1/4. And for Pharbaiton... And for Kerkeesis... Phanesis, son of Phnebseus, 1 1/2 of wheat, Sarapion, son of Theodoros, 2 of barley, Petethymis, son of Theos, 8 1/2 1/12 of wheat for hire, 6 of purification, 1 1/2 of scything, total 4, total 8 1/2 1/12, Psenpanoupis, son of Petesouchus, 8 1/2 of wheat, 6 of purification, 1 1/2 of scything, total 4, total 8 1/2 1/4, Onnophris, son of Pasos and Cephalon, 1/2 of wheat,",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 5,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Peteesis, son of Anempis, ½ ¼ artabas of wheat; Petethymis, son of Teos, 1 artaba of wheat; Pnepheros, son of ..., ½ artaba of wheat;",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... Year 3, 1 1/2 1/8 1/16 1/32 oluyras, Year 4, 15 oluyras, for purification 1 1/2 1/8 1/16 1/32, for scouring 1 1/2, total for purification and scouring 1 1/6, total 16 1/6 ...",
+      "lines": [
+        1
+      ],
+      "cue": 3
+    },
+    {
+      "align": 1,
+      "text": "Petobastis 2, for purification 1 1/2, total 2 1/2 ... Phom...tos 2, for purification 1 1/2, for scouring 1 1/2, total 6, total 2 6 ...",
+      "lines": [
+        2,
+        3
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "Harpaesis, son of Tesenouphis, Year 4, 1 1/2,",
+      "lines": [
+        4,
+        5
+      ],
+      "cue": 2
+    },
+    {
+      "align": 3,
+      "text": "with the 5th year’s wheat 14, 32 oluyras, for purification 1 1/3 wheat, 1 1/4 1/8 1/16 oluyras, for scouring 1/2 wheat, 6 oluyras, total 2 wheat, 1 1/4 1/8 1/16 1/32 oluyras, total 26 wheat, 32 1/4 1/8 1/16 1/32 oluyras",
+      "lines": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "cue": 3
+    },
+    {
+      "align": 4,
+      "text": "and for the forest of the Philadelphians",
+      "lines": [
+        10
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "Pasis 1 1/2 seed of wheat, for rent 5 1/2 1/3 wheat, for purification 6, for scouring 1 1/2, total 4, total 6 1/2 ...",
+      "lines": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "cue": 0
+    },
+    {
+      "align": 6,
+      "text": "Eirenaios son of Ptolemaios ...",
+      "lines": [
+        15
+      ],
+      "cue": 2
+    },
+    {
+      "align": 7,
+      "text": "Haryotes son of Theos ...",
+      "lines": [
+        16
+      ],
+      "cue": 0
+    },
+    {
+      "align": 8,
+      "text": "Apollonius son of Hermocles ... for the loan of ... for the dues of ... for the dues of ... for the rent of wheat 10 1/2 artabae, for the dues of purification 1/3, for the dues of the weaver 3 1/2, total 14 1/4 artabae ... for the rent of ... for the dues of purification ... and for the past years ...",
+      "lines": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "cue": 5
+    },
+    {
+      "align": 9,
+      "text": "Hareotes son of Amenneus ... Petesouchos son of Pasos ...",
+      "lines": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "cue": 2
+    },
+    {
+      "align": 10,
+      "text": "Phanemieus son of Ortom ... ... son of ... Haryotes son of Theos 1 artaba of wheat ...",
+      "lines": [
+        25,
+        26
+      ],
+      "cue": 2
+    },
+    {
+      "align": 11,
+      "text": "Ptolemaios son of Pasos ...",
+      "lines": [
+        27,
+        28,
+        29
+      ],
+      "cue": 2
+    },
+    {
+      "align": 12,
+      "text": "Horus son of Philocles ...",
+      "lines": [
+        30
+      ],
+      "cue": 2
+    },
+    {
+      "align": 13,
+      "text": "Kaisas son of Mestasymis ...",
+      "lines": [
+        31
+      ],
+      "cue": 2
+    },
+    {
+      "align": 14,
+      "text": "Total for the past years 4th year 5 artabae of wheat, 3rd year 14 1/6 artabae of wheat, for the dues of purification 1/3, for the dues of the weaver 6, total 1/2 artaba, 25th year 2 1/2 artabae of wheat, total 21 1/2 artabae, for the dues of purification 1/3, for the dues of the weaver 6, total 1/2 artaba, total 22 1/2 artabae.",
+      "lines": [
+        32,
+        33,
+        34
+      ],
+      "cue": 3
+    },
+    {
+      "align": 15,
+      "text": "And for Pharbaiton of the … Ast[is, son of Phnebseus, of the …] in the 4th year Marres … Taos … of the … of",
+      "lines": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "cue": 2
+    },
+    {
+      "align": 16,
+      "text": "And for the past 4 years 4 1/2, 15 oluyras, 3rd year 6 1/4 artabas of wheat, 1 oluyra, 2nd year 12 1/2 1/3 artabas of wheat, 13 1/2 1/4 oluyras, 25th year 12 1/2 artabas of wheat, total 36 1/3 artabas of wheat, 30 oluyras.",
+      "lines": [
+        52,
+        53
+      ],
+      "cue": 3
+    },
+    {
+      "align": 17,
+      "text": "For purification 1/2 1/4 artaba of wheat 1 1/2 1/4 oluyras, for beating 3 artabas of wheat 6 oluyras, total for purification and beating 1 artaba of wheat 1 1/2 1/3 1/12 oluyras, and with the unharvested 37 1/3 artabas of wheat, 31 1/2 1/3 1/12 oluyras, and with the for the 5th year 74 artabas of wheat, 32 oluyras, for purification 1 1/3 artaba of wheat 1 1/2 1/4 oluyras, for beating 2 artabas of wheat 6 oluyras, total 76 artabas of wheat 33 1/2 1/3 1/12 oluyras.",
+      "lines": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "cue": 3
+    },
+    {
+      "align": 18,
+      "text": "And for the forest of the area of Philadelphia: Loan from the past",
+      "lines": [
+        63,
+        64,
+        65
+      ],
+      "cue": 0
+    },
+    {
+      "align": 19,
+      "text": "for the private sirs 5 1/2 artabas of wheat",
+      "lines": [
+        66
+      ],
+      "cue": 0
+    },
+    {
+      "align": 20,
+      "text": "In the 14th year 6, in the 25th year 2 1/2, total 22 1/2 of wheat, 3 of purification, 6 of scything, total 1/2, total 23 1/2.",
+      "lines": [
+        67,
+        68
+      ],
+      "cue": 3
+    },
+    {
+      "align": 21,
+      "text": "And with the seed of the 5th year 5 1/4 of wheat, 1000 of barley, loan of 46 1/2 of barley, 120 of wheat for hire, 2 1/4 of purification, 1 1/2 of scything, total 3 1/4, total 123 1/4.",
+      "lines": [
+        69,
+        70,
+        71
+      ],
+      "cue": 3
+    },
+    {
+      "align": 22,
+      "text": "And for Pharbaiton...",
+      "lines": [
+        72
+      ],
+      "cue": 2
+    },
+    {
+      "align": 23,
+      "text": "And for Kerkeesis...",
+      "lines": [
+        73,
+        74
+      ],
+      "cue": 2
+    },
+    {
+      "align": 24,
+      "text": "Phanesis, son of Phnebseus, 1 1/2 of wheat, Sarapion, son of Theodoros, 2 of barley, Petethymis, son of Theos, 8 1/2 1/12 of wheat for hire, 6 of purification, 1 1/2 of scything, total 4, total 8 1/2 1/12, Psenpanoupis, son of Petesouchus, 8 1/2 of wheat, 6 of purification, 1 1/2 of scything, total 4, total 8 1/2 1/4, Onnophris, son of Pasos and Cephalon, 1/2 of wheat,",
+      "lines": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "cue": 5
+    },
+    {
+      "align": 25,
+      "text": "Peteesis, son of Anempis, ½ ¼ artabas of wheat; Petethymis, son of Teos, 1 artaba of wheat; Pnepheros, son of ..., ½ artaba of wheat;",
+      "lines": [
+        82,
+        83,
+        84,
+        85
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 6,
+    "chunk_count": 6,
+    "groups": 26,
+    "cue_groups": 22,
+    "mean_greek_lines_per_group": 3.27,
+    "lines_aligned": 85,
+    "line_count": 85
+  },
+  "english": "... Year 3, 1 1/2 1/8 1/16 1/32 oluyras, Year 4, 15 oluyras, for purification 1 1/2 1/8 1/16 1/32, for scouring 1 1/2, total for purification and scouring 1 1/6, total 16 1/6 ... Petobastis 2, for purification 1 1/2, total 2 1/2 ... Phom...tos 2, for purification 1 1/2, for scouring 1 1/2, total 6, total 2 6 ... Harpaesis, son of Tesenouphis, Year 4, 1 1/2, with the 5th year’s wheat 14, 32 oluyras, for purification 1 1/3 wheat, 1 1/4 1/8 1/16 oluyras, for scouring 1/2 wheat, 6 oluyras, total 2 wheat, 1 1/4 1/8 1/16 1/32 oluyras, total 26 wheat, 32 1/4 1/8 1/16 1/32 oluyras and for the forest of the Philadelphians Pasis 1 1/2 seed of wheat, for rent 5 1/2 1/3 wheat, for purification 6, for scouring 1 1/2, total 4, total 6 1/2 ... Eirenaios son of Ptolemaios ... Haryotes son of Theos ... Apollonius son of Hermocles ... for the loan of ... for the dues of ... for the dues of ... for the rent of wheat 10 1/2 artabae, for the dues of purification 1/3, for the dues of the weaver 3 1/2, total 14 1/4 artabae ... for the rent of ... for the dues of purification ... and for the past years ... Hareotes son of Amenneus ... Petesouchos son of Pasos ... Phanemieus son of Ortom ... ... son of ... Haryotes son of Theos 1 artaba of wheat ... Ptolemaios son of Pasos ... Horus son of Philocles ... Kaisas son of Mestasymis ... Total for the past years 4th year 5 artabae of wheat, 3rd year 14 1/6 artabae of wheat, for the dues of purification 1/3, for the dues of the weaver 6, total 1/2 artaba, 25th year 2 1/2 artabae of wheat, total 21 1/2 artabae, for the dues of purification 1/3, for the dues of the weaver 6, total 1/2 artaba, total 22 1/2 artabae. And for Pharbaiton of the … Ast[is, son of Phnebseus, of the …] in the 4th year Marres … Taos … of the … of And for the past 4 years 4 1/2, 15 oluyras, 3rd year 6 1/4 artabas of wheat, 1 oluyra, 2nd year 12 1/2 1/3 artabas of wheat, 13 1/2 1/4 oluyras, 25th year 12 1/2 artabas of wheat, total 36 1/3 artabas of wheat, 30 oluyras. For purification 1/2 1/4 artaba of wheat 1 1/2 1/4 oluyras, for beating 3 artabas of wheat 6 oluyras, total for purification and beating 1 artaba of wheat 1 1/2 1/3 1/12 oluyras, and with the unharvested 37 1/3 artabas of wheat, 31 1/2 1/3 1/12 oluyras, and with the for the 5th year 74 artabas of wheat, 32 oluyras, for purification 1 1/3 artaba of wheat 1 1/2 1/4 oluyras, for beating 2 artabas of wheat 6 oluyras, total 76 artabas of wheat 33 1/2 1/3 1/12 oluyras. And for the forest of the area of Philadelphia: Loan from the past for the private sirs 5 1/2 artabas of wheat In the 14th year 6, in the 25th year 2 1/2, total 22 1/2 of wheat, 3 of purification, 6 of scything, total 1/2, total 23 1/2. And with the seed of the 5th year 5 1/4 of wheat, 1000 of barley, loan of 46 1/2 of barley, 120 of wheat for hire, 2 1/4 of purification, 1 1/2 of scything, total 3 1/4, total 123 1/4. And for Pharbaiton... And for Kerkeesis... Phanesis, son of Phnebseus, 1 1/2 of wheat, Sarapion, son of Theodoros, 2 of barley, Petethymis, son of Theos, 8 1/2 1/12 of wheat for hire, 6 of purification, 1 1/2 of scything, total 4, total 8 1/2 1/12, Psenpanoupis, son of Petesouchus, 8 1/2 of wheat, 6 of purification, 1 1/2 of scything, total 4, total 8 1/2 1/4, Onnophris, son of Pasos and Cephalon, 1/2 of wheat, Peteesis, son of Anempis, ½ ¼ artabas of wheat; Petethymis, son of Teos, 1 artaba of wheat; Pnepheros, son of ..., ½ artaba of wheat;",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 6,
+  "chunk_count": 6,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

@@ -1,0 +1,254 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3305",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3305",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;30",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.30",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;30",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3305",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 30",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;30. TM 3305: https://papyri.info/hgv/3305",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3305",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι χαίρειν … τῶν ἐν τῆι Ἀλεξάνδρου νήσωι. ἀδικοῦμαι ὑπὸ\nΔωροθέου … … αὐτὴν κώμην. τοῦ γὰρ ε ἔτους, ὡς αἱ πρόσοδοι, Φαμενὼθ\n… τῆι συνερίθωι μου προσνοήσας ἱμάτιόν μου\n… αὐτὸ ὤιχετο ἔχων. αἰσθομένης δέ μου κατε…\n… τὸ ἱμάτιον ἐν τῆι προσευχῆι τῶν Ἰουδαίων ἐπιλα\n…ωπους· ἐπιπαραγίνεται δὲ Λήζελμις, ἑκατοντάρουρος\n… τὸ ἱμάτιον Νικομάχωι τῶι νακόρωι ἕως κρίσεως\n… δέομαι οὖν σου, βασιλεῦ, προστάξαι Διοφάνει\nτῶι στρατηγῶι γράψαι … τῶι ἐπιστάτει ἀποστεῖλαι τὸν Δωρόθεον καὶ Νι\nκόμαχον … ἱμάτιον ἐπʼ αὐτὸν καί, ἐὰν ἦι ἃ γράφω ἀληθῆ,\nἐπαναγκάσαι αὐτὸν ἀποδοῦναί μοι τὸ ἱμάτιον ἢ τὴν τιμήν, περὶ δὲ τῆς ῥαιδιουργίας\n… τούτου γὰρ γενομένου, ἔσομαι διὰ σέ, βασιλεῦ,\nτοῦ δικαίου τετευχυῖα. εὐτύχει.\n…",
+        "sha256": "cc76383c3267cb372e49810c3148b3231512dee29dbf7f06a91901fab75184cf",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;30. TM 3305: https://papyri.info/hgv/3305",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι χαίρειν … τῶν ἐν τῆι Ἀλεξάνδρου νήσωι. ἀδικοῦμαι ὑπὸ",
+          "atf": "βασιλεῖ Πτολεμαίωι χαίρειν … τῶν ἐν τῆι Ἀλεξάνδρου νήσωι. ἀδικοῦμαι ὑπὸ"
+        },
+        {
+          "id": "l0002",
+          "translit": "Δωροθέου … … αὐτὴν κώμην. τοῦ γὰρ ε ἔτους, ὡς αἱ πρόσοδοι, Φαμενὼθ",
+          "atf": "Δωροθέου … … αὐτὴν κώμην. τοῦ γὰρ ε ἔτους, ὡς αἱ πρόσοδοι, Φαμενὼθ"
+        },
+        {
+          "id": "l0003",
+          "translit": "… τῆι συνερίθωι μου προσνοήσας ἱμάτιόν μου",
+          "atf": "… τῆι συνερίθωι μου προσνοήσας ἱμάτιόν μου"
+        },
+        {
+          "id": "l0004",
+          "translit": "… αὐτὸ ὤιχετο ἔχων. αἰσθομένης δέ μου κατε…",
+          "atf": "… αὐτὸ ὤιχετο ἔχων. αἰσθομένης δέ μου κατε…"
+        },
+        {
+          "id": "l0005",
+          "translit": "… τὸ ἱμάτιον ἐν τῆι προσευχῆι τῶν Ἰουδαίων ἐπιλα",
+          "atf": "… τὸ ἱμάτιον ἐν τῆι προσευχῆι τῶν Ἰουδαίων ἐπιλα"
+        },
+        {
+          "id": "l0006",
+          "translit": "…ωπους· ἐπιπαραγίνεται δὲ Λήζελμις, ἑκατοντάρουρος",
+          "atf": "…ωπους· ἐπιπαραγίνεται δὲ Λήζελμις, ἑκατοντάρουρος"
+        },
+        {
+          "id": "l0007",
+          "translit": "… τὸ ἱμάτιον Νικομάχωι τῶι νακόρωι ἕως κρίσεως",
+          "atf": "… τὸ ἱμάτιον Νικομάχωι τῶι νακόρωι ἕως κρίσεως"
+        },
+        {
+          "id": "l0008",
+          "translit": "… δέομαι οὖν σου, βασιλεῦ, προστάξαι Διοφάνει",
+          "atf": "… δέομαι οὖν σου, βασιλεῦ, προστάξαι Διοφάνει"
+        },
+        {
+          "id": "l0009",
+          "translit": "τῶι στρατηγῶι γράψαι … τῶι ἐπιστάτει ἀποστεῖλαι τὸν Δωρόθεον καὶ Νι",
+          "atf": "τῶι στρατηγῶι γράψαι … τῶι ἐπιστάτει ἀποστεῖλαι τὸν Δωρόθεον καὶ Νι"
+        },
+        {
+          "id": "l0010",
+          "translit": "κόμαχον … ἱμάτιον ἐπʼ αὐτὸν καί, ἐὰν ἦι ἃ γράφω ἀληθῆ,",
+          "atf": "κόμαχον … ἱμάτιον ἐπʼ αὐτὸν καί, ἐὰν ἦι ἃ γράφω ἀληθῆ,"
+        },
+        {
+          "id": "l0011",
+          "translit": "ἐπαναγκάσαι αὐτὸν ἀποδοῦναί μοι τὸ ἱμάτιον ἢ τὴν τιμήν, περὶ δὲ τῆς ῥαιδιουργίας",
+          "atf": "ἐπαναγκάσαι αὐτὸν ἀποδοῦναί μοι τὸ ἱμάτιον ἢ τὴν τιμήν, περὶ δὲ τῆς ῥαιδιουργίας"
+        },
+        {
+          "id": "l0012",
+          "translit": "… τούτου γὰρ γενομένου, ἔσομαι διὰ σέ, βασιλεῦ,",
+          "atf": "… τούτου γὰρ γενομένου, ἔσομαι διὰ σέ, βασιλεῦ,"
+        },
+        {
+          "id": "l0013",
+          "translit": "τοῦ δικαίου τετευχυῖα. εὐτύχει.",
+          "atf": "τοῦ δικαίου τετευχυῖα. εὐτύχει."
+        },
+        {
+          "id": "l0014",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;30. TM 3305: https://papyri.info/hgv/3305",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;30. TM 3305: https://papyri.info/hgv/3305",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "To Ptolemy, king, greeting, from those in the island of Alexandria."
+            },
+            {
+              "refs": [
+                "l0002",
+                "l0003",
+                "l0004"
+              ],
+              "text": "I am wronged by Doroth... of the village of ... for in the 5th year, when the revenues were being collected, on the 25th of Phamenoth, he, having noticed my cloak, took it away with him."
+            },
+            {
+              "refs": [
+                "l0005",
+                "l0006"
+              ],
+              "text": "When I became aware of it, he had already sold it in the synagogue of the Jews."
+            },
+            {
+              "refs": [
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011"
+              ],
+              "text": "Now Lese... the centurion has brought the cloak to Nicomachus the collector, and I request you, O king, to order Diophanes the strategus to write to the epistatès to send Doroth... and Nicomachus... the cloak to him, and if my complaint is true, to compel him to restore the cloak to me or its value."
+            },
+            {
+              "refs": [
+                "l0012",
+                "l0013"
+              ],
+              "text": "As to the fraud... for if this is done, I shall be in a position to obtain my right through you, O king."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "Farewell."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "cc76383c3267cb372e49810c3148b3231512dee29dbf7f06a91901fab75184cf",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "8c01c96002ab2a2a248eb7298f851b7aee584c368485c27fa278b41affcc876e",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3305",
+      "url": "https://papyri.info/hgv/3305"
+    }
+  ]
+}

@@ -1,0 +1,1142 @@
+{
+  "id": "tm:3660",
+  "file": "tm-3660",
+  "designation": "P.Tebt. 1 24",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3660",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3660",
+    "ddb-hybrid": "p.tebt;1;24",
+    "ddb-filename": "p.tebt.1.24",
+    "ddb-perseus": "0206;1;24",
+    "hgv": "3660",
+    "publication": "P.Tebt. 1 24",
+    "idp_file": "DDbDP/3/3660.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;24. TM 3660: https://papyri.info/hgv/3660",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;24. TM 3660: https://papyri.info/hgv/3660",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;24. TM 3660: https://papyri.info/hgv/3660",
+  "papyri_url": "https://papyri.info/ddbdp/p.tebt;1;24",
+  "tm_url": "https://papyri.info/hgv/3660",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.tebt;1;24",
+    "tm": "https://papyri.info/hgv/3660",
+    "trismegistos": "https://www.trismegistos.org/text/3660"
+  },
+  "greek": "ἐλασσόνων ἐκφορίων ἀπὸ τῆς ενα…\nτοῦ νομοῦ ἐφʼ ἧς καὶ ἱκανὰ κεφάλαια …\nἀμπέλου τῆς ἐν σιτικῆι μισθώσει α…\nωσθαι τοῦ τοιούτου μὴ ὄντος μέχρι ν…\nκαὶ μηδαμῶς ὀπτανομένων υπ…\nτοῦ Ἀφροδιτοπολίτου ἀποχωρησαντ …\nκαὶ τῶν ὑδάτων ἐπιβαλλόντων …\nδιεπέμπομεθα μεταγαγουντεςμεταγ…γουντες καὶ τ…\n… μηδὲ …… ἁπλῶς τὰς χεῖρας ἐπιβαλ …\nσυντετριφέναι εἰς ὕστερον ὁπότε δ…\nστρατηγοῦ κατήλθοσαν συστάντες …\nκαὶ εἰς τὸ λογιστήριον παραγενομένων …\nγράμματα συνταξαμένων δὲ κα…\nὑπερτιθεμένου τοῦ χρόνου συνθ…\nτοῦ ποταμοῦ ἐπιβαλλούσης τοτ…\nἐπιβολῆς ἐκπληρώσαντες διξ…\n……αι. ἐν δὲ τῶι ἐνεστῶτι ἔτει … προσ\nπίπτοντος περὶ τὸν Χοίαχ μῆνα …\n……τι ικ…ιτον πράγματος λογου…\n…………ς ἐν τῶι νομῶι……\n…ανοι τοῦ ἔργου α…\n…… ἑτοῖμοι μηδεμιᾶς ἀναβολῆς …\n…ε ἑτέρας ἐπιγνώσεως καὶ τοῦ …\n… τοῦ Χοίαχ εἴς τινα κώμην … ἀπέχουσαν ἀπὸ\nτῆς μητροπόλεως στάδια δύο ὅπως ἐπισκέψηται ταύτην, οὐδʼ οὕτως\nὑπήκουσαν οἰόμενοι ἐν τῶι ἐν τῇτ… Κροκοδίλων πόλειπολιι ἱερῶι γράψειν ἄνευ\nἐπισκέψεως. πρὸς τὸ καὶ ἐν τούτοις ἀπροφασίστουςαπροφασιστοσς αὐτοὺς καταστῆσαι\nὑπηκούσαμεν καὶ πρόγραμμα ἐξεθήκαμεν παραγείνεσθαι εἰς τὸ λογιστήριον\nτῆι α τοῦ Τῦβι ὅπως καταταχηθῆι τὰ τῆς πραγματείας ἐν τῶι δέοντι\nκαιρῶι. οἱ δὲ συννοήσαντες ε το ἐγβησόμενον κίνδυνον ἐκ τοῦ προσ\nηδρευκέναι ἡμᾶς ἐν τοῖς εν κατὰ τὰ προσαγγέλματα τῆς βεβρεγμένης\nκαὶ νομιζειν ἀναθείρεσθαι τὰ ὑπʼ αὐτῶν διεσκευασμενωνα, οὕτως\nλήγοντες τῆς ἀγνοίας, διαλαμβάνοντες εἰς ἀπραξίαν ἡμᾶς περιστήσειν\nὁπότε δὴ ἐνάρξασθαι, ἀνεχώρησαν εἰς τὸν Ἡρακλεοπολίτηνηρακλειοπολιτην · καὶ διότι\nδιʼ ἄλλων προσανενηνόχαμεν μόλις διά τε τοῦ στρατηγοῦ καὶ χρη\nματιστῶν καὶ τῶν ἄλλων, ἐναρχομένου τοῦ Μεχεὶρ α………λυθησαν\nἐλεχθέντες ἐν τ…ρ…ρ…διν… ……α τῆς ἀφόρου πεπ………\nτυγχάνουσι. καὶ περὶ τὴν ια τοῦ αὐτοῦ μηνὸς εἰς τὸ λογιστήριον\nπαραβεβλήκησαν ἔκ τε τῆς πλείστης προσεδρείας ἤδηι πρὸς τῶι συγ\nκλείεσθαι ταύτης οὔσης ἐπί τε των ἐπεσκέμμεθαεπεσκεμμενα κωμῶν οὐκ ὀλίγων\nἐν προσδοκίαι ὄντωνπροσδοκιανοντων περιέσεσθαι παρὰ τὸν ἐπιδεδομένον ὑπʼ αὐτῶν\nσπόρον, ἐν τῶι μεταξὺ Θέωνος τοῦ προκεχειρισμένου ἐπὶ τὴν γεωμετρίαν\nτῶν ἀμπελώνων καὶ παραδείσων ἀποδόντος ἡμῖν καὶ ἐπεσταλμένου …\nπερὶ τῶν κατʼ αὐτὸν προνοούμενοι ἀκολούθως ταῖς δεδομεναι διʼ αὐ\nτῶν διαστολᾶς ἐκτ…αι προσκαλεσάμενοι ……\nκαὶ περὶ ἑκάστου ὅσα ἥρμοζεν ὑποδείξαντες παρακαλέσαμεν ἑαυτοὺς …\nκατʼ αὐτῶν … ἐπιδοῦναι ἀνελύσαμεν ὡς ἐξορμήσοντες …\n…… τῶι Θέωνι …του κατʼ αὐτῶν καταρτισόμεθα\nαὐτὸν καὶ ……ουτη…ουτη… τῶν δὲ σταλέντων …\nδιαφόρων εἰσαγωγῆι καὶ ἐν τούτοις ὅπορ εἰκὸς ἐστιν διαλάμβανον ἑαυτοῖς\nσυνιστοροῦντες τὰ πλήθη τῶν ὑποστελλομένων καθότι προσπέπτωκεν\nἀποχωρηκέναι τῆι ιβ αὐτὸν τὸν ἐπικεφαλαίου σπόρον ἐπιδόντες, τὰς δὲ\nκατʼ ἄνδρα γραφὰς οὐδαμῶς προέμενοι ἵνα καὶ ταυθʼ ἃμα καὶ τοῖς ἄλλοις\nτοῖς ὑπο των κατὰ τοῦ συμφέροντοςσυμφεροντας διαπρασσομνους ἐμποδοστα\nτήσαντες ὑπὸ διασκορπισμὸν τὰ τῆς φορολογίας ἀγάγωσιν, τοῦ\nἀκμαιοτάτου καιροῦ τῆς ἀναγωγῆς τῶν γενημάτων ἐνεστηκότος.\nἔξεστι δὲ τὴν περὶ αὐτοὺς ἔτι πρότερον μοχθηρὰν ἀγωγὴν συν\nιδεῖνσυν…ιδειν ἐκ τῶν ὑποδικνυμένον ρξα γ ιβ καὶ ὡς ἀλλοῖον τὸ κατ αὐτοὺς ἐστιν\nτῆς διὰ τῶν νυνὶ παρὰ σοῦ γεγραμμένων περὶ τοῦ εἴδους γεινομένης\nφροντιδα ἵνα ἐπὶ τῶν τόπων ἐπίμονοι ὑπάρχωσιν τῶν γὰρ πλείτων\nαὐτῶν ἄνευ διοκητικῶν χρηματισμῶν καθεσταμένων\nκαὶ ἐνίων μὲν αὑτοὺς ἐνειληκότων οἰκονομίαις καὶ τοπαρχίαις\nκαὶ σιτολογίαις καὶ κωμαρχίαις καὶ ἑτέραις χρείαις ἀντιθέταις τῆς\nκαθʼ ἑαυτοὺς ἀσχολια, ἑτέρων δὲ καὶ εἰς τοὺς υἱοὺς ὀτες παντελῶς\nνεωτέρους ὅτε δὲσεε καὶ τύχοι καὶ εἰς ἀλλον ὀνόματα τὰς χρείας μετερας…\nκότων, ἄλλων δὲ πρὸς τοπογραμματείαις ὄντων καὶ ἐπικρατούν\nτων κωμογραμματέων ἐπὶ τὸ ἐλάχιστον δύο ἐν ἑκάστηι μερίδι τὰς ὑποδε\nδραμημέναις ἐπιστατείαις κατακεχωρικότων…οις\nκαὶ ἐνίοις τῶν ἀδελφῶν παρὰ τὰ περὶ τῶν χρειῶν προστεταγμένα\n…… κλήροις ἐχόντων …… χάριν καὶ καταπε… εἰς\nτὴν ἐμφάνειαν ἐρχομένων διὰ τὸ περιτ…πα…… τὸ λυσιτελὲς\nτιθεμένους πάνταπανπα μᾶλλον ἢ τὰ ἐπιβάλλονταεπιβολλοντα ταῖς κωμογραμματείας\nεξυ……ειν καὶ ἐν ἀνέσει γεγονότας ἀπὸ τῆς ἀρχῆς αὐτὰ βούλονται\nἀφόβως …απεπρᾶχθαι δικαι κατὰ τὸ παρὸν ἑαυτοῖς τ………κοντεκ\nμὴ τετολμήκασι καθότι πρόκειται ὑποστῆναι ὥστʼ ἂν ἐξ ὧν ὑπογράφουσι\nἀφειδῶς ἑαυτοῖς ……κεχρημένων καὶ μηδὲν τῆς προσεσχηκυίας\nαὐτοῖς κακαλογίας μηδὲ νοῆσαι δυναμένων ἐὰν φαίνηται\nδιαλημφθήσεσθαι περὶ αὐτῶν καθότι ἂν δοκιμησῃς\nἔτους νγ Φαμενὼθ κϛ.\nτῆς Ἡρακλείδου μερίδος.\nΨεναρψενήσεως · Πτολεμαῖς Φανήσιος ἱερεύς.\nΨενύρεως · ἕτερος Πτολεμαῖος Ἀσκληπιάδου.\nΤάνεως · Πτολεμαῖος Τεῶτος.\nΝίλου πόλεως · Ἰμούθης ὃς καὶ Ἀσκληπιάδης.\nγίνονται δ.\nΘεμίστου μερίδος.\nἈρσινόης · ιοα εἰς Ἁρυώτην.\nΜαγαίδος · Ἀμμώνιος ὃς καὶ Ἀτεῖς. Ἀνδρομαχίδος · Κράτων.\nἙρμοῦ πόλεως · ἄλλος Κράτων. Φιλαγρίδος · Παᾶπις.\nγίνονται δ.\nΠολέμωνος μερίδος. Πετερμοῦθις Πετερμούθιος ἱερεύς.\nἈριστάρχου · Φαράτης Πετεσούχου. Δικαίου Νήσου· Πάνθηρ Φραμήνιος.\nΜέμφεως · Ἀλέξανδρος Σοκα…\nγίνονται δ.\nἐγδοθήτωι ἤδηι ὅπως εκ…ε…… τὰ ὑπάρχοντα\nαὐτοῖς α……φθηι τοῖς δὲ π…ρ…ι… ἀντίγραφον\nἀναγραψαμεν … οὖν τὰ ὑπάρχοντʼ αὐτοῖς … εἰσπράσσειν\nκαθήκουσαν ταύτων ἐπὶ τη…σαντας\nπ…ι ὅπως λάβωσι τοὺς τ… αἰσχρὰ\nκ…\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἐλασσόνων ἐκφορίων ἀπὸ τῆς ενα…",
+      "translit": "ἐλασσόνων ἐκφορίων ἀπὸ τῆς ενα…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "τοῦ νομοῦ ἐφʼ ἧς καὶ ἱκανὰ κεφάλαια …",
+      "translit": "τοῦ νομοῦ ἐφʼ ἧς καὶ ἱκανὰ κεφάλαια …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἀμπέλου τῆς ἐν σιτικῆι μισθώσει α…",
+      "translit": "ἀμπέλου τῆς ἐν σιτικῆι μισθώσει α…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ωσθαι τοῦ τοιούτου μὴ ὄντος μέχρι ν…",
+      "translit": "ωσθαι τοῦ τοιούτου μὴ ὄντος μέχρι ν…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "καὶ μηδαμῶς ὀπτανομένων υπ…",
+      "translit": "καὶ μηδαμῶς ὀπτανομένων υπ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "τοῦ Ἀφροδιτοπολίτου ἀποχωρησαντ …",
+      "translit": "τοῦ Ἀφροδιτοπολίτου ἀποχωρησαντ …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "καὶ τῶν ὑδάτων ἐπιβαλλόντων …",
+      "translit": "καὶ τῶν ὑδάτων ἐπιβαλλόντων …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "διεπέμπομεθα μεταγαγουντεςμεταγ…γουντες καὶ τ…",
+      "translit": "διεπέμπομεθα μεταγαγουντεςμεταγ…γουντες καὶ τ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "… μηδὲ …… ἁπλῶς τὰς χεῖρας ἐπιβαλ …",
+      "translit": "… μηδὲ …… ἁπλῶς τὰς χεῖρας ἐπιβαλ …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "συντετριφέναι εἰς ὕστερον ὁπότε δ…",
+      "translit": "συντετριφέναι εἰς ὕστερον ὁπότε δ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "στρατηγοῦ κατήλθοσαν συστάντες …",
+      "translit": "στρατηγοῦ κατήλθοσαν συστάντες …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "καὶ εἰς τὸ λογιστήριον παραγενομένων …",
+      "translit": "καὶ εἰς τὸ λογιστήριον παραγενομένων …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "γράμματα συνταξαμένων δὲ κα…",
+      "translit": "γράμματα συνταξαμένων δὲ κα…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "ὑπερτιθεμένου τοῦ χρόνου συνθ…",
+      "translit": "ὑπερτιθεμένου τοῦ χρόνου συνθ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "τοῦ ποταμοῦ ἐπιβαλλούσης τοτ…",
+      "translit": "τοῦ ποταμοῦ ἐπιβαλλούσης τοτ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "ἐπιβολῆς ἐκπληρώσαντες διξ…",
+      "translit": "ἐπιβολῆς ἐκπληρώσαντες διξ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "……αι. ἐν δὲ τῶι ἐνεστῶτι ἔτει … προσ",
+      "translit": "……αι. ἐν δὲ τῶι ἐνεστῶτι ἔτει … προσ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "πίπτοντος περὶ τὸν Χοίαχ μῆνα …",
+      "translit": "πίπτοντος περὶ τὸν Χοίαχ μῆνα …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "……τι ικ…ιτον πράγματος λογου…",
+      "translit": "……τι ικ…ιτον πράγματος λογου…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "…………ς ἐν τῶι νομῶι……",
+      "translit": "…………ς ἐν τῶι νομῶι……",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "…ανοι τοῦ ἔργου α…",
+      "translit": "…ανοι τοῦ ἔργου α…",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "…… ἑτοῖμοι μηδεμιᾶς ἀναβολῆς …",
+      "translit": "…… ἑτοῖμοι μηδεμιᾶς ἀναβολῆς …",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "…ε ἑτέρας ἐπιγνώσεως καὶ τοῦ …",
+      "translit": "…ε ἑτέρας ἐπιγνώσεως καὶ τοῦ …",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "… τοῦ Χοίαχ εἴς τινα κώμην … ἀπέχουσαν ἀπὸ",
+      "translit": "… τοῦ Χοίαχ εἴς τινα κώμην … ἀπέχουσαν ἀπὸ",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "τῆς μητροπόλεως στάδια δύο ὅπως ἐπισκέψηται ταύτην, οὐδʼ οὕτως",
+      "translit": "τῆς μητροπόλεως στάδια δύο ὅπως ἐπισκέψηται ταύτην, οὐδʼ οὕτως",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "ὑπήκουσαν οἰόμενοι ἐν τῶι ἐν τῇτ… Κροκοδίλων πόλειπολιι ἱερῶι γράψειν ἄνευ",
+      "translit": "ὑπήκουσαν οἰόμενοι ἐν τῶι ἐν τῇτ… Κροκοδίλων πόλειπολιι ἱερῶι γράψειν ἄνευ",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "ἐπισκέψεως. πρὸς τὸ καὶ ἐν τούτοις ἀπροφασίστουςαπροφασιστοσς αὐτοὺς καταστῆσαι",
+      "translit": "ἐπισκέψεως. πρὸς τὸ καὶ ἐν τούτοις ἀπροφασίστουςαπροφασιστοσς αὐτοὺς καταστῆσαι",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "ὑπηκούσαμεν καὶ πρόγραμμα ἐξεθήκαμεν παραγείνεσθαι εἰς τὸ λογιστήριον",
+      "translit": "ὑπηκούσαμεν καὶ πρόγραμμα ἐξεθήκαμεν παραγείνεσθαι εἰς τὸ λογιστήριον",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "τῆι α τοῦ Τῦβι ὅπως καταταχηθῆι τὰ τῆς πραγματείας ἐν τῶι δέοντι",
+      "translit": "τῆι α τοῦ Τῦβι ὅπως καταταχηθῆι τὰ τῆς πραγματείας ἐν τῶι δέοντι",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "καιρῶι. οἱ δὲ συννοήσαντες ε το ἐγβησόμενον κίνδυνον ἐκ τοῦ προσ",
+      "translit": "καιρῶι. οἱ δὲ συννοήσαντες ε το ἐγβησόμενον κίνδυνον ἐκ τοῦ προσ",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "ηδρευκέναι ἡμᾶς ἐν τοῖς εν κατὰ τὰ προσαγγέλματα τῆς βεβρεγμένης",
+      "translit": "ηδρευκέναι ἡμᾶς ἐν τοῖς εν κατὰ τὰ προσαγγέλματα τῆς βεβρεγμένης",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "καὶ νομιζειν ἀναθείρεσθαι τὰ ὑπʼ αὐτῶν διεσκευασμενωνα, οὕτως",
+      "translit": "καὶ νομιζειν ἀναθείρεσθαι τὰ ὑπʼ αὐτῶν διεσκευασμενωνα, οὕτως",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "λήγοντες τῆς ἀγνοίας, διαλαμβάνοντες εἰς ἀπραξίαν ἡμᾶς περιστήσειν",
+      "translit": "λήγοντες τῆς ἀγνοίας, διαλαμβάνοντες εἰς ἀπραξίαν ἡμᾶς περιστήσειν",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "ὁπότε δὴ ἐνάρξασθαι, ἀνεχώρησαν εἰς τὸν Ἡρακλεοπολίτηνηρακλειοπολιτην · καὶ διότι",
+      "translit": "ὁπότε δὴ ἐνάρξασθαι, ἀνεχώρησαν εἰς τὸν Ἡρακλεοπολίτηνηρακλειοπολιτην · καὶ διότι",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "διʼ ἄλλων προσανενηνόχαμεν μόλις διά τε τοῦ στρατηγοῦ καὶ χρη",
+      "translit": "διʼ ἄλλων προσανενηνόχαμεν μόλις διά τε τοῦ στρατηγοῦ καὶ χρη",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "ματιστῶν καὶ τῶν ἄλλων, ἐναρχομένου τοῦ Μεχεὶρ α………λυθησαν",
+      "translit": "ματιστῶν καὶ τῶν ἄλλων, ἐναρχομένου τοῦ Μεχεὶρ α………λυθησαν",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "37",
+      "atf": "ἐλεχθέντες ἐν τ…ρ…ρ…διν… ……α τῆς ἀφόρου πεπ………",
+      "translit": "ἐλεχθέντες ἐν τ…ρ…ρ…διν… ……α τῆς ἀφόρου πεπ………",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "38",
+      "atf": "τυγχάνουσι. καὶ περὶ τὴν ια τοῦ αὐτοῦ μηνὸς εἰς τὸ λογιστήριον",
+      "translit": "τυγχάνουσι. καὶ περὶ τὴν ια τοῦ αὐτοῦ μηνὸς εἰς τὸ λογιστήριον",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "39",
+      "atf": "παραβεβλήκησαν ἔκ τε τῆς πλείστης προσεδρείας ἤδηι πρὸς τῶι συγ",
+      "translit": "παραβεβλήκησαν ἔκ τε τῆς πλείστης προσεδρείας ἤδηι πρὸς τῶι συγ",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "40",
+      "atf": "κλείεσθαι ταύτης οὔσης ἐπί τε των ἐπεσκέμμεθαεπεσκεμμενα κωμῶν οὐκ ὀλίγων",
+      "translit": "κλείεσθαι ταύτης οὔσης ἐπί τε των ἐπεσκέμμεθαεπεσκεμμενα κωμῶν οὐκ ὀλίγων",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "41",
+      "atf": "ἐν προσδοκίαι ὄντωνπροσδοκιανοντων περιέσεσθαι παρὰ τὸν ἐπιδεδομένον ὑπʼ αὐτῶν",
+      "translit": "ἐν προσδοκίαι ὄντωνπροσδοκιανοντων περιέσεσθαι παρὰ τὸν ἐπιδεδομένον ὑπʼ αὐτῶν",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "42",
+      "atf": "σπόρον, ἐν τῶι μεταξὺ Θέωνος τοῦ προκεχειρισμένου ἐπὶ τὴν γεωμετρίαν",
+      "translit": "σπόρον, ἐν τῶι μεταξὺ Θέωνος τοῦ προκεχειρισμένου ἐπὶ τὴν γεωμετρίαν",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "43",
+      "atf": "τῶν ἀμπελώνων καὶ παραδείσων ἀποδόντος ἡμῖν καὶ ἐπεσταλμένου …",
+      "translit": "τῶν ἀμπελώνων καὶ παραδείσων ἀποδόντος ἡμῖν καὶ ἐπεσταλμένου …",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "44",
+      "atf": "περὶ τῶν κατʼ αὐτὸν προνοούμενοι ἀκολούθως ταῖς δεδομεναι διʼ αὐ",
+      "translit": "περὶ τῶν κατʼ αὐτὸν προνοούμενοι ἀκολούθως ταῖς δεδομεναι διʼ αὐ",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "45",
+      "atf": "τῶν διαστολᾶς ἐκτ…αι προσκαλεσάμενοι ……",
+      "translit": "τῶν διαστολᾶς ἐκτ…αι προσκαλεσάμενοι ……",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "46",
+      "atf": "καὶ περὶ ἑκάστου ὅσα ἥρμοζεν ὑποδείξαντες παρακαλέσαμεν ἑαυτοὺς …",
+      "translit": "καὶ περὶ ἑκάστου ὅσα ἥρμοζεν ὑποδείξαντες παρακαλέσαμεν ἑαυτοὺς …",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "47",
+      "atf": "κατʼ αὐτῶν … ἐπιδοῦναι ἀνελύσαμεν ὡς ἐξορμήσοντες …",
+      "translit": "κατʼ αὐτῶν … ἐπιδοῦναι ἀνελύσαμεν ὡς ἐξορμήσοντες …",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "48",
+      "atf": "…… τῶι Θέωνι …του κατʼ αὐτῶν καταρτισόμεθα",
+      "translit": "…… τῶι Θέωνι …του κατʼ αὐτῶν καταρτισόμεθα",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "49",
+      "atf": "αὐτὸν καὶ ……ουτη…ουτη… τῶν δὲ σταλέντων …",
+      "translit": "αὐτὸν καὶ ……ουτη…ουτη… τῶν δὲ σταλέντων …",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "50",
+      "atf": "διαφόρων εἰσαγωγῆι καὶ ἐν τούτοις ὅπορ εἰκὸς ἐστιν διαλάμβανον ἑαυτοῖς",
+      "translit": "διαφόρων εἰσαγωγῆι καὶ ἐν τούτοις ὅπορ εἰκὸς ἐστιν διαλάμβανον ἑαυτοῖς",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "51",
+      "atf": "συνιστοροῦντες τὰ πλήθη τῶν ὑποστελλομένων καθότι προσπέπτωκεν",
+      "translit": "συνιστοροῦντες τὰ πλήθη τῶν ὑποστελλομένων καθότι προσπέπτωκεν",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "52",
+      "atf": "ἀποχωρηκέναι τῆι ιβ αὐτὸν τὸν ἐπικεφαλαίου σπόρον ἐπιδόντες, τὰς δὲ",
+      "translit": "ἀποχωρηκέναι τῆι ιβ αὐτὸν τὸν ἐπικεφαλαίου σπόρον ἐπιδόντες, τὰς δὲ",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "53",
+      "atf": "κατʼ ἄνδρα γραφὰς οὐδαμῶς προέμενοι ἵνα καὶ ταυθʼ ἃμα καὶ τοῖς ἄλλοις",
+      "translit": "κατʼ ἄνδρα γραφὰς οὐδαμῶς προέμενοι ἵνα καὶ ταυθʼ ἃμα καὶ τοῖς ἄλλοις",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "54",
+      "atf": "τοῖς ὑπο των κατὰ τοῦ συμφέροντοςσυμφεροντας διαπρασσομνους ἐμποδοστα",
+      "translit": "τοῖς ὑπο των κατὰ τοῦ συμφέροντοςσυμφεροντας διαπρασσομνους ἐμποδοστα",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "55",
+      "atf": "τήσαντες ὑπὸ διασκορπισμὸν τὰ τῆς φορολογίας ἀγάγωσιν, τοῦ",
+      "translit": "τήσαντες ὑπὸ διασκορπισμὸν τὰ τῆς φορολογίας ἀγάγωσιν, τοῦ",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "56",
+      "atf": "ἀκμαιοτάτου καιροῦ τῆς ἀναγωγῆς τῶν γενημάτων ἐνεστηκότος.",
+      "translit": "ἀκμαιοτάτου καιροῦ τῆς ἀναγωγῆς τῶν γενημάτων ἐνεστηκότος.",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "57",
+      "atf": "ἔξεστι δὲ τὴν περὶ αὐτοὺς ἔτι πρότερον μοχθηρὰν ἀγωγὴν συν",
+      "translit": "ἔξεστι δὲ τὴν περὶ αὐτοὺς ἔτι πρότερον μοχθηρὰν ἀγωγὴν συν",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "58",
+      "atf": "ιδεῖνσυν…ιδειν ἐκ τῶν ὑποδικνυμένον ρξα γ ιβ καὶ ὡς ἀλλοῖον τὸ κατ αὐτοὺς ἐστιν",
+      "translit": "ιδεῖνσυν…ιδειν ἐκ τῶν ὑποδικνυμένον ρξα γ ιβ καὶ ὡς ἀλλοῖον τὸ κατ αὐτοὺς ἐστιν",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "59",
+      "atf": "τῆς διὰ τῶν νυνὶ παρὰ σοῦ γεγραμμένων περὶ τοῦ εἴδους γεινομένης",
+      "translit": "τῆς διὰ τῶν νυνὶ παρὰ σοῦ γεγραμμένων περὶ τοῦ εἴδους γεινομένης",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "60",
+      "atf": "φροντιδα ἵνα ἐπὶ τῶν τόπων ἐπίμονοι ὑπάρχωσιν τῶν γὰρ πλείτων",
+      "translit": "φροντιδα ἵνα ἐπὶ τῶν τόπων ἐπίμονοι ὑπάρχωσιν τῶν γὰρ πλείτων",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "61",
+      "atf": "αὐτῶν ἄνευ διοκητικῶν χρηματισμῶν καθεσταμένων",
+      "translit": "αὐτῶν ἄνευ διοκητικῶν χρηματισμῶν καθεσταμένων",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "62",
+      "atf": "καὶ ἐνίων μὲν αὑτοὺς ἐνειληκότων οἰκονομίαις καὶ τοπαρχίαις",
+      "translit": "καὶ ἐνίων μὲν αὑτοὺς ἐνειληκότων οἰκονομίαις καὶ τοπαρχίαις",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "63",
+      "atf": "καὶ σιτολογίαις καὶ κωμαρχίαις καὶ ἑτέραις χρείαις ἀντιθέταις τῆς",
+      "translit": "καὶ σιτολογίαις καὶ κωμαρχίαις καὶ ἑτέραις χρείαις ἀντιθέταις τῆς",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "64",
+      "atf": "καθʼ ἑαυτοὺς ἀσχολια, ἑτέρων δὲ καὶ εἰς τοὺς υἱοὺς ὀτες παντελῶς",
+      "translit": "καθʼ ἑαυτοὺς ἀσχολια, ἑτέρων δὲ καὶ εἰς τοὺς υἱοὺς ὀτες παντελῶς",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "65",
+      "atf": "νεωτέρους ὅτε δὲσεε καὶ τύχοι καὶ εἰς ἀλλον ὀνόματα τὰς χρείας μετερας…",
+      "translit": "νεωτέρους ὅτε δὲσεε καὶ τύχοι καὶ εἰς ἀλλον ὀνόματα τὰς χρείας μετερας…",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "66",
+      "atf": "κότων, ἄλλων δὲ πρὸς τοπογραμματείαις ὄντων καὶ ἐπικρατούν",
+      "translit": "κότων, ἄλλων δὲ πρὸς τοπογραμματείαις ὄντων καὶ ἐπικρατούν",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "67",
+      "atf": "των κωμογραμματέων ἐπὶ τὸ ἐλάχιστον δύο ἐν ἑκάστηι μερίδι τὰς ὑποδε",
+      "translit": "των κωμογραμματέων ἐπὶ τὸ ἐλάχιστον δύο ἐν ἑκάστηι μερίδι τὰς ὑποδε",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "68",
+      "atf": "δραμημέναις ἐπιστατείαις κατακεχωρικότων…οις",
+      "translit": "δραμημέναις ἐπιστατείαις κατακεχωρικότων…οις",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "69",
+      "atf": "καὶ ἐνίοις τῶν ἀδελφῶν παρὰ τὰ περὶ τῶν χρειῶν προστεταγμένα",
+      "translit": "καὶ ἐνίοις τῶν ἀδελφῶν παρὰ τὰ περὶ τῶν χρειῶν προστεταγμένα",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "70",
+      "atf": "…… κλήροις ἐχόντων …… χάριν καὶ καταπε… εἰς",
+      "translit": "…… κλήροις ἐχόντων …… χάριν καὶ καταπε… εἰς",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "71",
+      "atf": "τὴν ἐμφάνειαν ἐρχομένων διὰ τὸ περιτ…πα…… τὸ λυσιτελὲς",
+      "translit": "τὴν ἐμφάνειαν ἐρχομένων διὰ τὸ περιτ…πα…… τὸ λυσιτελὲς",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "72",
+      "atf": "τιθεμένους πάνταπανπα μᾶλλον ἢ τὰ ἐπιβάλλονταεπιβολλοντα ταῖς κωμογραμματείας",
+      "translit": "τιθεμένους πάνταπανπα μᾶλλον ἢ τὰ ἐπιβάλλονταεπιβολλοντα ταῖς κωμογραμματείας",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "73",
+      "atf": "εξυ……ειν καὶ ἐν ἀνέσει γεγονότας ἀπὸ τῆς ἀρχῆς αὐτὰ βούλονται",
+      "translit": "εξυ……ειν καὶ ἐν ἀνέσει γεγονότας ἀπὸ τῆς ἀρχῆς αὐτὰ βούλονται",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "74",
+      "atf": "ἀφόβως …απεπρᾶχθαι δικαι κατὰ τὸ παρὸν ἑαυτοῖς τ………κοντεκ",
+      "translit": "ἀφόβως …απεπρᾶχθαι δικαι κατὰ τὸ παρὸν ἑαυτοῖς τ………κοντεκ",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "75",
+      "atf": "μὴ τετολμήκασι καθότι πρόκειται ὑποστῆναι ὥστʼ ἂν ἐξ ὧν ὑπογράφουσι",
+      "translit": "μὴ τετολμήκασι καθότι πρόκειται ὑποστῆναι ὥστʼ ἂν ἐξ ὧν ὑπογράφουσι",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "76",
+      "atf": "ἀφειδῶς ἑαυτοῖς ……κεχρημένων καὶ μηδὲν τῆς προσεσχηκυίας",
+      "translit": "ἀφειδῶς ἑαυτοῖς ……κεχρημένων καὶ μηδὲν τῆς προσεσχηκυίας",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "77",
+      "atf": "αὐτοῖς κακαλογίας μηδὲ νοῆσαι δυναμένων ἐὰν φαίνηται",
+      "translit": "αὐτοῖς κακαλογίας μηδὲ νοῆσαι δυναμένων ἐὰν φαίνηται",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "78",
+      "atf": "διαλημφθήσεσθαι περὶ αὐτῶν καθότι ἂν δοκιμησῃς",
+      "translit": "διαλημφθήσεσθαι περὶ αὐτῶν καθότι ἂν δοκιμησῃς",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "79",
+      "atf": "ἔτους νγ Φαμενὼθ κϛ.",
+      "translit": "ἔτους νγ Φαμενὼθ κϛ.",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "80",
+      "atf": "τῆς Ἡρακλείδου μερίδος.",
+      "translit": "τῆς Ἡρακλείδου μερίδος.",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "81",
+      "atf": "Ψεναρψενήσεως · Πτολεμαῖς Φανήσιος ἱερεύς.",
+      "translit": "Ψεναρψενήσεως · Πτολεμαῖς Φανήσιος ἱερεύς.",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "82",
+      "atf": "Ψενύρεως · ἕτερος Πτολεμαῖος Ἀσκληπιάδου.",
+      "translit": "Ψενύρεως · ἕτερος Πτολεμαῖος Ἀσκληπιάδου.",
+      "align": 12
+    },
+    {
+      "type": "line",
+      "n": "83",
+      "atf": "Τάνεως · Πτολεμαῖος Τεῶτος.",
+      "translit": "Τάνεως · Πτολεμαῖος Τεῶτος.",
+      "align": 13
+    },
+    {
+      "type": "line",
+      "n": "84",
+      "atf": "Νίλου πόλεως · Ἰμούθης ὃς καὶ Ἀσκληπιάδης.",
+      "translit": "Νίλου πόλεως · Ἰμούθης ὃς καὶ Ἀσκληπιάδης.",
+      "align": 14
+    },
+    {
+      "type": "line",
+      "n": "85",
+      "atf": "γίνονται δ.",
+      "translit": "γίνονται δ.",
+      "align": 14
+    },
+    {
+      "type": "line",
+      "n": "86",
+      "atf": "Θεμίστου μερίδος.",
+      "translit": "Θεμίστου μερίδος.",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "87",
+      "atf": "Ἀρσινόης · ιοα εἰς Ἁρυώτην.",
+      "translit": "Ἀρσινόης · ιοα εἰς Ἁρυώτην.",
+      "align": 16
+    },
+    {
+      "type": "line",
+      "n": "88",
+      "atf": "Μαγαίδος · Ἀμμώνιος ὃς καὶ Ἀτεῖς. Ἀνδρομαχίδος · Κράτων.",
+      "translit": "Μαγαίδος · Ἀμμώνιος ὃς καὶ Ἀτεῖς. Ἀνδρομαχίδος · Κράτων.",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "89",
+      "atf": "Ἑρμοῦ πόλεως · ἄλλος Κράτων. Φιλαγρίδος · Παᾶπις.",
+      "translit": "Ἑρμοῦ πόλεως · ἄλλος Κράτων. Φιλαγρίδος · Παᾶπις.",
+      "align": 18
+    },
+    {
+      "type": "line",
+      "n": "90",
+      "atf": "γίνονται δ.",
+      "translit": "γίνονται δ.",
+      "align": 18
+    },
+    {
+      "type": "line",
+      "n": "91",
+      "atf": "Πολέμωνος μερίδος. Πετερμοῦθις Πετερμούθιος ἱερεύς.",
+      "translit": "Πολέμωνος μερίδος. Πετερμοῦθις Πετερμούθιος ἱερεύς.",
+      "align": 19
+    },
+    {
+      "type": "line",
+      "n": "92",
+      "atf": "Ἀριστάρχου · Φαράτης Πετεσούχου. Δικαίου Νήσου· Πάνθηρ Φραμήνιος.",
+      "translit": "Ἀριστάρχου · Φαράτης Πετεσούχου. Δικαίου Νήσου· Πάνθηρ Φραμήνιος.",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "93",
+      "atf": "Μέμφεως · Ἀλέξανδρος Σοκα…",
+      "translit": "Μέμφεως · Ἀλέξανδρος Σοκα…",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "94",
+      "atf": "γίνονται δ.",
+      "translit": "γίνονται δ.",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "95",
+      "atf": "ἐγδοθήτωι ἤδηι ὅπως εκ…ε…… τὰ ὑπάρχοντα",
+      "translit": "ἐγδοθήτωι ἤδηι ὅπως εκ…ε…… τὰ ὑπάρχοντα",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "96",
+      "atf": "αὐτοῖς α……φθηι τοῖς δὲ π…ρ…ι… ἀντίγραφον",
+      "translit": "αὐτοῖς α……φθηι τοῖς δὲ π…ρ…ι… ἀντίγραφον",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "97",
+      "atf": "ἀναγραψαμεν … οὖν τὰ ὑπάρχοντʼ αὐτοῖς … εἰσπράσσειν",
+      "translit": "ἀναγραψαμεν … οὖν τὰ ὑπάρχοντʼ αὐτοῖς … εἰσπράσσειν",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "98",
+      "atf": "καθήκουσαν ταύτων ἐπὶ τη…σαντας",
+      "translit": "καθήκουσαν ταύτων ἐπὶ τη…σαντας",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "99",
+      "atf": "π…ι ὅπως λάβωσι τοὺς τ… αἰσχρὰ",
+      "translit": "π…ι ὅπως λάβωσι τοὺς τ… αἰσχρὰ",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "100",
+      "atf": "κ…",
+      "translit": "κ…",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "101",
+      "atf": "…",
+      "translit": "…",
+      "align": 23
+    }
+  ],
+  "content_lines": 101,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 9,
+      "loop_flag": true,
+      "hidden": false,
+      "text": "The less burdensome taxes from the ... of the nome, on which also sufficient capital ... of the vineyard in the siticene lease ... to be ... of such a kind not being ... and not in any way ... of the Aphroditopolite ... and of the waters ... we are sending ... and",
+      "note": "Machine output was cut at a repetition.",
+      "display_truncated": true,
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 9,
+      "loop_flag": true,
+      "hidden": false,
+      "text": "... in the nome ... ... of the work ... ready for no delay ... another ... and ... of Choiach to a village ... distant from the metropolis two stadia, so that he may inspect it, and not so that they may have submitted to him, thinking that they would submit in the ... of",
+      "note": "Machine output was cut at a repetition.",
+      "display_truncated": true,
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 2,
+      "chunk_count": 9,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "and they thought that the things which they had prepared would be destroyed, so that they ended their ignorance and took us for their accomplices, and when they began, they went back to the Herakleopolite (nome). And because we were in debt to others, we were barely able to pay through the strategos and the money-changers and the others, and when Mecheir 10 began, they were released, having been accused in the ... of the ... which is not ... and they have been released. And on the 11th of the same month they were brought before the logistes, having already been in the most important office, and they were accused of the villages which we have been assigned, not a few,",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 3,
+      "chunk_count": 9,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "In the meantime Theon, the man entrusted with the survey of the vineyards and gardens, has sent us a letter … we have taken care of the things entrusted to us in accordance with the instructions given us by them … we have summoned … and have shown them all that was appropriate concerning each of them and have invited them … we have released them to do as they please … we will prepare Theon … and … of the things sent … in the introduction and in these matters it is appropriate for us to take care of ourselves …",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 4,
+      "chunk_count": 9,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "We, the above mentioned, being aware of the number of those who are accused, that the seed of the chief crop has been taken away on the 12th, having given the seed, and not having produced the written returns for each man, in order that they may also at the same time hinder the other people who are selling according to the agreement, by scattering the tax, and so that they may hinder the collection of the tax at the most opportune time of the collection of the produce. It is possible to see the still earlier miserable collection of them from the 12th, 3rd, 12th, and how it is different from the one which is being made by you, according to the written agreement, concerning the kind of produce.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 5,
+      "chunk_count": 9,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "so that they may be on the spot and be present, for most of them are not present, as the diocesan business is settled, and some of them have taken up their own administration of the toparchy, sitologoi, comarchies, and other duties which are contrary to their own business, and others have sent their sons, who are completely younger, and when they are bound and lucky, they send to other names the duties which are transferred... and others are in charge of the topographical records and are in the power of the comogrammateis, at least two in each division, who are in charge of the subordinate administrations, and who are in charge of the duties which have been assigned to them, and some of the brothers are in charge of the duties which have been assigned to them.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 6,
+      "chunk_count": 9,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... having ... and ... for the sake of ... and ... to the appearance of ... coming ... because of ... the advantageous ... putting ... in every way ... than the ... imposed ... on the village scribes ... and ... having been ... from the beginning ... they wish ... to be done ... according to the present ... not having dared ... to stand ... so that from what they subscribe ... they may ... and not to think of any ... of the ... that they may be ... about them ... whatever you may decide ... Year 23, Phamenoth 26.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 7,
+      "chunk_count": 9,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Psenureus, another, son of Ptolemaeus, son of Asclepiades. Tanes, son of Ptolemaeus, son of Theos. Nilopolis, Imouthes also called Asclepiades. Total 4. Themistos division. Arsinoe, 111, to Haryotes. Magaeus, Ammonius also called Ateis. Andromachis, son of Craton. Hermopolis, another Craton. Philagris, son of Paapis. Total 4. Polemon division. Petermouthis, son of Petermouthis, priest. Aristarchus, son of Pharates, son of Petesouchus. Dicaeus, son of Nesus, son of Panther, son of Phramenius. Memphis, Alexander, son of Sokas. Total 4. Let the above mentioned persons be allowed to sell what they possess, and let a copy of this be made for the above mentioned persons.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 8,
+      "chunk_count": 9,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "[...] so that they receive the [...] disgraceful [...]",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "The less burdensome taxes from the ... of the nome, on which also sufficient capital ... of the vineyard in the siticene lease ... to be ... of such a kind not being ... and not in any way ... of the Aphroditopolite ... and of the waters ... we are sending ... and",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "... in the nome ...",
+      "lines": [
+        20,
+        21
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "... of the work ... ready for no delay ... another ... and ... of Choiach to a village ... distant from the metropolis two stadia, so that he may inspect it, and not so that they may have submitted to him, thinking that they would submit in the ... of",
+      "lines": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "cue": 2
+    },
+    {
+      "align": 3,
+      "text": "and they thought that the things which they had prepared would be destroyed, so that they ended their ignorance and took us for their accomplices, and when they began, they went back to the Herakleopolite (nome).",
+      "lines": [
+        32,
+        33,
+        34
+      ],
+      "cue": 0
+    },
+    {
+      "align": 4,
+      "text": "And because we were in debt to others, we were barely able to pay through the strategos and the money-changers and the others, and when Mecheir 10 began, they were released, having been accused in the ... of the ... which is not ... and they have been released.",
+      "lines": [
+        35,
+        36,
+        37
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "And on the 11th of the same month they were brought before the logistes, having already been in the most important office, and they were accused of the villages which we have been assigned, not a few,",
+      "lines": [
+        38,
+        39,
+        40
+      ],
+      "cue": 3
+    },
+    {
+      "align": 6,
+      "text": "In the meantime Theon, the man entrusted with the survey of the vineyards and gardens, has sent us a letter … we have taken care of the things entrusted to us in accordance with the instructions given us by them … we have summoned … and have shown them all that was appropriate concerning each of them and have invited them … we have released them to do as they please … we will prepare Theon … and … of the things sent … in the introduction and in these matters it is appropriate for us to take care of ourselves …",
+      "lines": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "cue": 2
+    },
+    {
+      "align": 7,
+      "text": "We, the above mentioned, being aware of the number of those who are accused, that the seed of the chief crop has been taken away on the 12th, having given the seed, and not having produced the written returns for each man, in order that they may also at the same time hinder the other people who are selling according to the agreement, by scattering the tax, and so that they may hinder the collection of the tax at the most opportune time of the collection of the produce.",
+      "lines": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "cue": 3
+    },
+    {
+      "align": 8,
+      "text": "It is possible to see the still earlier miserable collection of them from the 12th, 3rd, 12th, and how it is different from the one which is being made by you, according to the written agreement, concerning the kind of produce.",
+      "lines": [
+        57,
+        58,
+        59
+      ],
+      "cue": 3
+    },
+    {
+      "align": 9,
+      "text": "so that they may be on the spot and be present, for most of them are not present, as the diocesan business is settled, and some of them have taken up their own administration of the toparchy, sitologoi, comarchies, and other duties which are contrary to their own business, and others have sent their sons, who are completely younger, and when they are bound and lucky, they send to other names the duties which are transferred... and others are in charge of the topographical records and are in the power of the comogrammateis, at least two in each division, who are in charge of the subordinate administrations, and who are in charge of the duties which have been assigned to them, and some of the brothers are in charge of the duties which have been assigned to them.",
+      "lines": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "cue": 0
+    },
+    {
+      "align": 10,
+      "text": "... having ... and ... for the sake of ... and ... to the appearance of ... coming ... because of ... the advantageous ... putting ... in every way ... than the ... imposed ... on the village scribes ... and ... having been ... from the beginning ... they wish ... to be done ... according to the present ... not having dared ... to stand ... so that from what they subscribe ... they may ... and not to think of any ... of the ... that they may be ... about them ... whatever you may decide ...",
+      "lines": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "cue": 0
+    },
+    {
+      "align": 11,
+      "text": "Year 23, Phamenoth 26.",
+      "lines": [
+        79,
+        80,
+        81
+      ],
+      "cue": 5
+    },
+    {
+      "align": 12,
+      "text": "Psenureus, another, son of Ptolemaeus, son of Asclepiades.",
+      "lines": [
+        82
+      ],
+      "cue": 2
+    },
+    {
+      "align": 13,
+      "text": "Tanes, son of Ptolemaeus, son of Theos.",
+      "lines": [
+        83
+      ],
+      "cue": 2
+    },
+    {
+      "align": 14,
+      "text": "Nilopolis, Imouthes also called Asclepiades.",
+      "lines": [
+        84,
+        85
+      ],
+      "cue": 0
+    },
+    {
+      "align": 15,
+      "text": "Total 4. Themistos division.",
+      "lines": [
+        86
+      ],
+      "cue": 2
+    },
+    {
+      "align": 16,
+      "text": "Arsinoe, 111, to Haryotes.",
+      "lines": [
+        87
+      ],
+      "cue": 2
+    },
+    {
+      "align": 17,
+      "text": "Magaeus, Ammonius also called Ateis. Andromachis, son of Craton.",
+      "lines": [
+        88
+      ],
+      "cue": 2
+    },
+    {
+      "align": 18,
+      "text": "Hermopolis, another Craton. Philagris, son of Paapis.",
+      "lines": [
+        89,
+        90
+      ],
+      "cue": 2
+    },
+    {
+      "align": 19,
+      "text": "Total 4. Polemon division. Petermouthis, son of Petermouthis, priest.",
+      "lines": [
+        91
+      ],
+      "cue": 2
+    },
+    {
+      "align": 20,
+      "text": "Aristarchus, son of Pharates, son of Petesouchus. Dicaeus, son of Nesus, son of Panther, son of Phramenius.",
+      "lines": [
+        92
+      ],
+      "cue": 2
+    },
+    {
+      "align": 21,
+      "text": "Memphis, Alexander, son of Sokas.",
+      "lines": [
+        93,
+        94
+      ],
+      "cue": 2
+    },
+    {
+      "align": 22,
+      "text": "Total 4. Let the above mentioned persons be allowed to sell what they possess, and let a copy of this be made for the above mentioned persons.",
+      "lines": [
+        95,
+        96,
+        97,
+        98
+      ],
+      "cue": 0
+    },
+    {
+      "align": 23,
+      "text": "[...] so that they receive the [...] disgraceful [...]",
+      "lines": [
+        99,
+        100,
+        101
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 9,
+    "chunk_count": 9,
+    "groups": 24,
+    "cue_groups": 17,
+    "mean_greek_lines_per_group": 4.21,
+    "lines_aligned": 101,
+    "line_count": 101
+  },
+  "english": "The less burdensome taxes from the ... of the nome, on which also sufficient capital ... of the vineyard in the siticene lease ... to be ... of such a kind not being ... and not in any way ... of the Aphroditopolite ... and of the waters ... we are sending ... and ... in the nome ... ... of the work ... ready for no delay ... another ... and ... of Choiach to a village ... distant from the metropolis two stadia, so that he may inspect it, and not so that they may have submitted to him, thinking that they would submit in the ... of and they thought that the things which they had prepared would be destroyed, so that they ended their ignorance and took us for their accomplices, and when they began, they went back to the Herakleopolite (nome). And because we were in debt to others, we were barely able to pay through the strategos and the money-changers and the others, and when Mecheir 10 began, they were released, having been accused in the ... of the ... which is not ... and they have been released. And on the 11th of the same month they were brought before the logistes, having already been in the most important office, and they were accused of the villages which we have been assigned, not a few, In the meantime Theon, the man entrusted with the survey of the vineyards and gardens, has sent us a letter … we have taken care of the things entrusted to us in accordance with the instructions given us by them … we have summoned … and have shown them all that was appropriate concerning each of them and have invited them … we have released them to do as they please … we will prepare Theon … and … of the things sent … in the introduction and in these matters it is appropriate for us to take care of ourselves … We, the above mentioned, being aware of the number of those who are accused, that the seed of the chief crop has been taken away on the 12th, having given the seed, and not having produced the written returns for each man, in order that they may also at the same time hinder the other people who are selling according to the agreement, by scattering the tax, and so that they may hinder the collection of the tax at the most opportune time of the collection of the produce. It is possible to see the still earlier miserable collection of them from the 12th, 3rd, 12th, and how it is different from the one which is being made by you, according to the written agreement, concerning the kind of produce. so that they may be on the spot and be present, for most of them are not present, as the diocesan business is settled, and some of them have taken up their own administration of the toparchy, sitologoi, comarchies, and other duties which are contrary to their own business, and others have sent their sons, who are completely younger, and when they are bound and lucky, they send to other names the duties which are transferred... and others are in charge of the topographical records and are in the power of the comogrammateis, at least two in each division, who are in charge of the subordinate administrations, and who are in charge of the duties which have been assigned to them, and some of the brothers are in charge of the duties which have been assigned to them. ... having ... and ... for the sake of ... and ... to the appearance of ... coming ... because of ... the advantageous ... putting ... in every way ... than the ... imposed ... on the village scribes ... and ... having been ... from the beginning ... they wish ... to be done ... according to the present ... not having dared ... to stand ... so that from what they subscribe ... they may ... and not to think of any ... of the ... that they may be ... about them ... whatever you may decide ... Year 23, Phamenoth 26. Psenureus, another, son of Ptolemaeus, son of Asclepiades. Tanes, son of Ptolemaeus, son of Theos. Nilopolis, Imouthes also called Asclepiades. Total 4. Themistos division. Arsinoe, 111, to Haryotes. Magaeus, Ammonius also called Ateis. Andromachis, son of Craton. Hermopolis, another Craton. Philagris, son of Paapis. Total 4. Polemon division. Petermouthis, son of Petermouthis, priest. Aristarchus, son of Pharates, son of Petesouchus. Dicaeus, son of Nesus, son of Panther, son of Phramenius. Memphis, Alexander, son of Sokas. Total 4. Let the above mentioned persons be allowed to sell what they possess, and let a copy of this be made for the above mentioned persons. [...] so that they receive the [...] disgraceful [...]",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 9,
+  "chunk_count": 9,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

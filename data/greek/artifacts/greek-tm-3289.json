@@ -1,0 +1,285 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3289",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3289",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;12",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.12",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;12",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3289",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 12",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;12. TM 3289: https://papyri.info/hgv/3289",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3289",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι χαίρειν Βίθυς, τῶν Καρδένδου τῶν πρεσβυτέρων, ἐξ Σεβεννύτου τοῦ Ἀρσινοίτου. ἀδικοῦμαι ὑπὸ\nἙλλανίκου. σοῦ γὰρ δόντος ἡμῖν, βασιλεῦ, σταθμὸν μετὰ τῶν κλήρων ὅπως ἂν ὑπὸ μηθενὸς ἀδικώμεθα μηδὲ ἐνοίκια\nἀποτίνωμεν, Ἑλλάνικος εἰσβιασάμενος εἰς τὴν οἰκίαν βίαι καὶ καθελὼν τὸν τῆς αὐλῆς τοῖχον εἰσώικισται. περὶ ὧν\nκαὶ πρότερόν σοι ἔντευξιν ἐνέβαλον, βασιλεῦ, ἣ μετηνέχθη ἐπʼ Ἀφθόνητον τὸν στρατηγόν· ὃ δὲ ἔτι καὶ νῦν οὐ βούλεται\nἐκχωρεῖν, ἀλλὰ καὶ παροινῶν με διατελεῖ. δέομαι οὖν σου βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Ἀφθονήτωι τῶι στρατηγῶι\nγράψαι …… ἀποστεῖλαι αὐτὸν ἐπʼ Ἀφθόνητον, ἵνα\nδιακριθῆι πρός με, ἐγώ τε ἐπὶ σὲ καταφυγών, βασιλεῦ, τοῦ δικαίου τύχω. εὐτύχει.\nἈγήνωρ Τιμοξένωι χαίρειν. ἀπέσταλκά σοι τῆς ἐλθούσης μοι παρʼ Ἀφθονήτου ἐντεύξεως τὸ ἀντίγραφον.\nεἴπερ παραδέδεικται αὐτῶι ἐν σταθμοδοσίαι, παράδειξον αὐτοῖς\nτὰ μέρη κατὰ τὸ πρόσταγμα. ἔτους δ, Πανήμου κγ.\nἔτους δ, Δαισίου κγ.\nΒίθυς πρὸς\nἙλλάνικον.\nπρόσταγμα βασιλέως\nἈγήνορι.",
+        "sha256": "a1692f3233e5facba1c82fe70a36a34609d838301c591e8396781e6566167bd5",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;12. TM 3289: https://papyri.info/hgv/3289",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Βίθυς, τῶν Καρδένδου τῶν πρεσβυτέρων, ἐξ Σεβεννύτου τοῦ Ἀρσινοίτου. ἀδικοῦμαι ὑπὸ",
+          "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Βίθυς, τῶν Καρδένδου τῶν πρεσβυτέρων, ἐξ Σεβεννύτου τοῦ Ἀρσινοίτου. ἀδικοῦμαι ὑπὸ"
+        },
+        {
+          "id": "l0002",
+          "translit": "Ἑλλανίκου. σοῦ γὰρ δόντος ἡμῖν, βασιλεῦ, σταθμὸν μετὰ τῶν κλήρων ὅπως ἂν ὑπὸ μηθενὸς ἀδικώμεθα μηδὲ ἐνοίκια",
+          "atf": "Ἑλλανίκου. σοῦ γὰρ δόντος ἡμῖν, βασιλεῦ, σταθμὸν μετὰ τῶν κλήρων ὅπως ἂν ὑπὸ μηθενὸς ἀδικώμεθα μηδὲ ἐνοίκια"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἀποτίνωμεν, Ἑλλάνικος εἰσβιασάμενος εἰς τὴν οἰκίαν βίαι καὶ καθελὼν τὸν τῆς αὐλῆς τοῖχον εἰσώικισται. περὶ ὧν",
+          "atf": "ἀποτίνωμεν, Ἑλλάνικος εἰσβιασάμενος εἰς τὴν οἰκίαν βίαι καὶ καθελὼν τὸν τῆς αὐλῆς τοῖχον εἰσώικισται. περὶ ὧν"
+        },
+        {
+          "id": "l0004",
+          "translit": "καὶ πρότερόν σοι ἔντευξιν ἐνέβαλον, βασιλεῦ, ἣ μετηνέχθη ἐπʼ Ἀφθόνητον τὸν στρατηγόν· ὃ δὲ ἔτι καὶ νῦν οὐ βούλεται",
+          "atf": "καὶ πρότερόν σοι ἔντευξιν ἐνέβαλον, βασιλεῦ, ἣ μετηνέχθη ἐπʼ Ἀφθόνητον τὸν στρατηγόν· ὃ δὲ ἔτι καὶ νῦν οὐ βούλεται"
+        },
+        {
+          "id": "l0005",
+          "translit": "ἐκχωρεῖν, ἀλλὰ καὶ παροινῶν με διατελεῖ. δέομαι οὖν σου βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Ἀφθονήτωι τῶι στρατηγῶι",
+          "atf": "ἐκχωρεῖν, ἀλλὰ καὶ παροινῶν με διατελεῖ. δέομαι οὖν σου βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Ἀφθονήτωι τῶι στρατηγῶι"
+        },
+        {
+          "id": "l0006",
+          "translit": "γράψαι …… ἀποστεῖλαι αὐτὸν ἐπʼ Ἀφθόνητον, ἵνα",
+          "atf": "γράψαι …… ἀποστεῖλαι αὐτὸν ἐπʼ Ἀφθόνητον, ἵνα"
+        },
+        {
+          "id": "l0007",
+          "translit": "διακριθῆι πρός με, ἐγώ τε ἐπὶ σὲ καταφυγών, βασιλεῦ, τοῦ δικαίου τύχω. εὐτύχει.",
+          "atf": "διακριθῆι πρός με, ἐγώ τε ἐπὶ σὲ καταφυγών, βασιλεῦ, τοῦ δικαίου τύχω. εὐτύχει."
+        },
+        {
+          "id": "l0008",
+          "translit": "Ἀγήνωρ Τιμοξένωι χαίρειν. ἀπέσταλκά σοι τῆς ἐλθούσης μοι παρʼ Ἀφθονήτου ἐντεύξεως τὸ ἀντίγραφον.",
+          "atf": "Ἀγήνωρ Τιμοξένωι χαίρειν. ἀπέσταλκά σοι τῆς ἐλθούσης μοι παρʼ Ἀφθονήτου ἐντεύξεως τὸ ἀντίγραφον."
+        },
+        {
+          "id": "l0009",
+          "translit": "εἴπερ παραδέδεικται αὐτῶι ἐν σταθμοδοσίαι, παράδειξον αὐτοῖς",
+          "atf": "εἴπερ παραδέδεικται αὐτῶι ἐν σταθμοδοσίαι, παράδειξον αὐτοῖς"
+        },
+        {
+          "id": "l0010",
+          "translit": "τὰ μέρη κατὰ τὸ πρόσταγμα. ἔτους δ, Πανήμου κγ.",
+          "atf": "τὰ μέρη κατὰ τὸ πρόσταγμα. ἔτους δ, Πανήμου κγ."
+        },
+        {
+          "id": "l0011",
+          "translit": "ἔτους δ, Δαισίου κγ.",
+          "atf": "ἔτους δ, Δαισίου κγ."
+        },
+        {
+          "id": "l0012",
+          "translit": "Βίθυς πρὸς",
+          "atf": "Βίθυς πρὸς"
+        },
+        {
+          "id": "l0013",
+          "translit": "Ἑλλάνικον.",
+          "atf": "Ἑλλάνικον."
+        },
+        {
+          "id": "l0014",
+          "translit": "πρόσταγμα βασιλέως",
+          "atf": "πρόσταγμα βασιλέως"
+        },
+        {
+          "id": "l0015",
+          "translit": "Ἀγήνορι.",
+          "atf": "Ἀγήνορι."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;12. TM 3289: https://papyri.info/hgv/3289",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;12. TM 3289: https://papyri.info/hgv/3289",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "‘To King Ptolemy, greetings. I am Bithys, one of the elders of the Cardendite. I am from Sebennytus in the Arsinoite nome."
+            },
+            {
+              "refs": [
+                "l0002",
+                "l0003"
+              ],
+              "text": "I am being wronged by Hellanikus. For you, O King, have given us a measure of land with the allotment, so that we may be wronged by no one and may not pay rent, Hellanikus has forced his way into our house, and has demolished the wall of the courtyard and has made himself master of it."
+            },
+            {
+              "refs": [
+                "l0004"
+              ],
+              "text": "About which matter I have already made complaint to you, O King, which complaint was referred to Aphthonetus the strategus."
+            },
+            {
+              "refs": [
+                "l0005"
+              ],
+              "text": "But he is still unwilling to depart, and is even continually drunk with me."
+            },
+            {
+              "refs": [
+                "l0006"
+              ],
+              "text": "I therefore beg you, O King, if you think fit, to order Aphthonetus the strategus to write and send him to Aphthonetus, so that he may"
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "Agenor to Timoxenus, greeting."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "I have sent you a copy of the letter which I received from Aphthonetos."
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "If he has shown it to you in the stathmodosia, show the portions to them according to the king’s order."
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "Year 4, Panemos 23."
+            },
+            {
+              "refs": [
+                "l0011",
+                "l0012",
+                "l0013"
+              ],
+              "text": "Year 4, Daisios 23."
+            },
+            {
+              "refs": [
+                "l0014",
+                "l0015"
+              ],
+              "text": "Bithys to Hellanicus."
+            }
+          ],
+          "coverage": {
+            "translated": 2,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "a1692f3233e5facba1c82fe70a36a34609d838301c591e8396781e6566167bd5",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "6333bc55e9f487dd1dc609e40165d283dd14ba72d51ecd4366a2e1a19156b4bf",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3289",
+      "url": "https://papyri.info/hgv/3289"
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3431",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3431",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "upz;1;40",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "upz.1.40",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0245;1;40",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3431",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "UPZ 1 40",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;40. TM 3431: https://papyri.info/hgv/3431",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3431",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Σαραπίωνι τῶν διαδόχων καὶ ὑποδιοικητῆι\nπαρὰ Θαῦτος καὶ Θαυῆτος διδυμῶν τῶν λειτουργουσῶν\nἐν τῶι πρὸς Μέμφει μεγάλωι Σαραπιείωι. κατὰ πολλοὺς\nτρόπους ἀντειλημμένου σου ἡμῶν διʼ ἣν ἔχεις εἰς τὸ θεῖον εὐσέβειαν\nκαὶ τὰ μὲν ἡμῶν εἰληφυιῶν εἰς τὴν γινομένην ἡμῖν\nσύνταξιν, τὰ δʼ ἔτι διὰ τὴν τῶν ὑποτεταγμένων\nπαρελκομένων, ἀνενηνεγμένης δέ σοι καὶ ἀναφορᾶς\nὑπὸ Μεννίδου τοῦ ἐπιμελητοῦ ὑπὲρ τοῦ καθήκοντος\nἡμῖν ἐλαίου σησαμίνου εἰς κ ἔτος, πρὸς τὴν παρε\nπιγεγραφότος σου οὕτως· ὥστε τοὺς παρʼ ἡμῶν γραμματεῖς μὴ γινώσκειν\nτὰ ἐν τοῖς λόγοις ἀναφερόμενα, εἰ μὴ Μεννίδης διασαφήσαι,\nπροσαγαγεῖν οὖν τοὺς γράψαντας τὴν ἀναφορὰν γραμματεῖς,\nτοιαύτης οὔσης καὶ τοῦ παρʼ ἡμῶν διαποστελλομένου\nπαιδαρίου Ἀπολλωνίου τοῦ καὶ συνεσταμένου σοι\nὑφʼ ἡμῶν ἐν τῶι ἱερῶι ὄντος ἀπραγματεύτου καὶ τὴν\nπερὶ τούτων οἰκονομίαν οὐ δυναμένου εἰς …ν ἀγαγεῖν\nὑπομνήσαντα σε εὐκαίρως ?, οὐθὲν δʼ ἕτερον περιγινομενου\nἡμῖν διὰ τῆς τῶν γραμματέων στραγιας πλὴν τοῦ\nπαρακαταφθείρεσθαι, ὃ δὴ μὴ μέτριον εἶναι λειτουργίαν\nτοιαύτην παρακατεχομένας\nχρονοτριβεῖσθαι, ἀξιοῦμέν σε\nἔτι καὶ νῦν κεφάλαιον ἐπιθεῖναι\nτοῖς καθʼ ἡμᾶς, καθʼ ὃν τρόπον σοι\nὑποπίπτει, ἵνα μὴ περὶ τῶν\nαὐτῶν σε παρενοχλῶμεν.\nεὐτύχει.",
+        "sha256": "54376f21ad29070e5c2cbd9001fe5bce1efa1f07e867019d7d606537e3e17c85",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;40. TM 3431: https://papyri.info/hgv/3431",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Σαραπίωνι τῶν διαδόχων καὶ ὑποδιοικητῆι",
+          "atf": "Σαραπίωνι τῶν διαδόχων καὶ ὑποδιοικητῆι"
+        },
+        {
+          "id": "l0002",
+          "translit": "παρὰ Θαῦτος καὶ Θαυῆτος διδυμῶν τῶν λειτουργουσῶν",
+          "atf": "παρὰ Θαῦτος καὶ Θαυῆτος διδυμῶν τῶν λειτουργουσῶν"
+        },
+        {
+          "id": "l0003",
+          "translit": "ἐν τῶι πρὸς Μέμφει μεγάλωι Σαραπιείωι. κατὰ πολλοὺς",
+          "atf": "ἐν τῶι πρὸς Μέμφει μεγάλωι Σαραπιείωι. κατὰ πολλοὺς"
+        },
+        {
+          "id": "l0004",
+          "translit": "τρόπους ἀντειλημμένου σου ἡμῶν διʼ ἣν ἔχεις εἰς τὸ θεῖον εὐσέβειαν",
+          "atf": "τρόπους ἀντειλημμένου σου ἡμῶν διʼ ἣν ἔχεις εἰς τὸ θεῖον εὐσέβειαν"
+        },
+        {
+          "id": "l0005",
+          "translit": "καὶ τὰ μὲν ἡμῶν εἰληφυιῶν εἰς τὴν γινομένην ἡμῖν",
+          "atf": "καὶ τὰ μὲν ἡμῶν εἰληφυιῶν εἰς τὴν γινομένην ἡμῖν"
+        },
+        {
+          "id": "l0006",
+          "translit": "σύνταξιν, τὰ δʼ ἔτι διὰ τὴν τῶν ὑποτεταγμένων",
+          "atf": "σύνταξιν, τὰ δʼ ἔτι διὰ τὴν τῶν ὑποτεταγμένων"
+        },
+        {
+          "id": "l0007",
+          "translit": "παρελκομένων, ἀνενηνεγμένης δέ σοι καὶ ἀναφορᾶς",
+          "atf": "παρελκομένων, ἀνενηνεγμένης δέ σοι καὶ ἀναφορᾶς"
+        },
+        {
+          "id": "l0008",
+          "translit": "ὑπὸ Μεννίδου τοῦ ἐπιμελητοῦ ὑπὲρ τοῦ καθήκοντος",
+          "atf": "ὑπὸ Μεννίδου τοῦ ἐπιμελητοῦ ὑπὲρ τοῦ καθήκοντος"
+        },
+        {
+          "id": "l0009",
+          "translit": "ἡμῖν ἐλαίου σησαμίνου εἰς κ ἔτος, πρὸς τὴν παρε",
+          "atf": "ἡμῖν ἐλαίου σησαμίνου εἰς κ ἔτος, πρὸς τὴν παρε"
+        },
+        {
+          "id": "l0010",
+          "translit": "πιγεγραφότος σου οὕτως· ὥστε τοὺς παρʼ ἡμῶν γραμματεῖς μὴ γινώσκειν",
+          "atf": "πιγεγραφότος σου οὕτως· ὥστε τοὺς παρʼ ἡμῶν γραμματεῖς μὴ γινώσκειν"
+        },
+        {
+          "id": "l0011",
+          "translit": "τὰ ἐν τοῖς λόγοις ἀναφερόμενα, εἰ μὴ Μεννίδης διασαφήσαι,",
+          "atf": "τὰ ἐν τοῖς λόγοις ἀναφερόμενα, εἰ μὴ Μεννίδης διασαφήσαι,"
+        },
+        {
+          "id": "l0012",
+          "translit": "προσαγαγεῖν οὖν τοὺς γράψαντας τὴν ἀναφορὰν γραμματεῖς,",
+          "atf": "προσαγαγεῖν οὖν τοὺς γράψαντας τὴν ἀναφορὰν γραμματεῖς,"
+        },
+        {
+          "id": "l0013",
+          "translit": "τοιαύτης οὔσης καὶ τοῦ παρʼ ἡμῶν διαποστελλομένου",
+          "atf": "τοιαύτης οὔσης καὶ τοῦ παρʼ ἡμῶν διαποστελλομένου"
+        },
+        {
+          "id": "l0014",
+          "translit": "παιδαρίου Ἀπολλωνίου τοῦ καὶ συνεσταμένου σοι",
+          "atf": "παιδαρίου Ἀπολλωνίου τοῦ καὶ συνεσταμένου σοι"
+        },
+        {
+          "id": "l0015",
+          "translit": "ὑφʼ ἡμῶν ἐν τῶι ἱερῶι ὄντος ἀπραγματεύτου καὶ τὴν",
+          "atf": "ὑφʼ ἡμῶν ἐν τῶι ἱερῶι ὄντος ἀπραγματεύτου καὶ τὴν"
+        },
+        {
+          "id": "l0016",
+          "translit": "περὶ τούτων οἰκονομίαν οὐ δυναμένου εἰς …ν ἀγαγεῖν",
+          "atf": "περὶ τούτων οἰκονομίαν οὐ δυναμένου εἰς …ν ἀγαγεῖν"
+        },
+        {
+          "id": "l0017",
+          "translit": "ὑπομνήσαντα σε εὐκαίρως ?, οὐθὲν δʼ ἕτερον περιγινομενου",
+          "atf": "ὑπομνήσαντα σε εὐκαίρως ?, οὐθὲν δʼ ἕτερον περιγινομενου"
+        },
+        {
+          "id": "l0018",
+          "translit": "ἡμῖν διὰ τῆς τῶν γραμματέων στραγιας πλὴν τοῦ",
+          "atf": "ἡμῖν διὰ τῆς τῶν γραμματέων στραγιας πλὴν τοῦ"
+        },
+        {
+          "id": "l0019",
+          "translit": "παρακαταφθείρεσθαι, ὃ δὴ μὴ μέτριον εἶναι λειτουργίαν",
+          "atf": "παρακαταφθείρεσθαι, ὃ δὴ μὴ μέτριον εἶναι λειτουργίαν"
+        },
+        {
+          "id": "l0020",
+          "translit": "τοιαύτην παρακατεχομένας",
+          "atf": "τοιαύτην παρακατεχομένας"
+        },
+        {
+          "id": "l0021",
+          "translit": "χρονοτριβεῖσθαι, ἀξιοῦμέν σε",
+          "atf": "χρονοτριβεῖσθαι, ἀξιοῦμέν σε"
+        },
+        {
+          "id": "l0022",
+          "translit": "ἔτι καὶ νῦν κεφάλαιον ἐπιθεῖναι",
+          "atf": "ἔτι καὶ νῦν κεφάλαιον ἐπιθεῖναι"
+        },
+        {
+          "id": "l0023",
+          "translit": "τοῖς καθʼ ἡμᾶς, καθʼ ὃν τρόπον σοι",
+          "atf": "τοῖς καθʼ ἡμᾶς, καθʼ ὃν τρόπον σοι"
+        },
+        {
+          "id": "l0024",
+          "translit": "ὑποπίπτει, ἵνα μὴ περὶ τῶν",
+          "atf": "ὑποπίπτει, ἵνα μὴ περὶ τῶν"
+        },
+        {
+          "id": "l0025",
+          "translit": "αὐτῶν σε παρενοχλῶμεν.",
+          "atf": "αὐτῶν σε παρενοχλῶμεν."
+        },
+        {
+          "id": "l0026",
+          "translit": "εὐτύχει.",
+          "atf": "εὐτύχει."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;40. TM 3431: https://papyri.info/hgv/3431",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;40. TM 3431: https://papyri.info/hgv/3431",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003"
+              ],
+              "text": "To Sarapion, one of the successors and assistant, from Tha[us and Tha]u[es], twins, serving in the office of the Great Sarapion at Memphis."
+            },
+            {
+              "refs": [
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007"
+              ],
+              "text": "In many ways you have been a burden to us, because of which you have piety towards the divine. Some of our receipts have been taken away for the pay we receive, and some still because of the expenses of the subordinates."
+            },
+            {
+              "refs": [
+                "l0008",
+                "l0009",
+                "l0010"
+              ],
+              "text": "You have been given a list and a copy by Mennides, the overseer, for the oil of sesame for the 20th year, in accordance with the contract you have made."
+            },
+            {
+              "refs": [
+                "l0011",
+                "l0012"
+              ],
+              "text": "So that the scribes from us do not know what is referred to in the contracts, unless Mennides makes it clear, therefore, the scribes who wrote the list,"
+            },
+            {
+              "refs": [
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023",
+                "l0024",
+                "l0025"
+              ],
+              "text": "As the case is, and as the child of Apollonius, who is also your partner, is in our hands in the temple, being unmanageable and unable to take care of himself, we remind you of this opportunely, and as we have no other means of communication except the scribae’s route, except that we are being destroyed, which is not a reasonable way of doing business, we beg you to impose a fine on us, in whatever way it suits you, that we may not trouble you about the same thing."
+            },
+            {
+              "refs": [
+                "l0026"
+              ],
+              "text": "Farewell."
+            }
+          ],
+          "coverage": {
+            "translated": 2,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "54376f21ad29070e5c2cbd9001fe5bce1efa1f07e867019d7d606537e3e17c85",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "3cbee02b6a7cc711a727c899bf98cfeb2b2afa652c5b4661d378188c64eaf119",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3431",
+      "url": "https://papyri.info/hgv/3431"
+    }
+  ]
+}

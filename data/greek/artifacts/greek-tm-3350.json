@@ -1,0 +1,321 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3350",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3350",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;75",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.75",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;75",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3350",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 75",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;75. TM 3350: https://papyri.info/hgv/3350",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3350",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι χαίρειν Κρατεύας, Μακεδών, τριακοντάρουρος. ἀδικοῦμαι ὑπὸ Ἁρμιήσιος καὶ …\n…ν ἐξ Ἀλαβανθίδος ποιμένων. ἐμοῦ γὰρ προεστηκότος τινῶν κλήρων τῶν …\nτοῦ δὲ κε ἔτους, Φαῶφι ιγ, καταβάντος μου εἰς ἀγρὸν καὶ εὑρόντος τὰ πρόβατα τῶν προγεγραμμέ\nνων ποιμένων καταβεβοσκηκότα τὰς νομὰς ἑνὸς κλήρου τοῦ Ἀστεροπαίου …\nἐπιτιμῶντος αὐτοῖς καὶ ἐπιμαρτυρομένου, οὐδένα λόγον ποιησάμενοι, προσπηδήσαντές μοι ἔχοντες\nῥάβδους πληγάς τέ μοι ἐνέβαλον καὶ τὸ ἱμάτιόν μου ὃ περιεβεβλήμην ἀφείλοντο. ἐμοῦ δʼ ἐλθόντος\n… καὶ ἐπιδείξαντός μου τὰς πληγὰς Ἡροδότωι τῶι ἐπιστάτηι καὶ ὡς ἤμην γυμνὸς ὑπʼ αὐ\nτῶν … ἐπιπαραγίνεται Χαλῆς τῶν ποιμένων τις φέρων τὸ ἱμάτιόμ μου ὃ καὶ ἐκομισάμην\n… ἐπέδωκα ἔντευξιν Διοφάνει τῶι στρατηγῶι, ἣν χρηματίσας ἀπέσ\nτειλε Ἡροδότωι τῶι ἐπιστάτηι· Ἡρόδοτος δὲ ὀλιώρως χρησάμενος παρείλκυκέ με ἕως τοῦ νῦν. δέομαι οὖν\nσου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατηγῶι μὴ περιιδεῖμ με ἀνόμως ὑβρισμένον ὑπὸ τῶν ποιμένων\nἀλλὰ γράψαι Ἡροδότωι τῶι ἐπιστάτηι μὴ ὀλιώρως χρήσασθαι, ἀλλʼ ἀποστεῖλαι αὐτοὺς ἐπὶ Διοφάνην\nκαὶ, ἐὰν φαίνωνται τάς τε νομὰς καταβεβοσκηκότες κἀμὲ ὑβρικότες καὶ ἐγδεδυκότες, τῶν μὲν νομῶν\n…… περὶ δὲ τῆς ὕβρεως Διοφάνην διαγνῶναι. τούτου γὰρ γενομένου,\nδιὰ σέ, βασιλεῦ, τὸν πάντων κοινὸν σωτῆρα, τοῦ δικαίου καὶ βοιηθείας τεύξομαι. εὐτύχει.\nἩροδότωι. ……ς ἵνα μὴ πλεονάκι περὶ τῶντου αὐτῶναυτου ἐντυγχάνηι.\n… ἔτους κε, Λωίου κϛ, Χοίαχ ιγ\nἔτους κε, Λώιου κϛ, Χοίαχ ιγ.\nΚρατεύας πρὸς Ἁρμιῆσιν\n… περὶ κλήρων\n…",
+        "sha256": "8fe941ccd400d1d210364e9bc9957ff8c5d990d26ab996cca1ea20440b8ef179",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;75. TM 3350: https://papyri.info/hgv/3350",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Κρατεύας, Μακεδών, τριακοντάρουρος. ἀδικοῦμαι ὑπὸ Ἁρμιήσιος καὶ …",
+          "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Κρατεύας, Μακεδών, τριακοντάρουρος. ἀδικοῦμαι ὑπὸ Ἁρμιήσιος καὶ …"
+        },
+        {
+          "id": "l0002",
+          "translit": "…ν ἐξ Ἀλαβανθίδος ποιμένων. ἐμοῦ γὰρ προεστηκότος τινῶν κλήρων τῶν …",
+          "atf": "…ν ἐξ Ἀλαβανθίδος ποιμένων. ἐμοῦ γὰρ προεστηκότος τινῶν κλήρων τῶν …"
+        },
+        {
+          "id": "l0003",
+          "translit": "τοῦ δὲ κε ἔτους, Φαῶφι ιγ, καταβάντος μου εἰς ἀγρὸν καὶ εὑρόντος τὰ πρόβατα τῶν προγεγραμμέ",
+          "atf": "τοῦ δὲ κε ἔτους, Φαῶφι ιγ, καταβάντος μου εἰς ἀγρὸν καὶ εὑρόντος τὰ πρόβατα τῶν προγεγραμμέ"
+        },
+        {
+          "id": "l0004",
+          "translit": "νων ποιμένων καταβεβοσκηκότα τὰς νομὰς ἑνὸς κλήρου τοῦ Ἀστεροπαίου …",
+          "atf": "νων ποιμένων καταβεβοσκηκότα τὰς νομὰς ἑνὸς κλήρου τοῦ Ἀστεροπαίου …"
+        },
+        {
+          "id": "l0005",
+          "translit": "ἐπιτιμῶντος αὐτοῖς καὶ ἐπιμαρτυρομένου, οὐδένα λόγον ποιησάμενοι, προσπηδήσαντές μοι ἔχοντες",
+          "atf": "ἐπιτιμῶντος αὐτοῖς καὶ ἐπιμαρτυρομένου, οὐδένα λόγον ποιησάμενοι, προσπηδήσαντές μοι ἔχοντες"
+        },
+        {
+          "id": "l0006",
+          "translit": "ῥάβδους πληγάς τέ μοι ἐνέβαλον καὶ τὸ ἱμάτιόν μου ὃ περιεβεβλήμην ἀφείλοντο. ἐμοῦ δʼ ἐλθόντος",
+          "atf": "ῥάβδους πληγάς τέ μοι ἐνέβαλον καὶ τὸ ἱμάτιόν μου ὃ περιεβεβλήμην ἀφείλοντο. ἐμοῦ δʼ ἐλθόντος"
+        },
+        {
+          "id": "l0007",
+          "translit": "… καὶ ἐπιδείξαντός μου τὰς πληγὰς Ἡροδότωι τῶι ἐπιστάτηι καὶ ὡς ἤμην γυμνὸς ὑπʼ αὐ",
+          "atf": "… καὶ ἐπιδείξαντός μου τὰς πληγὰς Ἡροδότωι τῶι ἐπιστάτηι καὶ ὡς ἤμην γυμνὸς ὑπʼ αὐ"
+        },
+        {
+          "id": "l0008",
+          "translit": "τῶν … ἐπιπαραγίνεται Χαλῆς τῶν ποιμένων τις φέρων τὸ ἱμάτιόμ μου ὃ καὶ ἐκομισάμην",
+          "atf": "τῶν … ἐπιπαραγίνεται Χαλῆς τῶν ποιμένων τις φέρων τὸ ἱμάτιόμ μου ὃ καὶ ἐκομισάμην"
+        },
+        {
+          "id": "l0009",
+          "translit": "… ἐπέδωκα ἔντευξιν Διοφάνει τῶι στρατηγῶι, ἣν χρηματίσας ἀπέσ",
+          "atf": "… ἐπέδωκα ἔντευξιν Διοφάνει τῶι στρατηγῶι, ἣν χρηματίσας ἀπέσ"
+        },
+        {
+          "id": "l0010",
+          "translit": "τειλε Ἡροδότωι τῶι ἐπιστάτηι· Ἡρόδοτος δὲ ὀλιώρως χρησάμενος παρείλκυκέ με ἕως τοῦ νῦν. δέομαι οὖν",
+          "atf": "τειλε Ἡροδότωι τῶι ἐπιστάτηι· Ἡρόδοτος δὲ ὀλιώρως χρησάμενος παρείλκυκέ με ἕως τοῦ νῦν. δέομαι οὖν"
+        },
+        {
+          "id": "l0011",
+          "translit": "σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατηγῶι μὴ περιιδεῖμ με ἀνόμως ὑβρισμένον ὑπὸ τῶν ποιμένων",
+          "atf": "σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατηγῶι μὴ περιιδεῖμ με ἀνόμως ὑβρισμένον ὑπὸ τῶν ποιμένων"
+        },
+        {
+          "id": "l0012",
+          "translit": "ἀλλὰ γράψαι Ἡροδότωι τῶι ἐπιστάτηι μὴ ὀλιώρως χρήσασθαι, ἀλλʼ ἀποστεῖλαι αὐτοὺς ἐπὶ Διοφάνην",
+          "atf": "ἀλλὰ γράψαι Ἡροδότωι τῶι ἐπιστάτηι μὴ ὀλιώρως χρήσασθαι, ἀλλʼ ἀποστεῖλαι αὐτοὺς ἐπὶ Διοφάνην"
+        },
+        {
+          "id": "l0013",
+          "translit": "καὶ, ἐὰν φαίνωνται τάς τε νομὰς καταβεβοσκηκότες κἀμὲ ὑβρικότες καὶ ἐγδεδυκότες, τῶν μὲν νομῶν",
+          "atf": "καὶ, ἐὰν φαίνωνται τάς τε νομὰς καταβεβοσκηκότες κἀμὲ ὑβρικότες καὶ ἐγδεδυκότες, τῶν μὲν νομῶν"
+        },
+        {
+          "id": "l0014",
+          "translit": "…… περὶ δὲ τῆς ὕβρεως Διοφάνην διαγνῶναι. τούτου γὰρ γενομένου,",
+          "atf": "…… περὶ δὲ τῆς ὕβρεως Διοφάνην διαγνῶναι. τούτου γὰρ γενομένου,"
+        },
+        {
+          "id": "l0015",
+          "translit": "διὰ σέ, βασιλεῦ, τὸν πάντων κοινὸν σωτῆρα, τοῦ δικαίου καὶ βοιηθείας τεύξομαι. εὐτύχει.",
+          "atf": "διὰ σέ, βασιλεῦ, τὸν πάντων κοινὸν σωτῆρα, τοῦ δικαίου καὶ βοιηθείας τεύξομαι. εὐτύχει."
+        },
+        {
+          "id": "l0016",
+          "translit": "Ἡροδότωι. ……ς ἵνα μὴ πλεονάκι περὶ τῶντου αὐτῶναυτου ἐντυγχάνηι.",
+          "atf": "Ἡροδότωι. ……ς ἵνα μὴ πλεονάκι περὶ τῶντου αὐτῶναυτου ἐντυγχάνηι."
+        },
+        {
+          "id": "l0017",
+          "translit": "… ἔτους κε, Λωίου κϛ, Χοίαχ ιγ",
+          "atf": "… ἔτους κε, Λωίου κϛ, Χοίαχ ιγ"
+        },
+        {
+          "id": "l0018",
+          "translit": "ἔτους κε, Λώιου κϛ, Χοίαχ ιγ.",
+          "atf": "ἔτους κε, Λώιου κϛ, Χοίαχ ιγ."
+        },
+        {
+          "id": "l0019",
+          "translit": "Κρατεύας πρὸς Ἁρμιῆσιν",
+          "atf": "Κρατεύας πρὸς Ἁρμιῆσιν"
+        },
+        {
+          "id": "l0020",
+          "translit": "… περὶ κλήρων",
+          "atf": "… περὶ κλήρων"
+        },
+        {
+          "id": "l0021",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;75. TM 3350: https://papyri.info/hgv/3350",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;75. TM 3350: https://papyri.info/hgv/3350",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "To King Ptolemaios, greetings. I am Krateyas, a Macedonian, thirty years old."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "I am being wronged by Harmiesios and … from Alabanthis, shepherds. For I was in charge of some of the"
+            },
+            {
+              "refs": [
+                "l0003",
+                "l0004"
+              ],
+              "text": "of the 25th year, Phaophi 13, when I went down to the farm and found that the sheep of the aforementioned shepherds had eaten the fodder of one of the fields of Asteropaeus"
+            },
+            {
+              "refs": [
+                "l0005",
+                "l0006",
+                "l0007"
+              ],
+              "text": ", who was punishing them and testifying against them, they made no protest and leaped upon me with their sticks and struck me and took away the cloak which I was wearing When I came to … and showed Herodotos the overseer the wounds, he said that I was naked because I had been"
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "I have sent a petition to Diophanes the strategus, which he has forwarded to Herodotus the epistates."
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "Herodotus has been using me in a most outrageous manner, and has kept me here until now."
+            },
+            {
+              "refs": [
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014"
+              ],
+              "text": "I therefore beg you, O king, to order Diophanes the strategus not to let me be ill-treated by the shepherds in an illegal manner, but to write to Herodotus the epistates not to use me in a most outrageous manner, but to send them to Diophanes, and if they appear to have eaten up the pastures and to have ill-treated me and to have stripped me, to punish them for the pastures, and to refer the case of the ill-treatment to Diophanes."
+            },
+            {
+              "refs": [
+                "l0015",
+                "l0016"
+              ],
+              "text": "To you, O king, saviour of all, I shall obtain justice and assistance. Farewell. (Addressed) To Herodotos. ... lest he should have too much to do with the same things. ..."
+            },
+            {
+              "refs": [
+                "l0017"
+              ],
+              "text": "Year 25, Loios 26, Choiak 13."
+            },
+            {
+              "refs": [
+                "l0018"
+              ],
+              "text": "Year 25, Loios 26, Choiak 13."
+            },
+            {
+              "refs": [
+                "l0019",
+                "l0020",
+                "l0021"
+              ],
+              "text": "Crateyas to Harmiès ... concerning the lots ..."
+            }
+          ],
+          "coverage": {
+            "translated": 3,
+            "total": 3
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "8fe941ccd400d1d210364e9bc9957ff8c5d990d26ab996cca1ea20440b8ef179",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "47c3caded7c48d5f82ce7a26fbb09058659dfb05e8d5787b4f91b48205f244f1",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3350",
+      "url": "https://papyri.info/hgv/3350"
+    }
+  ]
+}

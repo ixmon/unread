@@ -1,0 +1,161 @@
+{
+  "id": "tm:5271",
+  "file": "tm-5271",
+  "designation": "P.Rein. 2 120",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5271",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5271",
+    "ddb-hybrid": "p.rein;2;120",
+    "ddb-filename": "p.rein.2.120",
+    "ddb-perseus": "0195;2;120",
+    "hgv": "5271",
+    "publication": "P.Rein. 2 120",
+    "idp_file": "DDbDP/5/5271.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.rein;2;120. TM 5271: https://papyri.info/hgv/5271",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.rein;2;120. TM 5271: https://papyri.info/hgv/5271",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.rein;2;120. TM 5271: https://papyri.info/hgv/5271",
+  "papyri_url": "https://papyri.info/ddbdp/p.rein;2;120",
+  "tm_url": "https://papyri.info/hgv/5271",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.rein;2;120",
+    "tm": "https://papyri.info/hgv/5271",
+    "trismegistos": "https://www.trismegistos.org/text/5271"
+  },
+  "greek": "ἔτους λα Χοίαχ β. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει\nτῆι μεγάληι τράπεζαν, ἐφʼ ἧς Ἡρακλείδης, ἀπὸ τιμῆς\nὀθονίων βασιλικῶν λα ἔτους Ψενχῶνσις\nΠατήμιος δισχιλίας γίνονται Β\nἩρακλείδης τραπεζίτης Β\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους λα Χοίαχ β. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει",
+      "translit": "ἔτους λα Χοίαχ β. τέτακται ἐπὶ τὴν ἐν Διὸς πόλει",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "τῆι μεγάληι τράπεζαν, ἐφʼ ἧς Ἡρακλείδης, ἀπὸ τιμῆς",
+      "translit": "τῆι μεγάληι τράπεζαν, ἐφʼ ἧς Ἡρακλείδης, ἀπὸ τιμῆς",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ὀθονίων βασιλικῶν λα ἔτους Ψενχῶνσις",
+      "translit": "ὀθονίων βασιλικῶν λα ἔτους Ψενχῶνσις",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "Πατήμιος δισχιλίας γίνονται Β",
+      "translit": "Πατήμιος δισχιλίας γίνονται Β",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Ἡρακλείδης τραπεζίτης Β",
+      "translit": "Ἡρακλείδης τραπεζίτης Β",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "…",
+      "translit": "…",
+      "align": 2
+    }
+  ],
+  "content_lines": 6,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 31, Choiak 2. Paid to the bank in Diospolis Magna, on which Herakleides, from the price of royal cloth of the 31st year, for Psenchonsis, son of Patemis, two thousand drachmas, that is, 2000. Herakleides, banker, 2000.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 31, Choiak 2.",
+      "lines": [
+        1
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Paid to the bank in Diospolis Magna, on which Herakleides, from the price of royal cloth of the 31st year, for Psenchonsis, son of Patemis, two thousand drachmas, that is, 2000.",
+      "lines": [
+        2,
+        3,
+        4
+      ],
+      "cue": 5
+    },
+    {
+      "align": 2,
+      "text": "Herakleides, banker, 2000.",
+      "lines": [
+        5,
+        6
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 2.0,
+    "lines_aligned": 6,
+    "line_count": 6
+  },
+  "english": "Year 31, Choiak 2. Paid to the bank in Diospolis Magna, on which Herakleides, from the price of royal cloth of the 31st year, for Psenchonsis, son of Patemis, two thousand drachmas, that is, 2000. Herakleides, banker, 2000.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

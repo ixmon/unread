@@ -1,0 +1,286 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4817",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4817",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1735",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1735",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1735",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4817",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1735",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1735. TM 4817: https://papyri.info/hgv/4817",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4817",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Τρύφων καὶ ἄλλος …\nἔτους ἑκκαιδεκάτου μηνὸς Ξανδικοῦ Μεχεὶρ ὀγδόῃ ἐν Ἡρακλέους πόλει …\nὀμνύω βασιλέα Πτολεμαῖον τὸν καὶ Ἀλέξανδρον θεὸν Φιλομήτορα καὶ βασίλισσαν\nΒερενίκην τὴν ἀδελφὴν θεὰν Φιλάδελφον καὶ θεὰν Εὐέργετιν καὶ θεὸν Εὐεργέτην\nκαὶ θεὸν Νέον Φιλοπάτορα καὶ θεὸν Φιλομήτορα καὶ θεὸν Εὐπάτορα καὶ θεὸν Ἐπιφανῆ\nκαὶ θεοὺς Φιλοπάτορας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς Σωτῆρας καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς\nἄλλους θεοὺς πάντας καὶ πάσας.\nΤρύφων …ατου Πέρσης τῶν τουα…τε…… κατοίκων ἱππέων ………\nΠέρσηι τῶν αὐτῶν κατοίκων ἱππέων καὶ συναριθμηθέντι …\nἐνμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρὰ σοῦ πάντα τὰ κατὰ τὴν συγγραφήν,\nἣν τέθειμαί σοι ἅμα τῆι χειρογραφίᾳ ταύτῃ, καθʼ ἣν ἀνωμολόγημαι εὐδοκεῖν τῆι\nγεγονυίαι σοι μετεπιγραφῇ ἀπὸ τοῦ κλήρου μου περὶ … ὧν παρακεχώρ\nημαί σοι ἀρουρῶν δέκα ὀκτὼ ὧν ὅ τε σχοινισμὸς καὶ οἱ γείτονες\nδηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας εἰς τὰ τοῦ κλήρου\nβασιλικὰ …… τεμ………ου……\nκαὶ παρέξεσθαι καθαρὰς ἀπὸ βασιλικῶν πάντων καὶ ἰδιωτικῶν\nὀφειλημάτων καὶ τῶν ἄλλων ἐκ τῶν ἐπάνω χρόνων μέχρι τῶν τῆς\nμετεπιγραφῆς χρόνων, ἀπὸ δὲ ἄλλων παραχωρήσεων ἐπὶ τὸν ἀεὶ\nχρόνον βεβαιῶν πάσῃ βεβαιώσει …\n…\n… ἔντευξιν",
+        "sha256": "0937637c1e6764dc7c064ef7ecf8401cc3e62db0b55e33a1b2369c21536a83e7",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1735. TM 4817: https://papyri.info/hgv/4817",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Τρύφων καὶ ἄλλος …",
+          "atf": "Τρύφων καὶ ἄλλος …"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἔτους ἑκκαιδεκάτου μηνὸς Ξανδικοῦ Μεχεὶρ ὀγδόῃ ἐν Ἡρακλέους πόλει …",
+          "atf": "ἔτους ἑκκαιδεκάτου μηνὸς Ξανδικοῦ Μεχεὶρ ὀγδόῃ ἐν Ἡρακλέους πόλει …"
+        },
+        {
+          "id": "l0003",
+          "translit": "ὀμνύω βασιλέα Πτολεμαῖον τὸν καὶ Ἀλέξανδρον θεὸν Φιλομήτορα καὶ βασίλισσαν",
+          "atf": "ὀμνύω βασιλέα Πτολεμαῖον τὸν καὶ Ἀλέξανδρον θεὸν Φιλομήτορα καὶ βασίλισσαν"
+        },
+        {
+          "id": "l0004",
+          "translit": "Βερενίκην τὴν ἀδελφὴν θεὰν Φιλάδελφον καὶ θεὰν Εὐέργετιν καὶ θεὸν Εὐεργέτην",
+          "atf": "Βερενίκην τὴν ἀδελφὴν θεὰν Φιλάδελφον καὶ θεὰν Εὐέργετιν καὶ θεὸν Εὐεργέτην"
+        },
+        {
+          "id": "l0005",
+          "translit": "καὶ θεὸν Νέον Φιλοπάτορα καὶ θεὸν Φιλομήτορα καὶ θεὸν Εὐπάτορα καὶ θεὸν Ἐπιφανῆ",
+          "atf": "καὶ θεὸν Νέον Φιλοπάτορα καὶ θεὸν Φιλομήτορα καὶ θεὸν Εὐπάτορα καὶ θεὸν Ἐπιφανῆ"
+        },
+        {
+          "id": "l0006",
+          "translit": "καὶ θεοὺς Φιλοπάτορας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς Σωτῆρας καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς",
+          "atf": "καὶ θεοὺς Φιλοπάτορας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς Σωτῆρας καὶ τὸν Σάραπιν καὶ τὴν Ἶσιν καὶ τοὺς"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἄλλους θεοὺς πάντας καὶ πάσας.",
+          "atf": "ἄλλους θεοὺς πάντας καὶ πάσας."
+        },
+        {
+          "id": "l0008",
+          "translit": "Τρύφων …ατου Πέρσης τῶν τουα…τε…… κατοίκων ἱππέων ………",
+          "atf": "Τρύφων …ατου Πέρσης τῶν τουα…τε…… κατοίκων ἱππέων ………"
+        },
+        {
+          "id": "l0009",
+          "translit": "Πέρσηι τῶν αὐτῶν κατοίκων ἱππέων καὶ συναριθμηθέντι …",
+          "atf": "Πέρσηι τῶν αὐτῶν κατοίκων ἱππέων καὶ συναριθμηθέντι …"
+        },
+        {
+          "id": "l0010",
+          "translit": "ἐνμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρὰ σοῦ πάντα τὰ κατὰ τὴν συγγραφήν,",
+          "atf": "ἐνμενεῖν καὶ ποιήσειν σοί τε καὶ τοῖς παρὰ σοῦ πάντα τὰ κατὰ τὴν συγγραφήν,"
+        },
+        {
+          "id": "l0011",
+          "translit": "ἣν τέθειμαί σοι ἅμα τῆι χειρογραφίᾳ ταύτῃ, καθʼ ἣν ἀνωμολόγημαι εὐδοκεῖν τῆι",
+          "atf": "ἣν τέθειμαί σοι ἅμα τῆι χειρογραφίᾳ ταύτῃ, καθʼ ἣν ἀνωμολόγημαι εὐδοκεῖν τῆι"
+        },
+        {
+          "id": "l0012",
+          "translit": "γεγονυίαι σοι μετεπιγραφῇ ἀπὸ τοῦ κλήρου μου περὶ … ὧν παρακεχώρ",
+          "atf": "γεγονυίαι σοι μετεπιγραφῇ ἀπὸ τοῦ κλήρου μου περὶ … ὧν παρακεχώρ"
+        },
+        {
+          "id": "l0013",
+          "translit": "ημαί σοι ἀρουρῶν δέκα ὀκτὼ ὧν ὅ τε σχοινισμὸς καὶ οἱ γείτονες",
+          "atf": "ημαί σοι ἀρουρῶν δέκα ὀκτὼ ὧν ὅ τε σχοινισμὸς καὶ οἱ γείτονες"
+        },
+        {
+          "id": "l0014",
+          "translit": "δηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας εἰς τὰ τοῦ κλήρου",
+          "atf": "δηλοῦνται διὰ τῆς συγγραφῆς, ἀνθʼ ὧν ηὐχρήστηκας εἰς τὰ τοῦ κλήρου"
+        },
+        {
+          "id": "l0015",
+          "translit": "βασιλικὰ …… τεμ………ου……",
+          "atf": "βασιλικὰ …… τεμ………ου……"
+        },
+        {
+          "id": "l0016",
+          "translit": "καὶ παρέξεσθαι καθαρὰς ἀπὸ βασιλικῶν πάντων καὶ ἰδιωτικῶν",
+          "atf": "καὶ παρέξεσθαι καθαρὰς ἀπὸ βασιλικῶν πάντων καὶ ἰδιωτικῶν"
+        },
+        {
+          "id": "l0017",
+          "translit": "ὀφειλημάτων καὶ τῶν ἄλλων ἐκ τῶν ἐπάνω χρόνων μέχρι τῶν τῆς",
+          "atf": "ὀφειλημάτων καὶ τῶν ἄλλων ἐκ τῶν ἐπάνω χρόνων μέχρι τῶν τῆς"
+        },
+        {
+          "id": "l0018",
+          "translit": "μετεπιγραφῆς χρόνων, ἀπὸ δὲ ἄλλων παραχωρήσεων ἐπὶ τὸν ἀεὶ",
+          "atf": "μετεπιγραφῆς χρόνων, ἀπὸ δὲ ἄλλων παραχωρήσεων ἐπὶ τὸν ἀεὶ"
+        },
+        {
+          "id": "l0019",
+          "translit": "χρόνον βεβαιῶν πάσῃ βεβαιώσει …",
+          "atf": "χρόνον βεβαιῶν πάσῃ βεβαιώσει …"
+        },
+        {
+          "id": "l0020",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0021",
+          "translit": "… ἔντευξιν",
+          "atf": "… ἔντευξιν"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1735. TM 4817: https://papyri.info/hgv/4817",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1735. TM 4817: https://papyri.info/hgv/4817",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002"
+              ],
+              "text": "Tryphon and another ... in the 16th year, the month of Xandicus, the 8th of Mecheir, in the city of Heracleopolis ..."
+            },
+            {
+              "refs": [
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010"
+              ],
+              "text": "I swear by the king Ptolemy also called Alexander, by the god Philometor, and by the queen Berenice, his sister, the goddess Philadelphus, and the goddess Euergetis, and the goddess Euergete, and the goddess Neon Philopator, and the goddess Philometor, and the goddess Eupator, and the goddess Epiphane, and the goddesses Philopatores, and the goddesses Adelphoi, and the goddesses Soterai, and by Sarapis, and by Isis, and by all the other gods and goddesses."
+            },
+            {
+              "refs": [
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016"
+              ],
+              "text": "which I have given to you together with this contract, in which I have made a declaration of non-objection, it is agreeable to me that you have the right of succession from my estate concerning , of which I have ceded to you 18 arouras, the boundary of which and the neighbors are shown in the contract, in return for which you have used for the royal dues"
+            },
+            {
+              "refs": [
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021"
+              ],
+              "text": "and you will pay clear from all royal and private debts and other debts from the past times up to the time of the succession, and from other cessions you will guarantee for ever with every guarantee"
+            }
+          ],
+          "coverage": {
+            "translated": 2,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "0937637c1e6764dc7c064ef7ecf8401cc3e62db0b55e33a1b2369c21536a83e7",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "e0eb457cbe6c25a9e9a495403df10f61fddb2cd5c8062deb7e15656156abb87c",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4817",
+      "url": "https://papyri.info/hgv/4817"
+    }
+  ]
+}

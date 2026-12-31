@@ -1,0 +1,175 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4072",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4072",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.anag;;pg88b",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.anag.pg88b",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0059;;pg88b",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4072",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "SB 16 12275",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.anag;;pg88b. TM 4072: https://papyri.info/hgv/4072",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4072",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "……α\n…ονωτατης απ……λλησου ἀλλὰ καὶ …\n…οικουν καθάπερ τ………ν… πάντων ἀντι…\n… περὶ τῆς τῶν παιδίων πρὸς ἡμᾶς ἀποκατας…\n…ι τὸν πατέρα ἀπαρακλήτως συναντιλ…",
+        "sha256": "f77d4522db83d2089b554f6bdd2cf54d990b99a3dd28c196d9e6fc5b34203cbd",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.anag;;pg88b. TM 4072: https://papyri.info/hgv/4072",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "……α",
+          "atf": "……α"
+        },
+        {
+          "id": "l0002",
+          "translit": "…ονωτατης απ……λλησου ἀλλὰ καὶ …",
+          "atf": "…ονωτατης απ……λλησου ἀλλὰ καὶ …"
+        },
+        {
+          "id": "l0003",
+          "translit": "…οικουν καθάπερ τ………ν… πάντων ἀντι…",
+          "atf": "…οικουν καθάπερ τ………ν… πάντων ἀντι…"
+        },
+        {
+          "id": "l0004",
+          "translit": "… περὶ τῆς τῶν παιδίων πρὸς ἡμᾶς ἀποκατας…",
+          "atf": "… περὶ τῆς τῶν παιδίων πρὸς ἡμᾶς ἀποκατας…"
+        },
+        {
+          "id": "l0005",
+          "translit": "…ι τὸν πατέρα ἀπαρακλήτως συναντιλ…",
+          "atf": "…ι τὸν πατέρα ἀπαρακλήτως συναντιλ…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.anag;;pg88b. TM 4072: https://papyri.info/hgv/4072",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.anag;;pg88b. TM 4072: https://papyri.info/hgv/4072",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005"
+              ],
+              "text": "... the most ... and ... in all ... concerning the children against us ... the father ..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "f77d4522db83d2089b554f6bdd2cf54d990b99a3dd28c196d9e6fc5b34203cbd",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "a4339a10c40e8ab8b3e2c1a72960ee064fd7f1bebc0b3a64ffef81acfbc91e71",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4072",
+      "url": "https://papyri.info/hgv/4072"
+    }
+  ]
+}

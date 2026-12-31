@@ -1,0 +1,197 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4724",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4724",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1430",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1430",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1430",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4724",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1430",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1430. TM 4724: https://papyri.info/hgv/4724",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4724",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους κδ Παῦνι ιε\nμεμέτρηκεν εἰς τὸν ἐν Διὸς πόλει τῆι μεγάληι\nθησαυρὸν ὑπὲρ τοῦ τοποῦ κδ ἔτους Ψεγχῶν\nσις Παβῦτος πυροῦ εἴκοσι\nὀκτὼ ἕκτον γίνονται πυροῦ κη ϛ. Ἀμβρύων\nΤ……ος μεμέτρημαι πυροῦ εἴκοσι ὀκτὼ\nἕκτον γίνονται πυροῦ κη ϛ.",
+        "sha256": "f547d373cdab0c56bad1c98ba17cc436f19180b88f1418db52f0c5fe38e18c39",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1430. TM 4724: https://papyri.info/hgv/4724",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους κδ Παῦνι ιε",
+          "atf": "ἔτους κδ Παῦνι ιε"
+        },
+        {
+          "id": "l0002",
+          "translit": "μεμέτρηκεν εἰς τὸν ἐν Διὸς πόλει τῆι μεγάληι",
+          "atf": "μεμέτρηκεν εἰς τὸν ἐν Διὸς πόλει τῆι μεγάληι"
+        },
+        {
+          "id": "l0003",
+          "translit": "θησαυρὸν ὑπὲρ τοῦ τοποῦ κδ ἔτους Ψεγχῶν",
+          "atf": "θησαυρὸν ὑπὲρ τοῦ τοποῦ κδ ἔτους Ψεγχῶν"
+        },
+        {
+          "id": "l0004",
+          "translit": "σις Παβῦτος πυροῦ εἴκοσι",
+          "atf": "σις Παβῦτος πυροῦ εἴκοσι"
+        },
+        {
+          "id": "l0005",
+          "translit": "ὀκτὼ ἕκτον γίνονται πυροῦ κη ϛ. Ἀμβρύων",
+          "atf": "ὀκτὼ ἕκτον γίνονται πυροῦ κη ϛ. Ἀμβρύων"
+        },
+        {
+          "id": "l0006",
+          "translit": "Τ……ος μεμέτρημαι πυροῦ εἴκοσι ὀκτὼ",
+          "atf": "Τ……ος μεμέτρημαι πυροῦ εἴκοσι ὀκτὼ"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἕκτον γίνονται πυροῦ κη ϛ.",
+          "atf": "ἕκτον γίνονται πυροῦ κη ϛ."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1430. TM 4724: https://papyri.info/hgv/4724",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1430. TM 4724: https://papyri.info/hgv/4724",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "Year 24, Pauni 15."
+            },
+            {
+              "refs": [
+                "l0002",
+                "l0003",
+                "l0004"
+              ],
+              "text": "Ps[egchon]sis, son of Pab[ys], has paid for the granary in Diospolis Magna for the toparchy of year 24 twenty eight sixths of wheat, that is 28 1/6 of wheat."
+            },
+            {
+              "refs": [
+                "l0005",
+                "l0006",
+                "l0007"
+              ],
+              "text": "I, Ambr[yon, son of T– – –], have had measured to me twenty eight sixths of wheat, that is 28 1/6 of wheat."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "f547d373cdab0c56bad1c98ba17cc436f19180b88f1418db52f0c5fe38e18c39",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "f9ff92aa0b3036ad409efe017fce00105f815ed7ddb2140b39da3cb45ea9a5e9",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4724",
+      "url": "https://papyri.info/hgv/4724"
+    }
+  ]
+}

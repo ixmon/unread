@@ -1,0 +1,291 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4547",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4547",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1263tripl",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1263tripl",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1263tripl",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4547",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1263",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1263tripl. TM 4547: https://papyri.info/hgv/4547",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4547",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…\n… ἐν Θώλθει τοῦ Ὀξυρυγχίτου νομοῦ.\nἐμίσθωσεν εἰς ἐνιαυτὸν σπόρον καὶ θερισμὸν ἕνα ἀπὸ τοῦ\nσπόρου τοῦ ἐν τῶι ἐνάτωι ἔτει ὧν οἱ καρποὶ εἰς τὸ δέκατον\nἔτος Εὔπολις Ἀθηναῖος τῶν Φίλωνος ἰδιώτης Ἀλεξάν\nδρωι Κράτητος Κυρηναίωι τῆς ἐπιγονῆς καὶ Ὥρωι\n… Ὀξυρυγχίτηι ἱεροδούλωι τῆς Θοήριος τὸ ἥμισυ\nτοῦ ἀναπαύματος τοῦ ἐν τῶι αὑτοῦ κλήρωι αἵ εἰσιν ἄρουραι\nεἴκοσι καὶ δύο σὺν σπέρματι ἀκίνδυνον ἐκφορίου πυρῶν ἀρ\nταβῶν ἑκατὸν τεσσαράκοντα ἕξ, δότω δʼ αὐτοῖς Εὔπολις\nσπέρμα εἰς ἑκάστην ἄρουραν πυροῦ ἀρτάβην μίαν ἐπὶ τῆς\nχρέας. ἐὰν δέ τινα γῆν εὕρῃ Εὔπολις πλέω τῶν εἴκοσι καὶ\nδύο ἀρουρῶν ἐ γεωμετρίας τοῦ αὐτοῦ μέρους, τασσέσθωσαν\nΕὐπόλει ἐκφόριον ἑκάστης ἀρούρης πυρῶν ἀρτάβας ὀκτὼ σὺν\nσπέρματι. τὰ δʼ ἐκφόρια τὰ συγγεγραμμένα ἀποδότωσαν Ἀλέ\nξανδρος καὶ Ὧρος Εὐπόλει ἐμ μηνὶ Δύστρωι τοῦ δεκάτου ἔτους\nσῖτον καθαρὸν καὶ ἄδολον τὸγ γενόμενον ἐν τῆι γῆι μέτρωι\nχόϊ τῶι Εὐπόλεως μετρήσει δικαίαι καὶ ἀπενεγκάτωσαν εἰς τὰ\nΕὐπόλεως ἰδίωι ἀνηλώματι. ἐὰν δὲ μὴ ἀποδῶσι κατὰ τὰ\nγεγραμμένα, ἀποτεισάτωσαν Εὐπόλει τιμὴν …\n…",
+        "sha256": "d916e1301c46a719407b91b0101dff6039501bfed877838ce18e1c4b92afae2e",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1263tripl. TM 4547: https://papyri.info/hgv/4547",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0002",
+          "translit": "… ἐν Θώλθει τοῦ Ὀξυρυγχίτου νομοῦ.",
+          "atf": "… ἐν Θώλθει τοῦ Ὀξυρυγχίτου νομοῦ."
+        },
+        {
+          "id": "l0003",
+          "translit": "ἐμίσθωσεν εἰς ἐνιαυτὸν σπόρον καὶ θερισμὸν ἕνα ἀπὸ τοῦ",
+          "atf": "ἐμίσθωσεν εἰς ἐνιαυτὸν σπόρον καὶ θερισμὸν ἕνα ἀπὸ τοῦ"
+        },
+        {
+          "id": "l0004",
+          "translit": "σπόρου τοῦ ἐν τῶι ἐνάτωι ἔτει ὧν οἱ καρποὶ εἰς τὸ δέκατον",
+          "atf": "σπόρου τοῦ ἐν τῶι ἐνάτωι ἔτει ὧν οἱ καρποὶ εἰς τὸ δέκατον"
+        },
+        {
+          "id": "l0005",
+          "translit": "ἔτος Εὔπολις Ἀθηναῖος τῶν Φίλωνος ἰδιώτης Ἀλεξάν",
+          "atf": "ἔτος Εὔπολις Ἀθηναῖος τῶν Φίλωνος ἰδιώτης Ἀλεξάν"
+        },
+        {
+          "id": "l0006",
+          "translit": "δρωι Κράτητος Κυρηναίωι τῆς ἐπιγονῆς καὶ Ὥρωι",
+          "atf": "δρωι Κράτητος Κυρηναίωι τῆς ἐπιγονῆς καὶ Ὥρωι"
+        },
+        {
+          "id": "l0007",
+          "translit": "… Ὀξυρυγχίτηι ἱεροδούλωι τῆς Θοήριος τὸ ἥμισυ",
+          "atf": "… Ὀξυρυγχίτηι ἱεροδούλωι τῆς Θοήριος τὸ ἥμισυ"
+        },
+        {
+          "id": "l0008",
+          "translit": "τοῦ ἀναπαύματος τοῦ ἐν τῶι αὑτοῦ κλήρωι αἵ εἰσιν ἄρουραι",
+          "atf": "τοῦ ἀναπαύματος τοῦ ἐν τῶι αὑτοῦ κλήρωι αἵ εἰσιν ἄρουραι"
+        },
+        {
+          "id": "l0009",
+          "translit": "εἴκοσι καὶ δύο σὺν σπέρματι ἀκίνδυνον ἐκφορίου πυρῶν ἀρ",
+          "atf": "εἴκοσι καὶ δύο σὺν σπέρματι ἀκίνδυνον ἐκφορίου πυρῶν ἀρ"
+        },
+        {
+          "id": "l0010",
+          "translit": "ταβῶν ἑκατὸν τεσσαράκοντα ἕξ, δότω δʼ αὐτοῖς Εὔπολις",
+          "atf": "ταβῶν ἑκατὸν τεσσαράκοντα ἕξ, δότω δʼ αὐτοῖς Εὔπολις"
+        },
+        {
+          "id": "l0011",
+          "translit": "σπέρμα εἰς ἑκάστην ἄρουραν πυροῦ ἀρτάβην μίαν ἐπὶ τῆς",
+          "atf": "σπέρμα εἰς ἑκάστην ἄρουραν πυροῦ ἀρτάβην μίαν ἐπὶ τῆς"
+        },
+        {
+          "id": "l0012",
+          "translit": "χρέας. ἐὰν δέ τινα γῆν εὕρῃ Εὔπολις πλέω τῶν εἴκοσι καὶ",
+          "atf": "χρέας. ἐὰν δέ τινα γῆν εὕρῃ Εὔπολις πλέω τῶν εἴκοσι καὶ"
+        },
+        {
+          "id": "l0013",
+          "translit": "δύο ἀρουρῶν ἐ γεωμετρίας τοῦ αὐτοῦ μέρους, τασσέσθωσαν",
+          "atf": "δύο ἀρουρῶν ἐ γεωμετρίας τοῦ αὐτοῦ μέρους, τασσέσθωσαν"
+        },
+        {
+          "id": "l0014",
+          "translit": "Εὐπόλει ἐκφόριον ἑκάστης ἀρούρης πυρῶν ἀρτάβας ὀκτὼ σὺν",
+          "atf": "Εὐπόλει ἐκφόριον ἑκάστης ἀρούρης πυρῶν ἀρτάβας ὀκτὼ σὺν"
+        },
+        {
+          "id": "l0015",
+          "translit": "σπέρματι. τὰ δʼ ἐκφόρια τὰ συγγεγραμμένα ἀποδότωσαν Ἀλέ",
+          "atf": "σπέρματι. τὰ δʼ ἐκφόρια τὰ συγγεγραμμένα ἀποδότωσαν Ἀλέ"
+        },
+        {
+          "id": "l0016",
+          "translit": "ξανδρος καὶ Ὧρος Εὐπόλει ἐμ μηνὶ Δύστρωι τοῦ δεκάτου ἔτους",
+          "atf": "ξανδρος καὶ Ὧρος Εὐπόλει ἐμ μηνὶ Δύστρωι τοῦ δεκάτου ἔτους"
+        },
+        {
+          "id": "l0017",
+          "translit": "σῖτον καθαρὸν καὶ ἄδολον τὸγ γενόμενον ἐν τῆι γῆι μέτρωι",
+          "atf": "σῖτον καθαρὸν καὶ ἄδολον τὸγ γενόμενον ἐν τῆι γῆι μέτρωι"
+        },
+        {
+          "id": "l0018",
+          "translit": "χόϊ τῶι Εὐπόλεως μετρήσει δικαίαι καὶ ἀπενεγκάτωσαν εἰς τὰ",
+          "atf": "χόϊ τῶι Εὐπόλεως μετρήσει δικαίαι καὶ ἀπενεγκάτωσαν εἰς τὰ"
+        },
+        {
+          "id": "l0019",
+          "translit": "Εὐπόλεως ἰδίωι ἀνηλώματι. ἐὰν δὲ μὴ ἀποδῶσι κατὰ τὰ",
+          "atf": "Εὐπόλεως ἰδίωι ἀνηλώματι. ἐὰν δὲ μὴ ἀποδῶσι κατὰ τὰ"
+        },
+        {
+          "id": "l0020",
+          "translit": "γεγραμμένα, ἀποτεισάτωσαν Εὐπόλει τιμὴν …",
+          "atf": "γεγραμμένα, ἀποτεισάτωσαν Εὐπόλει τιμὴν …"
+        },
+        {
+          "id": "l0021",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1263tripl. TM 4547: https://papyri.info/hgv/4547",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1263tripl. TM 4547: https://papyri.info/hgv/4547",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002"
+              ],
+              "text": "... in Tholthis of the Oxyrhynchite nome."
+            },
+            {
+              "refs": [
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013"
+              ],
+              "text": "Eupolis, son of Athenaeus, a private person of Philo, has leased for one year for sowing and harvest one of the crops of the ninth year, the produce of which for the tenth year shall be given to Eupolis, son of Athenaeus, a private person of Philo, to Alexandros, son of Krates, of the Cyrenaic epigone, and Horos, son of ... of the Oxyrhynchite nome, a priest-servant of Thoeris, for half the unencumbered portion of his own inheritance, twenty-two arouras with seed, free from risk of exportation, yielding one hundred and forty-six artabae of wheat, and Eupolis shall give them seed for each aroura, one artaba of wheat, on the condition that if Eupolis finds more than twenty-two arouras of land, of the same size, they shall be divided between them."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "The rent of each aroura is eight artabas of wheat, including seed."
+            },
+            {
+              "refs": [
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019"
+              ],
+              "text": "The rent, as written above, was paid by Alexandros and Horos to Eupoleis in the month of Dystrois of the tenth year in the form of wheat, pure and free from adulteration, which was produced in the land, measured by the choi of Eupoleis, in accordance with the customary measure, and they brought it to the private threshing floor of Eupoleis."
+            },
+            {
+              "refs": [
+                "l0020",
+                "l0021"
+              ],
+              "text": "If they do not pay according to the written agreement, let them pay Eupoleis the price of …"
+            }
+          ],
+          "coverage": {
+            "translated": 2,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "d916e1301c46a719407b91b0101dff6039501bfed877838ce18e1c4b92afae2e",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "8444c5d76d74e5377f34d3a6bf0e7c0e447dff80c4ff75e67eec711482bd7d5e",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4547",
+      "url": "https://papyri.info/hgv/4547"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4991",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4991",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;10;1934",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.10.1934",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;10;1934",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4991",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 10 1934",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1934. TM 4991: https://papyri.info/hgv/4991",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4991",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ὑπῆρχεν τοῦ ιϛ ἔτους …\nἀφʼ ὧν τετελευτήκασι …\nκαὶ ἀνακεχωρήκασι …\n… …\n…",
+        "sha256": "0feec8996d92a61b36c04404f035f9e6e9538da725a389e57baf372d763654d4",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1934. TM 4991: https://papyri.info/hgv/4991",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ὑπῆρχεν τοῦ ιϛ ἔτους …",
+          "atf": "ὑπῆρχεν τοῦ ιϛ ἔτους …"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἀφʼ ὧν τετελευτήκασι …",
+          "atf": "ἀφʼ ὧν τετελευτήκασι …"
+        },
+        {
+          "id": "l0003",
+          "translit": "καὶ ἀνακεχωρήκασι …",
+          "atf": "καὶ ἀνακεχωρήκασι …"
+        },
+        {
+          "id": "l0004",
+          "translit": "… …",
+          "atf": "… …"
+        },
+        {
+          "id": "l0005",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1934. TM 4991: https://papyri.info/hgv/4991",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;10;1934. TM 4991: https://papyri.info/hgv/4991",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005"
+              ],
+              "text": "[...] of the 16th year [...] from whom (?) they have died [...] and have returned [...]"
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "0feec8996d92a61b36c04404f035f9e6e9538da725a389e57baf372d763654d4",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "2c11fd6aafe8a032dbd7f8146e22c323f00fa3f1511c85bda05157c5aa3bf8b6",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4991",
+      "url": "https://papyri.info/hgv/4991"
+    }
+  ]
+}

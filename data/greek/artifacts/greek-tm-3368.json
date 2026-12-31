@@ -1,0 +1,191 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3368",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3368",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;104",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.104",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;104",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3368",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 104",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;104. TM 3368: https://papyri.info/hgv/3368",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3368",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…\n… Ὀνήσανδρος Ποσειδίωνι χαίρειν. ἐκόμισέν μοι ἔντευξιν …\n…του. δανεισαμένου γὰρ αὐτοῦ χαλκοῦ …\n……… τοῦ χρόνου το ε………\n… τῆς ἐντεύξεως γραψα…\n…",
+        "sha256": "645faf3cb585d8d346a145886dfcba8e228007ffcceda275ce304d8c6e8b1558",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;104. TM 3368: https://papyri.info/hgv/3368",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0002",
+          "translit": "… Ὀνήσανδρος Ποσειδίωνι χαίρειν. ἐκόμισέν μοι ἔντευξιν …",
+          "atf": "… Ὀνήσανδρος Ποσειδίωνι χαίρειν. ἐκόμισέν μοι ἔντευξιν …"
+        },
+        {
+          "id": "l0003",
+          "translit": "…του. δανεισαμένου γὰρ αὐτοῦ χαλκοῦ …",
+          "atf": "…του. δανεισαμένου γὰρ αὐτοῦ χαλκοῦ …"
+        },
+        {
+          "id": "l0004",
+          "translit": "……… τοῦ χρόνου το ε………",
+          "atf": "……… τοῦ χρόνου το ε………"
+        },
+        {
+          "id": "l0005",
+          "translit": "… τῆς ἐντεύξεως γραψα…",
+          "atf": "… τῆς ἐντεύξεως γραψα…"
+        },
+        {
+          "id": "l0006",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;104. TM 3368: https://papyri.info/hgv/3368",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;104. TM 3368: https://papyri.info/hgv/3368",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "..."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "Onesandros to Poseidon, greetings."
+            },
+            {
+              "refs": [
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "He has brought me a petition ... for he has borrowed ... bronze ... for the period of 15 ... of the petition ..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "645faf3cb585d8d346a145886dfcba8e228007ffcceda275ce304d8c6e8b1558",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "49179afdee2496e5f751e83f25db0738bfb9f335b75828940a075ebb4b784936",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3368",
+      "url": "https://papyri.info/hgv/3368"
+    }
+  ]
+}

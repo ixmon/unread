@@ -1,0 +1,198 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4566",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4566",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1309",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1309",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1309",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4566",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1309",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1309. TM 4566: https://papyri.info/hgv/4566",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4566",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους ε Ἁθὺρ γ τέτακται\nἐπὶ τὴν ἐν Συήνῃ τράπεζαν ἐφʼ ἧς\nἈμμώνιος εἰς τὸ αὐτὸ ἔτος ἀκροδρύων οἱ ἱερεῖς\nτοῦ Ἀσκληπιοῦ θεοῦ μεγίστου\nχαλκοῦ οὗ ἀλλαγὴ χιλίας φ γίνονται Αφ.\nἈμμώνιος τραπεζίτης.\nΑω.\n…",
+        "sha256": "1b254abd9878ed49c766edaf2fe71956b90b4e38c111beafbcb981affdfd862d",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1309. TM 4566: https://papyri.info/hgv/4566",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους ε Ἁθὺρ γ τέτακται",
+          "atf": "ἔτους ε Ἁθὺρ γ τέτακται"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἐπὶ τὴν ἐν Συήνῃ τράπεζαν ἐφʼ ἧς",
+          "atf": "ἐπὶ τὴν ἐν Συήνῃ τράπεζαν ἐφʼ ἧς"
+        },
+        {
+          "id": "l0003",
+          "translit": "Ἀμμώνιος εἰς τὸ αὐτὸ ἔτος ἀκροδρύων οἱ ἱερεῖς",
+          "atf": "Ἀμμώνιος εἰς τὸ αὐτὸ ἔτος ἀκροδρύων οἱ ἱερεῖς"
+        },
+        {
+          "id": "l0004",
+          "translit": "τοῦ Ἀσκληπιοῦ θεοῦ μεγίστου",
+          "atf": "τοῦ Ἀσκληπιοῦ θεοῦ μεγίστου"
+        },
+        {
+          "id": "l0005",
+          "translit": "χαλκοῦ οὗ ἀλλαγὴ χιλίας φ γίνονται Αφ.",
+          "atf": "χαλκοῦ οὗ ἀλλαγὴ χιλίας φ γίνονται Αφ."
+        },
+        {
+          "id": "l0006",
+          "translit": "Ἀμμώνιος τραπεζίτης.",
+          "atf": "Ἀμμώνιος τραπεζίτης."
+        },
+        {
+          "id": "l0007",
+          "translit": "Αω.",
+          "atf": "Αω."
+        },
+        {
+          "id": "l0008",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1309. TM 4566: https://papyri.info/hgv/4566",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1309. TM 4566: https://papyri.info/hgv/4566",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "Year 5, Hathyr 3, has paid for the bank in Syene, to which Ammonius is paying the interest on the same year for the priests of the greatest god Asclepius in bronze, the exchange being 1000 for 900, that is, 1,000 bronze drachmas."
+            },
+            {
+              "refs": [
+                "l0007",
+                "l0008"
+              ],
+              "text": "Ammonius, banker."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "1b254abd9878ed49c766edaf2fe71956b90b4e38c111beafbcb981affdfd862d",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "c7232588c5f41ea8568d8d23646c05b0d2b09f6c3cc08eae7a0cd61d47955a5d",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4566",
+      "url": "https://papyri.info/hgv/4566"
+    }
+  ]
+}

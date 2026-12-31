@@ -1,0 +1,368 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5130",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5130",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.hamb;1;57",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.hamb.1.57",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0128;1;57",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5130",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Hamb. 1 57",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;1;57. TM 5130: https://papyri.info/hgv/5130",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5130",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους κβ, Θῶυθ κζ. ὅρκος\nἈχιλλέως καὶ Ἑρμίου καὶ Ἀπολλωνίου\nκαὶ Ἡρακλείδου\nβασιλευόντων Πτολεμαίου καὶ Κλεοπάτρας τῆς ἀδελφῆς τῶν\nΠτολεμαίου καὶ Κλεοπάτρας, θεῶν Ἐπιφανῶν, ἔτους δευτέρου καὶ\nεἰκοστοῦ, ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείαι Ἀλεξάνδρου καὶ\nθεῶν Σωτήρων καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλο\nπατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεῶν Φιλομητόρων,\nἀθλοφόρου Βερενίκης Εὐεργέτιδος, κανηφόρου Ἀρσινόης Φιλαδέλφου,\nἱερείας Ἀρσινόης Φιλοπάτορος, τῶν οὐσῶν ἐν Ἀλεξανδρείαι,\nμηνὸς Δύστρου Θῶυθ ἑβδόμηι καὶ εἰκάδι, ἐν Ἡρακλέους πόλει\nτῆι ὑπὲρ Μέμφιν. ὅρκος, ὃν ὤμοσαν ὑφʼ ὃν καὶ ἐχειρογράφησαν.\nὀμνύομεν βασιλέα Πτολεμαῖον καὶ βασίλισσαν Κλεοπάτραν\nτὴν ἀδελφὴν τοὺς ἐκ βασιλέως Πτολεμαίου καὶ βασιλίσσης\nΚλεοπάτρας, θεῶν Ἐπιφανῶν, θεοὺς Φιλομήτορας καὶ θεοὺς Ἐπιφανεῖς καὶ θεοὺς Φιλο\nπάτορας καὶ θεοὺς Εὐεργέτας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς\nΣωτῆρας καὶ Σάραπιν καὶ Ἶσιν καὶ τοὺς ἄλλους θεοὺς πάντας\nκαὶ πάσας Ἀχιλλεὺς Ὥρου καὶ Ἑρμίας Πρωτάρχου καὶ\nἈπολλώνιος Κασίου καὶ Ἡρακλείδης Π…ρ…του οἱ τέσσαρες\nνησιῶται τῶν ἀπὸ τῆς Νικάδους τριημιολίας μισθοφόρου\nνησιωτῶν Κυδίαι τῶν διαδόχων καὶ στρατηγῶι, ἦ μὴν\nτὸν θηρευθησόμενον διʼ ἡμῶν καὶ διὰ τῶν παρʼ ἡμῶν\nἐργατῶν ἄγριον πᾶν ἀνοίσειν …ς, ὃ δὲ δεῖ ἀποδίδοσθαι\nτελώναις ἢ ᾧ εἰς τὴν ἰδίαν χρείαν χρασώμεθα …\n… ἀποκεφαλισ……ης ἰχθυ……\n… τῶν τελωνῶν. ἐὰν δὲ εἰς μετα\n……αι τελῶν τοῦ ἀποδώσεσθαι\n…… εὐορκοῦσι μὲν ἡμῖν εὖ εἴηι, ἐφιορκοῦσι δὲ\nτὰ ἐναντία.\n… καὶ Ἡρακλείδης\n…… νησιωτῶν\n… τῶν ἀπὸ τῆς Νικάδους\n……θεις……",
+        "sha256": "4a272bb05c940507d634ff4ec3e2cacaf8f5b6ab41a4b845e1951478f11d6a7c",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;1;57. TM 5130: https://papyri.info/hgv/5130",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους κβ, Θῶυθ κζ. ὅρκος",
+          "atf": "ἔτους κβ, Θῶυθ κζ. ὅρκος"
+        },
+        {
+          "id": "l0002",
+          "translit": "Ἀχιλλέως καὶ Ἑρμίου καὶ Ἀπολλωνίου",
+          "atf": "Ἀχιλλέως καὶ Ἑρμίου καὶ Ἀπολλωνίου"
+        },
+        {
+          "id": "l0003",
+          "translit": "καὶ Ἡρακλείδου",
+          "atf": "καὶ Ἡρακλείδου"
+        },
+        {
+          "id": "l0004",
+          "translit": "βασιλευόντων Πτολεμαίου καὶ Κλεοπάτρας τῆς ἀδελφῆς τῶν",
+          "atf": "βασιλευόντων Πτολεμαίου καὶ Κλεοπάτρας τῆς ἀδελφῆς τῶν"
+        },
+        {
+          "id": "l0005",
+          "translit": "Πτολεμαίου καὶ Κλεοπάτρας, θεῶν Ἐπιφανῶν, ἔτους δευτέρου καὶ",
+          "atf": "Πτολεμαίου καὶ Κλεοπάτρας, θεῶν Ἐπιφανῶν, ἔτους δευτέρου καὶ"
+        },
+        {
+          "id": "l0006",
+          "translit": "εἰκοστοῦ, ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείαι Ἀλεξάνδρου καὶ",
+          "atf": "εἰκοστοῦ, ἐφʼ ἱερέως τοῦ ὄντος ἐν Ἀλεξανδρείαι Ἀλεξάνδρου καὶ"
+        },
+        {
+          "id": "l0007",
+          "translit": "θεῶν Σωτήρων καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλο",
+          "atf": "θεῶν Σωτήρων καὶ θεῶν Ἀδελφῶν καὶ θεῶν Εὐεργετῶν καὶ θεῶν Φιλο"
+        },
+        {
+          "id": "l0008",
+          "translit": "πατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεῶν Φιλομητόρων,",
+          "atf": "πατόρων καὶ θεῶν Ἐπιφανῶν καὶ θεῶν Φιλομητόρων,"
+        },
+        {
+          "id": "l0009",
+          "translit": "ἀθλοφόρου Βερενίκης Εὐεργέτιδος, κανηφόρου Ἀρσινόης Φιλαδέλφου,",
+          "atf": "ἀθλοφόρου Βερενίκης Εὐεργέτιδος, κανηφόρου Ἀρσινόης Φιλαδέλφου,"
+        },
+        {
+          "id": "l0010",
+          "translit": "ἱερείας Ἀρσινόης Φιλοπάτορος, τῶν οὐσῶν ἐν Ἀλεξανδρείαι,",
+          "atf": "ἱερείας Ἀρσινόης Φιλοπάτορος, τῶν οὐσῶν ἐν Ἀλεξανδρείαι,"
+        },
+        {
+          "id": "l0011",
+          "translit": "μηνὸς Δύστρου Θῶυθ ἑβδόμηι καὶ εἰκάδι, ἐν Ἡρακλέους πόλει",
+          "atf": "μηνὸς Δύστρου Θῶυθ ἑβδόμηι καὶ εἰκάδι, ἐν Ἡρακλέους πόλει"
+        },
+        {
+          "id": "l0012",
+          "translit": "τῆι ὑπὲρ Μέμφιν. ὅρκος, ὃν ὤμοσαν ὑφʼ ὃν καὶ ἐχειρογράφησαν.",
+          "atf": "τῆι ὑπὲρ Μέμφιν. ὅρκος, ὃν ὤμοσαν ὑφʼ ὃν καὶ ἐχειρογράφησαν."
+        },
+        {
+          "id": "l0013",
+          "translit": "ὀμνύομεν βασιλέα Πτολεμαῖον καὶ βασίλισσαν Κλεοπάτραν",
+          "atf": "ὀμνύομεν βασιλέα Πτολεμαῖον καὶ βασίλισσαν Κλεοπάτραν"
+        },
+        {
+          "id": "l0014",
+          "translit": "τὴν ἀδελφὴν τοὺς ἐκ βασιλέως Πτολεμαίου καὶ βασιλίσσης",
+          "atf": "τὴν ἀδελφὴν τοὺς ἐκ βασιλέως Πτολεμαίου καὶ βασιλίσσης"
+        },
+        {
+          "id": "l0015",
+          "translit": "Κλεοπάτρας, θεῶν Ἐπιφανῶν, θεοὺς Φιλομήτορας καὶ θεοὺς Ἐπιφανεῖς καὶ θεοὺς Φιλο",
+          "atf": "Κλεοπάτρας, θεῶν Ἐπιφανῶν, θεοὺς Φιλομήτορας καὶ θεοὺς Ἐπιφανεῖς καὶ θεοὺς Φιλο"
+        },
+        {
+          "id": "l0016",
+          "translit": "πάτορας καὶ θεοὺς Εὐεργέτας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς",
+          "atf": "πάτορας καὶ θεοὺς Εὐεργέτας καὶ θεοὺς Ἀδελφοὺς καὶ θεοὺς"
+        },
+        {
+          "id": "l0017",
+          "translit": "Σωτῆρας καὶ Σάραπιν καὶ Ἶσιν καὶ τοὺς ἄλλους θεοὺς πάντας",
+          "atf": "Σωτῆρας καὶ Σάραπιν καὶ Ἶσιν καὶ τοὺς ἄλλους θεοὺς πάντας"
+        },
+        {
+          "id": "l0018",
+          "translit": "καὶ πάσας Ἀχιλλεὺς Ὥρου καὶ Ἑρμίας Πρωτάρχου καὶ",
+          "atf": "καὶ πάσας Ἀχιλλεὺς Ὥρου καὶ Ἑρμίας Πρωτάρχου καὶ"
+        },
+        {
+          "id": "l0019",
+          "translit": "Ἀπολλώνιος Κασίου καὶ Ἡρακλείδης Π…ρ…του οἱ τέσσαρες",
+          "atf": "Ἀπολλώνιος Κασίου καὶ Ἡρακλείδης Π…ρ…του οἱ τέσσαρες"
+        },
+        {
+          "id": "l0020",
+          "translit": "νησιῶται τῶν ἀπὸ τῆς Νικάδους τριημιολίας μισθοφόρου",
+          "atf": "νησιῶται τῶν ἀπὸ τῆς Νικάδους τριημιολίας μισθοφόρου"
+        },
+        {
+          "id": "l0021",
+          "translit": "νησιωτῶν Κυδίαι τῶν διαδόχων καὶ στρατηγῶι, ἦ μὴν",
+          "atf": "νησιωτῶν Κυδίαι τῶν διαδόχων καὶ στρατηγῶι, ἦ μὴν"
+        },
+        {
+          "id": "l0022",
+          "translit": "τὸν θηρευθησόμενον διʼ ἡμῶν καὶ διὰ τῶν παρʼ ἡμῶν",
+          "atf": "τὸν θηρευθησόμενον διʼ ἡμῶν καὶ διὰ τῶν παρʼ ἡμῶν"
+        },
+        {
+          "id": "l0023",
+          "translit": "ἐργατῶν ἄγριον πᾶν ἀνοίσειν …ς, ὃ δὲ δεῖ ἀποδίδοσθαι",
+          "atf": "ἐργατῶν ἄγριον πᾶν ἀνοίσειν …ς, ὃ δὲ δεῖ ἀποδίδοσθαι"
+        },
+        {
+          "id": "l0024",
+          "translit": "τελώναις ἢ ᾧ εἰς τὴν ἰδίαν χρείαν χρασώμεθα …",
+          "atf": "τελώναις ἢ ᾧ εἰς τὴν ἰδίαν χρείαν χρασώμεθα …"
+        },
+        {
+          "id": "l0025",
+          "translit": "… ἀποκεφαλισ……ης ἰχθυ……",
+          "atf": "… ἀποκεφαλισ……ης ἰχθυ……"
+        },
+        {
+          "id": "l0026",
+          "translit": "… τῶν τελωνῶν. ἐὰν δὲ εἰς μετα",
+          "atf": "… τῶν τελωνῶν. ἐὰν δὲ εἰς μετα"
+        },
+        {
+          "id": "l0027",
+          "translit": "……αι τελῶν τοῦ ἀποδώσεσθαι",
+          "atf": "……αι τελῶν τοῦ ἀποδώσεσθαι"
+        },
+        {
+          "id": "l0028",
+          "translit": "…… εὐορκοῦσι μὲν ἡμῖν εὖ εἴηι, ἐφιορκοῦσι δὲ",
+          "atf": "…… εὐορκοῦσι μὲν ἡμῖν εὖ εἴηι, ἐφιορκοῦσι δὲ"
+        },
+        {
+          "id": "l0029",
+          "translit": "τὰ ἐναντία.",
+          "atf": "τὰ ἐναντία."
+        },
+        {
+          "id": "l0030",
+          "translit": "… καὶ Ἡρακλείδης",
+          "atf": "… καὶ Ἡρακλείδης"
+        },
+        {
+          "id": "l0031",
+          "translit": "…… νησιωτῶν",
+          "atf": "…… νησιωτῶν"
+        },
+        {
+          "id": "l0032",
+          "translit": "… τῶν ἀπὸ τῆς Νικάδους",
+          "atf": "… τῶν ἀπὸ τῆς Νικάδους"
+        },
+        {
+          "id": "l0033",
+          "translit": "……θεις……",
+          "atf": "……θεις……"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;1;57. TM 5130: https://papyri.info/hgv/5130",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hamb;1;57. TM 5130: https://papyri.info/hgv/5130",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "The 22nd year, Thoth 27."
+            },
+            {
+              "refs": [
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011"
+              ],
+              "text": "Oath of Achilleus, Hermius, Apollonius, and Heracleides, while Ptolemy and Cleopatra, the sister of Ptolemy and Cleopatra, were kings, in the 22nd year, in the temple of the present priest at Alexandria, of the gods Saviours, Brothers, Benefactors, Protectors, Epiphani, and Philometors, in the month Dystros, Thoth 27, in the city of Heracleus, in the district of Memphis."
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "The oath sworn by the party who executed the contract."
+            },
+            {
+              "refs": [
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023"
+              ],
+              "text": "We swear by the king Ptolemaios and the queen Kleopatra, the sister, by the gods Epiphanoi, by the gods Philometor and by the gods Epiphanei and by the gods Philopator and by the gods Euergetai and by the gods Adelphoi and by the gods Soteres and by Sarapis and by Isis and by all the other gods and by all the goddesses, Achilleus, son of Horos and Hermia, daughter of Protarchos and Apollonios, son of Kasios and Herakleides, son of P[– – –]rtos, the four islanders of the Nicadae triemolion, the tax-farmers of the islanders of Kydias of the successors and strategos, that we will not open the wild boar which is to be hunted by us and by our workers, but that we will give back the wild boar which is to be given back,"
+            },
+            {
+              "refs": [
+                "l0024",
+                "l0025",
+                "l0026",
+                "l0027",
+                "l0028",
+                "l0029"
+              ],
+              "text": "... to the tax farmers or to whomever we will use for our own needs ... of the tax farmers. If for the repayment of the tax ... they swear by the gods that it is well with us, and they swear by the opposite gods."
+            },
+            {
+              "refs": [
+                "l0030",
+                "l0031",
+                "l0032",
+                "l0033"
+              ],
+              "text": "... and Herakleides ... of the islanders ... from the village of Nikadou ..."
+            }
+          ],
+          "coverage": {
+            "translated": 3,
+            "total": 3
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "4a272bb05c940507d634ff4ec3e2cacaf8f5b6ab41a4b845e1951478f11d6a7c",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "430bf9b1c57cc31ca328b78b7ee82031e4c8e6ef97baa760c6a510c936d963b1",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5130",
+      "url": "https://papyri.info/hgv/5130"
+    }
+  ]
+}

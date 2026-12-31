@@ -1,0 +1,170 @@
+{
+  "id": "tm:4670",
+  "file": "tm-4670",
+  "designation": "BGU 6 1370",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4670",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4670",
+    "ddb-hybrid": "bgu;6;1370",
+    "ddb-filename": "bgu.6.1370",
+    "ddb-perseus": "0001;6;1370",
+    "hgv": "4670",
+    "publication": "BGU 6 1370",
+    "idp_file": "DDbDP/4/4670.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1370. TM 4670: https://papyri.info/hgv/4670",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1370. TM 4670: https://papyri.info/hgv/4670",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1370. TM 4670: https://papyri.info/hgv/4670",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1370",
+  "tm_url": "https://papyri.info/hgv/4670",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1370",
+    "tm": "https://papyri.info/hgv/4670",
+    "trismegistos": "https://www.trismegistos.org/text/4670"
+  },
+  "greek": "ιζ\nἔτους γ Φαμενὼθ τέτακται ἐπὶ τὴν\nἐν Ἀπόλλωνος πόλει τῆι μεγάληι τράπεζαν\nνιτρικῆς τοῦ αὐτοῦ ἔτους\nΠοῆρις Ἁρθώτου Βωκ\nγίνονται Βωκ.\nΧαρμογένης τραπεζίτης.\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ιζ",
+      "translit": "ιζ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἔτους γ Φαμενὼθ τέτακται ἐπὶ τὴν",
+      "translit": "ἔτους γ Φαμενὼθ τέτακται ἐπὶ τὴν",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἐν Ἀπόλλωνος πόλει τῆι μεγάληι τράπεζαν",
+      "translit": "ἐν Ἀπόλλωνος πόλει τῆι μεγάληι τράπεζαν",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "νιτρικῆς τοῦ αὐτοῦ ἔτους",
+      "translit": "νιτρικῆς τοῦ αὐτοῦ ἔτους",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Ποῆρις Ἁρθώτου Βωκ",
+      "translit": "Ποῆρις Ἁρθώτου Βωκ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "γίνονται Βωκ.",
+      "translit": "γίνονται Βωκ.",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "Χαρμογένης τραπεζίτης.",
+      "translit": "Χαρμογένης τραπεζίτης.",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "…",
+      "translit": "…",
+      "align": 1
+    }
+  ],
+  "content_lines": 8,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 3, Phamenoth, has paid to the bank in the Great City of Apollonopolis for the same year, Poeris, son of Harthotes, 2000 (dr.). Total: 2000 (dr.). Char[mogenes], banker.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 3, Phamenoth, has paid to the bank in the Great City of Apollonopolis for the same year, Poeris, son of Harthotes, 2000 (dr.).",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Total: 2000 (dr.). Char[mogenes], banker.",
+      "lines": [
+        6,
+        7,
+        8
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 4.0,
+    "lines_aligned": 8,
+    "line_count": 8
+  },
+  "english": "Year 3, Phamenoth, has paid to the bank in the Great City of Apollonopolis for the same year, Poeris, son of Harthotes, 2000 (dr.). Total: 2000 (dr.). Char[mogenes], banker.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

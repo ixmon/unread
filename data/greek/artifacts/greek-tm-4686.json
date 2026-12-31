@@ -1,0 +1,210 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4686",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4686",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1387",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1387",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1387",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4686",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1387",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1387. TM 4686: https://papyri.info/hgv/4686",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4686",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους ε Μεσορὴ τέτακται\nἐπὶ τὴν ἐν Ἀπόλλωνος πόλει\nτῇ μεγάλῃ τράπεζαν πορθμίδων\nτοῦ αὐτοῦ ἔτους\nΠοῆρις\nἉρθώτου\nἐνακοσίας\nγίνονται ϡ.\nΧαρμόγενης τραπεζίτης.\n…",
+        "sha256": "9bd5e994ea1b687c9cd8d7c69cd00b9b5173c76277278b18e702818ae1806f2c",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1387. TM 4686: https://papyri.info/hgv/4686",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους ε Μεσορὴ τέτακται",
+          "atf": "ἔτους ε Μεσορὴ τέτακται"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει",
+          "atf": "ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει"
+        },
+        {
+          "id": "l0003",
+          "translit": "τῇ μεγάλῃ τράπεζαν πορθμίδων",
+          "atf": "τῇ μεγάλῃ τράπεζαν πορθμίδων"
+        },
+        {
+          "id": "l0004",
+          "translit": "τοῦ αὐτοῦ ἔτους",
+          "atf": "τοῦ αὐτοῦ ἔτους"
+        },
+        {
+          "id": "l0005",
+          "translit": "Ποῆρις",
+          "atf": "Ποῆρις"
+        },
+        {
+          "id": "l0006",
+          "translit": "Ἁρθώτου",
+          "atf": "Ἁρθώτου"
+        },
+        {
+          "id": "l0007",
+          "translit": "ἐνακοσίας",
+          "atf": "ἐνακοσίας"
+        },
+        {
+          "id": "l0008",
+          "translit": "γίνονται ϡ.",
+          "atf": "γίνονται ϡ."
+        },
+        {
+          "id": "l0009",
+          "translit": "Χαρμόγενης τραπεζίτης.",
+          "atf": "Χαρμόγενης τραπεζίτης."
+        },
+        {
+          "id": "l0010",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1387. TM 4686: https://papyri.info/hgv/4686",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1387. TM 4686: https://papyri.info/hgv/4686",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008"
+              ],
+              "text": "Year 5, Mesore, has paid for the bank of boats in the great city of Apollonopolis for the same year nine hundred drachmas, that is, 900 drachmas."
+            },
+            {
+              "refs": [
+                "l0009",
+                "l0010"
+              ],
+              "text": "Char[mogenes], banker."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "9bd5e994ea1b687c9cd8d7c69cd00b9b5173c76277278b18e702818ae1806f2c",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "2ccca93b9576752c9396cd622e8328501163b88743dca3ca486f05759d063b39",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4686",
+      "url": "https://papyri.info/hgv/4686"
+    }
+  ]
+}

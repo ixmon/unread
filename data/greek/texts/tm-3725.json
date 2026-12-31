@@ -1,0 +1,948 @@
+{
+  "id": "tm:3725",
+  "file": "tm-3725",
+  "designation": "P.Tebt. 1 89",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3725",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3725",
+    "ddb-hybrid": "p.tebt;1;89",
+    "ddb-filename": "p.tebt.1.89",
+    "ddb-perseus": "0206;1;89",
+    "hgv": "3725",
+    "publication": "P.Tebt. 1 89",
+    "idp_file": "DDbDP/3/3725.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;89. TM 3725: https://papyri.info/hgv/3725",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;89. TM 3725: https://papyri.info/hgv/3725",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.tebt;1;89. TM 3725: https://papyri.info/hgv/3725",
+  "papyri_url": "https://papyri.info/ddbdp/p.tebt;1;89",
+  "tm_url": "https://papyri.info/hgv/3725",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.tebt;1;89",
+    "tm": "https://papyri.info/hgv/3725",
+    "trismegistos": "https://www.trismegistos.org/text/3725"
+  },
+  "greek": "ἔτους δ, παρὰ Μεγχείους κωμογραμματέως\nΚερκεοσίρεως. προδιαλογισμὸς σιτικὸς\nἐπικεφαλαίου τοῦ αὐτοῦ ἔτους,\nὑποκειμένων τῶν ἐγδιῳκημένων ἕως Μεσορὴ λ.\nἐσπαρμέναι ἦσαν ἐν τῶι αὐτῶι ἔτει σὺν νομαῖς\nγῆς ἄρουραι Ασγ 𐅵 δ ὧν ἐκφόριον Δχξζ 𐅵 γ ιβ,\nκαὶ προσγείνονται τῶν ἐπὶ τοῦ διοικητοῦ ἀρτάβαι ζ 𐅵,\nὥστʼ εἶναι ἀρούρας Ασγα…γ 𐅵 δ ἀρτάβας Δχοε γ ιβ,\nὧν πυροῦ Αχνγ 𐅵, κριθῆς αἳ πυροῦ Βωοζ δ, ὀλύρας αἳ πυροῦ ϙζ δ, χαλκοῦ λθ γ ιβ.\nἐγ δὲ τοῦ σπόρου πυροῦ Γψϙδ γ, κριθῆς φνϛ 𐅵 γ αἳ πυροῦ τλδ ϛ, χαλκοῦ λθ γ ιβ, φακοῦ φ.\nεἰς ἃς μεμετρῆσθαι ἐν αὐτῆι Ἀμμωνίωι καὶ\nἩρακλείδηι τοῖς σιτολογοῦσι τὸ περὶ αὐτὴν οἳ καὶ\nἀντιγραφομενοι·\nΦαρμοῦθι ἀπὸ α ἕως ι μισθώσεως πυροῦ σβ 𐅵, κριθῆς φγ 𐅵 δ,\nκαὶ ἀπὸ ια ἕως κ μισθώσεως πυροῦ ψδ 𐅵, κριθῆς νγ,\nκαὶ ἀπὸ κα ἕως λ μισθώσεως πυροῦ η… ωε 𐅵,\nγίνονται τοῦ μηνὸς μισθώσεως πυροῦ Αψιβ 𐅵, κριθῆς φνϛ 𐅵 δ.\nΠαχὼν ἀπὸ α ἕως ι μισθώσεως πυροῦ ωβ 𐅵,\nκαὶ ἀπὸ κα ἕως λ μισθώσεως πυροῦ ϡ,\nγίνονται τοῦ μηνὸς μισθώσεως πυροῦ Αψβ 𐅵.\nΠαῦνι α ἕως ι μισθώσεως πυροῦ νθ 𐅵 γ,\nκαὶιαἕως κ μισθώσεως πυροῦ σλ γ ιβ,\nἀπὸ κα ἕως λ μισθώσεως πυροῦ ϙϛ 𐅵 ιβ,\nγίνονται τοῦ μηνὸς μισθώσεως πυροῦ τπϛ 𐅵 γ.\nἘπεὶφ … ἕως … … μισθώσεως φακοῦ τ δ,\nΜεσορὴαἕως ι μισθώσεως φακοῦ ρϙθ 𐅵 δ.\nτοῦ δὲ μεμετρημένου πυροῦ Γωα 𐅵 γ,\nκριθῆς φνϛ 𐅵 δ αἳ πυροῦ τλδ ϛ ιβ, φακοῦ φ,\nγίνονται εἰς πυροῦ Δχλϛ.\nκαὶ χαλκὸν διαγεγραμμένον ὧν σῖτος λθ γ ιβ.\nτω δʼ ἐγδιῳκημένων …\nἕως Μεσορὴι λ εἰς πυροῦ Δχοε γ ιβ.\nτριχοινίκου ἰλιακῶν ἀρτάβαι\nθησαυροφυλακικοῦ κριθῆς κδ,\nκράστεως Θηβαίων πυροῦ δ 𐅷,\nδανείων τοῦ αὐτοῦ ἔτους πυροῦ ρκ φακοῦ ρ.\nΦαρμοῦθι κα ἕως λ τριχοινίκου πυροῦ κ.\nΠαχὼν α ἕως ι τριχοινίκου πυροῦ κ.\nκα ἕως λ θησαυροφυλακικοῦ κριθῆς κδ.\nΠαῦνι α ἕως ι δανείων πυροῦ ρκ,\nτριχοινίκου λ, κράστεως Θηβαίων πυροῦ δ 𐅷, γίνονται πυροῦ ρνδ 𐅷,\nκα ἕως λ τριχοινίκου πυροῦ ια γ ιβ, δανείων φακοῦ ρ.\nγίνονται τοῦ μηνὸς τριχοινίκου μα γ ιβ, κράστεως Θηβαίων πυροῦ δ 𐅷,\nδανείων φακοῦ ρ πυροῦ ρκ.\nγίνονται τριχοινίκου πυροῦ ϙα γ ιβ, θησαυροφυλακικοῦ κριθῆς κδ, αἳ πυροῦ ιδ γ ιβ\nκράστεως Θηβαίων πυροῦ δ 𐅷, δανείων πυροῦ ρκ φακοῦ ρ,\nγίνονται εἰς πυροῦ τλ 𐅵.\nκαὶ ὧν τὸ ἥμισυ ἀρτάβης·\nΠαχὼν α ἕως ι ἑπταρούρων γ 𐅵, εἰκοσιαρούρων ι δ,\nια ἕως κ εἰκοσιαρούρων ι δ,\nκα ἕως λ ἑπταρούρων οη 𐅷, τριακονταρούρων β 𐅷,\nεἰκοσιαρούρων λα γ ιβ, ἐφόδων κληρούχων ιβ γραμματικοῦ 𐅵 γ,\nφυλακιτῶν ε γραμματικοῦ α, γίνονται ϛ, ἐλασσόνων ἱερῶν ζ 𐅵,\nἱερᾶς Σοκνεβτύνεως ξε.\nΠαῦνι α ἕως ι ἑπταρούρων κα, ἐφόδων ιβ,\nφυλακιτῶν ε γραμματικοῦ α, γίνονται ϛ, ἐλασσόνων ἱερῶν β 𐅵 γ,\nἀπὸ ια ἕως κ ἑπταρούρων νβ 𐅵,\nἀπὸ κα ἕως λ εἰκοσιαρούρων ι δ, ἑπταρούρων κα,\nἐφόδων γραμματικοῦ ιβ ϛ, τριακονταρούρων ιβ.\nἘπεὶφ α ἕως ι ἑπταρούρων ζ, ἐφόδων κδ γραμματικοῦ α, γ ἔτους α, γίνονται κϛ,\nἐλασσόνων ἱερῶν θ γ ιβ.\nΜεσορὴι α ἕως ι ἑπταρούρων γ 𐅵, ἐλασσόνων ἱερῶν α γ ιβ,\nχερσεφίππου ὅλοις ὑπολόγου γραμματικοῦ β.\nγίνονται ἐφόδων κληρούχων μη γραμματικοῦ γ, γ ἔτους α, γίνονται νβ, φυλακιτῶν ι γραμματικοῦ β, γίνονται ιβ,\nτριακονταρούρων Χομήνιος β 𐅵 δ, εἰκοσιαρούρων ξβ ϛ, ἑπταρούρων ρπζ ϛ,\nἱερᾶς Σοκνεβτύνεως ξε ξε,\nἐλασσόνων ἱερῶν κα ϛ, ὅλοις ὑπολόγου γραμματικοῦ χερσεφίππου β.\nγίνονται υδ δ, γίνονται εἰς πυροῦ ψλδ 𐅵 δ.\nὥστʼ εἶναι τῶν ἐγδιῳκηημένων\nἕως Μεσορὴι λ εἰς πυροῦ Ευι ϛ.\nκαὶ εἰς τὸ περὶ Βερενικίδι·\nἐρημοφυλάκων ἧς μέρος\nΠαῦνι α ἕως ι ε γραμματικοῦ α, γίνονται ϛ,\nἘπεὶφ α ἕως ι ε γραμματικοῦ α, γίνονται ϛ, εἰσφορᾶς ιε, γίνονται κα, ια ἕως κ εἰσφορᾶς ιε,\nΜεσορὴ α ἕως ι γραμματικοῦ ὅλοις ὑπολόγου α, γ ἔτους α, γίνονται β.\nγίνονται ἡμίσους ἀρτάβης ι, γραμματικοῦ δ, εἰσφορᾶς κ, γίνονται τὸ πᾶν λδ. γίνονται Ευμδ ϛ.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους δ, παρὰ Μεγχείους κωμογραμματέως",
+      "translit": "ἔτους δ, παρὰ Μεγχείους κωμογραμματέως",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "Κερκεοσίρεως. προδιαλογισμὸς σιτικὸς",
+      "translit": "Κερκεοσίρεως. προδιαλογισμὸς σιτικὸς",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἐπικεφαλαίου τοῦ αὐτοῦ ἔτους,",
+      "translit": "ἐπικεφαλαίου τοῦ αὐτοῦ ἔτους,",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "ὑποκειμένων τῶν ἐγδιῳκημένων ἕως Μεσορὴ λ.",
+      "translit": "ὑποκειμένων τῶν ἐγδιῳκημένων ἕως Μεσορὴ λ.",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ἐσπαρμέναι ἦσαν ἐν τῶι αὐτῶι ἔτει σὺν νομαῖς",
+      "translit": "ἐσπαρμέναι ἦσαν ἐν τῶι αὐτῶι ἔτει σὺν νομαῖς",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "γῆς ἄρουραι Ασγ 𐅵 δ ὧν ἐκφόριον Δχξζ 𐅵 γ ιβ,",
+      "translit": "γῆς ἄρουραι Ασγ 𐅵 δ ὧν ἐκφόριον Δχξζ 𐅵 γ ιβ,",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "καὶ προσγείνονται τῶν ἐπὶ τοῦ διοικητοῦ ἀρτάβαι ζ 𐅵,",
+      "translit": "καὶ προσγείνονται τῶν ἐπὶ τοῦ διοικητοῦ ἀρτάβαι ζ 𐅵,",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ὥστʼ εἶναι ἀρούρας Ασγα…γ 𐅵 δ ἀρτάβας Δχοε γ ιβ,",
+      "translit": "ὥστʼ εἶναι ἀρούρας Ασγα…γ 𐅵 δ ἀρτάβας Δχοε γ ιβ,",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ὧν πυροῦ Αχνγ 𐅵, κριθῆς αἳ πυροῦ Βωοζ δ, ὀλύρας αἳ πυροῦ ϙζ δ, χαλκοῦ λθ γ ιβ.",
+      "translit": "ὧν πυροῦ Αχνγ 𐅵, κριθῆς αἳ πυροῦ Βωοζ δ, ὀλύρας αἳ πυροῦ ϙζ δ, χαλκοῦ λθ γ ιβ.",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "ἐγ δὲ τοῦ σπόρου πυροῦ Γψϙδ γ, κριθῆς φνϛ 𐅵 γ αἳ πυροῦ τλδ ϛ, χαλκοῦ λθ γ ιβ, φακοῦ φ.",
+      "translit": "ἐγ δὲ τοῦ σπόρου πυροῦ Γψϙδ γ, κριθῆς φνϛ 𐅵 γ αἳ πυροῦ τλδ ϛ, χαλκοῦ λθ γ ιβ, φακοῦ φ.",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "εἰς ἃς μεμετρῆσθαι ἐν αὐτῆι Ἀμμωνίωι καὶ",
+      "translit": "εἰς ἃς μεμετρῆσθαι ἐν αὐτῆι Ἀμμωνίωι καὶ",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "Ἡρακλείδηι τοῖς σιτολογοῦσι τὸ περὶ αὐτὴν οἳ καὶ",
+      "translit": "Ἡρακλείδηι τοῖς σιτολογοῦσι τὸ περὶ αὐτὴν οἳ καὶ",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "ἀντιγραφομενοι·",
+      "translit": "ἀντιγραφομενοι·",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "Φαρμοῦθι ἀπὸ α ἕως ι μισθώσεως πυροῦ σβ 𐅵, κριθῆς φγ 𐅵 δ,",
+      "translit": "Φαρμοῦθι ἀπὸ α ἕως ι μισθώσεως πυροῦ σβ 𐅵, κριθῆς φγ 𐅵 δ,",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "καὶ ἀπὸ ια ἕως κ μισθώσεως πυροῦ ψδ 𐅵, κριθῆς νγ,",
+      "translit": "καὶ ἀπὸ ια ἕως κ μισθώσεως πυροῦ ψδ 𐅵, κριθῆς νγ,",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "καὶ ἀπὸ κα ἕως λ μισθώσεως πυροῦ η… ωε 𐅵,",
+      "translit": "καὶ ἀπὸ κα ἕως λ μισθώσεως πυροῦ η… ωε 𐅵,",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "γίνονται τοῦ μηνὸς μισθώσεως πυροῦ Αψιβ 𐅵, κριθῆς φνϛ 𐅵 δ.",
+      "translit": "γίνονται τοῦ μηνὸς μισθώσεως πυροῦ Αψιβ 𐅵, κριθῆς φνϛ 𐅵 δ.",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "Παχὼν ἀπὸ α ἕως ι μισθώσεως πυροῦ ωβ 𐅵,",
+      "translit": "Παχὼν ἀπὸ α ἕως ι μισθώσεως πυροῦ ωβ 𐅵,",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "καὶ ἀπὸ κα ἕως λ μισθώσεως πυροῦ ϡ,",
+      "translit": "καὶ ἀπὸ κα ἕως λ μισθώσεως πυροῦ ϡ,",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "γίνονται τοῦ μηνὸς μισθώσεως πυροῦ Αψβ 𐅵.",
+      "translit": "γίνονται τοῦ μηνὸς μισθώσεως πυροῦ Αψβ 𐅵.",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "Παῦνι α ἕως ι μισθώσεως πυροῦ νθ 𐅵 γ,",
+      "translit": "Παῦνι α ἕως ι μισθώσεως πυροῦ νθ 𐅵 γ,",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "καὶιαἕως κ μισθώσεως πυροῦ σλ γ ιβ,",
+      "translit": "καὶιαἕως κ μισθώσεως πυροῦ σλ γ ιβ,",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "ἀπὸ κα ἕως λ μισθώσεως πυροῦ ϙϛ 𐅵 ιβ,",
+      "translit": "ἀπὸ κα ἕως λ μισθώσεως πυροῦ ϙϛ 𐅵 ιβ,",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "γίνονται τοῦ μηνὸς μισθώσεως πυροῦ τπϛ 𐅵 γ.",
+      "translit": "γίνονται τοῦ μηνὸς μισθώσεως πυροῦ τπϛ 𐅵 γ.",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "Ἐπεὶφ … ἕως … … μισθώσεως φακοῦ τ δ,",
+      "translit": "Ἐπεὶφ … ἕως … … μισθώσεως φακοῦ τ δ,",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "Μεσορὴαἕως ι μισθώσεως φακοῦ ρϙθ 𐅵 δ.",
+      "translit": "Μεσορὴαἕως ι μισθώσεως φακοῦ ρϙθ 𐅵 δ.",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "τοῦ δὲ μεμετρημένου πυροῦ Γωα 𐅵 γ,",
+      "translit": "τοῦ δὲ μεμετρημένου πυροῦ Γωα 𐅵 γ,",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "κριθῆς φνϛ 𐅵 δ αἳ πυροῦ τλδ ϛ ιβ, φακοῦ φ,",
+      "translit": "κριθῆς φνϛ 𐅵 δ αἳ πυροῦ τλδ ϛ ιβ, φακοῦ φ,",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "γίνονται εἰς πυροῦ Δχλϛ.",
+      "translit": "γίνονται εἰς πυροῦ Δχλϛ.",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "καὶ χαλκὸν διαγεγραμμένον ὧν σῖτος λθ γ ιβ.",
+      "translit": "καὶ χαλκὸν διαγεγραμμένον ὧν σῖτος λθ γ ιβ.",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "τω δʼ ἐγδιῳκημένων …",
+      "translit": "τω δʼ ἐγδιῳκημένων …",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "ἕως Μεσορὴι λ εἰς πυροῦ Δχοε γ ιβ.",
+      "translit": "ἕως Μεσορὴι λ εἰς πυροῦ Δχοε γ ιβ.",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "τριχοινίκου ἰλιακῶν ἀρτάβαι",
+      "translit": "τριχοινίκου ἰλιακῶν ἀρτάβαι",
+      "align": 12
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "θησαυροφυλακικοῦ κριθῆς κδ,",
+      "translit": "θησαυροφυλακικοῦ κριθῆς κδ,",
+      "align": 12
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "κράστεως Θηβαίων πυροῦ δ 𐅷,",
+      "translit": "κράστεως Θηβαίων πυροῦ δ 𐅷,",
+      "align": 12
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "δανείων τοῦ αὐτοῦ ἔτους πυροῦ ρκ φακοῦ ρ.",
+      "translit": "δανείων τοῦ αὐτοῦ ἔτους πυροῦ ρκ φακοῦ ρ.",
+      "align": 12
+    },
+    {
+      "type": "line",
+      "n": "37",
+      "atf": "Φαρμοῦθι κα ἕως λ τριχοινίκου πυροῦ κ.",
+      "translit": "Φαρμοῦθι κα ἕως λ τριχοινίκου πυροῦ κ.",
+      "align": 13
+    },
+    {
+      "type": "line",
+      "n": "38",
+      "atf": "Παχὼν α ἕως ι τριχοινίκου πυροῦ κ.",
+      "translit": "Παχὼν α ἕως ι τριχοινίκου πυροῦ κ.",
+      "align": 14
+    },
+    {
+      "type": "line",
+      "n": "39",
+      "atf": "κα ἕως λ θησαυροφυλακικοῦ κριθῆς κδ.",
+      "translit": "κα ἕως λ θησαυροφυλακικοῦ κριθῆς κδ.",
+      "align": 15
+    },
+    {
+      "type": "line",
+      "n": "40",
+      "atf": "Παῦνι α ἕως ι δανείων πυροῦ ρκ,",
+      "translit": "Παῦνι α ἕως ι δανείων πυροῦ ρκ,",
+      "align": 16
+    },
+    {
+      "type": "line",
+      "n": "41",
+      "atf": "τριχοινίκου λ, κράστεως Θηβαίων πυροῦ δ 𐅷, γίνονται πυροῦ ρνδ 𐅷,",
+      "translit": "τριχοινίκου λ, κράστεως Θηβαίων πυροῦ δ 𐅷, γίνονται πυροῦ ρνδ 𐅷,",
+      "align": 16
+    },
+    {
+      "type": "line",
+      "n": "42",
+      "atf": "κα ἕως λ τριχοινίκου πυροῦ ια γ ιβ, δανείων φακοῦ ρ.",
+      "translit": "κα ἕως λ τριχοινίκου πυροῦ ια γ ιβ, δανείων φακοῦ ρ.",
+      "align": 17
+    },
+    {
+      "type": "line",
+      "n": "43",
+      "atf": "γίνονται τοῦ μηνὸς τριχοινίκου μα γ ιβ, κράστεως Θηβαίων πυροῦ δ 𐅷,",
+      "translit": "γίνονται τοῦ μηνὸς τριχοινίκου μα γ ιβ, κράστεως Θηβαίων πυροῦ δ 𐅷,",
+      "align": 18
+    },
+    {
+      "type": "line",
+      "n": "44",
+      "atf": "δανείων φακοῦ ρ πυροῦ ρκ.",
+      "translit": "δανείων φακοῦ ρ πυροῦ ρκ.",
+      "align": 18
+    },
+    {
+      "type": "line",
+      "n": "45",
+      "atf": "γίνονται τριχοινίκου πυροῦ ϙα γ ιβ, θησαυροφυλακικοῦ κριθῆς κδ, αἳ πυροῦ ιδ γ ιβ",
+      "translit": "γίνονται τριχοινίκου πυροῦ ϙα γ ιβ, θησαυροφυλακικοῦ κριθῆς κδ, αἳ πυροῦ ιδ γ ιβ",
+      "align": 19
+    },
+    {
+      "type": "line",
+      "n": "46",
+      "atf": "κράστεως Θηβαίων πυροῦ δ 𐅷, δανείων πυροῦ ρκ φακοῦ ρ,",
+      "translit": "κράστεως Θηβαίων πυροῦ δ 𐅷, δανείων πυροῦ ρκ φακοῦ ρ,",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "47",
+      "atf": "γίνονται εἰς πυροῦ τλ 𐅵.",
+      "translit": "γίνονται εἰς πυροῦ τλ 𐅵.",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "48",
+      "atf": "καὶ ὧν τὸ ἥμισυ ἀρτάβης·",
+      "translit": "καὶ ὧν τὸ ἥμισυ ἀρτάβης·",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "49",
+      "atf": "Παχὼν α ἕως ι ἑπταρούρων γ 𐅵, εἰκοσιαρούρων ι δ,",
+      "translit": "Παχὼν α ἕως ι ἑπταρούρων γ 𐅵, εἰκοσιαρούρων ι δ,",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "50",
+      "atf": "ια ἕως κ εἰκοσιαρούρων ι δ,",
+      "translit": "ια ἕως κ εἰκοσιαρούρων ι δ,",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "51",
+      "atf": "κα ἕως λ ἑπταρούρων οη 𐅷, τριακονταρούρων β 𐅷,",
+      "translit": "κα ἕως λ ἑπταρούρων οη 𐅷, τριακονταρούρων β 𐅷,",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "52",
+      "atf": "εἰκοσιαρούρων λα γ ιβ, ἐφόδων κληρούχων ιβ γραμματικοῦ 𐅵 γ,",
+      "translit": "εἰκοσιαρούρων λα γ ιβ, ἐφόδων κληρούχων ιβ γραμματικοῦ 𐅵 γ,",
+      "align": 20
+    },
+    {
+      "type": "line",
+      "n": "53",
+      "atf": "φυλακιτῶν ε γραμματικοῦ α, γίνονται ϛ, ἐλασσόνων ἱερῶν ζ 𐅵,",
+      "translit": "φυλακιτῶν ε γραμματικοῦ α, γίνονται ϛ, ἐλασσόνων ἱερῶν ζ 𐅵,",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "54",
+      "atf": "ἱερᾶς Σοκνεβτύνεως ξε.",
+      "translit": "ἱερᾶς Σοκνεβτύνεως ξε.",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "55",
+      "atf": "Παῦνι α ἕως ι ἑπταρούρων κα, ἐφόδων ιβ,",
+      "translit": "Παῦνι α ἕως ι ἑπταρούρων κα, ἐφόδων ιβ,",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "56",
+      "atf": "φυλακιτῶν ε γραμματικοῦ α, γίνονται ϛ, ἐλασσόνων ἱερῶν β 𐅵 γ,",
+      "translit": "φυλακιτῶν ε γραμματικοῦ α, γίνονται ϛ, ἐλασσόνων ἱερῶν β 𐅵 γ,",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "57",
+      "atf": "ἀπὸ ια ἕως κ ἑπταρούρων νβ 𐅵,",
+      "translit": "ἀπὸ ια ἕως κ ἑπταρούρων νβ 𐅵,",
+      "align": 21
+    },
+    {
+      "type": "line",
+      "n": "58",
+      "atf": "ἀπὸ κα ἕως λ εἰκοσιαρούρων ι δ, ἑπταρούρων κα,",
+      "translit": "ἀπὸ κα ἕως λ εἰκοσιαρούρων ι δ, ἑπταρούρων κα,",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "59",
+      "atf": "ἐφόδων γραμματικοῦ ιβ ϛ, τριακονταρούρων ιβ.",
+      "translit": "ἐφόδων γραμματικοῦ ιβ ϛ, τριακονταρούρων ιβ.",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "60",
+      "atf": "Ἐπεὶφ α ἕως ι ἑπταρούρων ζ, ἐφόδων κδ γραμματικοῦ α, γ ἔτους α, γίνονται κϛ,",
+      "translit": "Ἐπεὶφ α ἕως ι ἑπταρούρων ζ, ἐφόδων κδ γραμματικοῦ α, γ ἔτους α, γίνονται κϛ,",
+      "align": 22
+    },
+    {
+      "type": "line",
+      "n": "61",
+      "atf": "ἐλασσόνων ἱερῶν θ γ ιβ.",
+      "translit": "ἐλασσόνων ἱερῶν θ γ ιβ.",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "62",
+      "atf": "Μεσορὴι α ἕως ι ἑπταρούρων γ 𐅵, ἐλασσόνων ἱερῶν α γ ιβ,",
+      "translit": "Μεσορὴι α ἕως ι ἑπταρούρων γ 𐅵, ἐλασσόνων ἱερῶν α γ ιβ,",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "63",
+      "atf": "χερσεφίππου ὅλοις ὑπολόγου γραμματικοῦ β.",
+      "translit": "χερσεφίππου ὅλοις ὑπολόγου γραμματικοῦ β.",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "64",
+      "atf": "γίνονται ἐφόδων κληρούχων μη γραμματικοῦ γ, γ ἔτους α, γίνονται νβ, φυλακιτῶν ι γραμματικοῦ β, γίνονται ιβ,",
+      "translit": "γίνονται ἐφόδων κληρούχων μη γραμματικοῦ γ, γ ἔτους α, γίνονται νβ, φυλακιτῶν ι γραμματικοῦ β, γίνονται ιβ,",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "65",
+      "atf": "τριακονταρούρων Χομήνιος β 𐅵 δ, εἰκοσιαρούρων ξβ ϛ, ἑπταρούρων ρπζ ϛ,",
+      "translit": "τριακονταρούρων Χομήνιος β 𐅵 δ, εἰκοσιαρούρων ξβ ϛ, ἑπταρούρων ρπζ ϛ,",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "66",
+      "atf": "ἱερᾶς Σοκνεβτύνεως ξε ξε,",
+      "translit": "ἱερᾶς Σοκνεβτύνεως ξε ξε,",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "67",
+      "atf": "ἐλασσόνων ἱερῶν κα ϛ, ὅλοις ὑπολόγου γραμματικοῦ χερσεφίππου β.",
+      "translit": "ἐλασσόνων ἱερῶν κα ϛ, ὅλοις ὑπολόγου γραμματικοῦ χερσεφίππου β.",
+      "align": 23
+    },
+    {
+      "type": "line",
+      "n": "68",
+      "atf": "γίνονται υδ δ, γίνονται εἰς πυροῦ ψλδ 𐅵 δ.",
+      "translit": "γίνονται υδ δ, γίνονται εἰς πυροῦ ψλδ 𐅵 δ.",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "69",
+      "atf": "ὥστʼ εἶναι τῶν ἐγδιῳκηημένων",
+      "translit": "ὥστʼ εἶναι τῶν ἐγδιῳκηημένων",
+      "align": 24
+    },
+    {
+      "type": "line",
+      "n": "70",
+      "atf": "ἕως Μεσορὴι λ εἰς πυροῦ Ευι ϛ.",
+      "translit": "ἕως Μεσορὴι λ εἰς πυροῦ Ευι ϛ.",
+      "align": 25
+    },
+    {
+      "type": "line",
+      "n": "71",
+      "atf": "καὶ εἰς τὸ περὶ Βερενικίδι·",
+      "translit": "καὶ εἰς τὸ περὶ Βερενικίδι·",
+      "align": 25
+    },
+    {
+      "type": "line",
+      "n": "72",
+      "atf": "ἐρημοφυλάκων ἧς μέρος",
+      "translit": "ἐρημοφυλάκων ἧς μέρος",
+      "align": 26
+    },
+    {
+      "type": "line",
+      "n": "73",
+      "atf": "Παῦνι α ἕως ι ε γραμματικοῦ α, γίνονται ϛ,",
+      "translit": "Παῦνι α ἕως ι ε γραμματικοῦ α, γίνονται ϛ,",
+      "align": 26
+    },
+    {
+      "type": "line",
+      "n": "74",
+      "atf": "Ἐπεὶφ α ἕως ι ε γραμματικοῦ α, γίνονται ϛ, εἰσφορᾶς ιε, γίνονται κα, ια ἕως κ εἰσφορᾶς ιε,",
+      "translit": "Ἐπεὶφ α ἕως ι ε γραμματικοῦ α, γίνονται ϛ, εἰσφορᾶς ιε, γίνονται κα, ια ἕως κ εἰσφορᾶς ιε,",
+      "align": 27
+    },
+    {
+      "type": "line",
+      "n": "75",
+      "atf": "Μεσορὴ α ἕως ι γραμματικοῦ ὅλοις ὑπολόγου α, γ ἔτους α, γίνονται β.",
+      "translit": "Μεσορὴ α ἕως ι γραμματικοῦ ὅλοις ὑπολόγου α, γ ἔτους α, γίνονται β.",
+      "align": 27
+    },
+    {
+      "type": "line",
+      "n": "76",
+      "atf": "γίνονται ἡμίσους ἀρτάβης ι, γραμματικοῦ δ, εἰσφορᾶς κ, γίνονται τὸ πᾶν λδ. γίνονται Ευμδ ϛ.",
+      "translit": "γίνονται ἡμίσους ἀρτάβης ι, γραμματικοῦ δ, εἰσφορᾶς κ, γίνονται τὸ πᾶν λδ. γίνονται Ευμδ ϛ.",
+      "align": 28
+    }
+  ],
+  "content_lines": 76,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 4, from the village of Mechenis by Kerkeosiris, village scribe. Estimate of the grain tax of the same year, for the period up to Mesore 30. In the same year there were sown with the dues of the land 123 1/2 1/4 arouras, of which the rent is 460 1/2 1/3 1/12 artabas, and there will be added to the land of the dioiketes 7 1/2 artabas, so that there are 123 1/2 1/4 arouras, 460 1/2 1/3 1/12 artabas, of which wheat 129 1/2, barley 1/2 of the wheat 200 1/2 1/4, pulse 1/2 of the wheat 97 1/4, bronze 39 1/3 1/12. And for the seed wheat 379 1/4, barley 156 1/2 1/2 1/4 of the wheat 30 1/4, pulse 1/2 of the wheat 97 1/4, bronze 39 1/3 1/12, phac 1/2. Which have been measured in the office of Ammonios and Herakleides, the sitologoi, to whom we also submit a copy.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Pharmouthi from 1 to 10, for the rent of wheat 22 1/2, for the rent of barley 73 1/2 1/4, and from 11 to 20, for the rent of wheat 74 1/2, for the rent of barley 57, and from 21 to 30, for the rent of wheat 8[.] 85 1/2, total for the month for the rent of wheat 1,282 1/2, for the rent of barley 756 1/2 1/4. Pachon from 1 to 10, for the rent of wheat 82 1/2, and from 21 to 30, for the rent of wheat 101, total for the month for the rent of wheat 1,282 1/2. Pauni from 1 to 10, for the rent of wheat 59 1/2 1/3, and from 11 to 20, for the rent of wheat 31 1/3 1/12, and from 21 to 30, for the rent of wheat 76 1/2 1/12, total for the month for the rent of wheat 1,448 1/2 1/3. Epeiph from ... to ... for the rent of phako 4, Mesore from 1 to 10, for the rent of phako 179 1/2 1/4. Of the measured wheat 300 1/2 1/3, of the measured barley 756 1/2 1/4, total for the wheat 1,054 1/6 1/12, for the phako 200.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 2,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "And for the money, written in the account, 39 1/3 1/12 artabas of wheat. And for the expenses made … until Mesore 30 for 126 1/3 1/12 artabas of wheat. For the trichoinikos of the 11th, 12 artabas of artichokes, for the 12th, 24 artabas of barley, for the 13th, 4 artabas of wheat of Thebais, for the loans of the same year, 120 1/3 1/12 artabas of wheat, 12 artabas of phako. On Pharmouthi 21 until 30 for 20 artabas of wheat. On Pachon 1 until 10 for 20 artabas of wheat. On 21 until 30 for 24 artabas of barley. On Pauni 1 until 10 for 120 1/3 1/12 artabas of wheat, 12 artabas of trichoinikos, 4 artabas of wheat of Thebais, total 124 1/3 1/12 artabas of wheat. On 21 until 30 for 11 artabas of wheat, 12 artabas of phako. Total for the month of trichoinikos 41 1/3 1/12 artabas of wheat, 4 artabas of wheat of Thebais, 12 artabas of phako, 120 1/3 1/12 artabas of wheat.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 3,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "And of the half an artaba: Pachon 1 to 10, for seven artabae 3 1/2, for twenty artabae 1 1/4, 11 to 20, for twenty artabae 1 1/4, 21 to 30, for seven artabae 78 1/2, for thirty artabae 2 1/2, for twenty artabae 31 1/2 1/12, for the revenues of the cleruchs 12 1/2 1/3 artabae of wheat, for the phylakitai 5 artabae of wheat, for the grammatikoi 1 artaba, total 6 artabae, for the less than a temple artaba 7 1/2, for the temple of Sokn[e]btynis 65. Payni 1 to 10, for seven artabae 21, for the revenues 12, for the phylakitai 5 artabae of wheat, for the grammatikoi 1 artaba, total 6 artabae, for the less than a temple artaba 2 1/2 1/3, from 11 to 20, for seven artabae 52 1/2,",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 4,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Epeiph 1 to 10, seven-rou[ron] 7, for the 2nd year 1, totals 26, less 12 sacred loaves. Mesorei 1 to 10, seven-rou[ron] 3 1/2, less 12 sacred loaves, for the whole of the 2nd year 2, totals 22, for the guard-tax 10, for the 2nd year 2, totals 12, for thirty-rou[ron] 2 1/2 1/4, for twenty-rou[ron] 62 1/6, for seven-rou[ron] 177 1/6, for the sacred loaves of Sokn[e]btynis 65 1/6, for less 12 sacred loaves 20 1/6, for the whole of the 2nd year 2, totals 44, totals 734 1/2 1/4 for wheat. Therefore the total of the dues is 734 1/2 1/4.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 5,
+      "chunk_count": 6,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "And for the area near Berenikis: for the guards of the desert, whose share is for Payni 1 to 10, 5 (artabas) of wheat, 1 (artaba) of grammateus, total 6, for Epeiph 1 to 10, 5 (artabas) of wheat, 1 (artaba) of grammateus, total 6, for the tax on 15 artabas, total 21, for 11 to 20, for the tax on 15 artabas, for Mesore 1 to 10, 1 (artaba) of wheat, 1/3 (artaba) of grammateus, total 1, for the 1st year, total 2. Total 1/2 artaba, 4 (artabas) of grammateus, for the tax on 20 artabas, total 34. Total 24 1/6 artabas.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 4, from the village of Mechenis by Kerkeosiris, village scribe.",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Estimate of the grain tax of the same year, for the period up to Mesore 30.",
+      "lines": [
+        3,
+        4
+      ],
+      "cue": 5
+    },
+    {
+      "align": 2,
+      "text": "In the same year there were sown with the dues of the land 123 1/2 1/4 arouras, of which the rent is 460 1/2 1/3 1/12 artabas, and there will be added to the land of the dioiketes 7 1/2 artabas, so that there are 123 1/2 1/4 arouras, 460 1/2 1/3 1/12 artabas, of which wheat 129 1/2, barley 1/2 of the wheat 200 1/2 1/4, pulse 1/2 of the wheat 97 1/4, bronze 39 1/3 1/12.",
+      "lines": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "cue": 3
+    },
+    {
+      "align": 3,
+      "text": "And for the seed wheat 379 1/4, barley 156 1/2 1/2 1/4 of the wheat 30 1/4, pulse 1/2 of the wheat 97 1/4, bronze 39 1/3 1/12, phac 1/2.",
+      "lines": [
+        10
+      ],
+      "cue": 3
+    },
+    {
+      "align": 4,
+      "text": "Which have been measured in the office of Ammonios and Herakleides, the sitologoi, to whom we also submit a copy.",
+      "lines": [
+        11,
+        12,
+        13
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "Pharmouthi from 1 to 10, for the rent of wheat 22 1/2, for the rent of barley 73 1/2 1/4, and from 11 to 20, for the rent of wheat 74 1/2, for the rent of barley 57, and from 21 to 30, for the rent of wheat 8[.] 85 1/2, total for the month for the rent of wheat 1,282 1/2, for the rent of barley 756 1/2 1/4.",
+      "lines": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "cue": 5
+    },
+    {
+      "align": 6,
+      "text": "Pachon from 1 to 10, for the rent of wheat 82 1/2, and from 21 to 30, for the rent of wheat 101, total for the month for the rent of wheat 1,282 1/2.",
+      "lines": [
+        18,
+        19,
+        20
+      ],
+      "cue": 5
+    },
+    {
+      "align": 7,
+      "text": "Pauni from 1 to 10, for the rent of wheat 59 1/2 1/3, and from 11 to 20, for the rent of wheat 31 1/3 1/12, and from 21 to 30, for the rent of wheat 76 1/2 1/12, total for the month for the rent of wheat 1,448 1/2 1/3.",
+      "lines": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "cue": 3
+    },
+    {
+      "align": 8,
+      "text": "Epeiph from ... to ... for the rent of phako 4, Mesore from 1 to 10, for the rent of phako 179 1/2 1/4.",
+      "lines": [
+        25,
+        26
+      ],
+      "cue": 5
+    },
+    {
+      "align": 9,
+      "text": "Of the measured wheat 300 1/2 1/3, of the measured barley 756 1/2 1/4, total for the wheat 1,054 1/6 1/12, for the phako 200.",
+      "lines": [
+        27,
+        28
+      ],
+      "cue": 3
+    },
+    {
+      "align": 10,
+      "text": "And for the money, written in the account, 39 1/3 1/12 artabas of wheat.",
+      "lines": [
+        29,
+        30
+      ],
+      "cue": 3
+    },
+    {
+      "align": 11,
+      "text": "And for the expenses made … until Mesore 30 for 126 1/3 1/12 artabas of wheat.",
+      "lines": [
+        31,
+        32
+      ],
+      "cue": 5
+    },
+    {
+      "align": 12,
+      "text": "For the trichoinikos of the 11th, 12 artabas of artichokes, for the 12th, 24 artabas of barley, for the 13th, 4 artabas of wheat of Thebais, for the loans of the same year, 120 1/3 1/12 artabas of wheat, 12 artabas of phako.",
+      "lines": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "cue": 5
+    },
+    {
+      "align": 13,
+      "text": "On Pharmouthi 21 until 30 for 20 artabas of wheat.",
+      "lines": [
+        37
+      ],
+      "cue": 5
+    },
+    {
+      "align": 14,
+      "text": "On Pachon 1 until 10 for 20 artabas of wheat.",
+      "lines": [
+        38
+      ],
+      "cue": 5
+    },
+    {
+      "align": 15,
+      "text": "On 21 until 30 for 24 artabas of barley.",
+      "lines": [
+        39
+      ],
+      "cue": 3
+    },
+    {
+      "align": 16,
+      "text": "On Pauni 1 until 10 for 120 1/3 1/12 artabas of wheat, 12 artabas of trichoinikos, 4 artabas of wheat of Thebais, total 124 1/3 1/12 artabas of wheat.",
+      "lines": [
+        40,
+        41
+      ],
+      "cue": 5
+    },
+    {
+      "align": 17,
+      "text": "On 21 until 30 for 11 artabas of wheat, 12 artabas of phako.",
+      "lines": [
+        42
+      ],
+      "cue": 3
+    },
+    {
+      "align": 18,
+      "text": "Total for the month of trichoinikos 41 1/3 1/12 artabas of wheat, 4 artabas of wheat of Thebais, 12 artabas of phako, 120 1/3 1/12 artabas of wheat.",
+      "lines": [
+        43,
+        44
+      ],
+      "cue": 5
+    },
+    {
+      "align": 19,
+      "text": "And of the half an artaba:",
+      "lines": [
+        45
+      ],
+      "cue": 0
+    },
+    {
+      "align": 20,
+      "text": "Pachon 1 to 10, for seven artabae 3 1/2, for twenty artabae 1 1/4, 11 to 20, for twenty artabae 1 1/4, 21 to 30, for seven artabae 78 1/2, for thirty artabae 2 1/2, for twenty artabae 31 1/2 1/12, for the revenues of the cleruchs 12 1/2 1/3 artabae of wheat, for the phylakitai 5 artabae of wheat, for the grammatikoi 1 artaba, total 6 artabae, for the less than a temple artaba 7 1/2, for the temple of Sokn[e]btynis 65.",
+      "lines": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "cue": 5
+    },
+    {
+      "align": 21,
+      "text": "Payni 1 to 10, for seven artabae 21, for the revenues 12, for the phylakitai 5 artabae of wheat, for the grammatikoi 1 artaba, total 6 artabae, for the less than a temple artaba 2 1/2 1/3, from 11 to 20, for seven artabae 52 1/2,",
+      "lines": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "cue": 5
+    },
+    {
+      "align": 22,
+      "text": "Epeiph 1 to 10, seven-rou[ron] 7, for the 2nd year 1, totals 26, less 12 sacred loaves.",
+      "lines": [
+        58,
+        59,
+        60
+      ],
+      "cue": 5
+    },
+    {
+      "align": 23,
+      "text": "Mesorei 1 to 10, seven-rou[ron] 3 1/2, less 12 sacred loaves, for the whole of the 2nd year 2, totals 22, for the guard-tax 10, for the 2nd year 2, totals 12, for thirty-rou[ron] 2 1/2 1/4, for twenty-rou[ron] 62 1/6, for seven-rou[ron] 177 1/6, for the sacred loaves of Sokn[e]btynis 65 1/6, for less 12 sacred loaves 20 1/6, for the whole of the 2nd year 2, totals 44, totals 734 1/2 1/4 for wheat.",
+      "lines": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "cue": 5
+    },
+    {
+      "align": 24,
+      "text": "Therefore the total of the dues is 734 1/2 1/4.",
+      "lines": [
+        68,
+        69
+      ],
+      "cue": 3
+    },
+    {
+      "align": 25,
+      "text": "And for the area near Berenikis:",
+      "lines": [
+        70,
+        71
+      ],
+      "cue": 2
+    },
+    {
+      "align": 26,
+      "text": "for the guards of the desert, whose share is for Payni 1 to 10, 5 (artabas) of wheat, 1 (artaba) of grammateus, total 6, for Epeiph 1 to 10, 5 (artabas) of wheat, 1 (artaba) of grammateus, total 6, for the tax on 15 artabas, total 21, for 11 to 20, for the tax on 15 artabas, for Mesore 1 to 10, 1 (artaba) of wheat, 1/3 (artaba) of grammateus, total 1, for the 1st year, total 2.",
+      "lines": [
+        72,
+        73
+      ],
+      "cue": 5
+    },
+    {
+      "align": 27,
+      "text": "Total 1/2 artaba, 4 (artabas) of grammateus, for the tax on 20 artabas, total 34.",
+      "lines": [
+        74,
+        75
+      ],
+      "cue": 3
+    },
+    {
+      "align": 28,
+      "text": "Total 24 1/6 artabas.",
+      "lines": [
+        76
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 6,
+    "chunk_count": 6,
+    "groups": 29,
+    "cue_groups": 27,
+    "mean_greek_lines_per_group": 2.62,
+    "lines_aligned": 76,
+    "line_count": 76
+  },
+  "english": "Year 4, from the village of Mechenis by Kerkeosiris, village scribe. Estimate of the grain tax of the same year, for the period up to Mesore 30. In the same year there were sown with the dues of the land 123 1/2 1/4 arouras, of which the rent is 460 1/2 1/3 1/12 artabas, and there will be added to the land of the dioiketes 7 1/2 artabas, so that there are 123 1/2 1/4 arouras, 460 1/2 1/3 1/12 artabas, of which wheat 129 1/2, barley 1/2 of the wheat 200 1/2 1/4, pulse 1/2 of the wheat 97 1/4, bronze 39 1/3 1/12. And for the seed wheat 379 1/4, barley 156 1/2 1/2 1/4 of the wheat 30 1/4, pulse 1/2 of the wheat 97 1/4, bronze 39 1/3 1/12, phac 1/2. Which have been measured in the office of Ammonios and Herakleides, the sitologoi, to whom we also submit a copy. Pharmouthi from 1 to 10, for the rent of wheat 22 1/2, for the rent of barley 73 1/2 1/4, and from 11 to 20, for the rent of wheat 74 1/2, for the rent of barley 57, and from 21 to 30, for the rent of wheat 8[.] 85 1/2, total for the month for the rent of wheat 1,282 1/2, for the rent of barley 756 1/2 1/4. Pachon from 1 to 10, for the rent of wheat 82 1/2, and from 21 to 30, for the rent of wheat 101, total for the month for the rent of wheat 1,282 1/2. Pauni from 1 to 10, for the rent of wheat 59 1/2 1/3, and from 11 to 20, for the rent of wheat 31 1/3 1/12, and from 21 to 30, for the rent of wheat 76 1/2 1/12, total for the month for the rent of wheat 1,448 1/2 1/3. Epeiph from ... to ... for the rent of phako 4, Mesore from 1 to 10, for the rent of phako 179 1/2 1/4. Of the measured wheat 300 1/2 1/3, of the measured barley 756 1/2 1/4, total for the wheat 1,054 1/6 1/12, for the phako 200. And for the money, written in the account, 39 1/3 1/12 artabas of wheat. And for the expenses made … until Mesore 30 for 126 1/3 1/12 artabas of wheat. For the trichoinikos of the 11th, 12 artabas of artichokes, for the 12th, 24 artabas of barley, for the 13th, 4 artabas of wheat of Thebais, for the loans of the same year, 120 1/3 1/12 artabas of wheat, 12 artabas of phako. On Pharmouthi 21 until 30 for 20 artabas of wheat. On Pachon 1 until 10 for 20 artabas of wheat. On 21 until 30 for 24 artabas of barley. On Pauni 1 until 10 for 120 1/3 1/12 artabas of wheat, 12 artabas of trichoinikos, 4 artabas of wheat of Thebais, total 124 1/3 1/12 artabas of wheat. On 21 until 30 for 11 artabas of wheat, 12 artabas of phako. Total for the month of trichoinikos 41 1/3 1/12 artabas of wheat, 4 artabas of wheat of Thebais, 12 artabas of phako, 120 1/3 1/12 artabas of wheat. And of the half an artaba: Pachon 1 to 10, for seven artabae 3 1/2, for twenty artabae 1 1/4, 11 to 20, for twenty artabae 1 1/4, 21 to 30, for seven artabae 78 1/2, for thirty artabae 2 1/2, for twenty artabae 31 1/2 1/12, for the revenues of the cleruchs 12 1/2 1/3 artabae of wheat, for the phylakitai 5 artabae of wheat, for the grammatikoi 1 artaba, total 6 artabae, for the less than a temple artaba 7 1/2, for the temple of Sokn[e]btynis 65. Payni 1 to 10, for seven artabae 21, for the revenues 12, for the phylakitai 5 artabae of wheat, for the grammatikoi 1 artaba, total 6 artabae, for the less than a temple artaba 2 1/2 1/3, from 11 to 20, for seven artabae 52 1/2, Epeiph 1 to 10, seven-rou[ron] 7, for the 2nd year 1, totals 26, less 12 sacred loaves. Mesorei 1 to 10, seven-rou[ron] 3 1/2, less 12 sacred loaves, for the whole of the 2nd year 2, totals 22, for the guard-tax 10, for the 2nd year 2, totals 12, for thirty-rou[ron] 2 1/2 1/4, for twenty-rou[ron] 62 1/6, for seven-rou[ron] 177 1/6, for the sacred loaves of Sokn[e]btynis 65 1/6, for less 12 sacred loaves 20 1/6, for the whole of the 2nd year 2, totals 44, totals 734 1/2 1/4 for wheat. Therefore the total of the dues is 734 1/2 1/4. And for the area near Berenikis: for the guards of the desert, whose share is for Payni 1 to 10, 5 (artabas) of wheat, 1 (artaba) of grammateus, total 6, for Epeiph 1 to 10, 5 (artabas) of wheat, 1 (artaba) of grammateus, total 6, for the tax on 15 artabas, total 21, for 11 to 20, for the tax on 15 artabas, for Mesore 1 to 10, 1 (artaba) of wheat, 1/3 (artaba) of grammateus, total 1, for the 1st year, total 2. Total 1/2 artaba, 4 (artabas) of grammateus, for the tax on 20 artabas, total 34. Total 24 1/6 artabas.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 6,
+  "chunk_count": 6,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

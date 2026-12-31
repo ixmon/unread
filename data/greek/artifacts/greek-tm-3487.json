@@ -1,0 +1,535 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3487",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3487",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "upz;1;96",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "upz.1.96",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0245;1;96",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3487",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "UPZ 1 96",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;96. TM 3487: https://papyri.info/hgv/3487",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3487",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους κγ Ἁθὺρ ιζ\nἔτους κγ τὸ ἀνηλωμ τω δειδυμῶν τοῦ πένθους τοῦ Μνήγειος·\nσίτου 𐅵\nθρόνα δραχμαὶ ιε\nἄρτων καθαρῶν δραχμαὶ κε\nἅλα δραχμαὶ κε\nνίτρου δραχμαὶ λ\nσίτου ἀρτάβη α δραχμαὶ τξ\nθροία δραχμαὶ ιε\nκβ κυλλῆστι δραχμαὶ ιε, κουρευτῖ δραχμαὶ κ\nκγ ἄρτοι δραχμαὶ λ\nκδ θροία δραχμαὶ λ, κυλλῆστι δραχμαὶ ιε\nκϛ κυλλῆστι δραχμαὶ ιε\nκζ ἄρτοι δραχμαὶ ιε\nκη κυλλῆστι δραχμαὶ ι\nγίνονται δραχμαὶ ψξ\nΧοίαχ ε θροία καὶ κυλλῆστι δραχμαὶ νε\nζ σίτου δραχμαὶ σο\nη παπύρους δραχμαὶ ϙ\nθ κυλλῆστι δραχμαὶ κε\nι κυλλῆστι δραχμαὶ ι\nια θροία δραχμαὶ ιε\nιβ ἄρτοι δραχμαὶ ιε\nιγ σίτου δραχμαὶ ροε\nιδ νίτρου δραχμαὶ ι, παπύρους δραχμαὶ ν γίνονται φρξ\nγίνονται ἥως Χοίαχ ιδ Ατκ\nἄλλας δραχμὰς ϡ\nκθ παπύρους καὶ θροία\nκαὶ ἄρτοι καὶ ἅλα δραχμαὶ τμ\nγίνονται ἥως Χοίαχ λ δραχμαὶ Ασμ\nγίνονται ἥως λ δραχμαὶ Βφξ\nτὸντων λόγον τῶν κιστῶν· Θεογίτωνι\nτῶν μεγάλων κιστῶν ζ\nτῶν μικρῶν β, τῶν μέσων\nε γίνονται ζ… γίνονται ἥως Τῦβι ε ιδιζ.\nτούτων παπύρους δραχμαὶ σ\nἄρτων δραχμαὶ μ, Ἀπολλωνίωι\nδραχμαὶ ψν γίνονται ϡϙ.\nΤῦβι α τὸ ἀνήλωμα\nΘεογιτων παπύρων καὶ\nἄρτων καὶ ἅλα δραχμαὶ σν\nθροία δραχμαὶ π, Ταοῦτι σίτου δραχμαὶ ρ\nχαλκῶν δραχμαὶ ξ, Ταγῆτι ἄρτων δραχμαὶ λ\nΣιμμίνι ἄρτων…ρτων δραχμαὶ σπ\nγίνονται ἥως Τῦβι λβ δραχμαὶ ΓΓω\nΜεχεὶρ α ἥως ι\nτὸ ἀνήλωμα\nἄρτων δραχμαὶ ρ\nΤαοῦτι δραχμαὶ τξ\nσίτου δραχμαὶ σκ γίνονται δραχμαὶ χξσξ",
+        "sha256": "9d47195c1450e41cc3bfe45c1a1fea5d04a68e213d8effd9717275b3cbfdc39e",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;96. TM 3487: https://papyri.info/hgv/3487",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους κγ Ἁθὺρ ιζ",
+          "atf": "ἔτους κγ Ἁθὺρ ιζ"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἔτους κγ τὸ ἀνηλωμ τω δειδυμῶν τοῦ πένθους τοῦ Μνήγειος·",
+          "atf": "ἔτους κγ τὸ ἀνηλωμ τω δειδυμῶν τοῦ πένθους τοῦ Μνήγειος·"
+        },
+        {
+          "id": "l0003",
+          "translit": "σίτου 𐅵",
+          "atf": "σίτου 𐅵"
+        },
+        {
+          "id": "l0004",
+          "translit": "θρόνα δραχμαὶ ιε",
+          "atf": "θρόνα δραχμαὶ ιε"
+        },
+        {
+          "id": "l0005",
+          "translit": "ἄρτων καθαρῶν δραχμαὶ κε",
+          "atf": "ἄρτων καθαρῶν δραχμαὶ κε"
+        },
+        {
+          "id": "l0006",
+          "translit": "ἅλα δραχμαὶ κε",
+          "atf": "ἅλα δραχμαὶ κε"
+        },
+        {
+          "id": "l0007",
+          "translit": "νίτρου δραχμαὶ λ",
+          "atf": "νίτρου δραχμαὶ λ"
+        },
+        {
+          "id": "l0008",
+          "translit": "σίτου ἀρτάβη α δραχμαὶ τξ",
+          "atf": "σίτου ἀρτάβη α δραχμαὶ τξ"
+        },
+        {
+          "id": "l0009",
+          "translit": "θροία δραχμαὶ ιε",
+          "atf": "θροία δραχμαὶ ιε"
+        },
+        {
+          "id": "l0010",
+          "translit": "κβ κυλλῆστι δραχμαὶ ιε, κουρευτῖ δραχμαὶ κ",
+          "atf": "κβ κυλλῆστι δραχμαὶ ιε, κουρευτῖ δραχμαὶ κ"
+        },
+        {
+          "id": "l0011",
+          "translit": "κγ ἄρτοι δραχμαὶ λ",
+          "atf": "κγ ἄρτοι δραχμαὶ λ"
+        },
+        {
+          "id": "l0012",
+          "translit": "κδ θροία δραχμαὶ λ, κυλλῆστι δραχμαὶ ιε",
+          "atf": "κδ θροία δραχμαὶ λ, κυλλῆστι δραχμαὶ ιε"
+        },
+        {
+          "id": "l0013",
+          "translit": "κϛ κυλλῆστι δραχμαὶ ιε",
+          "atf": "κϛ κυλλῆστι δραχμαὶ ιε"
+        },
+        {
+          "id": "l0014",
+          "translit": "κζ ἄρτοι δραχμαὶ ιε",
+          "atf": "κζ ἄρτοι δραχμαὶ ιε"
+        },
+        {
+          "id": "l0015",
+          "translit": "κη κυλλῆστι δραχμαὶ ι",
+          "atf": "κη κυλλῆστι δραχμαὶ ι"
+        },
+        {
+          "id": "l0016",
+          "translit": "γίνονται δραχμαὶ ψξ",
+          "atf": "γίνονται δραχμαὶ ψξ"
+        },
+        {
+          "id": "l0017",
+          "translit": "Χοίαχ ε θροία καὶ κυλλῆστι δραχμαὶ νε",
+          "atf": "Χοίαχ ε θροία καὶ κυλλῆστι δραχμαὶ νε"
+        },
+        {
+          "id": "l0018",
+          "translit": "ζ σίτου δραχμαὶ σο",
+          "atf": "ζ σίτου δραχμαὶ σο"
+        },
+        {
+          "id": "l0019",
+          "translit": "η παπύρους δραχμαὶ ϙ",
+          "atf": "η παπύρους δραχμαὶ ϙ"
+        },
+        {
+          "id": "l0020",
+          "translit": "θ κυλλῆστι δραχμαὶ κε",
+          "atf": "θ κυλλῆστι δραχμαὶ κε"
+        },
+        {
+          "id": "l0021",
+          "translit": "ι κυλλῆστι δραχμαὶ ι",
+          "atf": "ι κυλλῆστι δραχμαὶ ι"
+        },
+        {
+          "id": "l0022",
+          "translit": "ια θροία δραχμαὶ ιε",
+          "atf": "ια θροία δραχμαὶ ιε"
+        },
+        {
+          "id": "l0023",
+          "translit": "ιβ ἄρτοι δραχμαὶ ιε",
+          "atf": "ιβ ἄρτοι δραχμαὶ ιε"
+        },
+        {
+          "id": "l0024",
+          "translit": "ιγ σίτου δραχμαὶ ροε",
+          "atf": "ιγ σίτου δραχμαὶ ροε"
+        },
+        {
+          "id": "l0025",
+          "translit": "ιδ νίτρου δραχμαὶ ι, παπύρους δραχμαὶ ν γίνονται φρξ",
+          "atf": "ιδ νίτρου δραχμαὶ ι, παπύρους δραχμαὶ ν γίνονται φρξ"
+        },
+        {
+          "id": "l0026",
+          "translit": "γίνονται ἥως Χοίαχ ιδ Ατκ",
+          "atf": "γίνονται ἥως Χοίαχ ιδ Ατκ"
+        },
+        {
+          "id": "l0027",
+          "translit": "ἄλλας δραχμὰς ϡ",
+          "atf": "ἄλλας δραχμὰς ϡ"
+        },
+        {
+          "id": "l0028",
+          "translit": "κθ παπύρους καὶ θροία",
+          "atf": "κθ παπύρους καὶ θροία"
+        },
+        {
+          "id": "l0029",
+          "translit": "καὶ ἄρτοι καὶ ἅλα δραχμαὶ τμ",
+          "atf": "καὶ ἄρτοι καὶ ἅλα δραχμαὶ τμ"
+        },
+        {
+          "id": "l0030",
+          "translit": "γίνονται ἥως Χοίαχ λ δραχμαὶ Ασμ",
+          "atf": "γίνονται ἥως Χοίαχ λ δραχμαὶ Ασμ"
+        },
+        {
+          "id": "l0031",
+          "translit": "γίνονται ἥως λ δραχμαὶ Βφξ",
+          "atf": "γίνονται ἥως λ δραχμαὶ Βφξ"
+        },
+        {
+          "id": "l0032",
+          "translit": "τὸντων λόγον τῶν κιστῶν· Θεογίτωνι",
+          "atf": "τὸντων λόγον τῶν κιστῶν· Θεογίτωνι"
+        },
+        {
+          "id": "l0033",
+          "translit": "τῶν μεγάλων κιστῶν ζ",
+          "atf": "τῶν μεγάλων κιστῶν ζ"
+        },
+        {
+          "id": "l0034",
+          "translit": "τῶν μικρῶν β, τῶν μέσων",
+          "atf": "τῶν μικρῶν β, τῶν μέσων"
+        },
+        {
+          "id": "l0035",
+          "translit": "ε γίνονται ζ… γίνονται ἥως Τῦβι ε ιδιζ.",
+          "atf": "ε γίνονται ζ… γίνονται ἥως Τῦβι ε ιδιζ."
+        },
+        {
+          "id": "l0036",
+          "translit": "τούτων παπύρους δραχμαὶ σ",
+          "atf": "τούτων παπύρους δραχμαὶ σ"
+        },
+        {
+          "id": "l0037",
+          "translit": "ἄρτων δραχμαὶ μ, Ἀπολλωνίωι",
+          "atf": "ἄρτων δραχμαὶ μ, Ἀπολλωνίωι"
+        },
+        {
+          "id": "l0038",
+          "translit": "δραχμαὶ ψν γίνονται ϡϙ.",
+          "atf": "δραχμαὶ ψν γίνονται ϡϙ."
+        },
+        {
+          "id": "l0039",
+          "translit": "Τῦβι α τὸ ἀνήλωμα",
+          "atf": "Τῦβι α τὸ ἀνήλωμα"
+        },
+        {
+          "id": "l0040",
+          "translit": "Θεογιτων παπύρων καὶ",
+          "atf": "Θεογιτων παπύρων καὶ"
+        },
+        {
+          "id": "l0041",
+          "translit": "ἄρτων καὶ ἅλα δραχμαὶ σν",
+          "atf": "ἄρτων καὶ ἅλα δραχμαὶ σν"
+        },
+        {
+          "id": "l0042",
+          "translit": "θροία δραχμαὶ π, Ταοῦτι σίτου δραχμαὶ ρ",
+          "atf": "θροία δραχμαὶ π, Ταοῦτι σίτου δραχμαὶ ρ"
+        },
+        {
+          "id": "l0043",
+          "translit": "χαλκῶν δραχμαὶ ξ, Ταγῆτι ἄρτων δραχμαὶ λ",
+          "atf": "χαλκῶν δραχμαὶ ξ, Ταγῆτι ἄρτων δραχμαὶ λ"
+        },
+        {
+          "id": "l0044",
+          "translit": "Σιμμίνι ἄρτων…ρτων δραχμαὶ σπ",
+          "atf": "Σιμμίνι ἄρτων…ρτων δραχμαὶ σπ"
+        },
+        {
+          "id": "l0045",
+          "translit": "γίνονται ἥως Τῦβι λβ δραχμαὶ ΓΓω",
+          "atf": "γίνονται ἥως Τῦβι λβ δραχμαὶ ΓΓω"
+        },
+        {
+          "id": "l0046",
+          "translit": "Μεχεὶρ α ἥως ι",
+          "atf": "Μεχεὶρ α ἥως ι"
+        },
+        {
+          "id": "l0047",
+          "translit": "τὸ ἀνήλωμα",
+          "atf": "τὸ ἀνήλωμα"
+        },
+        {
+          "id": "l0048",
+          "translit": "ἄρτων δραχμαὶ ρ",
+          "atf": "ἄρτων δραχμαὶ ρ"
+        },
+        {
+          "id": "l0049",
+          "translit": "Ταοῦτι δραχμαὶ τξ",
+          "atf": "Ταοῦτι δραχμαὶ τξ"
+        },
+        {
+          "id": "l0050",
+          "translit": "σίτου δραχμαὶ σκ γίνονται δραχμαὶ χξσξ",
+          "atf": "σίτου δραχμαὶ σκ γίνονται δραχμαὶ χξσξ"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;96. TM 3487: https://papyri.info/hgv/3487",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;96. TM 3487: https://papyri.info/hgv/3487",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "Year 23, Hathyr 17."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "Year 23, the 20th of the 4th indiction of the 5th consulship of M."
+            },
+            {
+              "refs": [
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016"
+              ],
+              "text": "Aemilius Lepidus. ½ artabas of wheat, 15 drachmae for a throne, 25 drachmae for bread, 25 drachmae for salt, 30 drachmae for nitre, 1 artabas of wheat, 16 drachmae, 15 drachmae for a basket, 15 drachmae for a culler, 20 drachmae for a baker, 30 drachmae for bread, 30 drachmae for a basket, 15 drachmae for a culler, 36 drachmae for a culler, 37 drachmae for bread, 38 drachmae for a basket, 15 drachmae for a culler, 36 drachmae for a culler, 37 drachmae for bread, 38 drachmae for a basket, 1 drachma, total 700 drachmae."
+            },
+            {
+              "refs": [
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023",
+                "l0024",
+                "l0025"
+              ],
+              "text": "Choiach 5, 15 drachmae for a basket and a culler, 25 drachmae for wheat, 9 drachmae for papyrus, 25 drachmae for a culler, 1 drachma, 15 drachmae for a basket, 15 drachmae for bread, 150 drachmae for wheat, 10 drachmae for nitre, 52 drachmae for papyrus, total 700 drachmae."
+            },
+            {
+              "refs": [
+                "l0026",
+                "l0027"
+              ],
+              "text": "Total for Choiach 14, Atk 1,000 drachmae, further 800 drachmae."
+            },
+            {
+              "refs": [
+                "l0028",
+                "l0029"
+              ],
+              "text": "29th. Papyrus and thryas and loaves and salt, 4000 drachmae."
+            },
+            {
+              "refs": [
+                "l0030"
+              ],
+              "text": "Total for Choiach 30th, 1000 drachmae."
+            },
+            {
+              "refs": [
+                "l0031"
+              ],
+              "text": "Total for the 30th, 2,600 drachmae."
+            },
+            {
+              "refs": [
+                "l0032",
+                "l0033",
+                "l0034"
+              ],
+              "text": "The account of the cisterns: Theogiton, the great cisterns, 7; the small cisterns, 2; the medium cisterns, 5."
+            },
+            {
+              "refs": [
+                "l0035"
+              ],
+              "text": "Total for Tybi 5, 1,470 drachmae."
+            },
+            {
+              "refs": [
+                "l0036",
+                "l0037"
+              ],
+              "text": "Of this, papyrus, 500 drachmae; loaves, 1,000 drachmae; to Apollonius, 700 drachmae."
+            },
+            {
+              "refs": [
+                "l0038"
+              ],
+              "text": "Total, 2,200 drachmae."
+            },
+            {
+              "refs": [
+                "l0039",
+                "l0040",
+                "l0041"
+              ],
+              "text": "For Tybi 1st, the account of the papyrus and loaves and salt, 500 drachmae;"
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "thryas, 100 drachmae; for Taous, 100 drachmae of wheat;"
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "60 drachmae of bronze; to Tagetes, 100 drachmae of loaves;"
+            },
+            {
+              "refs": [
+                "l0044"
+              ],
+              "text": "to Simminis, ... loaves, 200 drachmae."
+            },
+            {
+              "refs": [
+                "l0045"
+              ],
+              "text": "Total for Tybi 32nd, 3,200 drachmae."
+            },
+            {
+              "refs": [
+                "l0046",
+                "l0047",
+                "l0048",
+                "l0049"
+              ],
+              "text": "For Mecheir 1st to 10th, the account of the loaves, 100 drachmae; for Taous, 160 drachmae; for wheat, 200 drachmae."
+            },
+            {
+              "refs": [
+                "l0050"
+              ],
+              "text": "Total, 460 drachmae."
+            }
+          ],
+          "coverage": {
+            "translated": 2,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "9d47195c1450e41cc3bfe45c1a1fea5d04a68e213d8effd9717275b3cbfdc39e",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "4186189c61576069bfbbbdddc9ce25df2f0d81bd9ae1e1612f44ff5d83a4cae7",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3487",
+      "url": "https://papyri.info/hgv/3487"
+    }
+  ]
+}

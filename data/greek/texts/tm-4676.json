@@ -1,0 +1,162 @@
+{
+  "id": "tm:4676",
+  "file": "tm-4676",
+  "designation": "BGU 6 1377",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4676",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4676",
+    "ddb-hybrid": "bgu;6;1377",
+    "ddb-filename": "bgu.6.1377",
+    "ddb-perseus": "0001;6;1377",
+    "hgv": "4676",
+    "publication": "BGU 6 1377",
+    "idp_file": "DDbDP/4/4676.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1377. TM 4676: https://papyri.info/hgv/4676",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1377. TM 4676: https://papyri.info/hgv/4676",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1377. TM 4676: https://papyri.info/hgv/4676",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1377",
+  "tm_url": "https://papyri.info/hgv/4676",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1377",
+    "tm": "https://papyri.info/hgv/4676",
+    "trismegistos": "https://www.trismegistos.org/text/4676"
+  },
+  "greek": "ἔτους λδ Ἐπεὶφ ϛ τέτακται\nἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν ἐφʼ ἧς Ἡρακλείδης\nτρίτης περιστερώνων Παθυρίτου Ζμιν…εχ…ως\nκαὶ Σενθώτης χαλκοῦ χιλίας τετρα\nκοσίας ἑβδομήκοντα πέντε\nγίνονται Αυοε. Ἡρακλείδης τραπεζίτης.\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους λδ Ἐπεὶφ ϛ τέτακται",
+      "translit": "ἔτους λδ Ἐπεὶφ ϛ τέτακται",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "ἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν ἐφʼ ἧς Ἡρακλείδης",
+      "translit": "ἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν ἐφʼ ἧς Ἡρακλείδης",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "τρίτης περιστερώνων Παθυρίτου Ζμιν…εχ…ως",
+      "translit": "τρίτης περιστερώνων Παθυρίτου Ζμιν…εχ…ως",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "καὶ Σενθώτης χαλκοῦ χιλίας τετρα",
+      "translit": "καὶ Σενθώτης χαλκοῦ χιλίας τετρα",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "κοσίας ἑβδομήκοντα πέντε",
+      "translit": "κοσίας ἑβδομήκοντα πέντε",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "γίνονται Αυοε. Ἡρακλείδης τραπεζίτης.",
+      "translit": "γίνονται Αυοε. Ἡρακλείδης τραπεζίτης.",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "…",
+      "translit": "…",
+      "align": 1
+    }
+  ],
+  "content_lines": 7,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 34, Epeiph 6, has paid to the bank in Hermonthis, on which Heraclides is the third pigeon of Pathyritus, Zmin... and Senthis, one thousand four hundred and seventy five bronze drachmas, that is 1475 drachmas. Heraclides, banker.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 34, Epeiph 6, has paid to the bank in Hermonthis, on which Heraclides is the third pigeon of Pathyritus, Zmin... and Senthis, one thousand four hundred and seventy five bronze drachmas, that is 1475 drachmas.",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Heraclides, banker.",
+      "lines": [
+        7
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 3.5,
+    "lines_aligned": 7,
+    "line_count": 7
+  },
+  "english": "Year 34, Epeiph 6, has paid to the bank in Hermonthis, on which Heraclides is the third pigeon of Pathyritus, Zmin... and Senthis, one thousand four hundred and seventy five bronze drachmas, that is 1475 drachmas. Heraclides, banker.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

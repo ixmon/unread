@@ -1,0 +1,434 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3397",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3397",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "upz;1;6",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "upz.1.6",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0245;1;6",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3397",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "UPZ 1 6",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;6. TM 3397: https://papyri.info/hgv/3397",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3397",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι καὶ βασιλίσσηι Κλεοπάτραι τῆι ἀδελφῆι θεοῖς\nΦιλομήτορσι χαίρειν\nπαρὰ Πτολεμαίου τοῦ Γλαυκίου Μακεδόνος κατεχομένου ἐν τῶι\nΣαραπιείωι Ἀσταρτιείωι ἔτη δέκα, οὐκ ἐξεληλυθότος τὸ παστοφόριον,\nἐν ὧι ἐνκέκλειμαι ἕως τῆς σήμερον ἡμέρας. τῆι ιϛ τοῦ Θῶυθ Πτολεμαίου\nτοῦ καθεσταμένου διὰ τοῦ ἐν τῶι Ἀνουβιείωι ἀρχιφυλακίτου καὶ Ἀμώσιος\nτοῦ παρὰ τοῦ ἀρχιερέως παραλαβόντων φυλακίτας καὶ εἰσελθόντων εἰς\nτὸ ἐν τῶι μεγάλωι Σαραπιείωι Ἀσταρτιεῖον, οὗ καὶ ἐνκατέχομαι, ὡς καὶ ἔφην,\nμέχρι τούτου, τῶν δʼ οὖν φασκόντων εἶναι ἐν τῶι τόπωι ὅπλα καὶ ἐρευνη\nσάντων πάντα τὸν τόπον καὶ οὐθὲν εὑρόντων τῶν τε φυλα\nκιτῶν ἐν τεῖ ἐξόδωι ἐκτιναξάντων καὶ μηθὲν ἄτοπον ποιησάντων\nἈμῶσις ὁ παρὰ τοῦ ἀρχιερέως ἐπιστρέψας μετὰ Ἰμούθου τοῦ παρὰ τοῦ ἐπὶ τῶν πασ\nτοφόρων καὶ Ἁρενδώτου τοῦ Κατύτου καὶ Ἁρενδώτου τοῦ Νικχθνίβιος\nκαὶ Ἐρβελλῆτος τοῦ Ἁριμούθου καὶ Ψενχώνσιος τοῦ Ἀμώσιος ἀκολούθου\nὀψὲ τῆς ὥρας καὶ ἐχόντων φανὸν ἀποβιασάμενός με καὶ σκυλησσαςσκυλασσας τὸ ἱερὸν\nἐξήνεγκεν πάντα ὁπόσʼ ἀπερηρήρειστο, τὰ δὲ λοιπὰ παρεσφραγίσατο\nκαὶ τῆι ἑπτακαιδεκάτηι τοῦ αὐτοῦ μηνὸς ἐπιστρέψας πρωὶ ἐξήνεγκεν\nτὰ λοιπὰ των παρεσφραγισμενων, πρὸς δὲ τούτοις καὶ τὰς τῶν ἄλλων\nἐνκατόχων παραθήκας προσεσύλησεν. Ἁρμαῖς δέ τινος ἐπιγνόντος\nτὸν αὑτοῦ στάμνον ἐν ὧι καὶ ἐνῆσαν χαλκοὶ καὶ ἐπιλαβομένου ἀλογήσας\nὁ Ἀμῶσις καὶ τοῦτον κατασφραγισάμενος παρέθετο Θέωνι τινὶ τῶι Παῆτος.\nοὐ μὴν ἀλλὰ καὶ εἰς τὸ ἄδυτον τῆς θεᾶς εἰσελθὼν ἐσκύλησεν τὸν ναὸν ὥστε\nκινδυνεῦσαι καὶ συντρῖψαι αὐτόν. ἐπιστρέψαντος δὲ πάλιν τοῦ Ἀμώσιος μετὰ Ἁριμούθου\nτοῦ παρὰ τοῦ ἐπιστάτου καὶ εἰσελθόντος καὶ εὑρόντος λεκάνην χαλκῆν\nοὖσαν τῆς θεᾶς καὶ …ημένου αὐτὴν καὶ ἐξενέγκαντος, πρὸς τούτοις\nΠαβέλφις Πετεαρενδώτου καὶ Νικχθνῖβις ὁ τοῦ Ἰμούθου καὶ οὐ τοῦ ἀστο\nχήσαντες τοῦ καλῶς ἔχοντος εἰσελθόντες καὶ ἐρευνήσαντες τὸν τόπον\nκαὶ μηθὲν εὑρόντες χρήσιμον, μολύβδινά τινα εὑρόντες ποτήρια ὅμως οὐ\nδὲ ταῦτά γε ἡμῖν ἀπέλιπον. πυνθανομένων δʼ ἡμῶν τοῦ τίνος χάριν εἴη\nσαν εἰσπεπορευμένοι, ἀπεκρίθησαν ἡμῖν φήσαντες ἐπʼ ἐνεχυρασίαν ἡκέναι\nκαὶ ἀπεστάλθαι ὑπὸ Ψοῦλιν τοῦ ἐπὶ τῶν παστοφόρων, παρέθεντο δὲ\nτὰ ποτήρια Κεφαλᾶτι τῶι θυρωρῶι. διόπερ ἀξιῶ σε, βασιλεῦ, μὴ ὑπεριδεῖν\nμε παρʼ ἕκαστα ὑπὸ τῶν προγεγραμμένων ἀγνωμόνως πολιορκούμενον\nκαὶ ὑβριζόμενον καὶ ἀνουμούμενον ἀλλʼ ἐάν σοι φαίνηται, συντάξαι\nκαταστῆσαι ἐπὶ σὲ ὑπὲρ μὲν ἐμοῦ ἀπολογιούμενον Δημήτριον Σώσου\nΚρῆτα διὰ τὸ ἐμὲ ἐνε… κατοχε͂ι ὄντα ἀδυνατεῖν, καταστῆσαι δὲ καὶ τοὺς\nπρογεγραμμένους, ἵνα ὑπόσχωσίν μοι τὸ δίκαιον ἐπὶ σοῦ. τούτου δὲ γε\nνομένου ἔσομαι τετευχὼς τῆς παρʼ ὑμῶν βοηθείας.\nεὐτυχεῖτε.",
+        "sha256": "7f830dae0bc291e1a2e555d83404c3931f3b8f90e71f0b0b3348133d71a18193",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;6. TM 3397: https://papyri.info/hgv/3397",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι καὶ βασιλίσσηι Κλεοπάτραι τῆι ἀδελφῆι θεοῖς",
+          "atf": "βασιλεῖ Πτολεμαίωι καὶ βασιλίσσηι Κλεοπάτραι τῆι ἀδελφῆι θεοῖς"
+        },
+        {
+          "id": "l0002",
+          "translit": "Φιλομήτορσι χαίρειν",
+          "atf": "Φιλομήτορσι χαίρειν"
+        },
+        {
+          "id": "l0003",
+          "translit": "παρὰ Πτολεμαίου τοῦ Γλαυκίου Μακεδόνος κατεχομένου ἐν τῶι",
+          "atf": "παρὰ Πτολεμαίου τοῦ Γλαυκίου Μακεδόνος κατεχομένου ἐν τῶι"
+        },
+        {
+          "id": "l0004",
+          "translit": "Σαραπιείωι Ἀσταρτιείωι ἔτη δέκα, οὐκ ἐξεληλυθότος τὸ παστοφόριον,",
+          "atf": "Σαραπιείωι Ἀσταρτιείωι ἔτη δέκα, οὐκ ἐξεληλυθότος τὸ παστοφόριον,"
+        },
+        {
+          "id": "l0005",
+          "translit": "ἐν ὧι ἐνκέκλειμαι ἕως τῆς σήμερον ἡμέρας. τῆι ιϛ τοῦ Θῶυθ Πτολεμαίου",
+          "atf": "ἐν ὧι ἐνκέκλειμαι ἕως τῆς σήμερον ἡμέρας. τῆι ιϛ τοῦ Θῶυθ Πτολεμαίου"
+        },
+        {
+          "id": "l0006",
+          "translit": "τοῦ καθεσταμένου διὰ τοῦ ἐν τῶι Ἀνουβιείωι ἀρχιφυλακίτου καὶ Ἀμώσιος",
+          "atf": "τοῦ καθεσταμένου διὰ τοῦ ἐν τῶι Ἀνουβιείωι ἀρχιφυλακίτου καὶ Ἀμώσιος"
+        },
+        {
+          "id": "l0007",
+          "translit": "τοῦ παρὰ τοῦ ἀρχιερέως παραλαβόντων φυλακίτας καὶ εἰσελθόντων εἰς",
+          "atf": "τοῦ παρὰ τοῦ ἀρχιερέως παραλαβόντων φυλακίτας καὶ εἰσελθόντων εἰς"
+        },
+        {
+          "id": "l0008",
+          "translit": "τὸ ἐν τῶι μεγάλωι Σαραπιείωι Ἀσταρτιεῖον, οὗ καὶ ἐνκατέχομαι, ὡς καὶ ἔφην,",
+          "atf": "τὸ ἐν τῶι μεγάλωι Σαραπιείωι Ἀσταρτιεῖον, οὗ καὶ ἐνκατέχομαι, ὡς καὶ ἔφην,"
+        },
+        {
+          "id": "l0009",
+          "translit": "μέχρι τούτου, τῶν δʼ οὖν φασκόντων εἶναι ἐν τῶι τόπωι ὅπλα καὶ ἐρευνη",
+          "atf": "μέχρι τούτου, τῶν δʼ οὖν φασκόντων εἶναι ἐν τῶι τόπωι ὅπλα καὶ ἐρευνη"
+        },
+        {
+          "id": "l0010",
+          "translit": "σάντων πάντα τὸν τόπον καὶ οὐθὲν εὑρόντων τῶν τε φυλα",
+          "atf": "σάντων πάντα τὸν τόπον καὶ οὐθὲν εὑρόντων τῶν τε φυλα"
+        },
+        {
+          "id": "l0011",
+          "translit": "κιτῶν ἐν τεῖ ἐξόδωι ἐκτιναξάντων καὶ μηθὲν ἄτοπον ποιησάντων",
+          "atf": "κιτῶν ἐν τεῖ ἐξόδωι ἐκτιναξάντων καὶ μηθὲν ἄτοπον ποιησάντων"
+        },
+        {
+          "id": "l0012",
+          "translit": "Ἀμῶσις ὁ παρὰ τοῦ ἀρχιερέως ἐπιστρέψας μετὰ Ἰμούθου τοῦ παρὰ τοῦ ἐπὶ τῶν πασ",
+          "atf": "Ἀμῶσις ὁ παρὰ τοῦ ἀρχιερέως ἐπιστρέψας μετὰ Ἰμούθου τοῦ παρὰ τοῦ ἐπὶ τῶν πασ"
+        },
+        {
+          "id": "l0013",
+          "translit": "τοφόρων καὶ Ἁρενδώτου τοῦ Κατύτου καὶ Ἁρενδώτου τοῦ Νικχθνίβιος",
+          "atf": "τοφόρων καὶ Ἁρενδώτου τοῦ Κατύτου καὶ Ἁρενδώτου τοῦ Νικχθνίβιος"
+        },
+        {
+          "id": "l0014",
+          "translit": "καὶ Ἐρβελλῆτος τοῦ Ἁριμούθου καὶ Ψενχώνσιος τοῦ Ἀμώσιος ἀκολούθου",
+          "atf": "καὶ Ἐρβελλῆτος τοῦ Ἁριμούθου καὶ Ψενχώνσιος τοῦ Ἀμώσιος ἀκολούθου"
+        },
+        {
+          "id": "l0015",
+          "translit": "ὀψὲ τῆς ὥρας καὶ ἐχόντων φανὸν ἀποβιασάμενός με καὶ σκυλησσαςσκυλασσας τὸ ἱερὸν",
+          "atf": "ὀψὲ τῆς ὥρας καὶ ἐχόντων φανὸν ἀποβιασάμενός με καὶ σκυλησσαςσκυλασσας τὸ ἱερὸν"
+        },
+        {
+          "id": "l0016",
+          "translit": "ἐξήνεγκεν πάντα ὁπόσʼ ἀπερηρήρειστο, τὰ δὲ λοιπὰ παρεσφραγίσατο",
+          "atf": "ἐξήνεγκεν πάντα ὁπόσʼ ἀπερηρήρειστο, τὰ δὲ λοιπὰ παρεσφραγίσατο"
+        },
+        {
+          "id": "l0017",
+          "translit": "καὶ τῆι ἑπτακαιδεκάτηι τοῦ αὐτοῦ μηνὸς ἐπιστρέψας πρωὶ ἐξήνεγκεν",
+          "atf": "καὶ τῆι ἑπτακαιδεκάτηι τοῦ αὐτοῦ μηνὸς ἐπιστρέψας πρωὶ ἐξήνεγκεν"
+        },
+        {
+          "id": "l0018",
+          "translit": "τὰ λοιπὰ των παρεσφραγισμενων, πρὸς δὲ τούτοις καὶ τὰς τῶν ἄλλων",
+          "atf": "τὰ λοιπὰ των παρεσφραγισμενων, πρὸς δὲ τούτοις καὶ τὰς τῶν ἄλλων"
+        },
+        {
+          "id": "l0019",
+          "translit": "ἐνκατόχων παραθήκας προσεσύλησεν. Ἁρμαῖς δέ τινος ἐπιγνόντος",
+          "atf": "ἐνκατόχων παραθήκας προσεσύλησεν. Ἁρμαῖς δέ τινος ἐπιγνόντος"
+        },
+        {
+          "id": "l0020",
+          "translit": "τὸν αὑτοῦ στάμνον ἐν ὧι καὶ ἐνῆσαν χαλκοὶ καὶ ἐπιλαβομένου ἀλογήσας",
+          "atf": "τὸν αὑτοῦ στάμνον ἐν ὧι καὶ ἐνῆσαν χαλκοὶ καὶ ἐπιλαβομένου ἀλογήσας"
+        },
+        {
+          "id": "l0021",
+          "translit": "ὁ Ἀμῶσις καὶ τοῦτον κατασφραγισάμενος παρέθετο Θέωνι τινὶ τῶι Παῆτος.",
+          "atf": "ὁ Ἀμῶσις καὶ τοῦτον κατασφραγισάμενος παρέθετο Θέωνι τινὶ τῶι Παῆτος."
+        },
+        {
+          "id": "l0022",
+          "translit": "οὐ μὴν ἀλλὰ καὶ εἰς τὸ ἄδυτον τῆς θεᾶς εἰσελθὼν ἐσκύλησεν τὸν ναὸν ὥστε",
+          "atf": "οὐ μὴν ἀλλὰ καὶ εἰς τὸ ἄδυτον τῆς θεᾶς εἰσελθὼν ἐσκύλησεν τὸν ναὸν ὥστε"
+        },
+        {
+          "id": "l0023",
+          "translit": "κινδυνεῦσαι καὶ συντρῖψαι αὐτόν. ἐπιστρέψαντος δὲ πάλιν τοῦ Ἀμώσιος μετὰ Ἁριμούθου",
+          "atf": "κινδυνεῦσαι καὶ συντρῖψαι αὐτόν. ἐπιστρέψαντος δὲ πάλιν τοῦ Ἀμώσιος μετὰ Ἁριμούθου"
+        },
+        {
+          "id": "l0024",
+          "translit": "τοῦ παρὰ τοῦ ἐπιστάτου καὶ εἰσελθόντος καὶ εὑρόντος λεκάνην χαλκῆν",
+          "atf": "τοῦ παρὰ τοῦ ἐπιστάτου καὶ εἰσελθόντος καὶ εὑρόντος λεκάνην χαλκῆν"
+        },
+        {
+          "id": "l0025",
+          "translit": "οὖσαν τῆς θεᾶς καὶ …ημένου αὐτὴν καὶ ἐξενέγκαντος, πρὸς τούτοις",
+          "atf": "οὖσαν τῆς θεᾶς καὶ …ημένου αὐτὴν καὶ ἐξενέγκαντος, πρὸς τούτοις"
+        },
+        {
+          "id": "l0026",
+          "translit": "Παβέλφις Πετεαρενδώτου καὶ Νικχθνῖβις ὁ τοῦ Ἰμούθου καὶ οὐ τοῦ ἀστο",
+          "atf": "Παβέλφις Πετεαρενδώτου καὶ Νικχθνῖβις ὁ τοῦ Ἰμούθου καὶ οὐ τοῦ ἀστο"
+        },
+        {
+          "id": "l0027",
+          "translit": "χήσαντες τοῦ καλῶς ἔχοντος εἰσελθόντες καὶ ἐρευνήσαντες τὸν τόπον",
+          "atf": "χήσαντες τοῦ καλῶς ἔχοντος εἰσελθόντες καὶ ἐρευνήσαντες τὸν τόπον"
+        },
+        {
+          "id": "l0028",
+          "translit": "καὶ μηθὲν εὑρόντες χρήσιμον, μολύβδινά τινα εὑρόντες ποτήρια ὅμως οὐ",
+          "atf": "καὶ μηθὲν εὑρόντες χρήσιμον, μολύβδινά τινα εὑρόντες ποτήρια ὅμως οὐ"
+        },
+        {
+          "id": "l0029",
+          "translit": "δὲ ταῦτά γε ἡμῖν ἀπέλιπον. πυνθανομένων δʼ ἡμῶν τοῦ τίνος χάριν εἴη",
+          "atf": "δὲ ταῦτά γε ἡμῖν ἀπέλιπον. πυνθανομένων δʼ ἡμῶν τοῦ τίνος χάριν εἴη"
+        },
+        {
+          "id": "l0030",
+          "translit": "σαν εἰσπεπορευμένοι, ἀπεκρίθησαν ἡμῖν φήσαντες ἐπʼ ἐνεχυρασίαν ἡκέναι",
+          "atf": "σαν εἰσπεπορευμένοι, ἀπεκρίθησαν ἡμῖν φήσαντες ἐπʼ ἐνεχυρασίαν ἡκέναι"
+        },
+        {
+          "id": "l0031",
+          "translit": "καὶ ἀπεστάλθαι ὑπὸ Ψοῦλιν τοῦ ἐπὶ τῶν παστοφόρων, παρέθεντο δὲ",
+          "atf": "καὶ ἀπεστάλθαι ὑπὸ Ψοῦλιν τοῦ ἐπὶ τῶν παστοφόρων, παρέθεντο δὲ"
+        },
+        {
+          "id": "l0032",
+          "translit": "τὰ ποτήρια Κεφαλᾶτι τῶι θυρωρῶι. διόπερ ἀξιῶ σε, βασιλεῦ, μὴ ὑπεριδεῖν",
+          "atf": "τὰ ποτήρια Κεφαλᾶτι τῶι θυρωρῶι. διόπερ ἀξιῶ σε, βασιλεῦ, μὴ ὑπεριδεῖν"
+        },
+        {
+          "id": "l0033",
+          "translit": "με παρʼ ἕκαστα ὑπὸ τῶν προγεγραμμένων ἀγνωμόνως πολιορκούμενον",
+          "atf": "με παρʼ ἕκαστα ὑπὸ τῶν προγεγραμμένων ἀγνωμόνως πολιορκούμενον"
+        },
+        {
+          "id": "l0034",
+          "translit": "καὶ ὑβριζόμενον καὶ ἀνουμούμενον ἀλλʼ ἐάν σοι φαίνηται, συντάξαι",
+          "atf": "καὶ ὑβριζόμενον καὶ ἀνουμούμενον ἀλλʼ ἐάν σοι φαίνηται, συντάξαι"
+        },
+        {
+          "id": "l0035",
+          "translit": "καταστῆσαι ἐπὶ σὲ ὑπὲρ μὲν ἐμοῦ ἀπολογιούμενον Δημήτριον Σώσου",
+          "atf": "καταστῆσαι ἐπὶ σὲ ὑπὲρ μὲν ἐμοῦ ἀπολογιούμενον Δημήτριον Σώσου"
+        },
+        {
+          "id": "l0036",
+          "translit": "Κρῆτα διὰ τὸ ἐμὲ ἐνε… κατοχε͂ι ὄντα ἀδυνατεῖν, καταστῆσαι δὲ καὶ τοὺς",
+          "atf": "Κρῆτα διὰ τὸ ἐμὲ ἐνε… κατοχε͂ι ὄντα ἀδυνατεῖν, καταστῆσαι δὲ καὶ τοὺς"
+        },
+        {
+          "id": "l0037",
+          "translit": "προγεγραμμένους, ἵνα ὑπόσχωσίν μοι τὸ δίκαιον ἐπὶ σοῦ. τούτου δὲ γε",
+          "atf": "προγεγραμμένους, ἵνα ὑπόσχωσίν μοι τὸ δίκαιον ἐπὶ σοῦ. τούτου δὲ γε"
+        },
+        {
+          "id": "l0038",
+          "translit": "νομένου ἔσομαι τετευχὼς τῆς παρʼ ὑμῶν βοηθείας.",
+          "atf": "νομένου ἔσομαι τετευχὼς τῆς παρʼ ὑμῶν βοηθείας."
+        },
+        {
+          "id": "l0039",
+          "translit": "εὐτυχεῖτε.",
+          "atf": "εὐτυχεῖτε."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;6. TM 3397: https://papyri.info/hgv/3397",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;1;6. TM 3397: https://papyri.info/hgv/3397",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "To king Ptolemaios and queen Cleopatra, his sister, gods Philometors, greetings."
+            },
+            {
+              "refs": [
+                "l0002",
+                "l0003",
+                "l0004"
+              ],
+              "text": "From Ptolemaios, son of Glaucias, Macedonian, who is detained in the Great Serapeum of Astarte for ten years, not having been released from the prison, in which I have been detained up to this day."
+            },
+            {
+              "refs": [
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008"
+              ],
+              "text": "On the 16th of Thoth, Ptolemaios, who is in charge through the chief police officer in the Anoubieum, and Amosius, who has received the police officers from the high priest, entered the Great Serapeum of Astarte, in which I am detained, as I have said, up to this point."
+            },
+            {
+              "refs": [
+                "l0009",
+                "l0010"
+              ],
+              "text": "Those who say that there are weapons in the place and who have searched the whole place and have found nothing of the police"
+            },
+            {
+              "refs": [
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018"
+              ],
+              "text": "Amosis, the son of the high priest, with Imouthes, the son of the overseer of the pastophoroi, and Harendotes, the son of Katytus, and Harendotes, the son of Nichthnibis, and Erbellestes, the son of Harimouthes, and Psenchonsis, the son of Amosis, came to me in the evening of the same day, and having forced me, and having plundered the temple, carried off all that had been plundered, and sealed up the rest, and on the seventeenth of the same month, in the morning, carried off the rest of what had been sealed up, and besides this, plundered the deposits of the other keepers."
+            },
+            {
+              "refs": [
+                "l0019"
+              ],
+              "text": "And when Harmas, the son of a certain man, perceived this, he came to me and said:"
+            },
+            {
+              "refs": [
+                "l0020",
+                "l0021"
+              ],
+              "text": "Amosis, however, entered the temple of the goddess in the night and broke the image so that it was in danger of being destroyed."
+            },
+            {
+              "refs": [
+                "l0022",
+                "l0023",
+                "l0024"
+              ],
+              "text": "When Amosis returned with Harimouthus, the son of the epistates, and entered the temple and found a bronze basin belonging to the goddess, he took it and carried it out."
+            },
+            {
+              "refs": [
+                "l0025",
+                "l0026",
+                "l0027",
+                "l0028"
+              ],
+              "text": "In addition, Pabelphis, son of Petarendotis, and Nichthnibis, son of Imouthes, and not of the astoches, entered and searched the place and found nothing useful, but found some leaden cups, nevertheless,"
+            },
+            {
+              "refs": [
+                "l0029",
+                "l0030",
+                "l0031"
+              ],
+              "text": "When we asked them why they had come, they replied that they had come to give security and had been sent by Psoulis, the overseer of the carriers, and handed over the cups to Cephalas, the doorkeeper."
+            },
+            {
+              "refs": [
+                "l0032",
+                "l0033",
+                "l0034",
+                "l0035",
+                "l0036",
+                "l0037"
+              ],
+              "text": "Therefore I beg you, O king, not to overlook me, who am being unjustly besieged, insulted and ill-treated by the aforesaid, but if it seems good to you, to appoint Demetrios, son of Sosus, Cretan, to defend me, because I am unable to defend myself, and to appoint the aforesaid, so that they may give me justice at your hands."
+            },
+            {
+              "refs": [
+                "l0038",
+                "l0039"
+              ],
+              "text": "I will be well equipped with your help. Farewell."
+            }
+          ],
+          "coverage": {
+            "translated": 5,
+            "total": 5
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "7f830dae0bc291e1a2e555d83404c3931f3b8f90e71f0b0b3348133d71a18193",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "666f2bf44d61c39256e1a08aca5f68b5ef7d8ab6e73392b2f19ce187e6a8aea7",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3397",
+      "url": "https://papyri.info/hgv/3397"
+    }
+  ]
+}

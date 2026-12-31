@@ -1,0 +1,279 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4863",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4863",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1782",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1782",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1782",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4863",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1782",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1782. TM 4863: https://papyri.info/hgv/4863",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4863",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Λεωνίδης Λεωνίδου τοῖς παρʼ Ἡλιοδώρου τοῦ συγγενοῦς\nκαὶ στρατηγοῦ καὶ ἐπὶ τῶν προσόδων τοῦ Ἡρακλεοπολίτου χαίρειν.\nἀνακεκόμικά σοι ἐγώ τε καὶ Νικήφορος καὶ Ζώσιμος ὁ παρὰ παρὰ Νουμηνίου τοῦ συγγενοῦς\nκαὶ διοικητοῦ καὶ πρὸς τῶι ἰδίωι λόγωι ἰδιόγραφον ἐπιστολῆς,\nὅπως ἀποκατασταθῆι αὐτῆι τὰ διʼ ὑμῶν …\nηγμένα· ὁμολογῶ ἀπεσχηκέναι σὺν τῆι δεῖνι\nτά τε ὀνικὰ καὶ ἱππικὰ καὶ βοικὰ κτήνη\nἐκ πλήρους, ἔτι δὲ καὶ την τὰς ε…\nπαλαιᾶς ὀλύρας καὶ κριθῆς καὶ τἆλλα τε.\nκαὶ παρεξόμεθά σοι τὰ ὑπὸ τῆς προιεμένης\nπερὶ τῶν αὐτῶν καὶ περὶ τοῦ μηδένα λόγον\nλείπεσθαι πρὸς σὲ … πρὸς ὑμᾶς ἅμα δὲ πρὸς Ἡλιόδωρον διὰ τὸ ἀπεσχηκέναι ἡμᾶς,\nπερὶ ὧν σοι καὶ ἑτέραν ἀποχὴν προείμην.\nκαὶ μηδὲν ημ αὐτὴν ἐγκαλεῖν περὶ\nμηδενὸς …… ἁπλῶς ἐνγράπτου ἢ ἀγράφου.\nἡ ἀποχὴ ἥδε κυρία\nὑπογρ\nΝικηφορ …\nκαὶ ποιῆσαι καθὼς πρόκειται",
+        "sha256": "7ae895192f8e0429baca0a7ec45bc56f057ac60d8f33f223c2ccb7aed7347027",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1782. TM 4863: https://papyri.info/hgv/4863",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Λεωνίδης Λεωνίδου τοῖς παρʼ Ἡλιοδώρου τοῦ συγγενοῦς",
+          "atf": "Λεωνίδης Λεωνίδου τοῖς παρʼ Ἡλιοδώρου τοῦ συγγενοῦς"
+        },
+        {
+          "id": "l0002",
+          "translit": "καὶ στρατηγοῦ καὶ ἐπὶ τῶν προσόδων τοῦ Ἡρακλεοπολίτου χαίρειν.",
+          "atf": "καὶ στρατηγοῦ καὶ ἐπὶ τῶν προσόδων τοῦ Ἡρακλεοπολίτου χαίρειν."
+        },
+        {
+          "id": "l0003",
+          "translit": "ἀνακεκόμικά σοι ἐγώ τε καὶ Νικήφορος καὶ Ζώσιμος ὁ παρὰ παρὰ Νουμηνίου τοῦ συγγενοῦς",
+          "atf": "ἀνακεκόμικά σοι ἐγώ τε καὶ Νικήφορος καὶ Ζώσιμος ὁ παρὰ παρὰ Νουμηνίου τοῦ συγγενοῦς"
+        },
+        {
+          "id": "l0004",
+          "translit": "καὶ διοικητοῦ καὶ πρὸς τῶι ἰδίωι λόγωι ἰδιόγραφον ἐπιστολῆς,",
+          "atf": "καὶ διοικητοῦ καὶ πρὸς τῶι ἰδίωι λόγωι ἰδιόγραφον ἐπιστολῆς,"
+        },
+        {
+          "id": "l0005",
+          "translit": "ὅπως ἀποκατασταθῆι αὐτῆι τὰ διʼ ὑμῶν …",
+          "atf": "ὅπως ἀποκατασταθῆι αὐτῆι τὰ διʼ ὑμῶν …"
+        },
+        {
+          "id": "l0006",
+          "translit": "ηγμένα· ὁμολογῶ ἀπεσχηκέναι σὺν τῆι δεῖνι",
+          "atf": "ηγμένα· ὁμολογῶ ἀπεσχηκέναι σὺν τῆι δεῖνι"
+        },
+        {
+          "id": "l0007",
+          "translit": "τά τε ὀνικὰ καὶ ἱππικὰ καὶ βοικὰ κτήνη",
+          "atf": "τά τε ὀνικὰ καὶ ἱππικὰ καὶ βοικὰ κτήνη"
+        },
+        {
+          "id": "l0008",
+          "translit": "ἐκ πλήρους, ἔτι δὲ καὶ την τὰς ε…",
+          "atf": "ἐκ πλήρους, ἔτι δὲ καὶ την τὰς ε…"
+        },
+        {
+          "id": "l0009",
+          "translit": "παλαιᾶς ὀλύρας καὶ κριθῆς καὶ τἆλλα τε.",
+          "atf": "παλαιᾶς ὀλύρας καὶ κριθῆς καὶ τἆλλα τε."
+        },
+        {
+          "id": "l0010",
+          "translit": "καὶ παρεξόμεθά σοι τὰ ὑπὸ τῆς προιεμένης",
+          "atf": "καὶ παρεξόμεθά σοι τὰ ὑπὸ τῆς προιεμένης"
+        },
+        {
+          "id": "l0011",
+          "translit": "περὶ τῶν αὐτῶν καὶ περὶ τοῦ μηδένα λόγον",
+          "atf": "περὶ τῶν αὐτῶν καὶ περὶ τοῦ μηδένα λόγον"
+        },
+        {
+          "id": "l0012",
+          "translit": "λείπεσθαι πρὸς σὲ … πρὸς ὑμᾶς ἅμα δὲ πρὸς Ἡλιόδωρον διὰ τὸ ἀπεσχηκέναι ἡμᾶς,",
+          "atf": "λείπεσθαι πρὸς σὲ … πρὸς ὑμᾶς ἅμα δὲ πρὸς Ἡλιόδωρον διὰ τὸ ἀπεσχηκέναι ἡμᾶς,"
+        },
+        {
+          "id": "l0013",
+          "translit": "περὶ ὧν σοι καὶ ἑτέραν ἀποχὴν προείμην.",
+          "atf": "περὶ ὧν σοι καὶ ἑτέραν ἀποχὴν προείμην."
+        },
+        {
+          "id": "l0014",
+          "translit": "καὶ μηδὲν ημ αὐτὴν ἐγκαλεῖν περὶ",
+          "atf": "καὶ μηδὲν ημ αὐτὴν ἐγκαλεῖν περὶ"
+        },
+        {
+          "id": "l0015",
+          "translit": "μηδενὸς …… ἁπλῶς ἐνγράπτου ἢ ἀγράφου.",
+          "atf": "μηδενὸς …… ἁπλῶς ἐνγράπτου ἢ ἀγράφου."
+        },
+        {
+          "id": "l0016",
+          "translit": "ἡ ἀποχὴ ἥδε κυρία",
+          "atf": "ἡ ἀποχὴ ἥδε κυρία"
+        },
+        {
+          "id": "l0017",
+          "translit": "ὑπογρ",
+          "atf": "ὑπογρ"
+        },
+        {
+          "id": "l0018",
+          "translit": "Νικηφορ …",
+          "atf": "Νικηφορ …"
+        },
+        {
+          "id": "l0019",
+          "translit": "καὶ ποιῆσαι καθὼς πρόκειται",
+          "atf": "καὶ ποιῆσαι καθὼς πρόκειται"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1782. TM 4863: https://papyri.info/hgv/4863",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1782. TM 4863: https://papyri.info/hgv/4863",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002"
+              ],
+              "text": "Leonides son of Leonides to his kinsmen Heliodorus, strategus, and to the revenue officers of Herakleopolis, greeting."
+            },
+            {
+              "refs": [
+                "l0003",
+                "l0004"
+              ],
+              "text": "I, Leonides, and Nikephorus and Zosimos, son of Numenius, kinsman and dioiketes, have sent you a private letter in my own hand, to the effect that we have received from you ..."
+            },
+            {
+              "refs": [
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008"
+              ],
+              "text": "I acknowledge that I have received with full payment the donkeys and horses and cattle, and also the old baskets and barley and the other things."
+            },
+            {
+              "refs": [
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017",
+                "l0018"
+              ],
+              "text": "We shall also present to you the letter which I have already sent about the same subject, and that no account shall be left with you ... and to Heliodorus, because we have received from him, about which I have already sent you another receipt. And I shall not bring any charge against him about anything ... in short, either written or unwritten."
+            },
+            {
+              "refs": [
+                "l0019"
+              ],
+              "text": "This receipt is valid."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "7ae895192f8e0429baca0a7ec45bc56f057ac60d8f33f223c2ccb7aed7347027",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "c3112c4602eb0a554c258d022736a1cf8d1970243757f21dd1e753d999e7a3f0",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4863",
+      "url": "https://papyri.info/hgv/4863"
+    }
+  ]
+}

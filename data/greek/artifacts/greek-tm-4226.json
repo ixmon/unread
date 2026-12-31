@@ -1,0 +1,180 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4226",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4226",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "sb;14;11324",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "sb.14.11324",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0239;14;11324",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4226",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "SB 14 11324",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11324. TM 4226: https://papyri.info/hgv/4226",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4226",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "Ἡρακλείδης Ἠπιοδώρου\n… Πρωτάρχῳ Ἡρακλείδου τραπεζίτῃ\nχαίρειν· χρημάτισον ……ι\nχαλκοῦ δραχμὰς τρισχιλίας ἑξακοσίας\nγίνονται δραχμαὶ Γχ. ἔτους … …",
+        "sha256": "c5354badccdaec1ca900bc782548e7829d5536798d7cb4e3ff2db1f1df2722ba",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11324. TM 4226: https://papyri.info/hgv/4226",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "Ἡρακλείδης Ἠπιοδώρου",
+          "atf": "Ἡρακλείδης Ἠπιοδώρου"
+        },
+        {
+          "id": "l0002",
+          "translit": "… Πρωτάρχῳ Ἡρακλείδου τραπεζίτῃ",
+          "atf": "… Πρωτάρχῳ Ἡρακλείδου τραπεζίτῃ"
+        },
+        {
+          "id": "l0003",
+          "translit": "χαίρειν· χρημάτισον ……ι",
+          "atf": "χαίρειν· χρημάτισον ……ι"
+        },
+        {
+          "id": "l0004",
+          "translit": "χαλκοῦ δραχμὰς τρισχιλίας ἑξακοσίας",
+          "atf": "χαλκοῦ δραχμὰς τρισχιλίας ἑξακοσίας"
+        },
+        {
+          "id": "l0005",
+          "translit": "γίνονται δραχμαὶ Γχ. ἔτους … …",
+          "atf": "γίνονται δραχμαὶ Γχ. ἔτους … …"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11324. TM 4226: https://papyri.info/hgv/4226",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/sb;14;11324. TM 4226: https://papyri.info/hgv/4226",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003"
+              ],
+              "text": "Herakleides, son of Epi[odoros] to Protarchos, son of Herakleides, banker, greetings."
+            },
+            {
+              "refs": [
+                "l0004",
+                "l0005"
+              ],
+              "text": "Charge [---] in bronze 3600 drachmas, that is, 3600 drachmas. Year [---]."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "c5354badccdaec1ca900bc782548e7829d5536798d7cb4e3ff2db1f1df2722ba",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "68b2070797022671f4aed5ff27ab9ed3b4469b642e0d859f275ea099ddf51a8c",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4226",
+      "url": "https://papyri.info/hgv/4226"
+    }
+  ]
+}

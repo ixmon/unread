@@ -1,0 +1,137 @@
+{
+  "id": "tm:4702",
+  "file": "tm-4702",
+  "designation": "BGU 6 1403",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4702",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4702",
+    "ddb-hybrid": "bgu;6;1403",
+    "ddb-filename": "bgu.6.1403",
+    "ddb-perseus": "0001;6;1403",
+    "hgv": "4702",
+    "publication": "BGU 6 1403",
+    "idp_file": "DDbDP/4/4702.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1403. TM 4702: https://papyri.info/hgv/4702",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1403. TM 4702: https://papyri.info/hgv/4702",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1403. TM 4702: https://papyri.info/hgv/4702",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1403",
+  "tm_url": "https://papyri.info/hgv/4702",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1403",
+    "tm": "https://papyri.info/hgv/4702",
+    "trismegistos": "https://www.trismegistos.org/text/4702"
+  },
+  "greek": "τέτακται εἰς τὰ πορθμικὰ\nτοῦ η ἔτους Πατοῦς Ἁρεμσύνιος\nχαλκοῦ υ γίνονται υ. ἔτους η Τῦβι ιε.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "τέτακται εἰς τὰ πορθμικὰ",
+      "translit": "τέτακται εἰς τὰ πορθμικὰ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "τοῦ η ἔτους Πατοῦς Ἁρεμσύνιος",
+      "translit": "τοῦ η ἔτους Πατοῦς Ἁρεμσύνιος",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "χαλκοῦ υ γίνονται υ. ἔτους η Τῦβι ιε.",
+      "translit": "χαλκοῦ υ γίνονται υ. ἔτους η Τῦβι ιε.",
+      "align": 2
+    }
+  ],
+  "content_lines": 3,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "(m. 2) For the dues on passage of the 8th year, Patous, son of Harem[synis], 1/2 bronze, that is, 1/2. Year 8, Tybi 15.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "(m.",
+      "lines": [
+        1
+      ],
+      "cue": 0
+    },
+    {
+      "align": 1,
+      "text": "2) For the dues on passage of the 8th year, Patous, son of Harem[synis], 1/2 bronze, that is, 1/2.",
+      "lines": [
+        2
+      ],
+      "cue": 0
+    },
+    {
+      "align": 2,
+      "text": "Year 8, Tybi 15.",
+      "lines": [
+        3
+      ],
+      "cue": 3
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 1,
+    "mean_greek_lines_per_group": 1.0,
+    "lines_aligned": 3,
+    "line_count": 3
+  },
+  "english": "(m. 2) For the dues on passage of the 8th year, Patous, son of Harem[synis], 1/2 bronze, that is, 1/2. Year 8, Tybi 15.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

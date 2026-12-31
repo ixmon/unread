@@ -1,0 +1,154 @@
+{
+  "id": "tm:4664",
+  "file": "tm-4664",
+  "designation": "BGU 6 1364",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4664",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4664",
+    "ddb-hybrid": "bgu;6;1364",
+    "ddb-filename": "bgu.6.1364",
+    "ddb-perseus": "0001;6;1364",
+    "hgv": "4664",
+    "publication": "BGU 6 1364",
+    "idp_file": "DDbDP/4/4664.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1364. TM 4664: https://papyri.info/hgv/4664",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1364. TM 4664: https://papyri.info/hgv/4664",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1364. TM 4664: https://papyri.info/hgv/4664",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;6;1364",
+  "tm_url": "https://papyri.info/hgv/4664",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;6;1364",
+    "tm": "https://papyri.info/hgv/4664",
+    "trismegistos": "https://www.trismegistos.org/text/4664"
+  },
+  "greek": "ἔτους … ιε τέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῆι\nμεγάλῃ τράπεζαν νιτρικῆς πλύνου με ἔτους\nἩρακλείδης τάλαντα δέκα πέντε\nγίνεται τάλαντα ιε.\nἈπολλώνιος τραπεζίτης\nτάλαντα ιη Γυ.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους … ιε τέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῆι",
+      "translit": "ἔτους … ιε τέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῆι",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "μεγάλῃ τράπεζαν νιτρικῆς πλύνου με ἔτους",
+      "translit": "μεγάλῃ τράπεζαν νιτρικῆς πλύνου με ἔτους",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "Ἡρακλείδης τάλαντα δέκα πέντε",
+      "translit": "Ἡρακλείδης τάλαντα δέκα πέντε",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "γίνεται τάλαντα ιε.",
+      "translit": "γίνεται τάλαντα ιε.",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "Ἀπολλώνιος τραπεζίτης",
+      "translit": "Ἀπολλώνιος τραπεζίτης",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "τάλαντα ιη Γυ.",
+      "translit": "τάλαντα ιη Γυ.",
+      "align": 1
+    }
+  ],
+  "content_lines": 6,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year [x] 15, has paid for the bank in the great city of Apollonopolis for the 45th year, Herakleides, fifteen talents, that is, 15 talents. Apollo[nios], banker, 18 talents, 4500 dr.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year [x] 15, has paid for the bank in the great city of Apollonopolis for the 45th year, Herakleides, fifteen talents, that is, 15 talents.",
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Apollo[nios], banker, 18 talents, 4500 dr.",
+      "lines": [
+        5,
+        6
+      ],
+      "cue": 5
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 2,
+    "cue_groups": 2,
+    "mean_greek_lines_per_group": 3.0,
+    "lines_aligned": 6,
+    "line_count": 6
+  },
+  "english": "Year [x] 15, has paid for the bank in the great city of Apollonopolis for the 45th year, Herakleides, fifteen talents, that is, 15 talents. Apollo[nios], banker, 18 talents, 4500 dr.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

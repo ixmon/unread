@@ -1,0 +1,281 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3280",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3280",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;2",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.2",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;2",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3280",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 2",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;2. TM 3280: https://papyri.info/hgv/3280",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3280",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι χαίρειν Ἁρμεῦσις ἐριέμπορος, τῶν κατοικούντων ἐν Κροκοδείλων πόλει.\nἀδικοῦμαι ὑπὸ Σεῶτος Ἰουδαίου, τῶν κατοικούντων ἐν Ἀλαβανθίδι. ἀποδόμενος γάρ μοι ἐρίων\nνόθων πόκους ριη ἀνὰ δραχμὰς δ πεντώβολον χαλκοῦς 2, οὓς συνηγόρακα Ἀμύνται ὥστε ………ειαν ἀπὸ τῆς βασι\nλικῆς παραβολῆς, καὶ λαβὼν παρʼ ἐμοῦ ἀρραβῶνα δραχμὰς οϛ, ἐφʼ ὧι τὸ λοιπὸν … ἀποδώσω αὐτῶι\nὅτανοσταν κείρω τὰ ἔρια, Σεῶς ἐπελθὼν ἐπὶ τὴν π……μναν πεπ…υκε καὶ ἐ…… καὶ κέκαρκε\nκαὶ ἀπενήνεκται πρὸς αὑτόν, ἀπαιτούμενός τε ὑπʼ ἐμοῦ τὰ ἔρια οὐκ ἀποδίδωσι. δέομαι οὖν\nσου, βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι ὅπως γράφηι … τῶι ἐπισ\nτάτῃ ἀποστεῖλαι τὸν Σεῶν ἐπὶ Διοφάνην τὸν στρατηγὸν ὅπως, ἐὰν φαίνηται …\nτὰ ἔρια καὶ εἰληφὼς ἀρραβῶνα, ἐπαναγκάσηι αὐτὸν ἀποδοῦναί μοι τὰ ἔρια. τούτου γὰρ γενομένου,\nἐγώ τε οὐκ ἀδικηθήσομαι, τά τε τέλη τὰ ὀφειλόμενα κατʼ Ἀλεξάνδρειαν … Ἀμύν\nτας ὧι συνηγόρακα καὶ πλείω φόρτον, ἀλλὰ ἐπὶ σέ, βασιλεῦ, καταφυγόντες, τὸν πάντων\nκοινὸν σωτῆρα, τευξόμεθα τοῦ δικαίου.\n…\nἔτους δ, Δίου γ, Φαμενὼθ κζ.\nἉρμιῦσις ἐριέμπορος πρὸς\nΣεῶν περὶ ἐρίων.",
+        "sha256": "c736301904168537390eeab2626ab4270c2b6b37590b0e8a0a8d401ad607d2ae",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;2. TM 3280: https://papyri.info/hgv/3280",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Ἁρμεῦσις ἐριέμπορος, τῶν κατοικούντων ἐν Κροκοδείλων πόλει.",
+          "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Ἁρμεῦσις ἐριέμπορος, τῶν κατοικούντων ἐν Κροκοδείλων πόλει."
+        },
+        {
+          "id": "l0002",
+          "translit": "ἀδικοῦμαι ὑπὸ Σεῶτος Ἰουδαίου, τῶν κατοικούντων ἐν Ἀλαβανθίδι. ἀποδόμενος γάρ μοι ἐρίων",
+          "atf": "ἀδικοῦμαι ὑπὸ Σεῶτος Ἰουδαίου, τῶν κατοικούντων ἐν Ἀλαβανθίδι. ἀποδόμενος γάρ μοι ἐρίων"
+        },
+        {
+          "id": "l0003",
+          "translit": "νόθων πόκους ριη ἀνὰ δραχμὰς δ πεντώβολον χαλκοῦς 2, οὓς συνηγόρακα Ἀμύνται ὥστε ………ειαν ἀπὸ τῆς βασι",
+          "atf": "νόθων πόκους ριη ἀνὰ δραχμὰς δ πεντώβολον χαλκοῦς 2, οὓς συνηγόρακα Ἀμύνται ὥστε ………ειαν ἀπὸ τῆς βασι"
+        },
+        {
+          "id": "l0004",
+          "translit": "λικῆς παραβολῆς, καὶ λαβὼν παρʼ ἐμοῦ ἀρραβῶνα δραχμὰς οϛ, ἐφʼ ὧι τὸ λοιπὸν … ἀποδώσω αὐτῶι",
+          "atf": "λικῆς παραβολῆς, καὶ λαβὼν παρʼ ἐμοῦ ἀρραβῶνα δραχμὰς οϛ, ἐφʼ ὧι τὸ λοιπὸν … ἀποδώσω αὐτῶι"
+        },
+        {
+          "id": "l0005",
+          "translit": "ὅτανοσταν κείρω τὰ ἔρια, Σεῶς ἐπελθὼν ἐπὶ τὴν π……μναν πεπ…υκε καὶ ἐ…… καὶ κέκαρκε",
+          "atf": "ὅτανοσταν κείρω τὰ ἔρια, Σεῶς ἐπελθὼν ἐπὶ τὴν π……μναν πεπ…υκε καὶ ἐ…… καὶ κέκαρκε"
+        },
+        {
+          "id": "l0006",
+          "translit": "καὶ ἀπενήνεκται πρὸς αὑτόν, ἀπαιτούμενός τε ὑπʼ ἐμοῦ τὰ ἔρια οὐκ ἀποδίδωσι. δέομαι οὖν",
+          "atf": "καὶ ἀπενήνεκται πρὸς αὑτόν, ἀπαιτούμενός τε ὑπʼ ἐμοῦ τὰ ἔρια οὐκ ἀποδίδωσι. δέομαι οὖν"
+        },
+        {
+          "id": "l0007",
+          "translit": "σου, βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι ὅπως γράφηι … τῶι ἐπισ",
+          "atf": "σου, βασιλεῦ, εἴ σοι δοκεῖ, προστάξαι Διοφάνηι τῶι στρατηγῶι ὅπως γράφηι … τῶι ἐπισ"
+        },
+        {
+          "id": "l0008",
+          "translit": "τάτῃ ἀποστεῖλαι τὸν Σεῶν ἐπὶ Διοφάνην τὸν στρατηγὸν ὅπως, ἐὰν φαίνηται …",
+          "atf": "τάτῃ ἀποστεῖλαι τὸν Σεῶν ἐπὶ Διοφάνην τὸν στρατηγὸν ὅπως, ἐὰν φαίνηται …"
+        },
+        {
+          "id": "l0009",
+          "translit": "τὰ ἔρια καὶ εἰληφὼς ἀρραβῶνα, ἐπαναγκάσηι αὐτὸν ἀποδοῦναί μοι τὰ ἔρια. τούτου γὰρ γενομένου,",
+          "atf": "τὰ ἔρια καὶ εἰληφὼς ἀρραβῶνα, ἐπαναγκάσηι αὐτὸν ἀποδοῦναί μοι τὰ ἔρια. τούτου γὰρ γενομένου,"
+        },
+        {
+          "id": "l0010",
+          "translit": "ἐγώ τε οὐκ ἀδικηθήσομαι, τά τε τέλη τὰ ὀφειλόμενα κατʼ Ἀλεξάνδρειαν … Ἀμύν",
+          "atf": "ἐγώ τε οὐκ ἀδικηθήσομαι, τά τε τέλη τὰ ὀφειλόμενα κατʼ Ἀλεξάνδρειαν … Ἀμύν"
+        },
+        {
+          "id": "l0011",
+          "translit": "τας ὧι συνηγόρακα καὶ πλείω φόρτον, ἀλλὰ ἐπὶ σέ, βασιλεῦ, καταφυγόντες, τὸν πάντων",
+          "atf": "τας ὧι συνηγόρακα καὶ πλείω φόρτον, ἀλλὰ ἐπὶ σέ, βασιλεῦ, καταφυγόντες, τὸν πάντων"
+        },
+        {
+          "id": "l0012",
+          "translit": "κοινὸν σωτῆρα, τευξόμεθα τοῦ δικαίου.",
+          "atf": "κοινὸν σωτῆρα, τευξόμεθα τοῦ δικαίου."
+        },
+        {
+          "id": "l0013",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0014",
+          "translit": "ἔτους δ, Δίου γ, Φαμενὼθ κζ.",
+          "atf": "ἔτους δ, Δίου γ, Φαμενὼθ κζ."
+        },
+        {
+          "id": "l0015",
+          "translit": "Ἁρμιῦσις ἐριέμπορος πρὸς",
+          "atf": "Ἁρμιῦσις ἐριέμπορος πρὸς"
+        },
+        {
+          "id": "l0016",
+          "translit": "Σεῶν περὶ ἐρίων.",
+          "atf": "Σεῶν περὶ ἐρίων."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;2. TM 3280: https://papyri.info/hgv/3280",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;2. TM 3280: https://papyri.info/hgv/3280",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "To Ptolemy, king, greeting. I am Harmesis, weaver, of those who live in the city of the Crocodiles."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "I am being wronged by Seos, a Jew, of those who live in Alabanthis."
+            },
+            {
+              "refs": [
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "For when he was selling me the wool of the she-goats at 18 drachmae 4 obols 2 carats, which I bought from Amyntas, he took from me as a deposit 6 drachmae, on condition that I should pay him the balance when I cut the wool, but Seos came to the place where I was cutting the wool and cut it up and carried it off to himself, and when I demanded the wool from him he refused to give it to me."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "I therefore pray you, king, if you think fit, to order Diophanes the strategus to write to ..."
+            },
+            {
+              "refs": [
+                "l0008",
+                "l0009"
+              ],
+              "text": "To Seon, to Diophanes the strategus, that if it appears... that the wool has been taken and a deposit received, he may compel him to restore the wool to me."
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "For if this is done, I shall not be wronged, and the taxes which I owe at Alexandria..."
+            },
+            {
+              "refs": [
+                "l0011",
+                "l0012"
+              ],
+              "text": "Amyntas, whom I represented, and a greater burden, but, having taken refuge with you, O king, we shall obtain the right, the common saviour of all."
+            },
+            {
+              "refs": [
+                "l0013",
+                "l0014"
+              ],
+              "text": "The 4th year, Diou 3, Phamenoth 27."
+            },
+            {
+              "refs": [
+                "l0015",
+                "l0016"
+              ],
+              "text": "Harmiysis, wool merchant, to Seon about wool."
+            }
+          ],
+          "coverage": {
+            "translated": 2,
+            "total": 2
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "c736301904168537390eeab2626ab4270c2b6b37590b0e8a0a8d401ad607d2ae",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "60b005172e421d6552600dcd49402b4e33dba71f4df86850a939249f8bb84b53",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3280",
+      "url": "https://papyri.info/hgv/3280"
+    }
+  ]
+}

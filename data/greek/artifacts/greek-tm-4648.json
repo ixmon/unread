@@ -1,0 +1,187 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4648",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4648",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1341",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1341",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1341",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4648",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1341",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1341. TM 4648: https://papyri.info/hgv/4648",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4648",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους ιγ τοῦ καὶ ι Μεσορὴ κγκθ\nτέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῇ μεγάλῃ τράπεζαν ἀπομοίρας\nτοῦ αὐτοῦ ἔτους Ἀπολλώνιος\nΔωσιθείου τετρακισχιλίας\nπεντακοσίας\nγίνονται Δφ.\n…",
+        "sha256": "995c2706a007b96c71423feb9be006c7e3dd9afaec1204d9dcf6efaa5343eadd",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1341. TM 4648: https://papyri.info/hgv/4648",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους ιγ τοῦ καὶ ι Μεσορὴ κγκθ",
+          "atf": "ἔτους ιγ τοῦ καὶ ι Μεσορὴ κγκθ"
+        },
+        {
+          "id": "l0002",
+          "translit": "τέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῇ μεγάλῃ τράπεζαν ἀπομοίρας",
+          "atf": "τέτακται ἐπὶ τὴν ἐν Ἀπόλλωνος πόλει τῇ μεγάλῃ τράπεζαν ἀπομοίρας"
+        },
+        {
+          "id": "l0003",
+          "translit": "τοῦ αὐτοῦ ἔτους Ἀπολλώνιος",
+          "atf": "τοῦ αὐτοῦ ἔτους Ἀπολλώνιος"
+        },
+        {
+          "id": "l0004",
+          "translit": "Δωσιθείου τετρακισχιλίας",
+          "atf": "Δωσιθείου τετρακισχιλίας"
+        },
+        {
+          "id": "l0005",
+          "translit": "πεντακοσίας",
+          "atf": "πεντακοσίας"
+        },
+        {
+          "id": "l0006",
+          "translit": "γίνονται Δφ.",
+          "atf": "γίνονται Δφ."
+        },
+        {
+          "id": "l0007",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1341. TM 4648: https://papyri.info/hgv/4648",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1341. TM 4648: https://papyri.info/hgv/4648",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007"
+              ],
+              "text": "Year 13 also called 11, Mesore 23, has paid to the bank in the great city of Apollonopolis for the same year Apollonius, son of Dositheus, four thousand five hundred drachmas, that is, 4500 drachmas."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "995c2706a007b96c71423feb9be006c7e3dd9afaec1204d9dcf6efaa5343eadd",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "b1c95a2a2e9bd748ba10d766e50d146ebac241c9de1d5cc552d98cfe1aec2b00",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4648",
+      "url": "https://papyri.info/hgv/4648"
+    }
+  ]
+}

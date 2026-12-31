@@ -1,0 +1,234 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4917",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4917",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;8;1838",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.8.1838",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;8;1838",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4917",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 8 1838",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1838. TM 4917: https://papyri.info/hgv/4917",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4917",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "τῶι θεοτάτωι καὶ κυρίωι\nστρατηγῶι\nπαρὰ Σεμθέως τοῦ Πετοσίριος\nτῶν ἐκ κώμης Τέκμι.\nτυγχάνωι ἐκπεπληρωκὼς\nἩρακλείδην Ἀριστίππου\nτῶν ἐκ τῆς αὐτῆς …\nπάντα τὰ ἐκφόρια τοῦ ἐνεσ\nτῶτος β ἔτους, ὑπὲρ ὧν\nγεωργῶι περὶ τὴν αὐτὴν\nἀρουρῶν ιθ, καὶ ὑπερδεδα\nπανηκότος πλήωι τῶν\nἐκφορίων μου ……\n…",
+        "sha256": "b8126d327a4daa9766de7f340265170165a53060b0e1c55b47817d85507d2cb5",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1838. TM 4917: https://papyri.info/hgv/4917",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "τῶι θεοτάτωι καὶ κυρίωι",
+          "atf": "τῶι θεοτάτωι καὶ κυρίωι"
+        },
+        {
+          "id": "l0002",
+          "translit": "στρατηγῶι",
+          "atf": "στρατηγῶι"
+        },
+        {
+          "id": "l0003",
+          "translit": "παρὰ Σεμθέως τοῦ Πετοσίριος",
+          "atf": "παρὰ Σεμθέως τοῦ Πετοσίριος"
+        },
+        {
+          "id": "l0004",
+          "translit": "τῶν ἐκ κώμης Τέκμι.",
+          "atf": "τῶν ἐκ κώμης Τέκμι."
+        },
+        {
+          "id": "l0005",
+          "translit": "τυγχάνωι ἐκπεπληρωκὼς",
+          "atf": "τυγχάνωι ἐκπεπληρωκὼς"
+        },
+        {
+          "id": "l0006",
+          "translit": "Ἡρακλείδην Ἀριστίππου",
+          "atf": "Ἡρακλείδην Ἀριστίππου"
+        },
+        {
+          "id": "l0007",
+          "translit": "τῶν ἐκ τῆς αὐτῆς …",
+          "atf": "τῶν ἐκ τῆς αὐτῆς …"
+        },
+        {
+          "id": "l0008",
+          "translit": "πάντα τὰ ἐκφόρια τοῦ ἐνεσ",
+          "atf": "πάντα τὰ ἐκφόρια τοῦ ἐνεσ"
+        },
+        {
+          "id": "l0009",
+          "translit": "τῶτος β ἔτους, ὑπὲρ ὧν",
+          "atf": "τῶτος β ἔτους, ὑπὲρ ὧν"
+        },
+        {
+          "id": "l0010",
+          "translit": "γεωργῶι περὶ τὴν αὐτὴν",
+          "atf": "γεωργῶι περὶ τὴν αὐτὴν"
+        },
+        {
+          "id": "l0011",
+          "translit": "ἀρουρῶν ιθ, καὶ ὑπερδεδα",
+          "atf": "ἀρουρῶν ιθ, καὶ ὑπερδεδα"
+        },
+        {
+          "id": "l0012",
+          "translit": "πανηκότος πλήωι τῶν",
+          "atf": "πανηκότος πλήωι τῶν"
+        },
+        {
+          "id": "l0013",
+          "translit": "ἐκφορίων μου ……",
+          "atf": "ἐκφορίων μου ……"
+        },
+        {
+          "id": "l0014",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1838. TM 4917: https://papyri.info/hgv/4917",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1838. TM 4917: https://papyri.info/hgv/4917",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004"
+              ],
+              "text": "To the most godly and lordly strategos from Semtheus, son of Petosiris, of the village of Tekmou."
+            },
+            {
+              "refs": [
+                "l0005",
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012",
+                "l0013",
+                "l0014"
+              ],
+              "text": "I, Herakleides, son of Aristippus, of the same village, have paid in full the rent of the present 2nd year, for which I am cultivating about 19 arouras, and for which I have paid in full the rent of my land."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "b8126d327a4daa9766de7f340265170165a53060b0e1c55b47817d85507d2cb5",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "b6e2064b04ca01822b86a347c9b406edcaf6618c95b941e578371b63ba8897bb",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4917",
+      "url": "https://papyri.info/hgv/4917"
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "id": "tm:3297",
+  "file": "tm-3297",
+  "designation": "P.Enteux. 22",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3297",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3297",
+    "ddb-hybrid": "p.enteux;;22",
+    "ddb-filename": "p.enteux.22",
+    "ddb-perseus": "0106;;22",
+    "hgv": "3297",
+    "publication": "P.Enteux. 22",
+    "idp_file": "DDbDP/3/3297.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;22. TM 3297: https://papyri.info/hgv/3297",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;22. TM 3297: https://papyri.info/hgv/3297",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;22. TM 3297: https://papyri.info/hgv/3297",
+  "papyri_url": "https://papyri.info/ddbdp/p.enteux;;22",
+  "tm_url": "https://papyri.info/hgv/3297",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.enteux;;22",
+    "tm": "https://papyri.info/hgv/3297",
+    "trismegistos": "https://www.trismegistos.org/text/3297"
+  },
+  "greek": "βασιλεῖ Πτολεμαίωι χαίρειν Νίκαια Νικίου, Περσίνη. ὁ ἀνήρ μου Παυσανίας ἐτελεύτησεν ἐν\nτῶι κγ ἔτει, καταλιπὼν διαθήκην τοῦ αὐτοῦ ἔτους, μηνὸς Πανήμου …, διʼ ἧς …ναιον τὸν\nἑαυτοῦ υἱὸν ἐπίτροπόμ μου καταλείπει. συμβέβηκεν οὖν καὶ τούτον τελευτῆσαι, ἔτους δ, μηνὸς\nΔαισίου Αἰγυπτίων δὲ Ἁθὺρ, συγγενῆ δέ με μηθένα ἔχειν ὃς ἐπιγραφήσεταί μου κύριος. ἵνα οὖμ μὴ παρὰ\nταύτην τὴν αἰτίαν τὰ καταλελειμμένα μοι ὑπὸ τοῦ τανδρὸς καταφθαρῆι, μὴ ἐχούσης μου κύριον\nμεθʼ οὗ τὰς περὶ τούτων οἰκονομίας θήσομαι, δέομαί σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατη\nγῶι δοθῆναί μοι κύριον Δημήτριον Θρᾶικα, τῶν Πτολεμαίου τοῦ Ἐτεωνέως τῆς … ἱππαρχίας ἑκατοντάρουρον, ὧι καὶ τὴν\nἀδελφὴν συνώικισεν ὁ Παυσανίας, καὶ περὶ τούτων ἔγγραπτα ποιήσασθαι τὸν στρατηγόν, ἵνα μοι\nὑπάρχηι ἐν χρηματισμῶι· καὶ ἐπειδή, πρεσβυτέρα τε οὖσα καὶ ἀσθενὴς γενομένη, οὐ δύναμαι\nπαραγενέσθαι εἰς Κροκοδίλων πόλιν, ἀπέσταλκα δὲ ἐπιδώσοντα τὴν ἔντευξιν Δημήτριον τὸν\nπρογεγραμμένον, γράψαι Διοφάνην Διοσκουρίδει τῶι ἐπιστάτει εἰκονογραφήσαντά με καὶ τὸν\nκύριον ὃν αἰτοῦμαι, ἀναγράψαι Διοφάνει. τούτων γὰρ γενομένων, ἔσομαι τετευχυῖα, βασιλεῦ,\nτῆς παρὰ σοῦ φιλανθρωπίας. εὐτύχει.\nΔιοσκουρίδει. παραλαβών τινας τῶν ἐκ τῆς κώμης πρεσβυτέρων εἴσελθε πρὸς τὴν Νίκαιαν ἄνθρωπον καὶ ἐὰν\n……ειων τὰς εἰκόνας διασάφησον ἡμῖν.\nἔτους δ, Δαισίου κζ, Ἁθὺρ κθ.\nἔτους δ, Δαισίου κζ,Ἁθὺρ κθ\nΝίκαια Νικίου Περσίνη\nπερὶ ὧν ἀξιοῖ",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Νίκαια Νικίου, Περσίνη. ὁ ἀνήρ μου Παυσανίας ἐτελεύτησεν ἐν",
+      "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Νίκαια Νικίου, Περσίνη. ὁ ἀνήρ μου Παυσανίας ἐτελεύτησεν ἐν",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "τῶι κγ ἔτει, καταλιπὼν διαθήκην τοῦ αὐτοῦ ἔτους, μηνὸς Πανήμου …, διʼ ἧς …ναιον τὸν",
+      "translit": "τῶι κγ ἔτει, καταλιπὼν διαθήκην τοῦ αὐτοῦ ἔτους, μηνὸς Πανήμου …, διʼ ἧς …ναιον τὸν",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ἑαυτοῦ υἱὸν ἐπίτροπόμ μου καταλείπει. συμβέβηκεν οὖν καὶ τούτον τελευτῆσαι, ἔτους δ, μηνὸς",
+      "translit": "ἑαυτοῦ υἱὸν ἐπίτροπόμ μου καταλείπει. συμβέβηκεν οὖν καὶ τούτον τελευτῆσαι, ἔτους δ, μηνὸς",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "Δαισίου Αἰγυπτίων δὲ Ἁθὺρ, συγγενῆ δέ με μηθένα ἔχειν ὃς ἐπιγραφήσεταί μου κύριος. ἵνα οὖμ μὴ παρὰ",
+      "translit": "Δαισίου Αἰγυπτίων δὲ Ἁθὺρ, συγγενῆ δέ με μηθένα ἔχειν ὃς ἐπιγραφήσεταί μου κύριος. ἵνα οὖμ μὴ παρὰ",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ταύτην τὴν αἰτίαν τὰ καταλελειμμένα μοι ὑπὸ τοῦ τανδρὸς καταφθαρῆι, μὴ ἐχούσης μου κύριον",
+      "translit": "ταύτην τὴν αἰτίαν τὰ καταλελειμμένα μοι ὑπὸ τοῦ τανδρὸς καταφθαρῆι, μὴ ἐχούσης μου κύριον",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "μεθʼ οὗ τὰς περὶ τούτων οἰκονομίας θήσομαι, δέομαί σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατη",
+      "translit": "μεθʼ οὗ τὰς περὶ τούτων οἰκονομίας θήσομαι, δέομαί σου, βασιλεῦ, προστάξαι Διοφάνει τῶι στρατη",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "γῶι δοθῆναί μοι κύριον Δημήτριον Θρᾶικα, τῶν Πτολεμαίου τοῦ Ἐτεωνέως τῆς … ἱππαρχίας ἑκατοντάρουρον, ὧι καὶ τὴν",
+      "translit": "γῶι δοθῆναί μοι κύριον Δημήτριον Θρᾶικα, τῶν Πτολεμαίου τοῦ Ἐτεωνέως τῆς … ἱππαρχίας ἑκατοντάρουρον, ὧι καὶ τὴν",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "ἀδελφὴν συνώικισεν ὁ Παυσανίας, καὶ περὶ τούτων ἔγγραπτα ποιήσασθαι τὸν στρατηγόν, ἵνα μοι",
+      "translit": "ἀδελφὴν συνώικισεν ὁ Παυσανίας, καὶ περὶ τούτων ἔγγραπτα ποιήσασθαι τὸν στρατηγόν, ἵνα μοι",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "ὑπάρχηι ἐν χρηματισμῶι· καὶ ἐπειδή, πρεσβυτέρα τε οὖσα καὶ ἀσθενὴς γενομένη, οὐ δύναμαι",
+      "translit": "ὑπάρχηι ἐν χρηματισμῶι· καὶ ἐπειδή, πρεσβυτέρα τε οὖσα καὶ ἀσθενὴς γενομένη, οὐ δύναμαι",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "παραγενέσθαι εἰς Κροκοδίλων πόλιν, ἀπέσταλκα δὲ ἐπιδώσοντα τὴν ἔντευξιν Δημήτριον τὸν",
+      "translit": "παραγενέσθαι εἰς Κροκοδίλων πόλιν, ἀπέσταλκα δὲ ἐπιδώσοντα τὴν ἔντευξιν Δημήτριον τὸν",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "προγεγραμμένον, γράψαι Διοφάνην Διοσκουρίδει τῶι ἐπιστάτει εἰκονογραφήσαντά με καὶ τὸν",
+      "translit": "προγεγραμμένον, γράψαι Διοφάνην Διοσκουρίδει τῶι ἐπιστάτει εἰκονογραφήσαντά με καὶ τὸν",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "κύριον ὃν αἰτοῦμαι, ἀναγράψαι Διοφάνει. τούτων γὰρ γενομένων, ἔσομαι τετευχυῖα, βασιλεῦ,",
+      "translit": "κύριον ὃν αἰτοῦμαι, ἀναγράψαι Διοφάνει. τούτων γὰρ γενομένων, ἔσομαι τετευχυῖα, βασιλεῦ,",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "τῆς παρὰ σοῦ φιλανθρωπίας. εὐτύχει.",
+      "translit": "τῆς παρὰ σοῦ φιλανθρωπίας. εὐτύχει.",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "Διοσκουρίδει. παραλαβών τινας τῶν ἐκ τῆς κώμης πρεσβυτέρων εἴσελθε πρὸς τὴν Νίκαιαν ἄνθρωπον καὶ ἐὰν",
+      "translit": "Διοσκουρίδει. παραλαβών τινας τῶν ἐκ τῆς κώμης πρεσβυτέρων εἴσελθε πρὸς τὴν Νίκαιαν ἄνθρωπον καὶ ἐὰν",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "……ειων τὰς εἰκόνας διασάφησον ἡμῖν.",
+      "translit": "……ειων τὰς εἰκόνας διασάφησον ἡμῖν.",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "ἔτους δ, Δαισίου κζ, Ἁθὺρ κθ.",
+      "translit": "ἔτους δ, Δαισίου κζ, Ἁθὺρ κθ.",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "ἔτους δ, Δαισίου κζ,Ἁθὺρ κθ",
+      "translit": "ἔτους δ, Δαισίου κζ,Ἁθὺρ κθ",
+      "align": 10
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "Νίκαια Νικίου Περσίνη",
+      "translit": "Νίκαια Νικίου Περσίνη",
+      "align": 11
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "περὶ ὧν ἀξιοῖ",
+      "translit": "περὶ ὧν ἀξιοῖ",
+      "align": 11
+    }
+  ],
+  "content_lines": 19,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To King Ptolemy, greetings. My husband Pausanias died in the 23rd year, leaving a will of the same year, on the 20th of Panemos, by which he appointed his son as my guardian. It has happened that he too died in the 4th year, in the month of Daisios, on the Egyptian Hathyr. I have no relative who will be my guardian. In order that the property left by my husband may not be destroyed for this reason, since I have no guardian with whom I can manage these affairs, I ask you, King, to order Diophanes, the strategos, to appoint me a guardian.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "I request that my lord Demetrios, son of Thracias, of the cavalry of Ptolemaeus, son of Eteoneus, of the hundredth, to whom Pausanias has assigned his sister as his wife, may be allowed to make a written contract about these matters with the strategus, in order that I may have a right to the property; and since, being an old woman and having become weak, I am unable to go to the city of Crocodilopolis, and having sent Demetrios, the above-mentioned, to present the petition, I request that Diophane, daughter of Dioscuris, the superintendent, may paint me and register the person whom I request, Diophanes. For if this is done, I shall be well provided, O King, with the kindness which you have shown me. Farewell.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 2,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Dioscurides. Having received some elders from the village, he went to Nikia and if he has any news of the statues, let him inform us. The 4th year, Daisios 27, Hathyr 29. The 4th year, Daisios 27, Hathyr 29. Nikia, daughter of Nikias, son of Persine, about whom he wishes.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "To King Ptolemy, greetings.",
+      "lines": [
+        1
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "My husband Pausanias died in the 23rd year, leaving a will of the same year, on the 20th of Panemos, by which he appointed his son as my guardian.",
+      "lines": [
+        2
+      ],
+      "cue": 5
+    },
+    {
+      "align": 2,
+      "text": "It has happened that he too died in the 4th year, in the month of Daisios, on the Egyptian Hathyr. I have no relative who will be my guardian.",
+      "lines": [
+        3,
+        4
+      ],
+      "cue": 2
+    },
+    {
+      "align": 3,
+      "text": "In order that the property left by my husband may not be destroyed for this reason, since I have no guardian with whom I can manage these affairs, I ask you, King, to order Diophanes, the strategos, to appoint me a guardian.",
+      "lines": [
+        5,
+        6
+      ],
+      "cue": 2
+    },
+    {
+      "align": 4,
+      "text": "I request that my lord Demetrios, son of Thracias, of the cavalry of Ptolemaeus, son of Eteoneus, of the hundredth, to whom Pausanias has assigned his sister as his wife, may be allowed to make a written contract about these matters with the strategus, in order that I may have a right to the property;",
+      "lines": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "cue": 2
+    },
+    {
+      "align": 5,
+      "text": "and since, being an old woman and having become weak, I am unable to go to the city of Crocodilopolis, and having sent Demetrios, the above-mentioned, to present the petition, I request that Diophane, daughter of Dioscuris, the superintendent, may paint me and register the person whom I request, Diophanes.",
+      "lines": [
+        11
+      ],
+      "cue": 2
+    },
+    {
+      "align": 6,
+      "text": "For if this is done, I shall be well provided, O King, with the kindness which you have shown me.",
+      "lines": [
+        12
+      ],
+      "cue": 0
+    },
+    {
+      "align": 7,
+      "text": "Farewell.",
+      "lines": [
+        13
+      ],
+      "cue": 0
+    },
+    {
+      "align": 8,
+      "text": "To Dioscurides. Having received some elders from the village, he went to Nikia and if he has any news of the statues, let him inform us.",
+      "lines": [
+        14,
+        15
+      ],
+      "cue": 0
+    },
+    {
+      "align": 9,
+      "text": "The 4th year, Daisios 27, Hathyr 29.",
+      "lines": [
+        16
+      ],
+      "cue": 5
+    },
+    {
+      "align": 10,
+      "text": "The 4th year, Daisios 27, Hathyr 29.",
+      "lines": [
+        17
+      ],
+      "cue": 5
+    },
+    {
+      "align": 11,
+      "text": "Nikia, daughter of Nikias, son of Persine, about whom he wishes.",
+      "lines": [
+        18,
+        19
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 3,
+    "chunk_count": 3,
+    "groups": 12,
+    "cue_groups": 9,
+    "mean_greek_lines_per_group": 1.58,
+    "lines_aligned": 19,
+    "line_count": 19
+  },
+  "english": "To King Ptolemy, greetings. My husband Pausanias died in the 23rd year, leaving a will of the same year, on the 20th of Panemos, by which he appointed his son as my guardian. It has happened that he too died in the 4th year, in the month of Daisios, on the Egyptian Hathyr. I have no relative who will be my guardian. In order that the property left by my husband may not be destroyed for this reason, since I have no guardian with whom I can manage these affairs, I ask you, King, to order Diophanes, the strategos, to appoint me a guardian. I request that my lord Demetrios, son of Thracias, of the cavalry of Ptolemaeus, son of Eteoneus, of the hundredth, to whom Pausanias has assigned his sister as his wife, may be allowed to make a written contract about these matters with the strategus, in order that I may have a right to the property; and since, being an old woman and having become weak, I am unable to go to the city of Crocodilopolis, and having sent Demetrios, the above-mentioned, to present the petition, I request that Diophane, daughter of Dioscuris, the superintendent, may paint me and register the person whom I request, Diophanes. For if this is done, I shall be well provided, O King, with the kindness which you have shown me. Farewell. To Dioscurides. Having received some elders from the village, he went to Nikia and if he has any news of the statues, let him inform us. The 4th year, Daisios 27, Hathyr 29. The 4th year, Daisios 27, Hathyr 29. Nikia, daughter of Nikias, son of Persine, about whom he wishes.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 3,
+  "chunk_count": 3,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

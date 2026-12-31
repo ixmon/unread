@@ -1,0 +1,181 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4744",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4744",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1462",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1462",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1462",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4744",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1462",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1462. TM 4744: https://papyri.info/hgv/4744",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4744",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους κη Παχὼν ἀναφέρειν\nἐκ γεομετρίας τοῦ αὐτοῦ ἔτους\n…τις Σμήθιος\nἰδίας διʼ Ἀσκληπιάδου Ἀριστο\nπόλιος ἀρούρας δ η γίνεται δ η.\nΠολ.",
+        "sha256": "e6a0d9c3b4872dd26db4d8a497986a26646cc820e52c9779175fe6e4a71c8e97",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1462. TM 4744: https://papyri.info/hgv/4744",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους κη Παχὼν ἀναφέρειν",
+          "atf": "ἔτους κη Παχὼν ἀναφέρειν"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἐκ γεομετρίας τοῦ αὐτοῦ ἔτους",
+          "atf": "ἐκ γεομετρίας τοῦ αὐτοῦ ἔτους"
+        },
+        {
+          "id": "l0003",
+          "translit": "…τις Σμήθιος",
+          "atf": "…τις Σμήθιος"
+        },
+        {
+          "id": "l0004",
+          "translit": "ἰδίας διʼ Ἀσκληπιάδου Ἀριστο",
+          "atf": "ἰδίας διʼ Ἀσκληπιάδου Ἀριστο"
+        },
+        {
+          "id": "l0005",
+          "translit": "πόλιος ἀρούρας δ η γίνεται δ η.",
+          "atf": "πόλιος ἀρούρας δ η γίνεται δ η."
+        },
+        {
+          "id": "l0006",
+          "translit": "Πολ.",
+          "atf": "Πολ."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1462. TM 4744: https://papyri.info/hgv/4744",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1462. TM 4744: https://papyri.info/hgv/4744",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "Year 28, Pachon, to transfer from the survey of the same year [?] Smetheus, son of [?] from his own (land) through Asklepiades, son of Aristopolis, 4 1/8 arouras, that is, 4 1/8 arouras."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "e6a0d9c3b4872dd26db4d8a497986a26646cc820e52c9779175fe6e4a71c8e97",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "3d83c911682cb1aa7c4973d61992e235d900ff8e20e4330ab0e1bf4c5090fe8a",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4744",
+      "url": "https://papyri.info/hgv/4744"
+    }
+  ]
+}

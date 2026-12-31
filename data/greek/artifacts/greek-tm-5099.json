@@ -1,0 +1,343 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5099",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5099",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.frankf;;5",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.frankf.5",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0113;;5",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5099",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Frankf. 5",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.frankf;;5. TM 5099: https://papyri.info/hgv/5099",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5099",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους ἕκτου … ἀπογραφὴ λείας\nΤαρουθίνας Θρᾶιξ τῶν Ἀετοῦ … ἀπογράφομαι\nεἰς τὸ ἕβδομον ἔτος πρόβατα σὺν ἀρνάσιν\nδιακόσια, αἶγα μίαν … ἐρίφους\nδύο, τράγον ἕνα. ὑπάρχει δέ μοι εἰς τὴν ἰδίαν\nχρείαν … ὗς τοκὰς μία, ταύτης\nδέλφακες πέντε, τόμιοι δύο … πρόβατα σ γίνεται σ\n…\nἔτος ϛ … ἀπογραφὴ λείας\nΤαρουθίνας Θρᾶιξ τῶν Ἀετοῦ\n… ἀπογράφομαι εἰς τὸ\nἕβδομον ἔτος πρόβατα σὺν\nἀρνάσιν διακόσια, αἶγα\nμίαν ἐρίφους δύο, τράγον ἕνα.\nὑπάρχι δέ μοι εἰς τὴν ἰδίαν χρείαν\nὗς τοκὰς μία, ταύτης δέλφακες\nπέντε, τόμιοι δύο.\nἀπογράφομαι καὶ εἰς τὰ ἁλικὰ Ταρουθίνας Θρᾶιξ, γυνὴ\nΘεοδότη, ἀδελφὸς Ἀσσκληπιάδης, πατρὸς ἀδελφὸς Σαραπίων,\nπατρὸς ἀδελφὴ Φιλουμένη, ταύτης ὑοὶ Νικάνωρ Ἀν\nδρόμαχος, πατρὸς ἀδελφὸς Πτολεμαῖος, υἱὸς\nΔιογένης.\nΤαρουθίνας Θεοφίλωι\nχαίρειν. ἀπέσταλκά σοι\nτὴν ἀπογραφὴν τῶν\nμοι ὑπαρχόντων προβάτων\nκαὶ εἰς τὰ ἁλικὰ εἰς τὸ ζ ἔτος\n…",
+        "sha256": "efca9982759a5b509909e44bea9ad200ebd19a79bd63f11af386bff145701310",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.frankf;;5. TM 5099: https://papyri.info/hgv/5099",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους ἕκτου … ἀπογραφὴ λείας",
+          "atf": "ἔτους ἕκτου … ἀπογραφὴ λείας"
+        },
+        {
+          "id": "l0002",
+          "translit": "Ταρουθίνας Θρᾶιξ τῶν Ἀετοῦ … ἀπογράφομαι",
+          "atf": "Ταρουθίνας Θρᾶιξ τῶν Ἀετοῦ … ἀπογράφομαι"
+        },
+        {
+          "id": "l0003",
+          "translit": "εἰς τὸ ἕβδομον ἔτος πρόβατα σὺν ἀρνάσιν",
+          "atf": "εἰς τὸ ἕβδομον ἔτος πρόβατα σὺν ἀρνάσιν"
+        },
+        {
+          "id": "l0004",
+          "translit": "διακόσια, αἶγα μίαν … ἐρίφους",
+          "atf": "διακόσια, αἶγα μίαν … ἐρίφους"
+        },
+        {
+          "id": "l0005",
+          "translit": "δύο, τράγον ἕνα. ὑπάρχει δέ μοι εἰς τὴν ἰδίαν",
+          "atf": "δύο, τράγον ἕνα. ὑπάρχει δέ μοι εἰς τὴν ἰδίαν"
+        },
+        {
+          "id": "l0006",
+          "translit": "χρείαν … ὗς τοκὰς μία, ταύτης",
+          "atf": "χρείαν … ὗς τοκὰς μία, ταύτης"
+        },
+        {
+          "id": "l0007",
+          "translit": "δέλφακες πέντε, τόμιοι δύο … πρόβατα σ γίνεται σ",
+          "atf": "δέλφακες πέντε, τόμιοι δύο … πρόβατα σ γίνεται σ"
+        },
+        {
+          "id": "l0008",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0009",
+          "translit": "ἔτος ϛ … ἀπογραφὴ λείας",
+          "atf": "ἔτος ϛ … ἀπογραφὴ λείας"
+        },
+        {
+          "id": "l0010",
+          "translit": "Ταρουθίνας Θρᾶιξ τῶν Ἀετοῦ",
+          "atf": "Ταρουθίνας Θρᾶιξ τῶν Ἀετοῦ"
+        },
+        {
+          "id": "l0011",
+          "translit": "… ἀπογράφομαι εἰς τὸ",
+          "atf": "… ἀπογράφομαι εἰς τὸ"
+        },
+        {
+          "id": "l0012",
+          "translit": "ἕβδομον ἔτος πρόβατα σὺν",
+          "atf": "ἕβδομον ἔτος πρόβατα σὺν"
+        },
+        {
+          "id": "l0013",
+          "translit": "ἀρνάσιν διακόσια, αἶγα",
+          "atf": "ἀρνάσιν διακόσια, αἶγα"
+        },
+        {
+          "id": "l0014",
+          "translit": "μίαν ἐρίφους δύο, τράγον ἕνα.",
+          "atf": "μίαν ἐρίφους δύο, τράγον ἕνα."
+        },
+        {
+          "id": "l0015",
+          "translit": "ὑπάρχι δέ μοι εἰς τὴν ἰδίαν χρείαν",
+          "atf": "ὑπάρχι δέ μοι εἰς τὴν ἰδίαν χρείαν"
+        },
+        {
+          "id": "l0016",
+          "translit": "ὗς τοκὰς μία, ταύτης δέλφακες",
+          "atf": "ὗς τοκὰς μία, ταύτης δέλφακες"
+        },
+        {
+          "id": "l0017",
+          "translit": "πέντε, τόμιοι δύο.",
+          "atf": "πέντε, τόμιοι δύο."
+        },
+        {
+          "id": "l0018",
+          "translit": "ἀπογράφομαι καὶ εἰς τὰ ἁλικὰ Ταρουθίνας Θρᾶιξ, γυνὴ",
+          "atf": "ἀπογράφομαι καὶ εἰς τὰ ἁλικὰ Ταρουθίνας Θρᾶιξ, γυνὴ"
+        },
+        {
+          "id": "l0019",
+          "translit": "Θεοδότη, ἀδελφὸς Ἀσσκληπιάδης, πατρὸς ἀδελφὸς Σαραπίων,",
+          "atf": "Θεοδότη, ἀδελφὸς Ἀσσκληπιάδης, πατρὸς ἀδελφὸς Σαραπίων,"
+        },
+        {
+          "id": "l0020",
+          "translit": "πατρὸς ἀδελφὴ Φιλουμένη, ταύτης ὑοὶ Νικάνωρ Ἀν",
+          "atf": "πατρὸς ἀδελφὴ Φιλουμένη, ταύτης ὑοὶ Νικάνωρ Ἀν"
+        },
+        {
+          "id": "l0021",
+          "translit": "δρόμαχος, πατρὸς ἀδελφὸς Πτολεμαῖος, υἱὸς",
+          "atf": "δρόμαχος, πατρὸς ἀδελφὸς Πτολεμαῖος, υἱὸς"
+        },
+        {
+          "id": "l0022",
+          "translit": "Διογένης.",
+          "atf": "Διογένης."
+        },
+        {
+          "id": "l0023",
+          "translit": "Ταρουθίνας Θεοφίλωι",
+          "atf": "Ταρουθίνας Θεοφίλωι"
+        },
+        {
+          "id": "l0024",
+          "translit": "χαίρειν. ἀπέσταλκά σοι",
+          "atf": "χαίρειν. ἀπέσταλκά σοι"
+        },
+        {
+          "id": "l0025",
+          "translit": "τὴν ἀπογραφὴν τῶν",
+          "atf": "τὴν ἀπογραφὴν τῶν"
+        },
+        {
+          "id": "l0026",
+          "translit": "μοι ὑπαρχόντων προβάτων",
+          "atf": "μοι ὑπαρχόντων προβάτων"
+        },
+        {
+          "id": "l0027",
+          "translit": "καὶ εἰς τὰ ἁλικὰ εἰς τὸ ζ ἔτος",
+          "atf": "καὶ εἰς τὰ ἁλικὰ εἰς τὸ ζ ἔτος"
+        },
+        {
+          "id": "l0028",
+          "translit": "…",
+          "atf": "…"
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.frankf;;5. TM 5099: https://papyri.info/hgv/5099",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.frankf;;5. TM 5099: https://papyri.info/hgv/5099",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005"
+              ],
+              "text": "The sixth year ... declaration of the flock of Tarouthina daughter of Thrax, son of Aetos ... I declare for the seventh year two hundred sheep and goats, one goat, two eriphous, one tragus."
+            },
+            {
+              "refs": [
+                "l0006",
+                "l0007"
+              ],
+              "text": "I have for my own use ... a he-goat, one, five doves, two tomies, 200 sheep, total 200 ..."
+            },
+            {
+              "refs": [
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012"
+              ],
+              "text": "The sixth year ... declaration of the flock of Tarouthina daughter of Thrax, son of Aetos ..."
+            },
+            {
+              "refs": [
+                "l0013",
+                "l0014",
+                "l0015",
+                "l0016",
+                "l0017"
+              ],
+              "text": "I declare for the seventh year two hundred sheep and goats, one goat, two eriphous, one tragus. I have for my own use ... a he-goat, one, five doves, two tomies."
+            },
+            {
+              "refs": [
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022"
+              ],
+              "text": "I declare for the fishing rights of Tarouthina daughter of Thrax, wife of Theodotes, brother of Assclepiades, uncle of Sarapion, aunt of Philomene, her sons Nikanor son of Andromachus, uncle of Ptolemaeus, son of Diogenes."
+            },
+            {
+              "refs": [
+                "l0023"
+              ],
+              "text": "Tarouthina to Theophilus, greetings."
+            },
+            {
+              "refs": [
+                "l0024",
+                "l0025",
+                "l0026",
+                "l0027",
+                "l0028"
+              ],
+              "text": "I have sent you the declaration of the sheep I have and for the fishing rights for the 7th year ..."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "efca9982759a5b509909e44bea9ad200ebd19a79bd63f11af386bff145701310",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "9f143630e400d8c7b6a99ee3dce36eacf9618244cdabd0f20644d70442bbd548",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5099",
+      "url": "https://papyri.info/hgv/5099"
+    }
+  ]
+}

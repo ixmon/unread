@@ -1,0 +1,348 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-3333",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "3333",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.enteux;;58",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.enteux.58",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0106;;58",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "3333",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Enteux. 58",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;58. TM 3333: https://papyri.info/hgv/3333",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-3333",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "βασιλεῖ Πτολεμαίωι χαίρειν Λύκος. ἀδικοῦμαι ὑπὸ Πετεσίου … μισθω\nσάμενος γὰρ τὸν Θεοκλέους κλῆρον …\nτὴν συγγραφὴν πρὸς αὐτὸν …\nεργώμεθα, τοῦ δὲ σπόρου …\nἀλλὰ κατεσπείραμεν …\nμενον ἀνάλωμα καὶ συν…\nπλεονέκτης ὢν προεστ…\nδιασαφῆσαι ἀμφοτερ…\nτοῦ κλήρου, ἐν δὲ τῶι …\nὑπὸ Λυκομήδους εἰς κ…\nμετροῦν αὐτῶι σπέρμα …\nδιον κατῆγον, ὁ δὲ αἰς…\nσπέρμα οὐδὲ τὰ ζεύγη …\nμεμέτρηκεν εἰς τὸ βασιλικὸν …\nτοῦ ἑκατονταρούρου. δέομαι οὖν σου, βασιλεῦ, …\nγράψαι Μοσχίωνι τῶι ἐπιστάτηι … ἐπι\nσκεψάμενον τὴν συγγραφὴν …\nΠετέσιον τὸν τελ……\nσησάμου καὶ ἐὰν ἦι …\nδοῦναί με αὐτῶι τ…\nτοῦ σησάμου τὸ ἐπιβάλλον … εἰς τὸν λοι\nπὸν χρόνον τῆς μισθώσεως. …\nτεύξομαι τοῦ δικαίου. …\nΜοσχίωνι. μάλιστα μὲν διάλυσον αὐτούς· εἰ δὲ μή, πρὸς ἡμᾶς ἀπόστειλον ὅπως ἐπισκεψώμεθα.\nἔτους κε, Λώιου κϛ, Χοίαχ ιγ.\nἔτους κε, Λώιου κϛ, Χοίαχ ιγ.\nΛύκος πρὸς Πετέσιον\nπερὶ μισθώσεως κλήρου.",
+        "sha256": "9dbf1a71435d863d159e382b8a61f60edfaf938b8091f865367cebd3586f2600",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;58. TM 3333: https://papyri.info/hgv/3333",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "βασιλεῖ Πτολεμαίωι χαίρειν Λύκος. ἀδικοῦμαι ὑπὸ Πετεσίου … μισθω",
+          "atf": "βασιλεῖ Πτολεμαίωι χαίρειν Λύκος. ἀδικοῦμαι ὑπὸ Πετεσίου … μισθω"
+        },
+        {
+          "id": "l0002",
+          "translit": "σάμενος γὰρ τὸν Θεοκλέους κλῆρον …",
+          "atf": "σάμενος γὰρ τὸν Θεοκλέους κλῆρον …"
+        },
+        {
+          "id": "l0003",
+          "translit": "τὴν συγγραφὴν πρὸς αὐτὸν …",
+          "atf": "τὴν συγγραφὴν πρὸς αὐτὸν …"
+        },
+        {
+          "id": "l0004",
+          "translit": "εργώμεθα, τοῦ δὲ σπόρου …",
+          "atf": "εργώμεθα, τοῦ δὲ σπόρου …"
+        },
+        {
+          "id": "l0005",
+          "translit": "ἀλλὰ κατεσπείραμεν …",
+          "atf": "ἀλλὰ κατεσπείραμεν …"
+        },
+        {
+          "id": "l0006",
+          "translit": "μενον ἀνάλωμα καὶ συν…",
+          "atf": "μενον ἀνάλωμα καὶ συν…"
+        },
+        {
+          "id": "l0007",
+          "translit": "πλεονέκτης ὢν προεστ…",
+          "atf": "πλεονέκτης ὢν προεστ…"
+        },
+        {
+          "id": "l0008",
+          "translit": "διασαφῆσαι ἀμφοτερ…",
+          "atf": "διασαφῆσαι ἀμφοτερ…"
+        },
+        {
+          "id": "l0009",
+          "translit": "τοῦ κλήρου, ἐν δὲ τῶι …",
+          "atf": "τοῦ κλήρου, ἐν δὲ τῶι …"
+        },
+        {
+          "id": "l0010",
+          "translit": "ὑπὸ Λυκομήδους εἰς κ…",
+          "atf": "ὑπὸ Λυκομήδους εἰς κ…"
+        },
+        {
+          "id": "l0011",
+          "translit": "μετροῦν αὐτῶι σπέρμα …",
+          "atf": "μετροῦν αὐτῶι σπέρμα …"
+        },
+        {
+          "id": "l0012",
+          "translit": "διον κατῆγον, ὁ δὲ αἰς…",
+          "atf": "διον κατῆγον, ὁ δὲ αἰς…"
+        },
+        {
+          "id": "l0013",
+          "translit": "σπέρμα οὐδὲ τὰ ζεύγη …",
+          "atf": "σπέρμα οὐδὲ τὰ ζεύγη …"
+        },
+        {
+          "id": "l0014",
+          "translit": "μεμέτρηκεν εἰς τὸ βασιλικὸν …",
+          "atf": "μεμέτρηκεν εἰς τὸ βασιλικὸν …"
+        },
+        {
+          "id": "l0015",
+          "translit": "τοῦ ἑκατονταρούρου. δέομαι οὖν σου, βασιλεῦ, …",
+          "atf": "τοῦ ἑκατονταρούρου. δέομαι οὖν σου, βασιλεῦ, …"
+        },
+        {
+          "id": "l0016",
+          "translit": "γράψαι Μοσχίωνι τῶι ἐπιστάτηι … ἐπι",
+          "atf": "γράψαι Μοσχίωνι τῶι ἐπιστάτηι … ἐπι"
+        },
+        {
+          "id": "l0017",
+          "translit": "σκεψάμενον τὴν συγγραφὴν …",
+          "atf": "σκεψάμενον τὴν συγγραφὴν …"
+        },
+        {
+          "id": "l0018",
+          "translit": "Πετέσιον τὸν τελ……",
+          "atf": "Πετέσιον τὸν τελ……"
+        },
+        {
+          "id": "l0019",
+          "translit": "σησάμου καὶ ἐὰν ἦι …",
+          "atf": "σησάμου καὶ ἐὰν ἦι …"
+        },
+        {
+          "id": "l0020",
+          "translit": "δοῦναί με αὐτῶι τ…",
+          "atf": "δοῦναί με αὐτῶι τ…"
+        },
+        {
+          "id": "l0021",
+          "translit": "τοῦ σησάμου τὸ ἐπιβάλλον … εἰς τὸν λοι",
+          "atf": "τοῦ σησάμου τὸ ἐπιβάλλον … εἰς τὸν λοι"
+        },
+        {
+          "id": "l0022",
+          "translit": "πὸν χρόνον τῆς μισθώσεως. …",
+          "atf": "πὸν χρόνον τῆς μισθώσεως. …"
+        },
+        {
+          "id": "l0023",
+          "translit": "τεύξομαι τοῦ δικαίου. …",
+          "atf": "τεύξομαι τοῦ δικαίου. …"
+        },
+        {
+          "id": "l0024",
+          "translit": "Μοσχίωνι. μάλιστα μὲν διάλυσον αὐτούς· εἰ δὲ μή, πρὸς ἡμᾶς ἀπόστειλον ὅπως ἐπισκεψώμεθα.",
+          "atf": "Μοσχίωνι. μάλιστα μὲν διάλυσον αὐτούς· εἰ δὲ μή, πρὸς ἡμᾶς ἀπόστειλον ὅπως ἐπισκεψώμεθα."
+        },
+        {
+          "id": "l0025",
+          "translit": "ἔτους κε, Λώιου κϛ, Χοίαχ ιγ.",
+          "atf": "ἔτους κε, Λώιου κϛ, Χοίαχ ιγ."
+        },
+        {
+          "id": "l0026",
+          "translit": "ἔτους κε, Λώιου κϛ, Χοίαχ ιγ.",
+          "atf": "ἔτους κε, Λώιου κϛ, Χοίαχ ιγ."
+        },
+        {
+          "id": "l0027",
+          "translit": "Λύκος πρὸς Πετέσιον",
+          "atf": "Λύκος πρὸς Πετέσιον"
+        },
+        {
+          "id": "l0028",
+          "translit": "περὶ μισθώσεως κλήρου.",
+          "atf": "περὶ μισθώσεως κλήρου."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;58. TM 3333: https://papyri.info/hgv/3333",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.enteux;;58. TM 3333: https://papyri.info/hgv/3333",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "To Ptolemy, king, greeting."
+            },
+            {
+              "refs": [
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005"
+              ],
+              "text": "I am being wronged by Petesios, for I have leased the holding of Theokles, and the contract is with him."
+            },
+            {
+              "refs": [
+                "l0006",
+                "l0007",
+                "l0008",
+                "l0009",
+                "l0010",
+                "l0011",
+                "l0012"
+              ],
+              "text": "We are sowing the seed, but we have sown it up to the point where the threshing is to be done, and I am the lessee, and I have the right to the produce."
+            },
+            {
+              "refs": [
+                "l0013",
+                "l0014",
+                "l0015"
+              ],
+              "text": "But he has not sown the seed, nor has he measured out the pairs of oxen, and he has not paid the rent to the royal granary at the hundred-rouble rate."
+            },
+            {
+              "refs": [
+                "l0016",
+                "l0017",
+                "l0018",
+                "l0019",
+                "l0020",
+                "l0021",
+                "l0022",
+                "l0023"
+              ],
+              "text": "I therefore request you, king, to write to Moschion, the superintendent, to examine the contract, and to order Petesios to pay me the rent of sesame for the remainder of the lease."
+            },
+            {
+              "refs": [
+                "l0024"
+              ],
+              "text": "I shall obtain my right. (Addressed) To Moschion."
+            },
+            {
+              "refs": [
+                "l0025",
+                "l0026",
+                "l0027"
+              ],
+              "text": "Please dissolve them, and if you cannot, send to us to examine the matter."
+            },
+            {
+              "refs": [
+                "l0028"
+              ],
+              "text": "Date."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "9dbf1a71435d863d159e382b8a61f60edfaf938b8091f865367cebd3586f2600",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "38928a792cffc179daaa5a90f114c54e53e5eadafca3e78f1ef925155dec8dd6",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 3333",
+      "url": "https://papyri.info/hgv/3333"
+    }
+  ]
+}

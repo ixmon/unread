@@ -1,0 +1,203 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-4574",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "4574",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "bgu;6;1317",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "bgu.6.1317",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0001;6;1317",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "4574",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "BGU 6 1317",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1317. TM 4574: https://papyri.info/hgv/4574",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-4574",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "ἔτους ιε Φαμενὼθ\nτέτακται ἐπὶ τὴν ἐν\nΣυήνῃ τράπεζαν ἐφʼ ἧς Ἀμμώνιος\nεἰς τὸ αὐτὸ ἔτος τετάρτης ἁλιέων Ἐλεφαντίνης\nΨενποῆρις Βιήγχιος\nχαλκοῦ οὗ ἀλλαγὴ δισχίλιας τιε\nγίνονται Βτιε. Ἀμμώνιος τραπεζίτης\nΒψπ.",
+        "sha256": "2c5f7d920cde47b036ed39503174995c4d0a5ebdca4314d27c707a7b02066b2b",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1317. TM 4574: https://papyri.info/hgv/4574",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "ἔτους ιε Φαμενὼθ",
+          "atf": "ἔτους ιε Φαμενὼθ"
+        },
+        {
+          "id": "l0002",
+          "translit": "τέτακται ἐπὶ τὴν ἐν",
+          "atf": "τέτακται ἐπὶ τὴν ἐν"
+        },
+        {
+          "id": "l0003",
+          "translit": "Συήνῃ τράπεζαν ἐφʼ ἧς Ἀμμώνιος",
+          "atf": "Συήνῃ τράπεζαν ἐφʼ ἧς Ἀμμώνιος"
+        },
+        {
+          "id": "l0004",
+          "translit": "εἰς τὸ αὐτὸ ἔτος τετάρτης ἁλιέων Ἐλεφαντίνης",
+          "atf": "εἰς τὸ αὐτὸ ἔτος τετάρτης ἁλιέων Ἐλεφαντίνης"
+        },
+        {
+          "id": "l0005",
+          "translit": "Ψενποῆρις Βιήγχιος",
+          "atf": "Ψενποῆρις Βιήγχιος"
+        },
+        {
+          "id": "l0006",
+          "translit": "χαλκοῦ οὗ ἀλλαγὴ δισχίλιας τιε",
+          "atf": "χαλκοῦ οὗ ἀλλαγὴ δισχίλιας τιε"
+        },
+        {
+          "id": "l0007",
+          "translit": "γίνονται Βτιε. Ἀμμώνιος τραπεζίτης",
+          "atf": "γίνονται Βτιε. Ἀμμώνιος τραπεζίτης"
+        },
+        {
+          "id": "l0008",
+          "translit": "Βψπ.",
+          "atf": "Βψπ."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1317. TM 4574: https://papyri.info/hgv/4574",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;6;1317. TM 4574: https://papyri.info/hgv/4574",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001"
+              ],
+              "text": "Year 15, Phamenoth."
+            },
+            {
+              "refs": [
+                "l0002",
+                "l0003",
+                "l0004",
+                "l0005",
+                "l0006",
+                "l0007"
+              ],
+              "text": "Paid to the bank at Syene, on which Ammonius has a deposit for the same year, for the fourth fishing tax of Elephantine, Psenpoeris, son of Biechchis, two thousand one hundred and five bronze drachmas, total 2105."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "Ammonius, banker, Bpsp."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "2c5f7d920cde47b036ed39503174995c4d0a5ebdca4314d27c707a7b02066b2b",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "60e3c597b837f97a78cbc4ce82b2f4718284817da47b5db474577eb42984e69e",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 4574",
+      "url": "https://papyri.info/hgv/4574"
+    }
+  ]
+}

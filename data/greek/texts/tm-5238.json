@@ -1,0 +1,468 @@
+{
+  "id": "tm:5238",
+  "file": "tm-5238",
+  "designation": "P.Merton 1 5",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "5238",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "5238",
+    "ddb-hybrid": "p.mert;1;5",
+    "ddb-filename": "p.mert.1.5",
+    "ddb-perseus": "0159;1;5",
+    "hgv": "5238",
+    "publication": "P.Merton 1 5",
+    "idp_file": "DDbDP/5/5238.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.mert;1;5. TM 5238: https://papyri.info/hgv/5238",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.mert;1;5. TM 5238: https://papyri.info/hgv/5238",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.mert;1;5. TM 5238: https://papyri.info/hgv/5238",
+  "papyri_url": "https://papyri.info/ddbdp/p.mert;1;5",
+  "tm_url": "https://papyri.info/hgv/5238",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.mert;1;5",
+    "tm": "https://papyri.info/hgv/5238",
+    "trismegistos": "https://www.trismegistos.org/text/5238"
+  },
+  "greek": "Βοήθωι τῶν πρώτων φίλων καὶ στρατηγῶι τῆς Θηβαίδος\nπαρὰ Βερενίκης τῆς Δωροθέου ἀστῆς τῶν ἀπὸ Πτο\nλεμαίδος. ἀδικουμένη ὑπʼ Ἀνδρονίκου τῶν τῆς αὐτῆς\nπόλεως κατοίκων ἱππέων ἐπέδωκα τῶι βασιλεῖ ἔντευξιν\nὑπὲρ τοῦ, ὑπαρχούσης μοι γῆς πολιτικῆς, ἐωνημένης παρὰ\nΠανᾶ Ἀράτου Πανοπολίτου, γειτνιῶντα ἐκεῖνον ἐπιβε\nβηκέναι ἐπὶ μέρος τῆς ἐμῆς γῆς· ὁ δὲ ἀντέγραψεν ὁμο\nλογῶν γεομετρηθῆναι διʼ αὐτοῦ …… παρόντος\nτοῦ πολιτικοῦ γεομέτρου, ἀποβῆναι δὲ οὗ ἕνεκεν ἐνεδοι\nάζετο μέρουςσερους εἰς ἀρούρας ϛ. μετὰ ταῦτα κατέλαβον τὰ\nὅρια μεθηρμένα καὶ ἠξίουν ἐξαποσταλῆναι αὐτὸν ἐπὶ σέ·\nπρὸς ὃ γραφέντος Ἀθάμαντι τῶι ἐπιστάτηι διαγνῶναι περὶ τῆς\nἡμῶν καταστάσεως ἐπʼ αὐτοῦ ἐστάθην, ὁ δὲ προσέταξεν Τύ\nχωνι ἀποδιαστεῖλαί μοι τὴν γῆν· περικάμψαντος δὲ\nτοῦ ἀντιδίκου τοῦ ἑκουσίως τὸν ἀφορισμὸν ποιεῖσθαι, βου\nλόμενος ὁ Ἀθάμας μαθεῖν τὰ κατὰ τὴν ἐξέτασιν δεδηλωμένα\nἔγραψεν τῶι Τύχωνι ἀνενεγκεῖν· ὃ καὶ δυσαπίστως ἐκεῖνος ἀνι\nεὶς ὡς ἂν μὴ ὄντων κατʼ αὐτὴν τῶν ὁρίων …\nἐπὶ τῆς γῆς καὶ μεθάρτων καίπερ\nἐν ἔθει ὄντος ἐν τῶι λογιστηρίωι ἐξετάζειν τὰ ὅρια\nκαὶ τὸ πλῆθος τῶν χαλασμάτων ἐάν τις δοκῆι … ὁ δὲ ἀντί\nδικος οὐδεμίαν ἔχει γιτνιῶσαν βασιλικὴν γῆν …\nτουοῦτον γενέσθαι, ἀλλʼ ἐν περιχώματι ἄλλωι ἐκ τῆς γῆς\nαὐτοῦ οὔσης ἀρουρῶν κ γειτνιῶσάν μοι ἔχει ἐν μισθώσει\nἐχομένην μου βασιλικὴν γῆν περὶ …. τούτου οὖν\nπαραβαίνοντος τὴν δεδομένην μοι κρίσιν ὡς εἴρηται\nκαὶ παρορίζων τὴν βασιλικὴν γῆν ἐτάξατο τῶι θεῶι\nΣωτῆρι τὴν ἐξ ἔθους ἀπαρχὴνυπαρχην παρὰ τὴν παρατεθεμένην\nἐν τῶι δημοσίωι ὠνήν μου. ἀξιῶ σε οὖν, ἐπειδὴ ἀεὶ\nδιατελεῖς πᾶσι τὸ δίκαιον ἀπονέμων, συντάξαι ἀναγα\nγεῖν ἡμᾶς ἐπὶ σὲ καὶ ἂν ᾖ οἷα γράφω ἐπισκεφθέντα ἀληθῆ\nπροσλαβόντα σὺν ἐμοὶ τὸν αὐτὸν Πανᾶν ἀναγκάσαι ἐκεῖνον\nἐκπληροῦσθαι τὰ κατὰ τὴν σχοινουλκίαν ἀποδεδειγμένα\nἢ ἐμοὶ ἀποδιασταλῆναι τὴν κατὰ τὴν κρίσιν δεδηλωμένην\nμου πολιτικὴν γῆν· τούτου γὰρ γενομένου ἔσομαι\nβεβοιηθημένη.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "Βοήθωι τῶν πρώτων φίλων καὶ στρατηγῶι τῆς Θηβαίδος",
+      "translit": "Βοήθωι τῶν πρώτων φίλων καὶ στρατηγῶι τῆς Θηβαίδος",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "παρὰ Βερενίκης τῆς Δωροθέου ἀστῆς τῶν ἀπὸ Πτο",
+      "translit": "παρὰ Βερενίκης τῆς Δωροθέου ἀστῆς τῶν ἀπὸ Πτο",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "λεμαίδος. ἀδικουμένη ὑπʼ Ἀνδρονίκου τῶν τῆς αὐτῆς",
+      "translit": "λεμαίδος. ἀδικουμένη ὑπʼ Ἀνδρονίκου τῶν τῆς αὐτῆς",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "πόλεως κατοίκων ἱππέων ἐπέδωκα τῶι βασιλεῖ ἔντευξιν",
+      "translit": "πόλεως κατοίκων ἱππέων ἐπέδωκα τῶι βασιλεῖ ἔντευξιν",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "ὑπὲρ τοῦ, ὑπαρχούσης μοι γῆς πολιτικῆς, ἐωνημένης παρὰ",
+      "translit": "ὑπὲρ τοῦ, ὑπαρχούσης μοι γῆς πολιτικῆς, ἐωνημένης παρὰ",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "Πανᾶ Ἀράτου Πανοπολίτου, γειτνιῶντα ἐκεῖνον ἐπιβε",
+      "translit": "Πανᾶ Ἀράτου Πανοπολίτου, γειτνιῶντα ἐκεῖνον ἐπιβε",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "βηκέναι ἐπὶ μέρος τῆς ἐμῆς γῆς· ὁ δὲ ἀντέγραψεν ὁμο",
+      "translit": "βηκέναι ἐπὶ μέρος τῆς ἐμῆς γῆς· ὁ δὲ ἀντέγραψεν ὁμο",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "λογῶν γεομετρηθῆναι διʼ αὐτοῦ …… παρόντος",
+      "translit": "λογῶν γεομετρηθῆναι διʼ αὐτοῦ …… παρόντος",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "τοῦ πολιτικοῦ γεομέτρου, ἀποβῆναι δὲ οὗ ἕνεκεν ἐνεδοι",
+      "translit": "τοῦ πολιτικοῦ γεομέτρου, ἀποβῆναι δὲ οὗ ἕνεκεν ἐνεδοι",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "άζετο μέρουςσερους εἰς ἀρούρας ϛ. μετὰ ταῦτα κατέλαβον τὰ",
+      "translit": "άζετο μέρουςσερους εἰς ἀρούρας ϛ. μετὰ ταῦτα κατέλαβον τὰ",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "11",
+      "atf": "ὅρια μεθηρμένα καὶ ἠξίουν ἐξαποσταλῆναι αὐτὸν ἐπὶ σέ·",
+      "translit": "ὅρια μεθηρμένα καὶ ἠξίουν ἐξαποσταλῆναι αὐτὸν ἐπὶ σέ·",
+      "align": 2
+    },
+    {
+      "type": "line",
+      "n": "12",
+      "atf": "πρὸς ὃ γραφέντος Ἀθάμαντι τῶι ἐπιστάτηι διαγνῶναι περὶ τῆς",
+      "translit": "πρὸς ὃ γραφέντος Ἀθάμαντι τῶι ἐπιστάτηι διαγνῶναι περὶ τῆς",
+      "align": 3
+    },
+    {
+      "type": "line",
+      "n": "13",
+      "atf": "ἡμῶν καταστάσεως ἐπʼ αὐτοῦ ἐστάθην, ὁ δὲ προσέταξεν Τύ",
+      "translit": "ἡμῶν καταστάσεως ἐπʼ αὐτοῦ ἐστάθην, ὁ δὲ προσέταξεν Τύ",
+      "align": 4
+    },
+    {
+      "type": "line",
+      "n": "14",
+      "atf": "χωνι ἀποδιαστεῖλαί μοι τὴν γῆν· περικάμψαντος δὲ",
+      "translit": "χωνι ἀποδιαστεῖλαί μοι τὴν γῆν· περικάμψαντος δὲ",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "15",
+      "atf": "τοῦ ἀντιδίκου τοῦ ἑκουσίως τὸν ἀφορισμὸν ποιεῖσθαι, βου",
+      "translit": "τοῦ ἀντιδίκου τοῦ ἑκουσίως τὸν ἀφορισμὸν ποιεῖσθαι, βου",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "16",
+      "atf": "λόμενος ὁ Ἀθάμας μαθεῖν τὰ κατὰ τὴν ἐξέτασιν δεδηλωμένα",
+      "translit": "λόμενος ὁ Ἀθάμας μαθεῖν τὰ κατὰ τὴν ἐξέτασιν δεδηλωμένα",
+      "align": 5
+    },
+    {
+      "type": "line",
+      "n": "17",
+      "atf": "ἔγραψεν τῶι Τύχωνι ἀνενεγκεῖν· ὃ καὶ δυσαπίστως ἐκεῖνος ἀνι",
+      "translit": "ἔγραψεν τῶι Τύχωνι ἀνενεγκεῖν· ὃ καὶ δυσαπίστως ἐκεῖνος ἀνι",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "18",
+      "atf": "εὶς ὡς ἂν μὴ ὄντων κατʼ αὐτὴν τῶν ὁρίων …",
+      "translit": "εὶς ὡς ἂν μὴ ὄντων κατʼ αὐτὴν τῶν ὁρίων …",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "19",
+      "atf": "ἐπὶ τῆς γῆς καὶ μεθάρτων καίπερ",
+      "translit": "ἐπὶ τῆς γῆς καὶ μεθάρτων καίπερ",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "20",
+      "atf": "ἐν ἔθει ὄντος ἐν τῶι λογιστηρίωι ἐξετάζειν τὰ ὅρια",
+      "translit": "ἐν ἔθει ὄντος ἐν τῶι λογιστηρίωι ἐξετάζειν τὰ ὅρια",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "21",
+      "atf": "καὶ τὸ πλῆθος τῶν χαλασμάτων ἐάν τις δοκῆι … ὁ δὲ ἀντί",
+      "translit": "καὶ τὸ πλῆθος τῶν χαλασμάτων ἐάν τις δοκῆι … ὁ δὲ ἀντί",
+      "align": 6
+    },
+    {
+      "type": "line",
+      "n": "22",
+      "atf": "δικος οὐδεμίαν ἔχει γιτνιῶσαν βασιλικὴν γῆν …",
+      "translit": "δικος οὐδεμίαν ἔχει γιτνιῶσαν βασιλικὴν γῆν …",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "23",
+      "atf": "τουοῦτον γενέσθαι, ἀλλʼ ἐν περιχώματι ἄλλωι ἐκ τῆς γῆς",
+      "translit": "τουοῦτον γενέσθαι, ἀλλʼ ἐν περιχώματι ἄλλωι ἐκ τῆς γῆς",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "24",
+      "atf": "αὐτοῦ οὔσης ἀρουρῶν κ γειτνιῶσάν μοι ἔχει ἐν μισθώσει",
+      "translit": "αὐτοῦ οὔσης ἀρουρῶν κ γειτνιῶσάν μοι ἔχει ἐν μισθώσει",
+      "align": 7
+    },
+    {
+      "type": "line",
+      "n": "25",
+      "atf": "ἐχομένην μου βασιλικὴν γῆν περὶ …. τούτου οὖν",
+      "translit": "ἐχομένην μου βασιλικὴν γῆν περὶ …. τούτου οὖν",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "26",
+      "atf": "παραβαίνοντος τὴν δεδομένην μοι κρίσιν ὡς εἴρηται",
+      "translit": "παραβαίνοντος τὴν δεδομένην μοι κρίσιν ὡς εἴρηται",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "27",
+      "atf": "καὶ παρορίζων τὴν βασιλικὴν γῆν ἐτάξατο τῶι θεῶι",
+      "translit": "καὶ παρορίζων τὴν βασιλικὴν γῆν ἐτάξατο τῶι θεῶι",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "28",
+      "atf": "Σωτῆρι τὴν ἐξ ἔθους ἀπαρχὴνυπαρχην παρὰ τὴν παρατεθεμένην",
+      "translit": "Σωτῆρι τὴν ἐξ ἔθους ἀπαρχὴνυπαρχην παρὰ τὴν παρατεθεμένην",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "29",
+      "atf": "ἐν τῶι δημοσίωι ὠνήν μου. ἀξιῶ σε οὖν, ἐπειδὴ ἀεὶ",
+      "translit": "ἐν τῶι δημοσίωι ὠνήν μου. ἀξιῶ σε οὖν, ἐπειδὴ ἀεὶ",
+      "align": 8
+    },
+    {
+      "type": "line",
+      "n": "30",
+      "atf": "διατελεῖς πᾶσι τὸ δίκαιον ἀπονέμων, συντάξαι ἀναγα",
+      "translit": "διατελεῖς πᾶσι τὸ δίκαιον ἀπονέμων, συντάξαι ἀναγα",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "31",
+      "atf": "γεῖν ἡμᾶς ἐπὶ σὲ καὶ ἂν ᾖ οἷα γράφω ἐπισκεφθέντα ἀληθῆ",
+      "translit": "γεῖν ἡμᾶς ἐπὶ σὲ καὶ ἂν ᾖ οἷα γράφω ἐπισκεφθέντα ἀληθῆ",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "32",
+      "atf": "προσλαβόντα σὺν ἐμοὶ τὸν αὐτὸν Πανᾶν ἀναγκάσαι ἐκεῖνον",
+      "translit": "προσλαβόντα σὺν ἐμοὶ τὸν αὐτὸν Πανᾶν ἀναγκάσαι ἐκεῖνον",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "33",
+      "atf": "ἐκπληροῦσθαι τὰ κατὰ τὴν σχοινουλκίαν ἀποδεδειγμένα",
+      "translit": "ἐκπληροῦσθαι τὰ κατὰ τὴν σχοινουλκίαν ἀποδεδειγμένα",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "34",
+      "atf": "ἢ ἐμοὶ ἀποδιασταλῆναι τὴν κατὰ τὴν κρίσιν δεδηλωμένην",
+      "translit": "ἢ ἐμοὶ ἀποδιασταλῆναι τὴν κατὰ τὴν κρίσιν δεδηλωμένην",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "35",
+      "atf": "μου πολιτικὴν γῆν· τούτου γὰρ γενομένου ἔσομαι",
+      "translit": "μου πολιτικὴν γῆν· τούτου γὰρ γενομένου ἔσομαι",
+      "align": 9
+    },
+    {
+      "type": "line",
+      "n": "36",
+      "atf": "βεβοιηθημένη.",
+      "translit": "βεβοιηθημένη.",
+      "align": 9
+    }
+  ],
+  "content_lines": 36,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "To Boethos, one of the first friends and strategus of the Thebaid, from Berenike, daughter of Doroteus, citizen of the city of Ptolemais. Being wronged by Andronicus, one of the katoikoi of the same city, horsemen, I presented a petition to the king on behalf of my political land, which was leased from Panas, son of Aratus, son of Panopolis, that he had encroached upon a part of my land. He wrote back agreeing that it had been measured by him in the presence of the public surveyor, and that the amount of the encroachment was 6 arouras. After this I found the boundaries changed and demanded that he be sent to you. In response to my petition, Athamas, the epistates, made a decision concerning the matter.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 1,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "I was appointed to the case, and he ordered Tychon to divide the land between us. But when the opponent, Athamas, deliberately avoided the division, he wanted to know what had been decided in the examination, so he wrote to Tychon to bring it to him. And Tychon, in his ignorance, brought it to him, as if the boundaries were not in the land itself and the land had been changed, although it is customary to examine the boundaries and the number of the strips of land in the office of the logistes, if anyone thinks it necessary. But the opponent has no land that is suitable for the king, but he has a strip of land in a wall, which is 9 arouras in size, and it is next to mine, and it is leased to me.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    },
+    {
+      "chunk_idx": 2,
+      "chunk_count": 3,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "I have a royal estate near... This man, therefore, transgressing the judgement given to me as aforesaid, and neglecting the royal estate, has appointed the god Saviour as customary first-friend in my stead, in accordance with the contract made in the public office. I therefore request you, since you are always doing what is just, to order that we be brought before you, and if you examine the matter as I write, to take with me the same Panas, and compel him to fulfil the obligations indicated by the contract, or else to restore to me the political land adjudged to me by the judgement. For if this is done, I shall be relieved.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "To Boethos, one of the first friends and strategus of the Thebaid, from Berenike, daughter of Doroteus, citizen of the city of Ptolemais.",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 2
+    },
+    {
+      "align": 1,
+      "text": "Being wronged by Andronicus, one of the katoikoi of the same city, horsemen, I presented a petition to the king on behalf of my political land, which was leased from Panas, son of Aratus, son of Panopolis, that he had encroached upon a part of my land.",
+      "lines": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "He wrote back agreeing that it had been measured by him in the presence of the public surveyor, and that the amount of the encroachment was 6 arouras. After this I found the boundaries changed and demanded that he be sent to you.",
+      "lines": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "cue": 0
+    },
+    {
+      "align": 3,
+      "text": "In response to my petition, Athamas, the epistates, made a decision concerning the matter.",
+      "lines": [
+        12
+      ],
+      "cue": 2
+    },
+    {
+      "align": 4,
+      "text": "I was appointed to the case, and he ordered Tychon to divide the land between us.",
+      "lines": [
+        13
+      ],
+      "cue": 0
+    },
+    {
+      "align": 5,
+      "text": "But when the opponent, Athamas, deliberately avoided the division, he wanted to know what had been decided in the examination, so he wrote to Tychon to bring it to him.",
+      "lines": [
+        14,
+        15,
+        16
+      ],
+      "cue": 2
+    },
+    {
+      "align": 6,
+      "text": "And Tychon, in his ignorance, brought it to him, as if the boundaries were not in the land itself and the land had been changed, although it is customary to examine the boundaries and the number of the strips of land in the office of the logistes, if anyone thinks it necessary.",
+      "lines": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "cue": 2
+    },
+    {
+      "align": 7,
+      "text": "But the opponent has no land that is suitable for the king, but he has a strip of land in a wall, which is 9 arouras in size, and it is next to mine, and it is leased to me.",
+      "lines": [
+        22,
+        23,
+        24
+      ],
+      "cue": 0
+    },
+    {
+      "align": 8,
+      "text": "I have a royal estate near... This man, therefore, transgressing the judgement given to me as aforesaid, and neglecting the royal estate, has appointed the god Saviour as customary first-friend in my stead, in accordance with the contract made in the public office.",
+      "lines": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "cue": 0
+    },
+    {
+      "align": 9,
+      "text": "I therefore request you, since you are always doing what is just, to order that we be brought before you, and if you examine the matter as I write, to take with me the same Panas, and compel him to fulfil the obligations indicated by the contract, or else to restore to me the political land adjudged to me by the judgement. For if this is done, I shall be relieved.",
+      "lines": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 3,
+    "chunk_count": 3,
+    "groups": 10,
+    "cue_groups": 5,
+    "mean_greek_lines_per_group": 3.6,
+    "lines_aligned": 36,
+    "line_count": 36
+  },
+  "english": "To Boethos, one of the first friends and strategus of the Thebaid, from Berenike, daughter of Doroteus, citizen of the city of Ptolemais. Being wronged by Andronicus, one of the katoikoi of the same city, horsemen, I presented a petition to the king on behalf of my political land, which was leased from Panas, son of Aratus, son of Panopolis, that he had encroached upon a part of my land. He wrote back agreeing that it had been measured by him in the presence of the public surveyor, and that the amount of the encroachment was 6 arouras. After this I found the boundaries changed and demanded that he be sent to you. In response to my petition, Athamas, the epistates, made a decision concerning the matter. I was appointed to the case, and he ordered Tychon to divide the land between us. But when the opponent, Athamas, deliberately avoided the division, he wanted to know what had been decided in the examination, so he wrote to Tychon to bring it to him. And Tychon, in his ignorance, brought it to him, as if the boundaries were not in the land itself and the land had been changed, although it is customary to examine the boundaries and the number of the strips of land in the office of the logistes, if anyone thinks it necessary. But the opponent has no land that is suitable for the king, but he has a strip of land in a wall, which is 9 arouras in size, and it is next to mine, and it is leased to me. I have a royal estate near... This man, therefore, transgressing the judgement given to me as aforesaid, and neglecting the royal estate, has appointed the god Saviour as customary first-friend in my stead, in accordance with the contract made in the public office. I therefore request you, since you are always doing what is just, to order that we be brought before you, and if you examine the matter as I write, to take with me the same Panas, and compel him to fulfil the obligations indicated by the contract, or else to restore to me the political land adjudged to me by the judgement. For if this is done, I shall be relieved.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 3,
+  "chunk_count": 3,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

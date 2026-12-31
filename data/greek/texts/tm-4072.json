@@ -1,0 +1,139 @@
+{
+  "id": "tm:4072",
+  "file": "tm-4072",
+  "designation": "SB 16 12275",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4072",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4072",
+    "ddb-hybrid": "p.anag;;pg88b",
+    "ddb-filename": "p.anag.pg88b",
+    "ddb-perseus": "0059;;pg88b",
+    "hgv": "4072",
+    "publication": "SB 16 12275",
+    "idp_file": "DDbDP/4/4072.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.anag;;pg88b. TM 4072: https://papyri.info/hgv/4072",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.anag;;pg88b. TM 4072: https://papyri.info/hgv/4072",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.anag;;pg88b. TM 4072: https://papyri.info/hgv/4072",
+  "papyri_url": "https://papyri.info/ddbdp/p.anag;;pg88b",
+  "tm_url": "https://papyri.info/hgv/4072",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/p.anag;;pg88b",
+    "tm": "https://papyri.info/hgv/4072",
+    "trismegistos": "https://www.trismegistos.org/text/4072"
+  },
+  "greek": "……α\n…ονωτατης απ……λλησου ἀλλὰ καὶ …\n…οικουν καθάπερ τ………ν… πάντων ἀντι…\n… περὶ τῆς τῶν παιδίων πρὸς ἡμᾶς ἀποκατας…\n…ι τὸν πατέρα ἀπαρακλήτως συναντιλ…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "……α",
+      "translit": "……α",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "…ονωτατης απ……λλησου ἀλλὰ καὶ …",
+      "translit": "…ονωτατης απ……λλησου ἀλλὰ καὶ …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "…οικουν καθάπερ τ………ν… πάντων ἀντι…",
+      "translit": "…οικουν καθάπερ τ………ν… πάντων ἀντι…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "… περὶ τῆς τῶν παιδίων πρὸς ἡμᾶς ἀποκατας…",
+      "translit": "… περὶ τῆς τῶν παιδίων πρὸς ἡμᾶς ἀποκατας…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "…ι τὸν πατέρα ἀπαρακλήτως συναντιλ…",
+      "translit": "…ι τὸν πατέρα ἀπαρακλήτως συναντιλ…",
+      "align": 0
+    }
+  ],
+  "content_lines": 5,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "... the most ... and ... in all ... concerning the children against us ... the father ...",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "... the most ... and ... in all ... concerning the children against us ... the father ...",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 5.0,
+    "lines_aligned": 5,
+    "line_count": 5
+  },
+  "english": "... the most ... and ... in all ... concerning the children against us ... the father ...",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

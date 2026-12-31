@@ -1,0 +1,169 @@
+{
+  "id": "tm:3637",
+  "file": "tm-3637",
+  "designation": "UPZ 2 166 B",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "3637",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "3637",
+    "ddb-hybrid": "upz;2;166b",
+    "ddb-filename": "upz.2.166b",
+    "ddb-perseus": "0245;2;166",
+    "hgv": "3637",
+    "publication": "UPZ 2 166 B",
+    "idp_file": "DDbDP/3/3637.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;166b. TM 3637: https://papyri.info/hgv/3637",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;166b. TM 3637: https://papyri.info/hgv/3637",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/upz;2;166b. TM 3637: https://papyri.info/hgv/3637",
+  "papyri_url": "https://papyri.info/ddbdp/upz;2;166b",
+  "tm_url": "https://papyri.info/hgv/3637",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/upz;2;166b",
+    "tm": "https://papyri.info/hgv/3637",
+    "trismegistos": "https://www.trismegistos.org/text/3637"
+  },
+  "greek": "ἔτους κθ Φαμενὼθ θ τέτακται ἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν, ἐφʼ ἧς Διονύσιος εἰκοστῆς ἐγκυκλίου κατὰ τὴν\nπαρʼ Ἀσκληπιάδου καὶ Κράτου τῶν πρὸς τῆι ὠνῆι διαγραφήν, ὑφʼ ἣν ὑπογράφει Πτολεμαῖος\nὁ ἀντιγραφεύς, Ἁσῦς Ὥρου ὠνῆς ψιλοῦ τόπου β 𐅵 τοῦ ὄντος ἀπὸ νότου Διὸς πόλει τῆς Μεγάλης, οὗ αἱ γει\nτνίαι δεδήλωνται διὰ τῆς προκειμένης συνγραφῆς, οὗ ἠγόρασεν παρʼ Ἁλήκιος τοῦ Ἑριέως καὶ Λουβάιτος\nκαὶ Τβαιάιτος τῶν Ἑριέως καὶ Σενεριέως τῆς Πετενεφώτου καὶ Ἑριέως\nτοῦ Ἀμενώθου καὶ Σενοσορφίβιος τῆς Ἀμενώθου καὶ Σισόιτος τοῦ καὶ Ἑριέως τοῦ\nἈμενώθου, χαλκοῦ ταλάντου α Δ τέλος οὗ ἀλλαγὴ φ. Διονύσιος τραπεζίτης.",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "ἔτους κθ Φαμενὼθ θ τέτακται ἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν, ἐφʼ ἧς Διονύσιος εἰκοστῆς ἐγκυκλίου κατὰ τὴν",
+      "translit": "ἔτους κθ Φαμενὼθ θ τέτακται ἐπὶ τὴν ἐν Ἑρμώνθει τράπεζαν, ἐφʼ ἧς Διονύσιος εἰκοστῆς ἐγκυκλίου κατὰ τὴν",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "παρʼ Ἀσκληπιάδου καὶ Κράτου τῶν πρὸς τῆι ὠνῆι διαγραφήν, ὑφʼ ἣν ὑπογράφει Πτολεμαῖος",
+      "translit": "παρʼ Ἀσκληπιάδου καὶ Κράτου τῶν πρὸς τῆι ὠνῆι διαγραφήν, ὑφʼ ἣν ὑπογράφει Πτολεμαῖος",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "ὁ ἀντιγραφεύς, Ἁσῦς Ὥρου ὠνῆς ψιλοῦ τόπου β 𐅵 τοῦ ὄντος ἀπὸ νότου Διὸς πόλει τῆς Μεγάλης, οὗ αἱ γει",
+      "translit": "ὁ ἀντιγραφεύς, Ἁσῦς Ὥρου ὠνῆς ψιλοῦ τόπου β 𐅵 τοῦ ὄντος ἀπὸ νότου Διὸς πόλει τῆς Μεγάλης, οὗ αἱ γει",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "τνίαι δεδήλωνται διὰ τῆς προκειμένης συνγραφῆς, οὗ ἠγόρασεν παρʼ Ἁλήκιος τοῦ Ἑριέως καὶ Λουβάιτος",
+      "translit": "τνίαι δεδήλωνται διὰ τῆς προκειμένης συνγραφῆς, οὗ ἠγόρασεν παρʼ Ἁλήκιος τοῦ Ἑριέως καὶ Λουβάιτος",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "καὶ Τβαιάιτος τῶν Ἑριέως καὶ Σενεριέως τῆς Πετενεφώτου καὶ Ἑριέως",
+      "translit": "καὶ Τβαιάιτος τῶν Ἑριέως καὶ Σενεριέως τῆς Πετενεφώτου καὶ Ἑριέως",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "τοῦ Ἀμενώθου καὶ Σενοσορφίβιος τῆς Ἀμενώθου καὶ Σισόιτος τοῦ καὶ Ἑριέως τοῦ",
+      "translit": "τοῦ Ἀμενώθου καὶ Σενοσορφίβιος τῆς Ἀμενώθου καὶ Σισόιτος τοῦ καὶ Ἑριέως τοῦ",
+      "align": 1
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "Ἀμενώθου, χαλκοῦ ταλάντου α Δ τέλος οὗ ἀλλαγὴ φ. Διονύσιος τραπεζίτης.",
+      "translit": "Ἀμενώθου, χαλκοῦ ταλάντου α Δ τέλος οὗ ἀλλαγὴ φ. Διονύσιος τραπεζίτης.",
+      "align": 2
+    }
+  ],
+  "content_lines": 7,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "Year 29, Phamenoth 9, has paid to the bank in Hermonthis, on which Dionysius has a credit of twenty encircles, according to the account with Asclepiades and Cratos, concerning the sale of a bare plot of land, under which Ptolemaios, the copyist, has written: Hasys, son of Horos, bare plot of land, 2 1/2 arouras, situated to the south of Diospolis Magna, whose boundaries are shown in the above mentioned contract, which he bought from Halesios, son of Herieus, and Lubaitis and Tbaeaitis, sons of Herieus and Senerios, son of Petenephotes and Herieus, son of A[m]enothos, and Senosorphibis, daughter of A[m]enothos and Sisois, son of Herieus, son of A[m]enothos, for one talent of bronze, minus 1/4, with a change of 1/8. Dionysius, banker.",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "Year 29, Phamenoth 9, has paid to the bank in Hermonthis, on which Dionysius has a credit of twenty encircles, according to the account with Asclepiades and Cratos, concerning the sale of a bare plot of land, under which Ptolemaios, the copyist, has written:",
+      "lines": [
+        1,
+        2
+      ],
+      "cue": 5
+    },
+    {
+      "align": 1,
+      "text": "Hasys, son of Horos, bare plot of land, 2 1/2 arouras, situated to the south of Diospolis Magna, whose boundaries are shown in the above mentioned contract, which he bought from Halesios, son of Herieus, and Lubaitis and Tbaeaitis, sons of Herieus and Senerios, son of Petenephotes and Herieus, son of A[m]enothos, and Senosorphibis, daughter of A[m]enothos and Sisois, son of Herieus, son of A[m]enothos, for one talent of bronze, minus 1/4, with a change of 1/8.",
+      "lines": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "cue": 2
+    },
+    {
+      "align": 2,
+      "text": "Dionysius, banker.",
+      "lines": [
+        7
+      ],
+      "cue": 2
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 3,
+    "cue_groups": 3,
+    "mean_greek_lines_per_group": 2.33,
+    "lines_aligned": 7,
+    "line_count": 7
+  },
+  "english": "Year 29, Phamenoth 9, has paid to the bank in Hermonthis, on which Dionysius has a credit of twenty encircles, according to the account with Asclepiades and Cratos, concerning the sale of a bare plot of land, under which Ptolemaios, the copyist, has written: Hasys, son of Horos, bare plot of land, 2 1/2 arouras, situated to the south of Diospolis Magna, whose boundaries are shown in the above mentioned contract, which he bought from Halesios, son of Herieus, and Lubaitis and Tbaeaitis, sons of Herieus and Senerios, son of Petenephotes and Herieus, son of A[m]enothos, and Senosorphibis, daughter of A[m]enothos and Sisois, son of Herieus, son of A[m]enothos, for one talent of bronze, minus 1/4, with a change of 1/8. Dionysius, banker.",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

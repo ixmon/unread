@@ -1,0 +1,179 @@
+{
+  "id": "tm:4873",
+  "file": "tm-4873",
+  "designation": "BGU 8 1792",
+  "genre": "Documentary papyrus",
+  "language": "Greek",
+  "tradition": "greece",
+  "record_type": "artifact",
+  "domain": "papyrus_documentary",
+  "tm_id": "4873",
+  "source": "ua:src:papyri-ddbdp",
+  "source_ids": {
+    "tm": "4873",
+    "ddb-hybrid": "bgu;8;1792",
+    "ddb-filename": "bgu.8.1792",
+    "ddb-perseus": "0001;8;1792",
+    "hgv": "4873",
+    "publication": "BGU 8 1792",
+    "idp_file": "DDbDP/4/4873.xml"
+  },
+  "licence": "CC-BY-3.0",
+  "rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1792. TM 4873: https://papyri.info/hgv/4873",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "translation_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1792. TM 4873: https://papyri.info/hgv/4873",
+    "source": "ua:src:unread-greek-mt"
+  },
+  "eval_excluded": true,
+  "not_for_training": true,
+  "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/bgu;8;1792. TM 4873: https://papyri.info/hgv/4873",
+  "papyri_url": "https://papyri.info/ddbdp/bgu;8;1792",
+  "tm_url": "https://papyri.info/hgv/4873",
+  "links": {
+    "edition": "https://papyri.info/ddbdp/bgu;8;1792",
+    "tm": "https://papyri.info/hgv/4873",
+    "trismegistos": "https://www.trismegistos.org/text/4873"
+  },
+  "greek": "…\nπρουποκειμένων α…\nμηδʼ ἀπόρρητόν τι ἐνθ…\nεἰς τὰ πλοῖα μηδʼ ἄλλο τι κατὰ τῶν …\nτελωνικῶν ἢ τῶν ἄλλων νόμων διατε\nλέσειν ἐξυπηρετήσειν τατε… ἕκαστα δὲ ποιήσειν κατὰ τὰ\nπροστάγματα καὶ διαγράμματα …\n… καὶ ὑπέγγυα διδόμενα …\n……νη…\n…",
+  "lines": [
+    {
+      "type": "line",
+      "n": "1",
+      "atf": "…",
+      "translit": "…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "2",
+      "atf": "προυποκειμένων α…",
+      "translit": "προυποκειμένων α…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "3",
+      "atf": "μηδʼ ἀπόρρητόν τι ἐνθ…",
+      "translit": "μηδʼ ἀπόρρητόν τι ἐνθ…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "4",
+      "atf": "εἰς τὰ πλοῖα μηδʼ ἄλλο τι κατὰ τῶν …",
+      "translit": "εἰς τὰ πλοῖα μηδʼ ἄλλο τι κατὰ τῶν …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "5",
+      "atf": "τελωνικῶν ἢ τῶν ἄλλων νόμων διατε",
+      "translit": "τελωνικῶν ἢ τῶν ἄλλων νόμων διατε",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "6",
+      "atf": "λέσειν ἐξυπηρετήσειν τατε… ἕκαστα δὲ ποιήσειν κατὰ τὰ",
+      "translit": "λέσειν ἐξυπηρετήσειν τατε… ἕκαστα δὲ ποιήσειν κατὰ τὰ",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "7",
+      "atf": "προστάγματα καὶ διαγράμματα …",
+      "translit": "προστάγματα καὶ διαγράμματα …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "8",
+      "atf": "… καὶ ὑπέγγυα διδόμενα …",
+      "translit": "… καὶ ὑπέγγυα διδόμενα …",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "9",
+      "atf": "……νη…",
+      "translit": "……νη…",
+      "align": 0
+    },
+    {
+      "type": "line",
+      "n": "10",
+      "atf": "…",
+      "translit": "…",
+      "align": 0
+    }
+  ],
+  "content_lines": 10,
+  "machine_chunks": [
+    {
+      "chunk_idx": 0,
+      "chunk_count": 1,
+      "loop_flag": false,
+      "hidden": false,
+      "text": "… of the aforesaid … and no secret matter … for the boats and no other matter according to the … taxes or the other laws … will fulfil … and will do everything according to the commands and the diagrams … and the guarantees given …",
+      "note": "",
+      "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+    }
+  ],
+  "english_segments": [
+    {
+      "align": 0,
+      "text": "… of the aforesaid … and no secret matter … for the boats and no other matter according to the … taxes or the other laws … will fulfil … and will do everything according to the commands and the diagrams … and the guarantees given …",
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "cue": 0
+    }
+  ],
+  "alignment": {
+    "method": "chunk",
+    "chunks_anchored": 1,
+    "chunk_count": 1,
+    "groups": 1,
+    "cue_groups": 0,
+    "mean_greek_lines_per_group": 10.0,
+    "lines_aligned": 10,
+    "line_count": 10
+  },
+  "english": "… of the aforesaid … and no secret matter … for the boats and no other matter according to the … taxes or the other laws … will fulfil … and will do everything according to the commands and the diagrams … and the guarantees given …",
+  "english_kind": "machine",
+  "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+  "chunks_present": 1,
+  "chunk_count": 1,
+  "chunks_missing": 0,
+  "has_machine_draft": true,
+  "translation_meta": {
+    "model": "Unread Atlas Greek LoRA v1",
+    "model_version": "step-4000",
+    "kind": "machine_draft",
+    "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
+  },
+  "status": "greek-sample",
+  "open_english": false
+}

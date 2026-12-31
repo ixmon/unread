@@ -1,0 +1,225 @@
+{
+  "schema": "unread-artifact/0.2",
+  "id": "ua:artifact:tm-5220",
+  "record_type": "artifact",
+  "identifiers": [
+    {
+      "scheme": "tm",
+      "value": "5220",
+      "role": "primary"
+    },
+    {
+      "scheme": "ddb-hybrid",
+      "value": "p.hib;2;264",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-filename",
+      "value": "p.hib.2.264",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "ddb-perseus",
+      "value": "0135;2;264",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "hgv",
+      "value": "5220",
+      "role": "crosswalk"
+    },
+    {
+      "scheme": "publication",
+      "value": "P.Hib. 2 264",
+      "role": "alt"
+    }
+  ],
+  "object": {
+    "type": "papyrus"
+  },
+  "context": {
+    "note": "papyrus_documentary"
+  },
+  "metadata_rights": {
+    "license": "CC-BY-3.0",
+    "use": [
+      "eval",
+      "display",
+      "link"
+    ],
+    "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;264. TM 5220: https://papyri.info/hgv/5220",
+    "source": "ua:src:papyri-ddbdp"
+  },
+  "texts": [
+    {
+      "id": "ua:text:tm-5220",
+      "language": "grc",
+      "script": "Grek",
+      "genre": "documentary papyrus",
+      "encoding": {
+        "format": "unicode",
+        "body": "…\nἔτους λζ Ἁθὺρ ι. συγγραφὴ\nπερὶ Πτολεμαίου ζυτικῶν\nὧν ὤφειλεν. Ὦφις Τεῶς Ψε\nννῆς Ἀπολλόδωρος Ποτα\nμώνιος ὀλυρῶν ἀρταβῶν κε δραχμῶν\nὀκτώ . ἔγγυος Δημήτρι\nος Χαλκιδεύς. λοιπὰ προσ\nωφείλησα ἀπὸ Μεχεὶρ ἕως\nΜεσορὴ δραχμὰς ρ.",
+        "sha256": "42dbfad7341627351b8efb77e2a53902488e5370542a24e1dccfd598363d170a",
+        "source": "ua:src:papyri-ddbdp",
+        "rights": {
+          "license": "CC-BY-3.0",
+          "use": [
+            "eval",
+            "display",
+            "link"
+          ],
+          "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;264. TM 5220: https://papyri.info/hgv/5220",
+          "source": "ua:src:papyri-ddbdp"
+        }
+      },
+      "lines": [
+        {
+          "id": "l0001",
+          "translit": "…",
+          "atf": "…"
+        },
+        {
+          "id": "l0002",
+          "translit": "ἔτους λζ Ἁθὺρ ι. συγγραφὴ",
+          "atf": "ἔτους λζ Ἁθὺρ ι. συγγραφὴ"
+        },
+        {
+          "id": "l0003",
+          "translit": "περὶ Πτολεμαίου ζυτικῶν",
+          "atf": "περὶ Πτολεμαίου ζυτικῶν"
+        },
+        {
+          "id": "l0004",
+          "translit": "ὧν ὤφειλεν. Ὦφις Τεῶς Ψε",
+          "atf": "ὧν ὤφειλεν. Ὦφις Τεῶς Ψε"
+        },
+        {
+          "id": "l0005",
+          "translit": "ννῆς Ἀπολλόδωρος Ποτα",
+          "atf": "ννῆς Ἀπολλόδωρος Ποτα"
+        },
+        {
+          "id": "l0006",
+          "translit": "μώνιος ὀλυρῶν ἀρταβῶν κε δραχμῶν",
+          "atf": "μώνιος ὀλυρῶν ἀρταβῶν κε δραχμῶν"
+        },
+        {
+          "id": "l0007",
+          "translit": "ὀκτώ . ἔγγυος Δημήτρι",
+          "atf": "ὀκτώ . ἔγγυος Δημήτρι"
+        },
+        {
+          "id": "l0008",
+          "translit": "ος Χαλκιδεύς. λοιπὰ προσ",
+          "atf": "ος Χαλκιδεύς. λοιπὰ προσ"
+        },
+        {
+          "id": "l0009",
+          "translit": "ωφείλησα ἀπὸ Μεχεὶρ ἕως",
+          "atf": "ωφείλησα ἀπὸ Μεχεὶρ ἕως"
+        },
+        {
+          "id": "l0010",
+          "translit": "Μεσορὴ δραχμὰς ρ.",
+          "atf": "Μεσορὴ δραχμὰς ρ."
+        }
+      ],
+      "lines_rights": {
+        "license": "CC-BY-3.0",
+        "use": [
+          "eval",
+          "display",
+          "link"
+        ],
+        "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;264. TM 5220: https://papyri.info/hgv/5220",
+        "source": "ua:src:papyri-ddbdp"
+      },
+      "translations": [
+        {
+          "id": "greek-lora-v1",
+          "lang": "en",
+          "kind": "machine",
+          "source": "ua:src:unread-greek-mt",
+          "model": "unread-atlas-greek-lora-v1@step-4000",
+          "model_alias": "Unread Atlas Greek LoRA v1",
+          "generated": "2026-12-29",
+          "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
+          "status": "complete",
+          "rights": {
+            "license": "CC-BY-3.0",
+            "use": [
+              "display",
+              "link"
+            ],
+            "attribution": "© Duke Databank of Documentary Papyri (DDbDP), CC BY 3.0, via papyri.info. https://papyri.info/ddbdp/p.hib;2;264. TM 5220: https://papyri.info/hgv/5220",
+            "source": "ua:src:unread-greek-mt"
+          },
+          "lines": [
+            {
+              "refs": [
+                "l0001",
+                "l0002"
+              ],
+              "text": "Year 37, Hathyr 10."
+            },
+            {
+              "refs": [
+                "l0003"
+              ],
+              "text": "Contract concerning the debts of Ptolemaios."
+            },
+            {
+              "refs": [
+                "l0004",
+                "l0005",
+                "l0006"
+              ],
+              "text": "Ophis, son of Theos, son of Psennes, son of Apollodorus, son of Potamon, 25 artabas of wheat, eight drachmas."
+            },
+            {
+              "refs": [
+                "l0007",
+                "l0008"
+              ],
+              "text": "Security: Demetrios, son of Chalkideus."
+            },
+            {
+              "refs": [
+                "l0009",
+                "l0010"
+              ],
+              "text": "I owe a further 100 drachmas from Mecheir to Mesore."
+            }
+          ],
+          "coverage": {
+            "translated": 1,
+            "total": 1
+          }
+        }
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "field": "texts[0].encoding",
+      "source": "ua:src:papyri-ddbdp",
+      "retrieved": "2026-12-29",
+      "sha256": "42dbfad7341627351b8efb77e2a53902488e5370542a24e1dccfd598363d170a",
+      "note": "Greek source record from the papyri MT import JSONL."
+    },
+    {
+      "field": "texts[0].translations[0]",
+      "source": "ua:src:unread-greek-mt",
+      "retrieved": "2026-12-29",
+      "sha256": "a2b3fb37aadebed42de9e5c1a347366f1e02b4aec50895d482a28d96d441dc54",
+      "note": "Machine draft. Eval-excluded and not for training."
+    }
+  ],
+  "references": [
+    {
+      "type": "online-record",
+      "cite": "papyri.info TM 5220",
+      "url": "https://papyri.info/hgv/5220"
+    }
+  ]
+}
