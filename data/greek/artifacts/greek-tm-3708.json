@@ -2687,53 +2687,88 @@
             },
             {
               "refs": [
-                "l0081",
-                "l0082",
-                "l0083",
-                "l0084",
-                "l0085"
+                "l0081"
               ],
               "text": "[...] 2 1/2 1/3 artabas, of which 36 1/2 1/3 artabas of wheat and 3 1/3 chalcas."
             },
             {
               "refs": [
-                "l0086",
-                "l0087",
-                "l0088",
-                "l0089",
-                "l0090",
-                "l0091",
-                "l0092",
-                "l0093"
+                "l0082",
+                "l0083",
+                "l0084"
               ],
-              "text": "From the water of the year 14, because of the rain, from the dike of Tbiris, to the water that is below, [...] 12 1/2 1/3 1/12 artabas, of which 123 1/2"
+              "text": "From the water of the year 14, because of the rain, from the dike of Tbiris, to the water that is below, [...] 12 1/2 1/3 1/12 artabas, of which 123 1/2 artabas of wheat and 5 1/2 1/3 1/12 artabas of barley and 3 1/3 chalcas."
             },
             {
               "refs": [
-                "l0094",
-                "l0095",
-                "l0096"
+                "l0085",
+                "l0086",
+                "l0087",
+                "l0088",
+                "l0089"
+              ],
+              "text": "From the water of the year 31, likewise, 29 1/2 1/3 1/12 artabas, of which 112 1/2 artabas of wheat and 8 2 1/2 1/3 artabas of barley and 2 1/2 chalcas."
+            },
+            {
+              "refs": [
+                "l0090",
+                "l0091"
+              ],
+              "text": "From the water of the year 30, 20 1/2 1/3 1/12 artabas, of which [...] artabas of wheat and [...] 1/3 artabas of barley and [...] chalcas. From the water of the year [...] [...] artabas, of which [...] artabas of wheat and [...] 1/3 1/12 artabas of barley and 3 1/3 chalcas."
+            },
+            {
+              "refs": [
+                "l0092",
+                "l0093"
+              ],
+              "text": "From the water of the year 20, 29 1/2 1/3 1/12 artabas, of which [...] artabas of wheat and [...] 1/3 artabas of barley and 3 1/3 chalcas."
+            },
+            {
+              "refs": [
+                "l0094"
               ],
               "text": "Of the 16th year: 4 1/2 1/3 1/12 artabas, 224 1/2 1/12 artabas of wheat."
             },
             {
               "refs": [
-                "l0097",
-                "l0098",
-                "l0099",
-                "l0100",
-                "l0101"
+                "l0095",
+                "l0096",
+                "l0097"
               ],
               "text": "Of the 13th year: 6 1/2 1/4 1/4 artabas, 4 1/2 1/3 1/12 artabas, 40 artabas of wheat, 6 1/2 artabas of barley, 2 1/2 artabas of copper."
             },
             {
               "refs": [
+                "l0098",
+                "l0099"
+              ],
+              "text": "Total: 2,299 1/8 artabas, 1,244 1/2 1/4 artabas of wheat, 14 1/3 1/12 artabas of barley, 68 1/2 artabas of copper."
+            },
+            {
+              "refs": [
+                "l0100"
+              ],
+              "text": "Of the 35th year: 67 1/2 1/4 artabas, 2,127 1/4 artabas of wheat, 59 1/2 artabas of barley, 22 1/2 artabas of copper."
+            },
+            {
+              "refs": [
+                "l0101",
                 "l0102",
-                "l0103",
-                "l0104",
+                "l0103"
+              ],
+              "text": "Of the 29th year: 45 1/2 1/2 artabas, 1,027 1/4 artabas of wheat, 53 1/2 artabas of barley, 44 1/2 1/2 artabas of copper."
+            },
+            {
+              "refs": [
+                "l0104"
+              ],
+              "text": "Of the 25th year: 55 1/2 artabas, 1,090 1/2 artabas of wheat, 59 1/2 artabas of barley, 22 1/2 artabas of copper."
+            },
+            {
+              "refs": [
                 "l0105"
               ],
-              "text": "Total: 2,299 1/8 artabas, 1,244 1/2 1/4 artabas of wheat, 14 1/3 1/12 artabas of barley, 68"
+              "text": "And of the …, which has been added, in which should be demanded:"
             },
             {
               "refs": [
@@ -2763,20 +2798,40 @@
                 "l0119",
                 "l0120",
                 "l0121",
-                "l0122",
+                "l0122"
+              ],
+              "text": "The total for the year 11 is 166 1/2 1/4 artabae of emmer, of which 12 1/12 artabae are wheat, 1/3 art. of barley, 1/12 art. of pulses, and 4 1/6 bronze drachmae."
+            },
+            {
+              "refs": [
                 "l0123",
                 "l0124",
-                "l0125",
+                "l0125"
+              ],
+              "text": "The total for the year 10 is 94 1/2 1/4 art. of wheat, 1/3 art. of barley, 1/12 art. of pulses, and 4 1/6 bronze drachmae."
+            },
+            {
+              "refs": [
                 "l0126",
-                "l0127",
+                "l0127"
+              ],
+              "text": "The total for the years 11 and 10 is 260 1/4 1/16 art. of wheat, 1/3 art. of barley, 1/12 art. of pulses, and 2 1/5 bronze drachmae."
+            },
+            {
+              "refs": [
                 "l0128",
                 "l0129",
                 "l0130",
-                "l0131",
+                "l0131"
+              ],
+              "text": "The total for the year 11 in the temple of the second order in the period from the 10th year is 5 arourae, 24 1/2 1/4 art. of emmer."
+            },
+            {
+              "refs": [
                 "l0132",
                 "l0133"
               ],
-              "text": "The total for the year 11 is 166 1/2 1/4 artabae of emmer, of which 12 1/12 artabae are wheat, 1/3 art. of barley, 1/12 art. of pulses, and 4 1/6 bronze drachmae."
+              "text": "The total for the years 11 and 10 is 15 1/4 1/16 arourae, 24 1/2 1/4 art. of emmer."
             },
             {
               "refs": [
@@ -3307,32 +3362,47 @@
                 "l0418",
                 "l0419",
                 "l0420",
-                "l0421",
-                "l0422",
-                "l0423"
+                "l0421"
               ],
               "text": "And for the surplus of the above mentioned, which were produced in the 22nd year by Apollonios, son of a certain Apollonios, the cultivator, through Penematos, because the people before us did not come to the cultivation, 8 arouras, of which there were 1/2 1/31 1/62 arouras,"
             },
             {
               "refs": [
-                "l0424",
-                "l0425",
-                "l0426"
+                "l0422"
               ],
-              "text": "of which 1/5 1/2 1/31 1/62 arouras were set aside, the remaining"
+              "text": "of which 1/5 1/2 1/31 1/62 arouras were set aside, the remaining 8 1/2 1/4 arouras."
             },
             {
               "refs": [
-                "l0427",
+                "l0423"
+              ],
+              "text": "Total 29 1/2 1/4 arouras. Total of these ..."
+            },
+            {
+              "refs": [
+                "l0424"
+              ],
+              "text": "17 1/6 arouras."
+            },
+            {
+              "refs": [
+                "l0425",
+                "l0426",
+                "l0427"
+              ],
+              "text": "And for the account of the period up to the 12th year, which is in this order: For the embrochous 119 1/2 1/31 1/62 Arz ..."
+            },
+            {
+              "refs": [
                 "l0428"
               ],
-              "text": "8 1/2 1/4 arouras. Total 29 1/2 1/4 arouras."
+              "text": "For the katekysménos ... For the halmyris ..."
             },
             {
               "refs": [
                 "l0429"
               ],
-              "text": "Total of these ... 17 1/6 arouras."
+              "text": "For the 1/4 1/2 1/31 1/62 arouras ..."
             },
             {
               "refs": [
@@ -3341,16 +3411,16 @@
                 "l0432",
                 "l0433",
                 "l0434",
-                "l0435"
+                "l0435",
+                "l0436"
               ],
-              "text": "And for the account of the period up to the 12th year, which is in this order: For the embrochous 119 1/2 1/31 1/62 Arz ..."
+              "text": "For the abrochous 39 1/8 arouras, of which 1/4 1/2 1/31 1/62 arouras were set aside, 113 1/3 arouras. For the centritous reed 1 1/4 1/8 arouras, of which 1/3 1/4 1/2 1/31 1/62 arouras were set aside, 1 1/2 1/4 1/8 arouras."
             },
             {
               "refs": [
-                "l0436",
                 "l0437"
               ],
-              "text": "For the katekysménos ... For the halmyris ... For the 1/4"
+              "text": "For the exports 1/4 1/2 1/31 1/62 arouras ..."
             },
             {
               "refs": [
@@ -3454,7 +3524,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "041a1478de7458985b0a430672fb7d61b6685c884a6ba5e7237af56076d13eef",
+      "sha256": "3ae6c19946267468b7ad34fe1c80bb19d9bd1ab5ce9d2f7610fe75018aa36df5",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

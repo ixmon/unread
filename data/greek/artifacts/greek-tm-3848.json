@@ -748,38 +748,73 @@
             {
               "refs": [
                 "l0036",
-                "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
-                "l0045"
+                "l0037"
               ],
               "text": "To the south, belonging to the accountant, are 14 arouras, beginning to the south, of the allotment of the entrance of Apollonios, son of Ptolemaios, of which 3 1/2 arouras are sown with wheat."
             },
             {
               "refs": [
-                "l0046",
-                "l0047",
-                "l0048"
+                "l0038",
+                "l0039",
+                "l0040"
               ],
-              "text": "To the north, belonging to us, beginning to the south, are 1 1/2 arouras"
+              "text": "To the north, belonging to us, beginning to the south, are 1 1/2 arouras of the allotment of Porteios, son of Theos, of which 1 1/2 arouras are sown with wheat."
             },
             {
               "refs": [
-                "l0049",
-                "l0050"
+                "l0041",
+                "l0042"
+              ],
+              "text": "To the east, belonging to us, beginning to the south, are 7 arouras of the allotment of the royal tax of the seven-urian of Chomenis, son of Harpsalis, son of Stephanos, of which 3 1/2 arouras are sown with wheat and 3 arouras with fodder."
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "The tenant is Herathres."
+            },
+            {
+              "refs": [
+                "l0044"
+              ],
+              "text": "To the north, belonging to us, are 4 1/2 arouras of the allotment of Mestasysmis, son of Petesouchos, of the royal tax, of which 4 1/2 arouras are sown with wheat and 1/2 aroura with barley."
+            },
+            {
+              "refs": [
+                "l0045",
+                "l0046"
+              ],
+              "text": "To the north, belonging to us, are 4 1/2 arouras of the allotment of Tothoes, son of Agonnouphis, of the royal tax, of which 4 1/2 arouras are sown with wheat and 1/2 aroura with barley."
+            },
+            {
+              "refs": [
+                "l0047"
+              ],
+              "text": "The tenant is . . . ."
+            },
+            {
+              "refs": [
+                "l0048"
+              ],
+              "text": "To the north, belonging to us, is 1 aroura of the allotment of Phaesis, son of Haryotes, of the royal tax, of which 1 aroura is sown with wheat."
+            },
+            {
+              "refs": [
+                "l0049"
               ],
               "text": "To the north, belonging to the allotment of seven (artabas) of Chomenis, son of Paopi[s], son of Petesouchos, 2nd."
             },
             {
               "refs": [
+                "l0050"
+              ],
+              "text": "The sowing is ..."
+            },
+            {
+              "refs": [
                 "l0051"
               ],
-              "text": "The sowing is ... The cultivators are the sons of Mechenes and Harmachoros."
+              "text": "The cultivators are the sons of Mechenes and Harmachoros."
             },
             {
               "refs": [
@@ -795,27 +830,67 @@
             },
             {
               "refs": [
-                "l0054",
-                "l0055",
-                "l0056",
-                "l0057"
+                "l0054"
               ],
               "text": "The sowing is blackthistle. To the north, beginning from the eastern boundary, belonging to Tothoes, son of Agonnouphis, 30th."
             },
             {
               "refs": [
+                "l0055"
+              ],
+              "text": "The sowing is wheat. To the west, beginning from the boundary, belonging to Horos, son of Centisios, 5th. The sowing is wheat."
+            },
+            {
+              "refs": [
+                "l0056"
+              ],
+              "text": "Of these, 3rd. To the west, beginning from the boundary, in the middle of the water-conduit, belonging to Ilus, son of Horos, 5th. The sowing is wheat."
+            },
+            {
+              "refs": [
+                "l0057"
+              ],
+              "text": "To the south, belonging to Cholos, son of Sisouchos, 1st. The sowing is wheat."
+            },
+            {
+              "refs": [
                 "l0058",
                 "l0059",
-                "l0060",
+                "l0060"
+              ],
+              "text": "To the south, Demetrios, son of Senthis, 4 1/4 arouras of royal (land) at 4 1/4, and the former Cholotos, 1 1/4 arouras of royal (land) at 4 1/4, total 5 arouras, of which the seed is 1/2 aroura of south-facing (land) at 4 1/4, 1/3 1/12 1/16 arouras, of which 3 1/2 arouras of wheat, 1 1/2 arouras of barley, 1 aroura of beans."
+            },
+            {
+              "refs": [
                 "l0061",
-                "l0062",
-                "l0063",
+                "l0062"
+              ],
+              "text": "To the south, Onnophris, son of Horos, 4 1/4 arouras of royal (land) at 4 1/4, 1/3 1/12 1/16 arouras, of which the seed is 1/2 aroura of south-facing (land) at 4 1/4."
+            },
+            {
+              "refs": [
+                "l0063"
+              ],
+              "text": "To the south, Horos, son of Porteus, 1 aroura of royal (land) at 4, of which the seed is 1/2 aroura of south-facing (land)."
+            },
+            {
+              "refs": [
                 "l0064",
-                "l0065",
-                "l0066",
+                "l0065"
+              ],
+              "text": "To the south, Horos, son of Petesouchos, and Phaesis, 4 1/2 arouras of royal (land) at 4 1/4, 1/3 1/12 1/16 arouras, of which the seed is 2 1/2 arouras of wheat, 1 aroura of barley, 1 aroura of beans."
+            },
+            {
+              "refs": [
+                "l0066"
+              ],
+              "text": "To the south, Horos, son of Orseius, 7 1/4 arouras of royal (land) at 4 1/4, 1/3 1/12 1/16 arouras, of which the seed is 2 arouras of wheat, 3 1/2 arouras of barley, 2 arouras of beans."
+            },
+            {
+              "refs": [
                 "l0067"
               ],
-              "text": "To the south, Demetrios, son of Senthis, 4 1/4 arouras of royal (land) at 4 1/4, and the former Cholotos, 1 1/4 arouras"
+              "text": "To the south, Petesouchos, son of Imouthos, 4 1/2 arouras of royal (land) at 4 1/4, 1/3 1/12 1/16 arouras, of which the seed is 2 1/2 arouras of wheat, 1/2 aroura of barley."
             },
             {
               "refs": [
@@ -1003,7 +1078,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "2c4476a6820a46260c570cfd7f8dc4e91d1de02f2820e3d6ceac5c9ae307d15b",
+      "sha256": "861d9ab70b68fe9f80b2afb0b1a6150a1ef20b7ad3d3586cef2f9e703f32b74a",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

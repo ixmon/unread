@@ -357,10 +357,15 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002"
+                "l0001"
               ],
               "text": "Year 23, Hathyr 17."
+            },
+            {
+              "refs": [
+                "l0002"
+              ],
+              "text": "Year 23, the 20th of the 4th indiction of the 5th consulship of M."
             },
             {
               "refs": [
@@ -372,17 +377,17 @@
                 "l0008",
                 "l0009",
                 "l0010",
-                "l0011"
-              ],
-              "text": "Year 23, the 20th of the 4th indiction of the 5th consulship of M."
-            },
-            {
-              "refs": [
+                "l0011",
                 "l0012",
                 "l0013",
                 "l0014",
                 "l0015",
-                "l0016",
+                "l0016"
+              ],
+              "text": "Aemilius Lepidus. ½ artabas of wheat, 15 drachmae for a throne, 25 drachmae for bread, 25 drachmae for salt, 30 drachmae for nitre, 1 artabas of wheat, 16 drachmae, 15 drachmae for a basket, 15 drachmae for a culler, 20 drachmae for a baker, 30 drachmae for bread, 30 drachmae for a basket, 15 drachmae for a culler, 36 drachmae for a culler, 37 drachmae for bread, 38 drachmae for a basket, 15 drachmae for a culler, 36 drachmae for a culler, 37 drachmae for bread, 38 drachmae for a basket, 1 drachma, total 700 drachmae."
+            },
+            {
+              "refs": [
                 "l0017",
                 "l0018",
                 "l0019",
@@ -391,11 +396,16 @@
                 "l0022",
                 "l0023",
                 "l0024",
-                "l0025",
+                "l0025"
+              ],
+              "text": "Choiach 5, 15 drachmae for a basket and a culler, 25 drachmae for wheat, 9 drachmae for papyrus, 25 drachmae for a culler, 1 drachma, 15 drachmae for a basket, 15 drachmae for bread, 150 drachmae for wheat, 10 drachmae for nitre, 52 drachmae for papyrus, total 700 drachmae."
+            },
+            {
+              "refs": [
                 "l0026",
                 "l0027"
               ],
-              "text": "Aemilius Lepidus. ½ artabas of wheat, 15 drachmae for a throne, 25 drachmae for bread, 25 drachmae for salt, 30 drachmae for nitre, 1 artabas of wheat, 16 drachmae,"
+              "text": "Total for Choiach 14, Atk 1,000 drachmae, further 800 drachmae."
             },
             {
               "refs": [
@@ -511,7 +521,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "a39ca9342f7fe35e1b0c70555a0f60e6d71cbdfb6e30405f95aa7c38c478b3d0",
+      "sha256": "4186189c61576069bfbbbdddc9ce25df2f0d81bd9ae1e1612f44ff5d83a4cae7",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

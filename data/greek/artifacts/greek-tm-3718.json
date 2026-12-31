@@ -392,43 +392,103 @@
             },
             {
               "refs": [
-                "l0016",
-                "l0017"
+                "l0016"
               ],
               "text": "Petenephiges son of Petenephieus, 22."
             },
             {
               "refs": [
-                "l0018",
-                "l0019",
-                "l0020",
-                "l0021"
+                "l0017",
+                "l0018"
               ],
-              "text": "For inspection 5 1/28 artabae of land, 7 1/2 artabae of wheat, of which 3 1/2 artabae of land, 4 artabae of barley, 6 1/2 artabae of"
+              "text": "For inspection 5 1/28 artabae of land, 7 1/2 artabae of wheat, of which 3 1/2 artabae of land, 4 artabae of barley, 6 1/2 artabae of the land belonging to Orsenouphis son of Inaros, 5 1/8 1/16 artabae of grapes, of which 24 1/16 artabae, 1 1/2 1/4 artabae of land, 3 artabae of grapes, 1 year old."
             },
             {
               "refs": [
-                "l0022",
-                "l0023",
-                "l0024",
-                "l0025",
-                "l0026",
-                "l0027",
-                "l0028",
-                "l0029",
-                "l0030",
-                "l0031",
-                "l0032",
-                "l0033"
+                "l0019"
+              ],
+              "text": "Total 22 1/2 1/4 1/8 artabae. And of the land belonging to Petesis son of Horos 2 1/4 1/8 1/16 artabae of grapes, of which 24 1/16 artabae, 21 1/2 1/4 1/16 artabae, 3 artabae of grapes, 16 years old, 4 1/2 years old, 1 1/2 1/4 artabae of land."
+            },
+            {
+              "refs": [
+                "l0020"
+              ],
+              "text": "And of the land belonging to Petesis son of Psenobastis 2 1/2 1/16 1/32 1/64 artabae, of which 24 1/16 artabae, leased 2 1/2 1/16 1/32 1/64 artabae."
+            },
+            {
+              "refs": [
+                "l0021"
+              ],
+              "text": "Total 20 1/16 artabae. And of the land belonging to Nektenibis daughter of Panoupis 2 1/16 1/32 artabae of grapes, of which 24 1/16 artabae, 2 artabae of grapes, 4 years old, 3 years old, 1 1/2 years old, 1 1/2 artabae of land.’"
+            },
+            {
+              "refs": [
+                "l0022"
               ],
               "text": "Heraclides son of Heraclides, 15, of which 11 are olive trees, 3 1/2 1/4 1/4, 8 meadows, 3 1/4 choers, 4 1/2 1/8 1/16 1/32 1/64 arourae of land."
             },
             {
               "refs": [
-                "l0034",
+                "l0023",
+                "l0024"
+              ],
+              "text": "Inspection of 2 1/3 1/17 1/8 1/16 1/32 1/64 arourae of land, of which 2 1/4 1/8 1/16 1/32 1/64 arourae are land, 11 1/2 1/4 1/8 1/16 1/32 1/64 arourae of meadow, 2 1/4 1/8 1/16 1/32 1/64 arourae more."
+            },
+            {
+              "refs": [
+                "l0025"
+              ],
+              "text": "Apollonius son of Poseidonius, 5."
+            },
+            {
+              "refs": [
+                "l0026"
+              ],
+              "text": "Inspection of 1 1/3 1/8 1/16 1/32 1/64 arourae of land, of which 1 aroura is land, 11 1/2 1/4 1/8 1/16 1/32 1/64 arourae of meadow, 2 1/4 1/8 1/16 1/32 1/64 arourae more."
+            },
+            {
+              "refs": [
+                "l0027"
+              ],
+              "text": "Dionysius son of Ptolemaeus, 8."
+            },
+            {
+              "refs": [
+                "l0028"
+              ],
+              "text": "Isidora daughter of Micion, 8."
+            },
+            {
+              "refs": [
+                "l0029"
+              ],
+              "text": "Theon son of Theon, 28. Inspection of 21 1/2 1/4 1/8 arourae of land, 3 1/4 choers, 10 more, of which Hermophilus son of Theon has..."
+            },
+            {
+              "refs": [
+                "l0030"
+              ],
+              "text": "Herodes son of Eunicus, 4."
+            },
+            {
+              "refs": [
+                "l0031",
+                "l0032"
+              ],
+              "text": "Petenephiges son of Petenephieus, 3 arourae of wheat. Inspection of 4 arourae of land, 3 arourae of meadow, equal."
+            },
+            {
+              "refs": [
+                "l0033",
+                "l0034"
+              ],
+              "text": "Olympius son of Micion, 7 1/2 1/8 arourae of land."
+            },
+            {
+              "refs": [
                 "l0035"
               ],
-              "text": "Inspection of 2 1/3 1/17"
+              "text": "Inspection of 6 arourae of land, 3 1/2 1/8 arourae of land, in another place in the Heron arourae 3 1/2 1/8."
             },
             {
               "refs": [
@@ -494,7 +554,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "22f37ec19460525d6e073e2e98145eb2ea79a47b316ac834538e7b88aa086170",
+      "sha256": "0694f2b0e04dda90ee387e32d93158fdd1fea3d6dbed608c2640202cbacd2cb3",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

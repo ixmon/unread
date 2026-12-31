@@ -706,25 +706,45 @@
             },
             {
               "refs": [
-                "l0035",
-                "l0036",
-                "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043"
+                "l0035"
               ],
               "text": "On the north, a canal running eastwards, along the canal which has been previously measured, 8 1/2 1/8 1/16 1/32 1/64 arouras, of which 1 1/8 1/16 arouras belong to the blacksmith."
             },
             {
               "refs": [
+                "l0036",
+                "l0037"
+              ],
+              "text": "On the north, a canal running westwards, along the canal which has been previously measured, 3 1/8 1/16 1/32 1/64 1/128 arouras, of which 1 1/8 1/16 arouras belong to the blacksmith."
+            },
+            {
+              "refs": [
+                "l0038"
+              ],
+              "text": "On the north, a canal running eastwards, 16 arouras."
+            },
+            {
+              "refs": [
+                "l0039",
+                "l0040",
+                "l0041",
+                "l0042"
+              ],
+              "text": "On the north, a canal running westwards, beginning on the south of the canal of Chales, son of Pasis, 2 arouras, at 1 aroura, 1/4 1/8 1/16 1/32 1/64 arouras, total 1 1/4 1/8 1/16 1/32 1/64 arouras, of which 1 1/8 1/16 arouras belong to the blacksmith."
+            },
+            {
+              "refs": [
+                "l0043",
                 "l0044",
-                "l0045",
+                "l0045"
+              ],
+              "text": "On the east, a canal running westwards, along the canal which has been previously measured, 9 1/2 1/8 1/16 1/32 1/64 arouras, total 11 1/2 1/8 1/16 1/32 1/64 arouras, of which 1 1/8 1/16 arouras belong to the blacksmith."
+            },
+            {
+              "refs": [
                 "l0046"
               ],
-              "text": "On the north, a canal running westwards, along the canal which has been previously measured, 3"
+              "text": "On the east, a canal running eastwards, beginning on the south, 8 1/16 arouras, total 8 1/16 arouras. Total 9 1/2 1/8 1/16 1/32 1/64 arouras."
             },
             {
               "refs": [
@@ -929,7 +949,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "a9410087c294d3cb0ce5701958964bdb7cfb77f15bcd15a596623ffe75432b6d",
+      "sha256": "cbc89531d54b07940f300c71473fb344a2958e84cd9f5d231d54c6486e9a6abd",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

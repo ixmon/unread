@@ -774,88 +774,293 @@
             },
             {
               "refs": [
-                "l0033",
+                "l0033"
+              ],
+              "text": "Nikon, son of A[m]enn[ ]eus, 1/2 royal; A[m]enn[ ]eus, son of Marres, 3 royal, 1/7 of a 700-dr. measure; Theon, son of Petechon, 1 royal;"
+            },
+            {
+              "refs": [
                 "l0034",
                 "l0035",
-                "l0036",
+                "l0036"
+              ],
+              "text": "Aryotes, son of A[m]enn[ ]eus, 3 royal, 1/7 of a 700-dr. measure;"
+            },
+            {
+              "refs": [
                 "l0037"
               ],
-              "text": "Nikon, son of A[m]enn[ ]eus, 1/2 royal;"
+              "text": "Cephalas, son of Petesouchus, 3 royal;"
             },
             {
               "refs": [
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043",
-                "l0044",
-                "l0045",
+                "l0038"
+              ],
+              "text": "Kotty[ ]s, 1/2 royal;"
+            },
+            {
+              "refs": [
+                "l0039"
+              ],
+              "text": "Horus, son of Kollouthos, 1/7 of a 700-dr. measure;"
+            },
+            {
+              "refs": [
+                "l0040"
+              ],
+              "text": "Petesouchus, son of Soteris, 3 royal;"
+            },
+            {
+              "refs": [
+                "l0041"
+              ],
+              "text": "A[m]enn[ ]eus, son of Atheme[m]eus, 3 royal;"
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "Papn[eb]ty[nis, son of Petosiris, 3 royal;"
+            },
+            {
+              "refs": [
+                "l0043"
+              ],
+              "text": "Petesouchus, son of Totho[es], 1/2 royal;"
+            },
+            {
+              "refs": [
+                "l0044"
+              ],
+              "text": "Har[s]utmis, son of Petosiris, 1/7 of a 700-dr. measure;"
+            },
+            {
+              "refs": [
+                "l0045"
+              ],
+              "text": "Harmachoros, son of Harmachoros, 3 royal;"
+            },
+            {
+              "refs": [
                 "l0046"
               ],
-              "text": "A[m]enn[ ]eus, son of Marres, 3 royal, 1/7 of a 700-dr. measure; Theon, son of Petechon, 1 royal;"
+              "text": "Marres, son of Pakyr[ris, 3 royal;"
             },
             {
               "refs": [
-                "l0047",
-                "l0048",
+                "l0047"
+              ],
+              "text": "Horus, son of Horus, 1/7 of a 700-dr. measure;"
+            },
+            {
+              "refs": [
+                "l0048"
+              ],
+              "text": "Petesouchus, son of Paalom[ounis, 3 royal;"
+            },
+            {
+              "refs": [
                 "l0049"
               ],
-              "text": "Aryotes, son of A[m]enn[ ]eus, 3 royal,"
+              "text": "Marres, son of Petosiris, 1/2 royal."
             },
             {
               "refs": [
-                "l0050",
-                "l0051",
-                "l0052",
-                "l0053",
-                "l0054",
-                "l0055",
-                "l0056",
-                "l0057",
-                "l0058",
-                "l0059"
+                "l0050"
               ],
               "text": "Petosiris, son of Harcoiphis, 3 arphoi of royal (land)."
             },
             {
               "refs": [
-                "l0060",
-                "l0061",
-                "l0062",
-                "l0063",
-                "l0064",
-                "l0065",
-                "l0066"
+                "l0051"
               ],
-              "text": "Petesouchos, son of Imouthes, 4"
+              "text": "Petesouchos, son of Imouthes, 4 arphoi of royal (land)."
             },
             {
               "refs": [
-                "l0067",
-                "l0068",
-                "l0069",
-                "l0070",
-                "l0071",
-                "l0072",
-                "l0073",
-                "l0074",
+                "l0052"
+              ],
+              "text": "And on behalf of Horos, Phagomis, 4 arphoi of the seven-areal (tax). Sokonopis, son of Pasis, 1/2 arphoi of the seven-areal (tax). Total: 1 arpho."
+            },
+            {
+              "refs": [
+                "l0053"
+              ],
+              "text": "Harphaesis, son of Petesouchos, 3 arphoi of royal (land)."
+            },
+            {
+              "refs": [
+                "l0054"
+              ],
+              "text": "Haryotes, son of Phasis, 3 arphoi of royal (land)."
+            },
+            {
+              "refs": [
+                "l0055"
+              ],
+              "text": "Diodoros, son of Kokkylus, 3 arphoi of royal (land)."
+            },
+            {
+              "refs": [
+                "l0056"
+              ],
+              "text": "Phmersis, son of Sarapion, 3 arphoi of royal (land)."
+            },
+            {
+              "refs": [
+                "l0057",
+                "l0058"
+              ],
+              "text": "Phatres, son of Pasis, 3 arphoi of royal (land) and 3 arphoi of the royal (land) and on behalf of Horos, Thotor(ta)ios, 1/2 arphoi of the seven-areal (tax) and Nekt(e)bios, son of Horos, 1/2 arphoi of the seven-areal (tax)."
+            },
+            {
+              "refs": [
+                "l0059"
+              ],
+              "text": "Total: 1 1/3 arphoi."
+            },
+            {
+              "refs": [
+                "l0060"
+              ],
+              "text": "Thonis, son of Kentisios, 3 arphoi of royal (land)."
+            },
+            {
+              "refs": [
+                "l0061"
+              ],
+              "text": "Pnepheros, son of Horos, 3 arphoi of royal (land)."
+            },
+            {
+              "refs": [
+                "l0062"
+              ],
+              "text": "Total: 14 1/6 arphoi."
+            },
+            {
+              "refs": [
+                "l0063"
+              ],
+              "text": "Petermouthis, son of Siephmouthis, 3 arphoi of royal (land)."
+            },
+            {
+              "refs": [
+                "l0064"
+              ],
+              "text": "Onnophris, son of Petearpsenis, 3 arphoi of royal (land)."
+            },
+            {
+              "refs": [
+                "l0065"
+              ],
+              "text": "Hyllos, son of Pais, 1/2 arphoi of the seven-areal (tax)."
+            },
+            {
+              "refs": [
+                "l0066"
+              ],
+              "text": "Harmiysis, son of Petosiris, 3 arphoi of royal (land)."
+            },
+            {
+              "refs": [
+                "l0067"
+              ],
+              "text": "Archypsis, son of Petesios, 3 of royal money;"
+            },
+            {
+              "refs": [
+                "l0068"
+              ],
+              "text": "Tothoes, son of Phagates, 3 of royal money;"
+            },
+            {
+              "refs": [
+                "l0069"
+              ],
+              "text": "Petosiris, son of Harmius, 3 of royal money;"
+            },
+            {
+              "refs": [
+                "l0070"
+              ],
+              "text": "Horus, son of Petesouchos, 3 of royal money;"
+            },
+            {
+              "refs": [
+                "l0071"
+              ],
+              "text": "Phmoueis, son of Pathibis, 3 of royal money;"
+            },
+            {
+              "refs": [
+                "l0072"
+              ],
+              "text": "Heracles, son of Ptolemaios, 3 of royal money;"
+            },
+            {
+              "refs": [
+                "l0073"
+              ],
+              "text": "Horus, son of Paopis, 1/2 of the seven-uric measure;"
+            },
+            {
+              "refs": [
+                "l0074"
+              ],
+              "text": "Katysis, son of Sisouchos, 3 of royal money;"
+            },
+            {
+              "refs": [
                 "l0075",
-                "l0076",
-                "l0077",
-                "l0078",
+                "l0076"
+              ],
+              "text": "Pasos, son of Orseius, 1/2 of the seven-uric measure;"
+            },
+            {
+              "refs": [
+                "l0077"
+              ],
+              "text": "Herathres, son of Horus, 3 of royal money; Petermouthis, son of Horus, 3 of royal money;"
+            },
+            {
+              "refs": [
+                "l0078"
+              ],
+              "text": "Theagenes, son of Neoptolemus, 3 of royal money;"
+            },
+            {
+              "refs": [
                 "l0079",
-                "l0080",
-                "l0081",
-                "l0082",
-                "l0083",
+                "l0080"
+              ],
+              "text": "Potamon, 3 of royal money;"
+            },
+            {
+              "refs": [
+                "l0081"
+              ],
+              "text": "Phaeus, son of Soces, 1/2 of the seven-uric measure;"
+            },
+            {
+              "refs": [
+                "l0082"
+              ],
+              "text": "and for Psenesis, son of Stephanos, 1/2 of the seven-uric measure, 6, total 1/2 1/3; Horus, son of Amenneus, 3 of royal money;"
+            },
+            {
+              "refs": [
+                "l0083"
+              ],
+              "text": "Petesouchos, son of Pakyrrios, 3 of royal money;"
+            },
+            {
+              "refs": [
                 "l0084",
                 "l0085",
                 "l0086",
                 "l0087"
               ],
-              "text": "Archypsis, son of Petesios, 3 of royal money; Tothoes, son of Phagates,"
+              "text": "total 6 1/2 1/3, total 20 1/3 in the treasury."
             },
             {
               "refs": [
@@ -922,7 +1127,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "9cb8ef80bfde11328a52466a95fbb83d9575ddfee444af5d5f1820e4ee0e8b70",
+      "sha256": "837693ad74d373d38870061bae60884b2f2148da841f8b1a12eb486249fc299e",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

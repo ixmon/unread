@@ -1538,51 +1538,211 @@
             },
             {
               "refs": [
-                "l0112",
-                "l0113",
-                "l0114",
-                "l0115",
-                "l0116",
-                "l0117",
-                "l0118",
-                "l0119",
-                "l0120",
-                "l0121",
-                "l0122",
-                "l0123",
-                "l0124",
-                "l0125",
-                "l0126",
-                "l0127",
-                "l0128",
-                "l0129",
-                "l0130"
+                "l0112"
               ],
-              "text": "Paapis son of Petosiris, Pharmouthi 27, 1/2 1/8 1/32 1/64 of a kriton,"
+              "text": "Paapis son of Petosiris, Pharmouthi 27, 1/2 1/8 1/32 1/64 of a kriton, 1/2 1/8 1/32 1/64 of a bushel of wheat;"
             },
             {
               "refs": [
-                "l0131",
-                "l0132",
-                "l0133",
-                "l0134",
-                "l0135",
-                "l0136",
+                "l0113"
+              ],
+              "text": "Marres son of Pakyrrios, Pharmouthi 18, 1/2 1/8 1/32 1/64 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0114"
+              ],
+              "text": "son of Cheuris, Pharmouthi 30, 1/2 1/8 1/32 1/64 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0115"
+              ],
+              "text": "son of Petesis, Pachon 14, 1/2 1/8 1/32 1/64 of a bushel of wheat, 1/4 of a kriton;"
+            },
+            {
+              "refs": [
+                "l0116"
+              ],
+              "text": "Phaesis son of Nektenebios, Pharmouthi 27, 1/2 1/8 1/32 1/64 of a bushel of wheat, 1 1/12 of a kriton;"
+            },
+            {
+              "refs": [
+                "l0117"
+              ],
+              "text": "son of Petesouchos, Pachon 25, 1/6 of a bushel of wheat, 1/32 of a kriton, 1/12 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0118"
+              ],
+              "text": "Cheuris son of Teos, Pharmouthi 27, 1/2 1/8 1/32 1/64 of a kriton, 1/2 1/8 1/32 1/64 of a bushel of wheat; Pachon 1,"
+            },
+            {
+              "refs": [
+                "l0119"
+              ],
+              "text": "of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0120",
+                "l0121"
+              ],
+              "text": "Onnophris son of Horos, Pharmouthi 30, 1/2 1/8 1/32 1/64 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0122"
+              ],
+              "text": "Horos son of Orseius, Pharmouthi 18, 1/2 1/8 1/32 1/64 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0123"
+              ],
+              "text": "total 1 1/2 1/8 1/32 1/64 of a bushel of wheat, 1/4 of a kriton, 1/3 1/12 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0124"
+              ],
+              "text": "Thortataios son of Perosiris, 1/2 1/8 1/32 1/64 of a bushel of wheat, 1 1/12 of a kriton;"
+            },
+            {
+              "refs": [
+                "l0125"
+              ],
+              "text": "Apynchis son of Petesouchos, Pharmouthi 30, 1/32 of a kriton; Harmiysis son of Peteuris, Pharmouthi 18, 1/2 1/8 1/32 1/64 of a bushel of wheat, 1 1/12 of a kriton; Thortataios son of Petosiris, Pharmouthi 30, 1/2 1/8 1/32 1/64 of a bushel of wheat, 1 1/12 of a kriton;"
+            },
+            {
+              "refs": [
+                "l0126",
+                "l0127",
+                "l0128"
+              ],
+              "text": "Petesouchos son of Imouthos, Pharmouthi 18, 1/2 1/8 1/32 1/64 of a bushel of wheat, 1 1/12 of a kriton;"
+            },
+            {
+              "refs": [
+                "l0129"
+              ],
+              "text": "Petos son of Marreius, Pharmouthi 18, 1/2 1/8 1/32 1/64 of a bushel of wheat, 1/4 of a kriton, 1/32 of a bushel of wheat, total 2;"
+            },
+            {
+              "refs": [
+                "l0130"
+              ],
+              "text": "Socotes son of Paopis, Pharmouthi 18, 1/2 1/8 1/32 1/64 of a bushel of wheat"
+            },
+            {
+              "refs": [
+                "l0131"
+              ],
+              "text": "Phaesis son of Phibius, 18th, 1/2 1/12 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0132"
+              ],
+              "text": "Chairemon son of Petosiris, 27th, 1/2 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0133"
+              ],
+              "text": "Marres son of Petechon, 1st, 1/3 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0134"
+              ],
+              "text": "total, 6 1/3 1/2 1/12 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0135"
+              ],
+              "text": "total, 3 1/3 1/21 of a bushel of wheat."
+            },
+            {
+              "refs": [
+                "l0136"
+              ],
+              "text": "Harmiysis son of Petosiris, Pharmouthi 18th, 3 1/12 of a bushel of wheat; Marres son of Marres, 27th, 1/12 of a bushel of wheat;"
+            },
+            {
+              "refs": [
                 "l0137",
-                "l0138",
-                "l0139",
-                "l0140",
-                "l0141",
-                "l0142",
-                "l0143",
-                "l0144",
-                "l0145",
-                "l0146",
-                "l0147",
-                "l0148",
+                "l0138"
+              ],
+              "text": "Onnophris son of Petearpsenis, 27th, 1/2 1/2 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0139"
+              ],
+              "text": "Orses son of Orseius, 27th, 1/2 1/3 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0140"
+              ],
+              "text": "Kentis son of Horos, 18th, 1/2 1/2 1/3 1/12 of a bushel of wheat, total, 1 1/2 1/12 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0141"
+              ],
+              "text": "Petesouchos son of Soteris, Pachon 14th, 1/2 1/2 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0142"
+              ],
+              "text": "Pnepheros son of Horos, 18th, 1/2 1/2 of a bushel of wheat, Pachon 1st, 1/3 1/12 of a bushel of barley;"
+            },
+            {
+              "refs": [
+                "l0143"
+              ],
+              "text": "Teos son of Horos, 27th, 1/2 1/12 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0144"
+              ],
+              "text": "Phramenis son of Petosiris, 18th, 3 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0145"
+              ],
+              "text": "Phmersis son of Sarapion, Pachon 14th, 4 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0146"
+              ],
+              "text": "Cholos son of Sisouchos, 27th, 1/2 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0147"
+              ],
+              "text": "Chypsis son of Petesouchos, 27th, 1/2 1/2 of a bushel of wheat;"
+            },
+            {
+              "refs": [
+                "l0148"
+              ],
+              "text": "Horos son of Kentis, 27th, 1/2 1/12 of a bushel of wheat;"
+            },
+            {
+              "refs": [
                 "l0149"
               ],
-              "text": "Phaesis son of Phibius, 18th, 1/2 1/12 of a bushel of wheat; Chairemon son of Petosiris, 27th, 1/2"
+              "text": "total, 8 1/6 of a bushel of wheat, 1/3 1/12 of a bushel of barley."
             },
             {
               "refs": [
@@ -1695,7 +1855,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "825b5cd26fb8411e8de01f1863c8de80cc6ab6dfbaf2090b86b148d5c6ec82c7",
+      "sha256": "18ec9500a9898f8ecf631cf76c0dd1e94cedece57e0a1d9b3b96506b4ebdf218",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

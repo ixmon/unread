@@ -642,25 +642,30 @@
                 "l0028",
                 "l0029",
                 "l0030",
-                "l0031",
-                "l0032",
-                "l0033",
-                "l0034"
+                "l0031"
               ],
               "text": "[...] of which the inheritance is about Thmois, a village, [...] of the dike-tax 60 [...] of the dike-tax 60 [...] of the dike-tax 60, total 160 [...] of bronze 8 talents 51 dr."
             },
             {
               "refs": [
+                "l0032",
+                "l0033",
+                "l0034",
                 "l0035",
                 "l0036",
-                "l0037",
+                "l0037"
+              ],
+              "text": "[...] and of bronze of the dike-tax [...] of Demetrios, former tax-collector, 25 1/3 1/12, [...] 1/3, [...] of the dike-tax 20, [...] 51 1/2 1/3 1/12, [...] 1/3."
+            },
+            {
+              "refs": [
                 "l0038",
                 "l0039",
                 "l0040",
                 "l0041",
                 "l0042"
               ],
-              "text": "[...] and of bronze of the dike-tax [...] of Demetrios, former tax-collector, 25 1/3 1/12, [...] 1/3, [...] of the dike-tax 20, [...] 51 1/2 1/3 1/12, [...] 1/3."
+              "text": "[...] of the sitologos, of which we do not have the list [...] of wheat 15 1/6, [...] of barley 50 1/2, but for wheat 30 1/12, [...] of wheat 1260 1/6."
             },
             {
               "refs": [
@@ -670,15 +675,10 @@
                 "l0046",
                 "l0047",
                 "l0048",
-                "l0049"
-              ],
-              "text": "[...] of the sitologos, of which we do not have the list [...] of wheat 15 1/6, [...] of barley 50 1/2, but for wheat 30 1/12, [...] of wheat 1260 1/6."
-            },
-            {
-              "refs": [
+                "l0049",
                 "l0050"
               ],
-              "text": "[...] of the [...] of Petosiris, 3"
+              "text": "[...] of the [...] of Petosiris, 3 of the [...] of Petosiris, 1 1/2 of the [...] of Haronnesis [...] of the [...] of Demetrios, son of Istrus, 7 1/2 of the [...] of Kephalon, son of Oaphres, for the rent of wheat 7, 36 of the [...]"
             },
             {
               "refs": [
@@ -694,13 +694,28 @@
                 "l0055",
                 "l0056",
                 "l0057",
-                "l0058",
-                "l0059",
-                "l0060",
+                "l0058"
+              ],
+              "text": "Petosiris ... for the tax on police protection in the 32nd year 1/2 1/3 artabas of wheat, Harbellis son of Paetus, one of the police-taxpayers, for the tax on police protection in the 32nd year 1/2 1/3 artabas of wheat, Tothoes ... son of Haros, police-taxpayer of Nokmus, whose allotment is the same, for the tax on police protection in the 32nd year 1/2 1/3 artabas of wheat, Phalos son of Phatres, police-taxpayer of the same, whose allotment is the same, for the tax on police protection in the 32nd year 1/2 1/3 artabas of wheat, Nekhtenibis son of Onnophris, police-taxpayer likewise for the tax on police protection in the 32nd year 1/2 1/3 artabas of wheat, Haronnophris son of Onnophris, on behalf of Athemeus, for the tax on rent 5 artabas of wheat, ..."
+            },
+            {
+              "refs": [
+                "l0059"
+              ],
+              "text": "for the tax on rent 100 artabas of barley,"
+            },
+            {
+              "refs": [
+                "l0060"
+              ],
+              "text": "son of Sisois for the tax on rent 100 artabas of barley,"
+            },
+            {
+              "refs": [
                 "l0061",
                 "l0062"
               ],
-              "text": "Petosiris ... for the tax on police protection in the 32nd year 1/2 1/3 artabas of wheat, Harbellis son of Paetus, one of the police-taxpayers,"
+              "text": "on behalf of her, Harmiysis for the tax on rent 8 1/2 1/3 artabas of barley, total 1250 1/2 1/3 artabas"
             },
             {
               "refs": [
@@ -710,38 +725,53 @@
             },
             {
               "refs": [
-                "l0064",
-                "l0065"
+                "l0064"
               ],
-              "text": "Petosiris son of Petosiris, phylakitikos of the 32nd year, 1/2 1/3 artabas of wheat."
+              "text": "Petosiris son of Petosiris, phylakitikos of the 32nd year, 1/2 1/3 artabas of wheat. Harpaesis son of Petosiris, phylakitês of the same phylakitikos of the 32nd year, 1/2 1/3 artabas of wheat."
             },
             {
               "refs": [
-                "l0066",
-                "l0067",
-                "l0068",
+                "l0065",
+                "l0066"
+              ],
+              "text": "Total 1 1/7 artabas. Koba. For Sosibius, the gift of Amenneus son of Chaepius, 2 1/2 artabas of wheat of the dues of the nomoi."
+            },
+            {
+              "refs": [
+                "l0067"
+              ],
+              "text": "Patron son of Patron, 3 artabas of wheat of the dues of the nomoi. Pelyx, 6 artabas of wheat of the dues of the nomoi."
+            },
+            {
+              "refs": [
+                "l0068"
+              ],
+              "text": "Koba. For her, Harmiysis daughter of Artemon, for Aynchis, 2 artabas of wheat of the seed of the vine."
+            },
+            {
+              "refs": [
                 "l0069"
               ],
-              "text": "Harpaesis son of Petosiris, phylakitês of the same phylakitikos of the 32nd year, 1/2 1/3 artabas of wheat."
+              "text": "Gemuneus. 13. Petosiris son of Paapis, phylakitês of the same phylakitikos of the 32nd year, 1/2 1/3 artabas of wheat."
             },
             {
               "refs": [
                 "l0070"
               ],
-              "text": "Total 1 1/7 artabas. Koba."
+              "text": "Petosiris son of Paasphes and the herdsman of the gift, 3 1/2 artabas of wheat of the dues of the nomoi."
             },
             {
               "refs": [
-                "l0071",
-                "l0072"
+                "l0071"
               ],
-              "text": "For Sosibius, the gift of Amenneus son of Chaepius, 2 1/2 artabas of wheat of the dues of the nomoi."
+              "text": "14. Harpalus for the gift of Sosibius, ... artabas of wheat."
             },
             {
               "refs": [
+                "l0072",
                 "l0073"
               ],
-              "text": "Patron son of Patron, 3"
+              "text": "15. For the tax on the vineyards ... artabas of wheat."
             },
             {
               "refs": [
@@ -894,7 +924,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "ed83412996bf5f33be899dcff886af005132f45378dd877a6f534fce7c1276a1",
+      "sha256": "b7a540f83300c2738ea550ce0e4520074fb1b78f1aa8f6cee3c76a7155450de7",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

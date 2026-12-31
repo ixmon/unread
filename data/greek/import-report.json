@@ -7,8 +7,8 @@
     "methods": {
       "chunk": 144
     },
-    "groups": 2254,
-    "cue_groups": 1520,
+    "groups": 2694,
+    "cue_groups": 1894,
     "note": "Chunk boundaries are hard anchors when chunk_greek is present. Inside a chunk, English is grouped with Greek lines by numbers, names, and relative length. This is not a line-by-line translation alignment."
   }
 }

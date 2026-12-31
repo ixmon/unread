@@ -11,7 +11,8 @@ in chunk_idx order, and writes the files the reader and search load:
   OUT/artifacts/*.json      unread-artifact/0.2 records
 
 The raw model field `english` is never written to site output. Loop-flagged
-chunks use `display_text`. The machine-draft label, model, and loop flags stay
+cap-hit chunks use `display_text`. A loop flag on a passage that finished
+normally is ignored. The machine-draft label, model, and loop flags stay
 on the record metadata. Translations are marked eval-excluded and not for
 training. When a chunk includes `chunk_greek`, the importer aligns Greek line
 groups to English sentences inside that chunk.
@@ -153,7 +154,11 @@ def display_chunk(chunk: dict) -> dict:
     label = chunk.get("label") or LABEL
     if label != LABEL:
         label = LABEL
-    loop = bool(chunk.get("loop_flag"))
+    # Only a length-cap hit may use the trimmed display_text. A loop flag on a
+    # passage that finished normally is ignored, so older inputs cannot cut
+    # formulaic text that the model completed.
+    cap = bool(chunk.get("cap_hit"))
+    loop = cap and bool(chunk.get("display_text") or chunk.get("loop_flag"))
     if loop:
         text = reader_english(chunk.get("display_text") or "")
         if not text:

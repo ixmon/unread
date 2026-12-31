@@ -766,50 +766,105 @@
             },
             {
               "refs": [
-                "l0045",
-                "l0046",
-                "l0047"
+                "l0045"
               ],
               "text": "30th. Diogenes, so that Euphranor, 2.500."
             },
             {
               "refs": [
-                "l0048",
-                "l0049",
-                "l0050",
-                "l0051",
-                "l0052",
-                "l0053",
-                "l0054",
-                "l0055",
-                "l0056",
-                "l0057",
-                "l0058"
+                "l0046"
               ],
-              "text": "Tybi 21st. Panis, on behalf of Onesimus, 24 drachmae of silver, = 1 talent 1,260. Phamenoth 2nd."
+              "text": "Tybi 21st."
             },
             {
               "refs": [
-                "l0059",
-                "l0060"
+                "l0047"
               ],
-              "text": "Thibron, 2."
+              "text": "Panis, on behalf of Onesimus, 24 drachmae of silver, = 1 talent 1,260."
             },
             {
               "refs": [
-                "l0061",
-                "l0062",
-                "l0063",
-                "l0064",
-                "l0065"
+                "l0048"
+              ],
+              "text": "Phamenoth 2nd. Thibron, 2."
+            },
+            {
+              "refs": [
+                "l0049"
               ],
               "text": "6th. For the price of pigs, 6."
             },
             {
               "refs": [
+                "l0050"
+              ],
+              "text": "11th. For the price of piglets, 1."
+            },
+            {
+              "refs": [
+                "l0051"
+              ],
+              "text": "16th. For the price of piglets, 1. 1/2. Pharmouthi 16th."
+            },
+            {
+              "refs": [
+                "l0052"
+              ],
+              "text": "Petesouchus, 40 drachmae of silver, = 3 talents 1/2."
+            },
+            {
+              "refs": [
+                "l0053"
+              ],
+              "text": "Year 36. Thoth ..."
+            },
+            {
+              "refs": [
+                "l0054"
+              ],
+              "text": "For the price of aracospora, similarly ... 1,260."
+            },
+            {
+              "refs": [
+                "l0055"
+              ],
+              "text": "Phaophi 28th. ..."
+            },
+            {
+              "refs": [
+                "l0056"
+              ],
+              "text": "For the price of pigs, 2. Mecheir 12th."
+            },
+            {
+              "refs": [
+                "l0057"
+              ],
+              "text": "Petesouchus, for the tax on the Melangomus, 1 talent 2."
+            },
+            {
+              "refs": [
+                "l0058",
+                "l0059",
+                "l0060"
+              ],
+              "text": "19th. Petesouchus, 40 drachmae of silver, = 1 talent 1/2."
+            },
+            {
+              "refs": [
+                "l0061",
+                "l0062"
+              ],
+              "text": "Similarly, so that the total is 2."
+            },
+            {
+              "refs": [
+                "l0063",
+                "l0064",
+                "l0065",
                 "l0066"
               ],
-              "text": "11th."
+              "text": "Pachon 20th. For the price of piglets ... 2,500. Petesouchus, ..."
             },
             {
               "refs": [
@@ -1023,7 +1078,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "34ceff54b9f0b5fcbe1a06b5b246fa3bf1f858167b016a9c2286eba8f94344db",
+      "sha256": "a33fe466f45ead1e53d4a168ebf4866ad9302ecc43cb576d149e893179f51136",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

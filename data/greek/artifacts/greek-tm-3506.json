@@ -322,26 +322,41 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002"
+                "l0001"
               ],
               "text": "Year 31, Pharmouthi 6."
             },
             {
               "refs": [
-                "l0003",
-                "l0004"
+                "l0002"
               ],
-              "text": "Paid in bronze, the exchange of which is 2 talents 4,000 dr. Year 31, Pharmouthi 6."
+              "text": "Paid in bronze, the exchange of which is 2 talents 4,000 dr."
             },
             {
               "refs": [
+                "l0003"
+              ],
+              "text": "Year 31, Pharmouthi 6."
+            },
+            {
+              "refs": [
+                "l0004",
                 "l0005",
-                "l0006",
-                "l0007",
+                "l0006"
+              ],
+              "text": "Paid to my account at the royal bank in Memphis by Chairemon, son of Herakleides, banker, with Chrysi[p]pos present, from Zoïs, daughter of Herakleides, according to the aforesaid receipt, 2 talents 4,000 dr. in bronze, the exchange of which is 666 2/3 1/100 dr., that is, 2 talents 4,000 dr."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "Theodorus to Herakleides, greetings."
+            },
+            {
+              "refs": [
                 "l0008"
               ],
-              "text": "Paid to my account at the royal bank in Memphis by Chairemon, son of Herakleides, banker, with Chrysi[p]pos present, from Zoïs, daughter of Herakleides, according to the aforesaid receipt,"
+              "text": "Accept and register in the list of the nitric tax of the 29th year according to the aforesaid receipt, 2 talents 4,000 dr. in bronze, the exchange of which is 2 talents 4,000 dr."
             },
             {
               "refs": [
@@ -464,7 +479,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "fb1d4625c449b4ff077021cc30d83f0f99827dddd6fe511bd3cfb6d0c8eface3",
+      "sha256": "7d3f02e9679f5d3f3dcab3dcd6ba3b1f203724bff97cb9396de8ab3414862ec7",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

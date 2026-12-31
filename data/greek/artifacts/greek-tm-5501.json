@@ -174,43 +174,58 @@
             },
             {
               "refs": [
-                "l0003",
-                "l0004",
+                "l0003"
+              ],
+              "text": "19 1/2 artabae, seed of wheat 14 artabae. Of which he measures on Pharmouthi 2 1/3 1/4 1/12 artaba, ..."
+            },
+            {
+              "refs": [
+                "l0004"
+              ],
+              "text": "1/12 1/24 artaba of copper 1 artaba, on Epeiph 5 ... 1/24 1/48 artaba, total 1/4 artaba."
+            },
+            {
+              "refs": [
                 "l0005"
-              ],
-              "text": "19 1/2 artabae, seed of wheat 14 artabae."
-            },
-            {
-              "refs": [
-                "l0006"
-              ],
-              "text": "Of which he measures on Pharmouthi 2 1/3 1/4 1/12 artaba, ..."
-            },
-            {
-              "refs": [
-                "l0007"
-              ],
-              "text": "1/12 1/24 artaba of copper 1 artaba, on Epeiph 5 ..."
-            },
-            {
-              "refs": [
-                "l0008"
-              ],
-              "text": "1/24 1/48 artaba, total 1/4 artaba."
-            },
-            {
-              "refs": [
-                "l0009"
               ],
               "text": "... measures seed 14 artabae more."
             },
             {
               "refs": [
-                "l0010",
-                "l0011",
+                "l0006",
+                "l0007"
+              ],
+              "text": "... son of Petosiris, 8 1/4 1/24 1/48 artaba, 42 1/2 artabae of wheat, 3 1/12 artaba of barley, 15 artabae of wheat, 4 1/2 artabae of sesame, 1/2 1/4 1/48 artaba of copper, 5 artabae, 6 artabae of seed of wheat, ... artabae of seed of wheat."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "Of which he measures on Pharmouthi ... 1/24 artaba more, less on Epeiph 21 1/8 1/4 1/24 artaba more."
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "son of Pytho, 12 1/2 artabae, 59 1/2 artabae of wheat,"
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "1/2 artaba of wheat, 1/2 1/4 1/48 artaba of sesame, 1/2 artaba of copper, 5 artabae, ... artabae of seed of wheat, 12 1/2 artabae of seed of wheat."
+            },
+            {
+              "refs": [
+                "l0011"
+              ],
+              "text": "Of which he measures on Pachon ... ..."
+            },
+            {
+              "refs": [
                 "l0012"
               ],
-              "text": "... son of Petosiris, 8 1/4 1/24 1/48 artaba, 42 1/2 artabae of wheat, 3 1/12 artaba of barley, 15 artabae of wheat, 4 1/2 artabae of sesame, 1/2 1/4 1/48 artaba of copper, 5 artabae, 6"
+              "text": "1/12 artaba, on Pauni 15 1/3 1/2 artaba of copper 5 artabae, total 59 1/2 artaba, seed of wheat 21 1/2 1/2 artaba more."
             }
           ],
           "coverage": {
@@ -233,7 +248,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "bd43f2599824ad19e11ca750f83e593e128f7f52141f1b64e60b231a911fca29",
+      "sha256": "f94497f64fa8980ea6d9757dd2f188cd4efb71c05704cc1dae01289e2b4fc630",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

@@ -528,46 +528,101 @@
                 "l0014",
                 "l0015",
                 "l0016",
-                "l0017",
+                "l0017"
+              ],
+              "text": "Pharmouthi from 1 to 10, for the rent of wheat 22 1/2, for the rent of barley 73 1/2 1/4, and from 11 to 20, for the rent of wheat 74 1/2, for the rent of barley 57, and from 21 to 30, for the rent of wheat 8[.] 85 1/2, total for the month for the rent of wheat 1,282 1/2, for the rent of barley 756 1/2 1/4."
+            },
+            {
+              "refs": [
                 "l0018",
                 "l0019",
-                "l0020",
+                "l0020"
+              ],
+              "text": "Pachon from 1 to 10, for the rent of wheat 82 1/2, and from 21 to 30, for the rent of wheat 101, total for the month for the rent of wheat 1,282 1/2."
+            },
+            {
+              "refs": [
                 "l0021",
                 "l0022",
                 "l0023",
-                "l0024",
+                "l0024"
+              ],
+              "text": "Pauni from 1 to 10, for the rent of wheat 59 1/2 1/3, and from 11 to 20, for the rent of wheat 31 1/3 1/12, and from 21 to 30, for the rent of wheat 76 1/2 1/12, total for the month for the rent of wheat 1,448 1/2 1/3."
+            },
+            {
+              "refs": [
                 "l0025",
-                "l0026",
+                "l0026"
+              ],
+              "text": "Epeiph from ... to ... for the rent of phako 4, Mesore from 1 to 10, for the rent of phako 179 1/2 1/4."
+            },
+            {
+              "refs": [
                 "l0027",
                 "l0028"
               ],
-              "text": "Pharmouthi from 1 to 10, for the rent of wheat 22 1/2,"
+              "text": "Of the measured wheat 300 1/2 1/3, of the measured barley 756 1/2 1/4, total for the wheat 1,054 1/6 1/12, for the phako 200."
             },
             {
               "refs": [
                 "l0029",
-                "l0030",
-                "l0031",
-                "l0032",
-                "l0033",
-                "l0034",
-                "l0035",
-                "l0036",
-                "l0037",
-                "l0038",
-                "l0039"
+                "l0030"
               ],
               "text": "And for the money, written in the account, 39 1/3 1/12 artabas of wheat."
             },
             {
               "refs": [
+                "l0031",
+                "l0032"
+              ],
+              "text": "And for the expenses made … until Mesore 30 for 126 1/3 1/12 artabas of wheat."
+            },
+            {
+              "refs": [
+                "l0033",
+                "l0034",
+                "l0035",
+                "l0036"
+              ],
+              "text": "For the trichoinikos of the 11th, 12 artabas of artichokes, for the 12th, 24 artabas of barley, for the 13th, 4 artabas of wheat of Thebais, for the loans of the same year, 120 1/3 1/12 artabas of wheat, 12 artabas of phako."
+            },
+            {
+              "refs": [
+                "l0037"
+              ],
+              "text": "On Pharmouthi 21 until 30 for 20 artabas of wheat."
+            },
+            {
+              "refs": [
+                "l0038"
+              ],
+              "text": "On Pachon 1 until 10 for 20 artabas of wheat."
+            },
+            {
+              "refs": [
+                "l0039"
+              ],
+              "text": "On 21 until 30 for 24 artabas of barley."
+            },
+            {
+              "refs": [
                 "l0040",
-                "l0041",
-                "l0042",
+                "l0041"
+              ],
+              "text": "On Pauni 1 until 10 for 120 1/3 1/12 artabas of wheat, 12 artabas of trichoinikos, 4 artabas of wheat of Thebais, total 124 1/3 1/12 artabas of wheat."
+            },
+            {
+              "refs": [
+                "l0042"
+              ],
+              "text": "On 21 until 30 for 11 artabas of wheat, 12 artabas of phako."
+            },
+            {
+              "refs": [
                 "l0043",
                 "l0044"
               ],
-              "text": "And for the expenses made … until Mesore 30 for 126"
+              "text": "Total for the month of trichoinikos 41 1/3 1/12 artabas of wheat, 4 artabas of wheat of Thebais, 12 artabas of phako, 120 1/3 1/12 artabas of wheat."
             },
             {
               "refs": [
@@ -672,7 +727,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "691b8b553f300bde1e0627599595ad606724740c39c684e019cdb601c96e99ab",
+      "sha256": "fb1c8f85124320a4e19954be2c8af4bd54a9a2f0c10ac0cca92b4e84bac28cd5",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

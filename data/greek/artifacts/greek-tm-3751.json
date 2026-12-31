@@ -302,30 +302,75 @@
           "lines": [
             {
               "refs": [
-                "l0001",
-                "l0002",
-                "l0003",
-                "l0004",
-                "l0005",
-                "l0006"
+                "l0001"
               ],
               "text": "Year 2, for the account of the harvest."
             },
             {
               "refs": [
+                "l0002",
+                "l0003"
+              ],
+              "text": "From 17 arouras, of which 8 are fallow, at the rate of 8 1/2, total 68 bushels of wheat;"
+            },
+            {
+              "refs": [
+                "l0004"
+              ],
+              "text": "5 epikelema at the rate of 5, total 25 bushels of wheat;"
+            },
+            {
+              "refs": [
+                "l0005"
+              ],
+              "text": "total for the rent 93 bushels of wheat."
+            },
+            {
+              "refs": [
+                "l0006",
                 "l0007",
                 "l0008",
-                "l0009",
+                "l0009"
+              ],
+              "text": "On the 7th of Payni, to measure 60 bushels for the royal granary, and to Heliodorus 30 bushels of wheat, and 3 notophori, total 30 bushels of wheat, and to Artemidorus for sale 1/2 bushel of wheat, total in all 91 1/2 bushels of wheat."
+            },
+            {
+              "refs": [
                 "l0010",
-                "l0011",
-                "l0012",
-                "l0013",
-                "l0014",
+                "l0011"
+              ],
+              "text": "On the 29th of Sokêabothis, for the god of the land, 4 arouras of fallow, at the rate of 2, total 10 bushels of phacol;"
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "2 tele at the rate of 2, total 10 bushels of phacol."
+            },
+            {
+              "refs": [
+                "l0013"
+              ],
+              "text": "Total for the 2nd year."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "Similarly for the 3rd year."
+            },
+            {
+              "refs": [
                 "l0015",
-                "l0016",
+                "l0016"
+              ],
+              "text": "From 17 arouras, of which 17 are phaseloi, the remaining 10 arouras are sown with wheat, of which 4 are fallow, at the rate of 8 1/2, total 74 bushels of wheat, and 6 epikelema at the rate of 5, total 30 bushels of wheat;"
+            },
+            {
+              "refs": [
                 "l0017"
               ],
-              "text": "From 17 arouras, of which 8 are fallow, at the rate of 8 1/2, total 68 bushels of wheat; 5 epikelema"
+              "text": "total for the rent 104 bushels of wheat."
             },
             {
               "refs": [
@@ -335,36 +380,71 @@
             },
             {
               "refs": [
-                "l0019",
-                "l0020",
-                "l0021",
-                "l0022",
-                "l0023",
-                "l0024"
+                "l0019"
               ],
               "text": "To measure into the royal granary 54 art. of wheat, likewise 2 art. of wheat, total 56 art. of wheat."
             },
             {
               "refs": [
-                "l0025",
-                "l0026",
-                "l0027",
-                "l0028"
+                "l0020"
               ],
               "text": "To the pastophoroi 3 art. of wheat."
             },
             {
               "refs": [
-                "l0029",
+                "l0021"
+              ],
+              "text": "The priest Sucnebtynis 1/2 art. of wheat, Hermouthi 6, total 3 1/2 art. of wheat, total 59 1/2 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0022",
+                "l0023"
+              ],
+              "text": "To the notophoroi 1/2 art. of wheat 3, to the choris 1/2 art. of wheat 3, total 1 1/2 art. of wheat, total 61 1/2 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0024"
+              ],
+              "text": "The shortfall of 4 art. of wheat 1/1000 is 61 1/2 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0025"
+              ],
+              "text": "Sucneabonthis, son of Theos, 4 art. of land."
+            },
+            {
+              "refs": [
+                "l0026"
+              ],
+              "text": "Remainder 3 1/2 art. of wheat 4 1/1000 phaselos. Year 4."
+            },
+            {
+              "refs": [
+                "l0027",
+                "l0028",
+                "l0029"
+              ],
+              "text": "7 art. of wheat 8 1/2 art. of artabae 59 1/2, 4 art. of wheat 6 art. of artabae 24, total 73 1/2 art. of wheat, of which 15 art. are for a loan, to the king 50, total 65, remainder 18 1/2 art. of wheat."
+            },
+            {
+              "refs": [
                 "l0030",
                 "l0031",
                 "l0032",
                 "l0033",
-                "l0034",
+                "l0034"
+              ],
+              "text": "To Imouthis, pastophoros, 3 art. of wheat, to Soknebtynis, 2 1/2 art. of wheat, to the priest of Tebtynis 1/2 art. of wheat, total 6, total 71, remainder 12 1/2 art. of wheat."
+            },
+            {
+              "refs": [
                 "l0035",
                 "l0036"
               ],
-              "text": "The priest Sucnebtynis 1/2 art. of wheat, Hermouthi 6, total 3"
+              "text": "And for the epicalamae 6, of which 2 art. of barley 5, 4 art. of phacol 5,"
             },
             {
               "refs": [
@@ -395,7 +475,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "e6de1897bd572ec855f443d2075bd82b254b13c8c3c9cddb4e5fa88b36360fe3",
+      "sha256": "0c593df8447598f89937d36e5fc81e2362e04e71fbdfcc779f4b32d80aa45c2c",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

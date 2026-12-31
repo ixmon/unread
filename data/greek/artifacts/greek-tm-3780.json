@@ -1110,29 +1110,54 @@
             {
               "refs": [
                 "l0028",
-                "l0029",
-                "l0030",
-                "l0031",
-                "l0032",
-                "l0033",
-                "l0034",
-                "l0035",
-                "l0036",
-                "l0037",
-                "l0038",
-                "l0039",
-                "l0040",
-                "l0041",
-                "l0042",
-                "l0043"
+                "l0029"
               ],
               "text": "15th. (Name of a tenant) himself, son of Dorus, the son of Petalus, 40 ar. of which 17 are for wheat, 4 for barley, total 21."
             },
             {
               "refs": [
+                "l0030"
+              ],
+              "text": "19th. (Name of a tenant) himself, son of Athemeus, the son of Bromerus, the son of Zenodorus, 40 ar. of which 15 are for wheat, 5 for barley, 5 for beans, total 25."
+            },
+            {
+              "refs": [
+                "l0031",
+                "l0032",
+                "l0033"
+              ],
+              "text": "15th. (Name of a tenant) himself, son of Petesouchus, total 5 ar. of 50 men."
+            },
+            {
+              "refs": [
+                "l0034"
+              ],
+              "text": "And in the 34th year for Apollodorus, son of Ptolemaeus, 60 ar. of which 30 are for wheat, 10 for barley, 10 for beans, total 50."
+            },
+            {
+              "refs": [
+                "l0035",
+                "l0036",
+                "l0037",
+                "l0038",
+                "l0039",
+                "l0040"
+              ],
+              "text": "1st. (Name of a tenant) himself, son of Senthis and his associates, and those who have migrated to the village from the estates of Ptolemaeus, son of Apollonius, 24 ar. of which 4 are for wheat, 2 for barley, total 6."
+            },
+            {
+              "refs": [
+                "l0041"
+              ],
+              "text": "18th. (Name of a tenant) himself, son of Theus, the son of Asclepiades, the son of Ptolemaeus, 24 ar. of which 2 are for wheat, 48 for barley, total 50."
+            },
+            {
+              "refs": [
+                "l0042",
+                "l0043",
                 "l0044"
               ],
-              "text": "19th."
+              "text": "And from the estates of Ptolemaeus, son of Apollonius, 10 ar. of which 5 are for wheat, 5 for barley, total 10."
             },
             {
               "refs": [
@@ -1165,37 +1190,97 @@
               "refs": [
                 "l0062"
               ],
-              "text": "The 15th."
+              "text": "The 15th. Total for 1/2 aroura for 5 (men) of the cultivator ..."
             },
             {
               "refs": [
-                "l0063",
-                "l0064",
-                "l0065",
+                "l0063"
+              ],
+              "text": "Protarchus son of Dionysius, 50, of whom ..."
+            },
+            {
+              "refs": [
+                "l0064"
+              ],
+              "text": "Total for 1/2 aroura for 5 (men) of the cultivator ..."
+            },
+            {
+              "refs": [
+                "l0065"
+              ],
+              "text": "Polemon son of Ammonius, ..."
+            },
+            {
+              "refs": [
                 "l0066",
-                "l0067",
+                "l0067"
+              ],
+              "text": "Athenion son of Archias, 40, of whom ..."
+            },
+            {
+              "refs": [
                 "l0068",
-                "l0069",
-                "l0070",
+                "l0069"
+              ],
+              "text": "Total for 1/2 aroura for 5 (men) of the cultivator ..."
+            },
+            {
+              "refs": [
+                "l0070"
+              ],
+              "text": "Melanippus son of Asclepiades, 10, of whom ... Total for 1/2 aroura for 5 (men) of the cultivator ... Herodes son of Heliodorus, 40, of the cultivator ... Hephaestion son of Stratonikus, 10, of the cultivator ..."
+            },
+            {
+              "refs": [
                 "l0071",
                 "l0072",
-                "l0073",
+                "l0073"
+              ],
+              "text": "Leptine son of Stratonikus, 25, of the cultivator ..."
+            },
+            {
+              "refs": [
                 "l0074",
-                "l0075",
-                "l0076",
+                "l0075"
+              ],
+              "text": "Total for 10 men 2,700 arouras and for those who have come from the ephebi of Demetrios son of Herakleides, 12, of whom ..."
+            },
+            {
+              "refs": [
+                "l0076"
+              ],
+              "text": "Total for ... Tau[ris]cus son of Apollonius, 12, of whom ..."
+            },
+            {
+              "refs": [
                 "l0077"
               ],
-              "text": "Total for 1/2 aroura for 5 (men) of the cultivator ... Protarchus son of Dionysius, 50, of whom ..."
+              "text": "Total for ... Asclepiades son of Asclepiades, 34, of whom ..."
             },
             {
               "refs": [
                 "l0078",
-                "l0079",
-                "l0080",
-                "l0081",
+                "l0079"
+              ],
+              "text": "Total for ... Acousilaus son of Asclepiades, 10, of whom ..."
+            },
+            {
+              "refs": [
+                "l0080"
+              ],
+              "text": "Total for 4 men 128 arouras and for the phylakitai ..."
+            },
+            {
+              "refs": [
+                "l0081"
+              ],
+              "text": "Maron son of Dionysius, 25, of the cultivator ..."
+            },
+            {
+              "refs": [
                 "l0082"
               ],
-              "text": "Total for 1/2 aroura for 5 (men)"
+              "text": "Total for 2,700 arouras of katoikoi."
             },
             {
               "refs": [
@@ -1255,56 +1340,186 @@
               "refs": [
                 "l0102",
                 "l0103",
-                "l0104",
-                "l0105",
-                "l0106",
-                "l0107",
-                "l0108"
+                "l0104"
               ],
               "text": "There belong 8 men, 120 arouras of seven-areland ploughland, of which 3 1/2 arouras are under cultivation with wheat, 3 arouras with barley, the cultivator being himself."
             },
             {
               "refs": [
-                "l0109",
-                "l0110",
-                "l0111",
-                "l0112",
-                "l0113",
-                "l0114",
-                "l0115",
-                "l0116",
-                "l0117"
+                "l0105"
               ],
               "text": "Horus, son of Horus, 6 1/2 arouras, of which 3 1/2 arouras are under cultivation with wheat, 3 arouras with barley, the cultivator being himself."
             },
             {
               "refs": [
-                "l0118",
+                "l0106"
+              ],
+              "text": "Horus, son of Thotoris, 6 1/2 arouras, of which 3 arouras are under cultivation with wheat, 3 1/2 arouras with barley, the cultivator being himself."
+            },
+            {
+              "refs": [
+                "l0107"
+              ],
+              "text": "Archypsis, son of Petosiris, 6 1/2 arouras, of which ... the cultivator being himself."
+            },
+            {
+              "refs": [
+                "l0108"
+              ],
+              "text": "Petesouchus, son of Theos, 6 1/2 arouras, of which ..."
+            },
+            {
+              "refs": [
+                "l0109"
+              ],
+              "text": "Kanos, son of Petosiris, 6 1/2 arouras, of which ..."
+            },
+            {
+              "refs": [
+                "l0110"
+              ],
+              "text": "Harsumis, son of Petosiris, 6 1/2 arouras, of which ..."
+            },
+            {
+              "refs": [
+                "l0111"
+              ],
+              "text": "Harthenis, son of Siephmouthis, 6 1/2 arouras, of which ..."
+            },
+            {
+              "refs": [
+                "l0112"
+              ],
+              "text": "Harpsethis, son of Collouthes, 6 1/2 arouras, of which ..."
+            },
+            {
+              "refs": [
+                "l0113"
+              ],
+              "text": "Petesouchus, son of Thotheius, 6 1/2 arouras, of which ..."
+            },
+            {
+              "refs": [
+                "l0114"
+              ],
+              "text": "Horus, son of Phagomis, whom he has received ..."
+            },
+            {
+              "refs": [
+                "l0115"
+              ],
+              "text": "6 1/2 arouras, of which 3 arouras are under cultivation with wheat, 3 1/2 arouras with barley, the cultivator being himself."
+            },
+            {
+              "refs": [
+                "l0116"
+              ],
+              "text": "Phatres, son of Horus, 6 1/2 arouras, of which ..."
+            },
+            {
+              "refs": [
+                "l0117"
+              ],
+              "text": "Mestasymis, son of Horus, 6 1/2 arouras, of which ..."
+            },
+            {
+              "refs": [
+                "l0118"
+              ],
+              "text": "Phaes, son of Soces, 6 1/2 arouras, of which ..."
+            },
+            {
+              "refs": [
                 "l0119"
               ],
-              "text": "Horus, son of Thotoris,"
+              "text": "Thotes, son of Tholemis, 6 1/2 arouras, of which ..."
             },
             {
               "refs": [
                 "l0120",
-                "l0121",
-                "l0122",
-                "l0123",
-                "l0124",
-                "l0125",
-                "l0126",
+                "l0121"
+              ],
+              "text": "Marrhes son of Pakourris, formerly Horus son of Harphaesis, 6 1/2 arouras,"
+            },
+            {
+              "refs": [
+                "l0122"
+              ],
+              "text": "; Harmiusis son of Sokonopis, 6 1/2 arouras,"
+            },
+            {
+              "refs": [
+                "l0123"
+              ],
+              "text": "; Teos son of Teos, 6 1/2 arouras,"
+            },
+            {
+              "refs": [
+                "l0124"
+              ],
+              "text": "; Pasis the Little son of Calatytis, 6 1/2 arouras,"
+            },
+            {
+              "refs": [
+                "l0125"
+              ],
+              "text": "; Pasis the Great son of Calatytis, 6 1/2 arouras, ; Nectenibis son of Horus, 6 1/2 arouras,"
+            },
+            {
+              "refs": [
+                "l0126"
+              ],
+              "text": "; Pholmis son of Nectenibis, 6 1/2 arouras,"
+            },
+            {
+              "refs": [
                 "l0127",
-                "l0128",
-                "l0129",
+                "l0128"
+              ],
+              "text": "; Apynchis son of Pooris, 6 1/2 arouras, ; Collouthes son of Horus, 6 1/2 arouras,"
+            },
+            {
+              "refs": [
+                "l0129"
+              ],
+              "text": "; Hyllos son of Pais, 6 1/2 arouras,"
+            },
+            {
+              "refs": [
                 "l0130",
-                "l0131",
-                "l0132",
-                "l0133",
-                "l0134",
-                "l0135",
+                "l0131"
+              ],
+              "text": "; Harphaesis son of Horus, 6 1/2 arouras, 3 1/2 arouras of wheat, 3 arouras of barley,"
+            },
+            {
+              "refs": [
+                "l0132"
+              ],
+              "text": "; Collouthes son of Petosiris, 6 1/2 arouras, 3 1/2 arouras of wheat, 3 arouras of barley,"
+            },
+            {
+              "refs": [
+                "l0133"
+              ],
+              "text": "; Onnophris son of Petermouthis, 6 1/2 arouras,"
+            },
+            {
+              "refs": [
+                "l0134"
+              ],
+              "text": "; Teos the Little son of Petechon, 6 1/2 arouras,"
+            },
+            {
+              "refs": [
+                "l0135"
+              ],
+              "text": "; Amounis son of Tepnachthis, 6 1/2 arouras,"
+            },
+            {
+              "refs": [
                 "l0136"
               ],
-              "text": "Marrhes son of Pakourris, formerly Horus son of Harphaesis, 6 1/2 arouras, ...; Harmiusis son of Sokonopis,"
+              "text": "; total 30 men, 175 1/2 arouras"
             },
             {
               "refs": [
@@ -1371,27 +1586,67 @@
             },
             {
               "refs": [
-                "l0155",
-                "l0156",
-                "l0157",
-                "l0158",
-                "l0159",
-                "l0160",
-                "l0161",
-                "l0162",
-                "l0163",
-                "l0164"
+                "l0155"
               ],
               "text": "Horus son of Paopius, 6 1/2 arouras ..."
             },
             {
               "refs": [
-                "l0165",
-                "l0166",
-                "l0167",
+                "l0156"
+              ],
+              "text": "Pesus, son of Pachos, 6 1/2 arouras ..."
+            },
+            {
+              "refs": [
+                "l0157"
+              ],
+              "text": "Marres, son of Harapis, 6 1/2 arouras ..."
+            },
+            {
+              "refs": [
+                "l0158"
+              ],
+              "text": "Phthaus, son of Petesius, 6 1/2 arouras ... tenant-farmer Pasos the Little, son of Phanesis, 6 1/2 arouras ... of which ..."
+            },
+            {
+              "refs": [
+                "l0159",
+                "l0160",
+                "l0161",
+                "l0162"
+              ],
+              "text": "3 1/2 arouras for a house ... tenant-farmer Pasos, son of Orseius, 6 1/2 arouras ... of which 3 1/2 arouras for a house, 3 arouras for a barn ... tenant-farmer Petesouchus, son of Petesouchus, 6 1/2 arouras ... of which 3 1/2 arouras for a house, 3 arouras for a barn ... tenant-farmer Orses, son of Haronnesis ..."
+            },
+            {
+              "refs": [
+                "l0163",
+                "l0164"
+              ],
+              "text": "Petosiris ... his brother, 6 1/2 arouras ... of which 3 1/2 arouras for a house, 3 arouras for a barn ... tenant-farmer Harmiusis, son of Petesouchus ..."
+            },
+            {
+              "refs": [
+                "l0165"
+              ],
+              "text": "... Sarapion, his brother, 6 1/2 arouras"
+            },
+            {
+              "refs": [
+                "l0166"
+              ],
+              "text": "of which 3 1/2 arouras for a house, 3 arouras for a barn tenant-farmer Pasos the Great, son of Phanesis, 6 1/2 arouras"
+            },
+            {
+              "refs": [
+                "l0167"
+              ],
+              "text": "of which 3 1/2 arouras for a house, 3 arouras for a barn Total 12 men, 14 1/2 arouras ..."
+            },
+            {
+              "refs": [
                 "l0168"
               ],
-              "text": "Pesus, son of Pachos,"
+              "text": "Total for the district of Chomenis 18 1/2 arouras ..."
             },
             {
               "refs": [
@@ -1479,7 +1734,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "e4e64d07cfabf8769c45dbfbbaa13b25f9be7a34966157ea35d32c16b908e535",
+      "sha256": "a7335f6ee4d0639e22e1d04ca210841b3c752a0263cb6a129a99cb54f857e91e",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

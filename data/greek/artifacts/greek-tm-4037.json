@@ -1756,22 +1756,52 @@
             },
             {
               "refs": [
-                "l0120",
-                "l0121",
-                "l0122",
-                "l0123"
+                "l0120"
               ],
-              "text": "10 1/2 ar. of land sown with wheat, total 13 ar."
+              "text": "10 1/2 ar. of land sown with wheat, total 13 ar. Empedocles, son of ..., tenant for 14 years, ... ar. of land sown with wheat, total 8 ar."
             },
             {
               "refs": [
-                "l0124",
-                "l0125",
+                "l0121"
+              ],
+              "text": "Skiron, 8 ar. sown, total 59 ar."
+            },
+            {
+              "refs": [
+                "l0122"
+              ],
+              "text": "... ar. of land sown with wheat, total 1 1/2 ar. and the previous ... from Agathocles, son of ..., tenant for 1 year, ... ar. of land sown with wheat 7 ar. of land sown with scol. bread 2 ar. of land sown with wheat 1 ar."
+            },
+            {
+              "refs": [
+                "l0123"
+              ],
+              "text": "Total 111 1/2 ar. of land sown with wheat ... ar. of land sown with wheat 17 1/2 ar. Total 19 1/2 ar. and 111 1/2 ar. of land sown with wheat, total 130 1/2 ar. of land sown with wheat."
+            },
+            {
+              "refs": [
+                "l0124"
+              ],
+              "text": "Cleitodoros, son of Euphranor, from Eutimus, 11 ar. of land, of which 4 1/2 ar. are left over from the previous year, total 6 4 1/8 1/16 ar. of land sown with wheat."
+            },
+            {
+              "refs": [
+                "l0125"
+              ],
+              "text": "Ptolemaios, 15 ar. of land sown with wheat, total 60 4 1/8 1/16 ar. of land sown with wheat."
+            },
+            {
+              "refs": [
                 "l0126",
-                "l0127",
+                "l0127"
+              ],
+              "text": "Apollonios, son of Lysimachos, from the same Eutimus, 12 ar. of land, tenant for 1 year, Herakleios, 12 ar. of land sown with wheat 6 ar. of land sown with grass, total 12 ar."
+            },
+            {
+              "refs": [
                 "l0128"
               ],
-              "text": "Empedocles, son of ..., tenant for 14 years, ..."
+              "text": "Herakleides, son of ..., with a supplementary contract for the crown land,"
             },
             {
               "refs": [
@@ -2168,25 +2198,60 @@
             {
               "refs": [
                 "l0226",
-                "l0227",
-                "l0228",
-                "l0229",
-                "l0230",
-                "l0231",
-                "l0232",
-                "l0233"
+                "l0227"
               ],
               "text": "Herakleides son of Aratomenes, from the village of Corragus, 10 arourae, 1/2 of which are cultivated by Philon, 6 by fire and 4 by grass, total 10;"
             },
             {
               "refs": [
+                "l0228"
+              ],
+              "text": "Herakleides son of Theocharides, from the village of Nicaea, 10 arourae, 1/2 of which are cultivated by Hermias, 5 by fire and 5 by grass, total 10;"
+            },
+            {
+              "refs": [
+                "l0229"
+              ],
+              "text": "Total for the 10th part of the sown land of the river guards:"
+            },
+            {
+              "refs": [
+                "l0230",
+                "l0231"
+              ],
+              "text": "Philippos son of Eupolemus, 15 1/2 arourae, 1/2 of which are cultivated by himself, 15 1/2 by fire and by scolopax, 4 1/2 by Archepolis, 1/2 of which are cultivated by himself, total 20;"
+            },
+            {
+              "refs": [
+                "l0232"
+              ],
+              "text": "Apollonios son of Craton, 1/2 arourae, 1/2 of which are cultivated by himself, 7 by fire;"
+            },
+            {
+              "refs": [
+                "l0233"
+              ],
+              "text": "from the village of Mend, 1 aroura, 1/2 of which are cultivated by himself, 1 by fire;"
+            },
+            {
+              "refs": [
                 "l0234",
-                "l0235",
+                "l0235"
+              ],
+              "text": "from the village of Corragus, 5 arourae, 1/2 of which are cultivated by Philippos, total 20;"
+            },
+            {
+              "refs": [
                 "l0236",
-                "l0237",
+                "l0237"
+              ],
+              "text": "Herakleides son of Ptolemaeus, from the village of Corragus, 5 arourae, 1/2 of which are cultivated by Empedocles, 5 by fire, total 10;"
+            },
+            {
+              "refs": [
                 "l0238"
               ],
-              "text": "Herakleides son of Theocharides, from the village of Nicaea, 10 arourae,"
+              "text": "Alexandros son of Herakleides, 1/2 arourae, 1/2 of which are cultivated by himself, 7 by fire."
             },
             {
               "refs": [
@@ -2283,7 +2348,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "b46f9450ab1a141ccd14535a890514a93b3b9164d29c9fb9cfdebf4f8aafda52",
+      "sha256": "75772f68a4342f6b340cc9b3b2ae6274ba5c1b9babb3b78b560e32b96f8deed5",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

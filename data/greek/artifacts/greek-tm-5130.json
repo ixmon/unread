@@ -311,7 +311,7 @@
                 "l0022",
                 "l0023"
               ],
-              "text": "We swear by the king Ptolemaios and the queen Kleopatra, the sister, by the gods Epiphanoi, by the gods Philometor and by the gods Epiphanei"
+              "text": "We swear by the king Ptolemaios and the queen Kleopatra, the sister, by the gods Epiphanoi, by the gods Philometor and by the gods Epiphanei and by the gods Philopator and by the gods Euergetai and by the gods Adelphoi and by the gods Soteres and by Sarapis and by Isis and by all the other gods and by all the goddesses, Achilleus, son of Horos and Hermia, daughter of Protarchos and Apollonios, son of Kasios and Herakleides, son of P[– – –]rtos, the four islanders of the Nicadae triemolion, the tax-farmers of the islanders of Kydias of the successors and strategos, that we will not open the wild boar which is to be hunted by us and by our workers, but that we will give back the wild boar which is to be given back,"
             },
             {
               "refs": [
@@ -354,7 +354,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "3ec8a6a4ed5d22e07a9c01ef00078059c38ce2d10f941a9aef7caaca99fa61c3",
+      "sha256": "430bf9b1c57cc31ca328b78b7ee82031e4c8e6ef97baa760c6a510c936d963b1",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

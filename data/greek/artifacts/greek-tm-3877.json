@@ -1094,53 +1094,103 @@
               "refs": [
                 "l0001"
               ],
-              "text": "Horus, son of Orsenouphis, 1/2 art."
+              "text": "Horus, son of Orsenouphis, 1/2 art. 2 1/2."
             },
             {
               "refs": [
                 "l0002"
               ],
-              "text": "2 1/2. Thotes, son of Pholemis, 1 art."
+              "text": "Thotes, son of Pholemis, 1 art. 5 1/3."
             },
             {
               "refs": [
                 "l0003"
               ],
-              "text": "5 1/3."
-            },
-            {
-              "refs": [
-                "l0004",
-                "l0005",
-                "l0006",
-                "l0007"
-              ],
               "text": "Measured on the 16th of Payni 6 1/2 art. of wheat, on the 9th of Epeiph 1/2 art. of wheat."
             },
             {
               "refs": [
-                "l0008",
-                "l0009"
+                "l0004"
               ],
               "text": "Haronnophris, son of Horus, 1 1/3 art."
             },
             {
               "refs": [
-                "l0010",
-                "l0011",
-                "l0012",
-                "l0013",
-                "l0014",
-                "l0015",
-                "l0016"
+                "l0005"
               ],
               "text": "Measured on the 16th of Payni 6 1/2 art. of wheat, on the 9th of Epeiph 1/2 art. of wheat."
             },
             {
               "refs": [
+                "l0006"
+              ],
+              "text": "Harmiusis, son of Phatres, 1 art."
+            },
+            {
+              "refs": [
+                "l0007"
+              ],
+              "text": "5 1/3. Measured on the 2nd of Payni ... art. of wheat, on the 10th of Epeiph 1/2 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0008"
+              ],
+              "text": "Haryotes, son of Haryotes, 1 art. 5 1/3."
+            },
+            {
+              "refs": [
+                "l0009"
+              ],
+              "text": "Measured on the 2nd of Payni 5 1/3 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0010"
+              ],
+              "text": "Haryotes, son of Phaes, 1 art."
+            },
+            {
+              "refs": [
+                "l0011"
+              ],
+              "text": "5 1/3. Phmersis, son of Horus, 1 art. 5 1/3."
+            },
+            {
+              "refs": [
+                "l0012"
+              ],
+              "text": "Measured on the 8th of Payni 5 1/3 art. of wheat, on the 10th of Epeiph 1."
+            },
+            {
+              "refs": [
+                "l0013"
+              ],
+              "text": "Pasis, son of Sokonopis, 1 art. 5 1/3."
+            },
+            {
+              "refs": [
+                "l0014"
+              ],
+              "text": "Measured on the 20th of Epeiph 6 1/2 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0015"
+              ],
+              "text": "Horus, son of Horus, 1/2 art."
+            },
+            {
+              "refs": [
+                "l0016"
+              ],
+              "text": "8 art. Epeiph 1/2."
+            },
+            {
+              "refs": [
                 "l0017"
               ],
-              "text": "Harmiusis, son of Phatres,"
+              "text": "Harmiusis, son of Sarapion, 2 art. 1 1/2."
             },
             {
               "refs": [
@@ -1478,172 +1528,447 @@
             {
               "refs": [
                 "l0081",
-                "l0082",
+                "l0082"
+              ],
+              "text": "Horus, son of Thotoris, 5 1/4 artabae of wheat measured in Payni 8."
+            },
+            {
+              "refs": [
                 "l0083",
                 "l0084",
-                "l0085",
-                "l0086",
+                "l0085"
+              ],
+              "text": "Horus, son of Petosiris, 5 1/4 artabae of wheat measured in Payni 2."
+            },
+            {
+              "refs": [
+                "l0086"
+              ],
+              "text": "Petesouchus, son of Theos, 5 1/4 artabae of wheat measured in Payni 8."
+            },
+            {
+              "refs": [
                 "l0087",
                 "l0088",
-                "l0089",
-                "l0090",
+                "l0089"
+              ],
+              "text": "Kanos, son of Petosiris, 5 1/4 artabae of wheat measured in Payni 13."
+            },
+            {
+              "refs": [
+                "l0090"
+              ],
+              "text": "Harsumis, son of Petosiris, 5 1/4 artabae of wheat measured in Payni 7."
+            },
+            {
+              "refs": [
                 "l0091",
                 "l0092",
                 "l0093"
               ],
-              "text": "Horus, son of Thotoris, 5 1/4 artabae of wheat measured in Payni 8."
+              "text": "Harsethus, son of Collothis, 5 1/4 artabae of wheat measured in Payni 19."
             },
             {
               "refs": [
                 "l0094",
                 "l0095",
                 "l0096",
-                "l0097",
-                "l0098"
+                "l0097"
               ],
-              "text": "Horus, son of Petosiris,"
+              "text": "Petesouchus, son of Tothoeius, 5 1/4 artabae of wheat measured in Payni 7."
             },
             {
               "refs": [
-                "l0099",
-                "l0100",
-                "l0101",
-                "l0102",
-                "l0103",
-                "l0104",
-                "l0105"
+                "l0098"
+              ],
+              "text": "Horus, son of Phagomius, 5 1/4 artabae of wheat measured in Payni 19."
+            },
+            {
+              "refs": [
+                "l0099"
               ],
               "text": "Measured at Pachon 30 1/2 art. of wheat, at Pauni 17 1/4 1/16 art. of wheat, total 5 1/4 art."
             },
             {
               "refs": [
-                "l0106",
-                "l0107",
-                "l0108"
+                "l0100"
               ],
               "text": "Phatres son of Horos 5 1/4 art."
             },
             {
               "refs": [
-                "l0109",
-                "l0110",
-                "l0111",
-                "l0112",
-                "l0113",
-                "l0114",
-                "l0115",
-                "l0116"
+                "l0101"
               ],
               "text": "Measured at Pauni 2 1/2 art. of wheat, at 19th 1 1/4 1/16 art. of wheat, total 5 1/4 art."
             },
             {
               "refs": [
-                "l0117"
+                "l0102"
               ],
-              "text": "Mestasysymis son of Horos"
+              "text": "Mestasysymis son of Horos 5 1/4 art."
             },
             {
               "refs": [
-                "l0118",
-                "l0119",
-                "l0120",
-                "l0121",
-                "l0122",
-                "l0123",
-                "l0124",
-                "l0125",
-                "l0126",
-                "l0127",
-                "l0128",
-                "l0129",
-                "l0130",
-                "l0131",
-                "l0132"
+                "l0103"
+              ],
+              "text": "Measured at Pauni 2 1/2 art. of wheat, at 19th 1 1/4 1/16 art. of wheat, total 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0104"
+              ],
+              "text": "Phaeus son of Soces 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0105",
+                "l0106"
+              ],
+              "text": "Measured at Pauni 7 1/2 art. of wheat Thoteus son of Pholemis 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0107"
+              ],
+              "text": "Measured at Pauni 2 1/2 art. of wheat, at 19th 1 1/4 1/16 art. of wheat, total 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0108"
+              ],
+              "text": "Marres son of Pakourris 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0109"
+              ],
+              "text": "Measured at Pauni 2 1/2 art. of wheat, at 13th 1 1/4 1/16 art. of wheat, total 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0110"
+              ],
+              "text": "Harmiusis son of Soconopis 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0111"
+              ],
+              "text": "Measured at Pauni 2 1/2 art. of wheat, at 17th 1 1/4 1/16 art. of wheat, total 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0112"
+              ],
+              "text": "Teos son of Teos 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0113"
+              ],
+              "text": "Pasis the little son of Calatytis 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0114",
+                "l0115"
+              ],
+              "text": "Measured at Pauni 19 5 1/4 art. of wheat Pasis the great son of Calatytis 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0116",
+                "l0117"
+              ],
+              "text": "Measured at Pauni 19 5 1/4 art. of wheat Nektenebis son of Horos 5 1/4 art."
+            },
+            {
+              "refs": [
+                "l0118"
               ],
               "text": "Pauni 2, 3 1/2 art. of wheat, 19 1 1/4 art. of wheat, total 5 1/4 art. of wheat."
             },
             {
               "refs": [
+                "l0119"
+              ],
+              "text": "Pholemis son of Nektenibis, 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0120"
+              ],
+              "text": "Pauni 2, 3 1/2 art. of wheat, 19 1 1/4 art. of wheat, total 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0121"
+              ],
+              "text": "Apynchis son of Pooris, 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0122"
+              ],
+              "text": "Pauni 2, 3 1/2 art. of wheat, 19 1 1/4 art. of wheat, total 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0123"
+              ],
+              "text": "Kollouthes son of Horos, 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0124"
+              ],
+              "text": "Pauni 2, 3 1/2 art. of wheat, 19 1 1/4 art. of wheat, total 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0125"
+              ],
+              "text": "Hyllos son of Pais, 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0126"
+              ],
+              "text": "Pauni ..., 3 1/2 art. of wheat, ... 1 1/4 art. of wheat, total 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0127"
+              ],
+              "text": "Harphaesis son of Horos, 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0128"
+              ],
+              "text": "Pauni 8, 3 1/2 art. of wheat, 19 1/6 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0129"
+              ],
+              "text": "Kollouthes son of Petosiris, 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0130"
+              ],
+              "text": "Pauni 19 1 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0131"
+              ],
+              "text": "Onnophris son of Petermouthis, 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
+                "l0132"
+              ],
+              "text": "Pauni 8, 3 1/2 art. of wheat, 19 1 1/4 art. of wheat, total 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
                 "l0133",
-                "l0134",
+                "l0134"
+              ],
+              "text": "Teos the little, son of Petechon, 5 1/4 art. of wheat."
+            },
+            {
+              "refs": [
                 "l0135"
               ],
-              "text": "Pholemis son of Nektenibis,"
+              "text": "Amounis son of Tepnachthis, 5 1/4 art. of wheat."
             },
             {
               "refs": [
                 "l0136",
-                "l0137",
+                "l0137"
+              ],
+              "text": "Haruyotes, son of Haruyotes, 5 1/4 (artabas) of wheat, measured on the 2nd of Payni, 1 1/4 (artabas) of wheat, measured on the 8th of Payni, total 5 1/4 (artabas) of wheat."
+            },
+            {
+              "refs": [
                 "l0138",
-                "l0139",
+                "l0139"
+              ],
+              "text": "Cheuris, son of Sochotes, 5 1/4 (artabas) of wheat, measured on the 2nd of Payni, 1 1/4 (artabas) of wheat, measured on the 19th of Payni, total 5 1/4 (artabas) of wheat."
+            },
+            {
+              "refs": [
                 "l0140",
                 "l0141",
-                "l0142",
+                "l0142"
+              ],
+              "text": "Archibios, son of Horos, 5 1/4 (artabas) of wheat, measured on the 8th of Payni, 1 1/4 (artabas) of wheat, measured on the 19th of Payni, total 5 1/4 (artabas) of wheat."
+            },
+            {
+              "refs": [
                 "l0143",
-                "l0144",
+                "l0144"
+              ],
+              "text": "Pasis, son of Sokonopis, 5 1/4 (artabas) of wheat, measured on the 2nd of Payni, 1 1/4 (artabas) of wheat, measured on the 19th of Payni, total 5 1/4 (artabas) of wheat."
+            },
+            {
+              "refs": [
                 "l0145",
-                "l0146",
+                "l0146"
+              ],
+              "text": "Onnophris, son of Mestasymtis, 5 1/4 (artabas) of wheat, measured on the 2nd of Payni, 1 1/4 (artabas) of wheat, measured on the 19th of Payni, total 5 1/4 (artabas) of wheat."
+            },
+            {
+              "refs": [
                 "l0147",
-                "l0148",
-                "l0149",
+                "l0148"
+              ],
+              "text": "Ptolemaios, son of Senthis, 2 1/4 (artabas) of wheat, measured on the 7th of Payni, 1 1/4 (artabas) of wheat, measured on the 19th of Payni, total 2 1/4 (artabas) of wheat."
+            },
+            {
+              "refs": [
+                "l0149"
+              ],
+              "text": "Horos, son of Paopis, 5 1/4 (artabas) of wheat, measured on the 19th of Payni."
+            },
+            {
+              "refs": [
                 "l0150",
                 "l0151",
                 "l0152"
               ],
-              "text": "Haruyotes, son of Haruyotes, 5 1/4 (artabas) of wheat, measured on the 2nd of Payni, 1 1/4 (artabas) of wheat, measured on the 8th of Payni, total"
+              "text": "Pesuthes, son of Pachos, 5 1/4 (artabas) of wheat, measured on the 2nd of Payni, 1 1/4 (artabas) of wheat, measured on the 19th of Payni, total 5 1/4 (artabas) of wheat."
             },
             {
               "refs": [
                 "l0153",
-                "l0154",
+                "l0154"
+              ],
+              "text": "Marres son of Harapis, formerly Sokonpis son of Pasis, 5 1/4 artabae of wheat measured on the 2nd of Payni, 21 1/4 1/8 artabae, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0155",
-                "l0156",
+                "l0156"
+              ],
+              "text": "Pasos son of Phanesis, 5 1/4 artabae of wheat measured on the 8th of Payni, 21 1/4 1/8 artabae, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0157",
-                "l0158",
+                "l0158"
+              ],
+              "text": "Pasos son of Orseius, 5 1/4 artabae of wheat measured on the 8th of Payni, 21 1/4 1/8 artabae, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0159",
-                "l0160",
+                "l0160"
+              ],
+              "text": "Petesouchus son of Petesouchus, 5 1/4 artabae of wheat measured on the 8th of Payni, 21 1/4 1/8 artabae, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0161",
-                "l0162",
+                "l0162"
+              ],
+              "text": "Orses son of Haronnesis, 5 1/4 artabae of wheat measured on the 7th of Payni, 21 1/4 1/8 artabae, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0163",
-                "l0164",
+                "l0164"
+              ],
+              "text": "Phthaus son of Petesis, 5 1/4 artabae of wheat measured on the 2nd of Payni, 21 1/4 1/8 artabae, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0165",
                 "l0166",
                 "l0167"
               ],
-              "text": "Marres son of Harapis, formerly Sokonpis son of Pasis, 5 1/4 artabae of wheat measured on the 2nd of Payni, 21 1/4 1/8 artabae, total 5 1/4;"
+              "text": "Harmiusis son of Petesouchus, 5 1/4 artabae of wheat measured on the 2nd of Payni, 21 1/4 1/8 artabae, total 5 1/4;"
             },
             {
               "refs": [
                 "l0168",
                 "l0169"
               ],
-              "text": "Pasos son of Phanesis,"
+              "text": "Pasos son of Phanesis, 5 1/4 artabae of wheat measured on the 7th of Payni, 21 1/4 1/8 artabae, total 5 1/4."
             },
             {
               "refs": [
                 "l0170",
-                "l0171",
+                "l0171"
+              ],
+              "text": "And of those through Horos, Marres son of Paapios, 5 1/4, measured in Payni 8 1/2 1/4 1/16 of wheat, 21 1/4 1/4 1/16 of wheat, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0172",
                 "l0173",
-                "l0174",
+                "l0174"
+              ],
+              "text": "Haronnophris son of Horos, 5 1/4, measured in Payni 8 1/2 1/4 1/16 of wheat, 21 1/4 1/4 1/16 of wheat, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0175",
-                "l0176",
+                "l0176"
+              ],
+              "text": "Harmais son of Panorseeus, 5 1/4, measured in Payni 8 1/2 1/4 1/16 of wheat, 21 1/4 1/4 1/16 of wheat, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0177",
-                "l0178",
-                "l0179",
+                "l0178"
+              ],
+              "text": "Pechysis son of Komanos, 5 1/4, measured in Payni 8 1/2 1/4 1/16 of wheat;"
+            },
+            {
+              "refs": [
+                "l0179"
+              ],
+              "text": "Kollothis son of Horos, the former, 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0180",
-                "l0181",
-                "l0182",
+                "l0181"
+              ],
+              "text": "Labois, measured in Payni 13 1/2 1/4 of wheat;"
+            },
+            {
+              "refs": [
+                "l0182"
+              ],
+              "text": "Paopis son of Petesouchos, 5 1/4, measured in Payni 8 1/2 1/4 1/16 of wheat, 21 1/4 1/4 1/16 of wheat, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0183",
                 "l0184",
-                "l0185",
+                "l0185"
+              ],
+              "text": "Harpsalis son of Stephanos, 5 1/4, measured in Payni 2 1/2 1/4 1/16 of wheat, 19 1/4 1/4 1/16 of wheat, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0186",
-                "l0187",
+                "l0187"
+              ],
+              "text": "Psenesis son of Stephanos, 5 1/4, measured in Payni 2 1/2 1/4 1/16 of wheat, total 5 1/4;"
+            },
+            {
+              "refs": [
                 "l0188",
                 "l0189",
                 "l0190"
               ],
-              "text": "And of those through Horos, Marres son of Paapios, 5 1/4, measured in Payni 8 1/2 1/4 1/16 of wheat, 21 1/4"
+              "text": "total 71 1/2, total 40000 (artabas) of men. And of those whom I have received of the katoikoi cavalry,"
             },
             {
               "refs": [
@@ -1678,7 +2003,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "09b5c07a7f1a088e18e7f5bece41bba0fa92147dbe2f4a7bbe9b9edfa17f6bef",
+      "sha256": "056f8547ed984936aad136f70ee59d3d12a4133b367431fe0c2b08c4f07393ac",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

@@ -32,6 +32,7 @@ def main() -> int:
     check("fixture has a short papyrus and a multi-chunk papyrus", {r["id"] for r in raw_src} == {"tm:3579", "tm:4175"})
     loop = next(c for c in raw_mt if c["id"] == "tm:4175" and c.get("loop_flag"))
     check("fixture loop chunk has raw english the importer must not publish", "english" in loop and loop["english"] != loop.get("display_text"))
+    check("fixture loop chunk is a length-cap hit", bool(loop.get("cap_hit")) and bool(loop.get("display_text")))
 
     tmp = Path(tempfile.mkdtemp(prefix="papyri-mt-"))
     try:
@@ -95,6 +96,23 @@ def main() -> int:
         fallback = json.loads((bare / "out" / "texts" / "tm-4175.json").read_text())
         check("missing chunk_greek falls back", report2["written"] == 2 and fallback["alignment"]["method"] == "document-fallback")
         check("fallback still aligns every Greek line", all(ln.get("align") is not None for ln in fallback["lines"]))
+        # Older inputs may still carry loop_flag/display_text on a normal finish.
+        older = tmp / "older"
+        older.mkdir()
+        rewritten = []
+        for line in (FIX / "papyri_mt_sample.jsonl").read_text().splitlines():
+            rec = json.loads(line)
+            if rec["id"] == "tm:3579":
+                rec["cap_hit"] = False
+                rec["loop_flag"] = True
+                rec["display_text"] = "Horos"
+                rec["english_clean"] = "Horos, son of Horos"
+            rewritten.append(rec)
+        (older / "mt.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rewritten))
+        report3 = imp.import_corpus([FIX / "papyri_src_sample.jsonl"], [older / "mt.jsonl"], older / "out", validate=True)
+        kept = json.loads((older / "out" / "texts" / "tm-3579.json").read_text())
+        check("non-cap loop flag does not trim english_clean", report3["written"] == 2 and kept["machine_chunks"][0]["text"] == "Horos, son of Horos" and not kept["machine_chunks"][0]["loop_flag"])
+        check("non-cap display_text is not published", "Horos, son of Horos" in kept["english"] and kept["english"] != "Horos")
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 

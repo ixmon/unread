@@ -1525,30 +1525,80 @@
             {
               "refs": [
                 "l0173",
-                "l0174",
-                "l0175",
-                "l0176",
-                "l0177",
-                "l0178",
-                "l0179",
-                "l0180",
-                "l0181",
-                "l0182",
-                "l0183",
-                "l0184",
-                "l0185"
+                "l0174"
               ],
               "text": "Hathermachius, of whom 1/2 1/20 1/40 1/80 of a kato (aroura) ..."
             },
             {
               "refs": [
-                "l0186",
+                "l0175",
+                "l0176",
+                "l0177"
+              ],
+              "text": "Tathmoseus, son of the river-carrying man in Aphrodite Polis, ibion 16 1/2 1/40 1/80 of a kato ..."
+            },
+            {
+              "refs": [
+                "l0178"
+              ],
+              "text": "Tesenpsôchis, 22 1/8 of a kato ..."
+            },
+            {
+              "refs": [
+                "l0179"
+              ],
+              "text": "Panêis, 8 1/4 1/8 of a kato ..."
+            },
+            {
+              "refs": [
+                "l0180"
+              ],
+              "text": "Poonpaonthis ..."
+            },
+            {
+              "refs": [
+                "l0181"
+              ],
+              "text": "Poonap ..."
+            },
+            {
+              "refs": [
+                "l0182",
+                "l0183"
+              ],
+              "text": "Poontapectineus ..."
+            },
+            {
+              "refs": [
+                "l0184",
+                "l0185",
+                "l0186"
+              ],
+              "text": "Total ... of wheat ..."
+            },
+            {
+              "refs": [
                 "l0187",
-                "l0188",
-                "l0189",
+                "l0188"
+              ],
+              "text": "... ... river-carrying man ..."
+            },
+            {
+              "refs": [
+                "l0189"
+              ],
+              "text": "Total ... accountant ... of the ..."
+            },
+            {
+              "refs": [
                 "l0190",
                 "l0191",
-                "l0192",
+                "l0192"
+              ],
+              "text": "1/2 1/20 1/4 1/16 of a kato ... river-carrying man 17 1/2 1/16 1/32 ... sown with ... in Ps ..."
+            },
+            {
+              "refs": [
                 "l0193",
                 "l0194",
                 "l0195",
@@ -1557,13 +1607,13 @@
                 "l0198",
                 "l0199"
               ],
-              "text": "Tathmoseus, son of the river-carrying man in Aphrodite Polis, ibion 16 1/2 1/40 1/80 of a kato ..."
+              "text": "118 arourae ... of the temple in Memphis Phthaepius, of the greatest gods, 120 arourae 1/2 1/40 1/8 1/16 of which 51 artabae of wheat, 250 of barley, 180 of grass, total 788 sown ... of the 1/2 1/20 1/4 1/16 of a kato ... of the river-carrying man 1/2 1/20 1/4 1/16 of a kato ..."
             },
             {
               "refs": [
                 "l0200"
               ],
-              "text": "Tesenpsôchis, 22 1/8"
+              "text": "Total ... of the temple ..."
             }
           ],
           "coverage": {
@@ -1586,7 +1636,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "e89faf55b5766efdcb76d68038dc30dcbe6ac18490f487b41d308381fe878e24",
+      "sha256": "c2d214969781606290292fef11660f49253c7ac7962cc5b6aecd9c15edeed2bd",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],

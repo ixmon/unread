@@ -295,11 +295,10 @@
     {
       "chunk_idx": 1,
       "chunk_count": 3,
-      "loop_flag": true,
+      "loop_flag": false,
       "hidden": false,
-      "text": "We swear by the king Ptolemaios and the queen Kleopatra, the sister, by the gods Epiphanoi, by the gods Philometor and by the gods Epiphanei",
-      "note": "Machine output was cut at a repetition.",
-      "display_truncated": true,
+      "text": "We swear by the king Ptolemaios and the queen Kleopatra, the sister, by the gods Epiphanoi, by the gods Philometor and by the gods Epiphanei and by the gods Philopator and by the gods Euergetai and by the gods Adelphoi and by the gods Soteres and by Sarapis and by Isis and by all the other gods and by all the goddesses, Achilleus, son of Horos and Hermia, daughter of Protarchos and Apollonios, son of Kasios and Herakleides, son of P[– – –]rtos, the four islanders of the Nicadae triemolion, the tax-farmers of the islanders of Kydias of the successors and strategos, that we will not open the wild boar which is to be hunted by us and by our workers, but that we will give back the wild boar which is to be given back,",
+      "note": "",
       "label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist"
     },
     {
@@ -348,7 +347,7 @@
     },
     {
       "align": 3,
-      "text": "We swear by the king Ptolemaios and the queen Kleopatra, the sister, by the gods Epiphanoi, by the gods Philometor and by the gods Epiphanei",
+      "text": "We swear by the king Ptolemaios and the queen Kleopatra, the sister, by the gods Epiphanoi, by the gods Philometor and by the gods Epiphanei and by the gods Philopator and by the gods Euergetai and by the gods Adelphoi and by the gods Soteres and by Sarapis and by Isis and by all the other gods and by all the goddesses, Achilleus, son of Horos and Hermia, daughter of Protarchos and Apollonios, son of Kasios and Herakleides, son of P[– – –]rtos, the four islanders of the Nicadae triemolion, the tax-farmers of the islanders of Kydias of the successors and strategos, that we will not open the wild boar which is to be hunted by us and by our workers, but that we will give back the wild boar which is to be given back,",
       "lines": [
         13,
         14,
@@ -399,7 +398,7 @@
     "lines_aligned": 33,
     "line_count": 33
   },
-  "english": "The 22nd year, Thoth 27. Oath of Achilleus, Hermius, Apollonius, and Heracleides, while Ptolemy and Cleopatra, the sister of Ptolemy and Cleopatra, were kings, in the 22nd year, in the temple of the present priest at Alexandria, of the gods Saviours, Brothers, Benefactors, Protectors, Epiphani, and Philometors, in the month Dystros, Thoth 27, in the city of Heracleus, in the district of Memphis. The oath sworn by the party who executed the contract. We swear by the king Ptolemaios and the queen Kleopatra, the sister, by the gods Epiphanoi, by the gods Philometor and by the gods Epiphanei ... to the tax farmers or to whomever we will use for our own needs ... of the tax farmers. If for the repayment of the tax ... they swear by the gods that it is well with us, and they swear by the opposite gods. ... and Herakleides ... of the islanders ... from the village of Nikadou ...",
+  "english": "The 22nd year, Thoth 27. Oath of Achilleus, Hermius, Apollonius, and Heracleides, while Ptolemy and Cleopatra, the sister of Ptolemy and Cleopatra, were kings, in the 22nd year, in the temple of the present priest at Alexandria, of the gods Saviours, Brothers, Benefactors, Protectors, Epiphani, and Philometors, in the month Dystros, Thoth 27, in the city of Heracleus, in the district of Memphis. The oath sworn by the party who executed the contract. We swear by the king Ptolemaios and the queen Kleopatra, the sister, by the gods Epiphanoi, by the gods Philometor and by the gods Epiphanei and by the gods Philopator and by the gods Euergetai and by the gods Adelphoi and by the gods Soteres and by Sarapis and by Isis and by all the other gods and by all the goddesses, Achilleus, son of Horos and Hermia, daughter of Protarchos and Apollonios, son of Kasios and Herakleides, son of P[– – –]rtos, the four islanders of the Nicadae triemolion, the tax-farmers of the islanders of Kydias of the successors and strategos, that we will not open the wild boar which is to be hunted by us and by our workers, but that we will give back the wild boar which is to be given back, ... to the tax farmers or to whomever we will use for our own needs ... of the tax farmers. If for the repayment of the tax ... they swear by the gods that it is well with us, and they swear by the opposite gods. ... and Herakleides ... of the islanders ... from the village of Nikadou ...",
   "english_kind": "machine",
   "machine_label": "Machine draft: Unread Atlas Greek LoRA v1 (Qwen3-4B-Base, step 4000), not reviewed by a specialist",
   "chunks_present": 3,

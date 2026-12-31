@@ -1779,52 +1779,147 @@
             },
             {
               "refs": [
-                "l0153",
-                "l0154",
-                "l0155",
-                "l0156",
-                "l0157",
-                "l0158",
-                "l0159",
-                "l0160",
-                "l0161"
+                "l0153"
               ],
               "text": "Archupsis son of Petosiris, 6 1/2 arouras, of which 4 1/2 arouras are for wheat, 2 for barley, cultivator himself."
             },
             {
               "refs": [
-                "l0162",
-                "l0163"
+                "l0154"
               ],
-              "text": "Harthonis son of Harphaesis,"
+              "text": "Harthonis son of Harphaesis, 6 1/2 arouras, of which 4 1/2 arouras are for wheat, 2 for barley, cultivator himself."
             },
             {
               "refs": [
-                "l0164",
-                "l0165",
-                "l0166",
-                "l0167",
-                "l0168",
-                "l0169",
-                "l0170"
+                "l0155"
+              ],
+              "text": "Kanos son of Petosiris, 1/2 aroura un-sown."
+            },
+            {
+              "refs": [
+                "l0156"
+              ],
+              "text": "Harsysmis son of Petosiris, 1/2 aroura un-sown."
+            },
+            {
+              "refs": [
+                "l0157"
+              ],
+              "text": "Horus the Little son of Kollouthos, 6 1/2 arouras un-sown."
+            },
+            {
+              "refs": [
+                "l0158"
+              ],
+              "text": "Harpsethis son of Kollouthos, 6 1/2 arouras, of which 3 1/2 arouras are for wheat, 2 for barley, 1 for beans, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0159"
+              ],
+              "text": "Petesouchus son of Tothoeis, 6 1/2 arouras, sown with wheat, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0160"
+              ],
+              "text": "Horus son of Phagomis, 6 1/2 arouras, of which 3 1/2 arouras are for wheat, 3 for beans, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0161"
+              ],
+              "text": "Phatres son of Horus, 6 1/2 arouras, of which 3 1/2 arouras are for wheat, 3 for beans, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0162"
+              ],
+              "text": "Mestasysmis son of Horus, 6 1/2 arouras, sown with wheat, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0163"
+              ],
+              "text": "Phaeus son of Soces, 6 1/2 arouras, of which 3 1/2 arouras are for wheat, 3 for beans, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0164"
               ],
               "text": "Thoteus son of Pholemis, 6 1/2 arouras, of which 3 1/2 arouras are for firewood and 3 phaseloi, cultivator himself."
             },
             {
               "refs": [
-                "l0171",
-                "l0172",
-                "l0173"
+                "l0165"
               ],
               "text": "Horus son of Harphaesis, 6 1/2 arouras, unproductive."
             },
             {
               "refs": [
-                "l0174",
-                "l0175",
+                "l0166"
+              ],
+              "text": "Harmiusis son of Sokonopis, 6 1/2 arouras, of which 3 1/2 arouras are for firewood and 3 phaseloi, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0167"
+              ],
+              "text": "Teos son of Teos, 6 1/2 arouras, for sowing 4 phaseloi, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0168"
+              ],
+              "text": "Pasis the Little son of Calatytis, 6 1/2 arouras, of which 2 arouras are for firewood and 4 1/2 phaseloi, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0169"
+              ],
+              "text": "Nectenibis son of Horus, 6 1/2 arouras, of which 4 arouras are for firewood and 2 1/2 phaseloi, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0170"
+              ],
+              "text": "Pholemis son of Nectenibis, 6 1/2 arouras, of which 2 arouras are for firewood and 2 1/2 phaseloi, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0171"
+              ],
+              "text": "Apynchis son of Pooris, 6 1/2 arouras, unproductive."
+            },
+            {
+              "refs": [
+                "l0172"
+              ],
+              "text": "Collouthes son of Horus, 6 1/2 arouras, unproductive."
+            },
+            {
+              "refs": [
+                "l0173"
+              ],
+              "text": "Pasis the Great son of Calatytis, 6 1/2 arouras, for sowing 4 phaseloi, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0174"
+              ],
+              "text": "Harphaesis son of Horus, 6 1/2 arouras, ..."
+            },
+            {
+              "refs": [
+                "l0175"
+              ],
+              "text": "Yllus son of Pais, 6 1/2 arouras, ..."
+            },
+            {
+              "refs": [
                 "l0176"
               ],
-              "text": "Harmiusis son of Sokonopis,"
+              "text": "Collouthes son of Petosiris, 6 1/2 arouras, ..."
             },
             {
               "refs": [
@@ -1912,43 +2007,113 @@
                 "l0193",
                 "l0194",
                 "l0195",
-                "l0196",
-                "l0197",
-                "l0198",
-                "l0199",
-                "l0200",
-                "l0201"
+                "l0196"
               ],
               "text": "Ptolemaeus and Xenon, scribes of the machimoi, to bring under the laearchy of Chomenis, seven machimoi, Onnophris son of Mestasymis, 6 1/2 arouras, of which 3 1/2 arouras are arable, 2 arouras are pasture, 1 aroura is for trees, he being himself a cultivator."
             },
             {
               "refs": [
-                "l0202",
-                "l0203",
-                "l0204"
+                "l0197"
               ],
-              "text": "Ptolemaeus son of Senthis, of the remaining part of the estate in the village of Areus, 3 arouras, sown with wheat,"
+              "text": "Ptolemaeus son of Senthis, of the remaining part of the estate in the village of Areus, 3 arouras, sown with wheat, he being himself a cultivator."
             },
             {
               "refs": [
-                "l0205",
-                "l0206",
-                "l0207",
-                "l0208",
-                "l0209",
-                "l0210",
-                "l0211",
-                "l0212"
+                "l0198",
+                "l0199"
+              ],
+              "text": "Horus son of Paopius, 6 1/2 arouras, sown with wheat, he being himself a cultivator."
+            },
+            {
+              "refs": [
+                "l0200"
+              ],
+              "text": "Pesythes son of Pachotes, 6 1/2 arouras, of which 3 1/2 arouras are sown with wheat, 3 arouras are pasture, he being himself a cultivator."
+            },
+            {
+              "refs": [
+                "l0201"
+              ],
+              "text": "Pasus the little, son of Phanesis, 6 1/2 arouras, of which 1 aroura is pasture, 5 1/2 arouras are for trees, he being himself a cultivator."
+            },
+            {
+              "refs": [
+                "l0202"
+              ],
+              "text": "Pasus son of Orseius, 6 1/2 arouras, of which 2 arouras are sown with wheat, 2 arouras are pasture, 1 1/2 arouras are for trees, he being himself a cultivator."
+            },
+            {
+              "refs": [
+                "l0203"
+              ],
+              "text": "Orses son of Haronesis, 6 1/2 arouras, un-sown."
+            },
+            {
+              "refs": [
+                "l0204"
+              ],
+              "text": "Phthaus son of Petesis, 6 1/2 arouras, of which 2 arouras are sown with wheat, 2 arouras are pasture, 2 1/2 arouras are for trees, he being himself a cultivator."
+            },
+            {
+              "refs": [
+                "l0205"
               ],
               "text": "Harmiysis son of Petesouchus, 6 1/2 arouras, of which the produce is wheat, cultivator himself."
             },
             {
               "refs": [
-                "l0213",
-                "l0214",
+                "l0206"
+              ],
+              "text": "Pasus the Great son of Phanesis, 6 1/2 arouras, of which the produce is wheat, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0207"
+              ],
+              "text": "Petesouchus son of Petesouchus, 6 1/2 arouras, of which ... 2 1/2 arouras of wheat, 2 arouras of barley, 2 arouras of beans, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0208"
+              ],
+              "text": "Socnopis son of Pasis, 6 1/2 arouras, of which 2 1/2 arouras of wheat, 2 arouras of barley, 2 arouras of beans, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0209"
+              ],
+              "text": "Total 12 men, 14 1/2 arouras."
+            },
+            {
+              "refs": [
+                "l0210"
+              ],
+              "text": "Therefore the aroura through the channel is 1/2 1/18."
+            },
+            {
+              "refs": [
+                "l0211",
+                "l0212"
+              ],
+              "text": "And to those through Ptolemaeus and Xenon, Marres son of Paapius, 6 1/2 arouras, of which 3 1/2 arouras of wheat, 3 arouras of barley, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0213"
+              ],
+              "text": "Horonnophris son of Horus, 6 1/2 arouras, of which 2 1/2 arouras of wheat, 2 arouras of barley, 2 arouras of beans, cultivator himself."
+            },
+            {
+              "refs": [
+                "l0214"
+              ],
+              "text": "Harmais son of Panorseeus, 6 1/2 arouras, of which 3 1/2 arouras of wheat, 3 arouras of barley, cultivator himself."
+            },
+            {
+              "refs": [
                 "l0215"
               ],
-              "text": "Pasus the Great son of Phanesis,"
+              "text": "Total 3 men, 19 1/2 arouras."
             },
             {
               "refs": [
@@ -2009,7 +2174,7 @@
       "field": "texts[0].translations[0]",
       "source": "ua:src:unread-greek-mt",
       "retrieved": "2026-12-29",
-      "sha256": "81cbceb268697d0d4895534f5e9568527e0d3aa3bf9cc2f6712481f82d3cd32b",
+      "sha256": "dd74867af6b57eb35efb4cba28d085379a227088d853f8cdfe860ae4f47c0546",
       "note": "Machine draft. Eval-excluded and not for training."
     }
   ],
