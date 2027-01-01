@@ -36,7 +36,27 @@
     return h % shards;
   }
 
-  async function loadSlice(dataBase) {
+  /* Share one slice per data base. The catalogue load and the list search can both
+   * ask for the slice while the first request is still in flight; without sharing,
+   * each got its own object, the search shards were loaded into one of them, and
+   * the list search then read the other one, whose search rows were still empty. */
+  const sliceLoads = new Map();
+  function loadSlice(dataBase) {
+    const key = String(dataBase || "data");
+    const cached = sliceLoads.get(key);
+    if (cached && cached.fetchRef !== root.fetch) sliceLoads.delete(key);
+    if (!sliceLoads.has(key)) {
+      const realFetch = root.fetch;
+      const p = loadSliceUncached(key);
+      p.fetchRef = realFetch;
+      sliceLoads.set(key, p);
+      const drop = () => { if (sliceLoads.get(key) === p) sliceLoads.delete(key); };
+      p.then((v) => { if (!v) drop(); }, drop);
+    }
+    return sliceLoads.get(key);
+  }
+
+  async function loadSliceUncached(dataBase) {
     const base = (dataBase || "data") + "/greek";
     const index = await loadJson(base + "/index.json");
     if (index && Array.isArray(index.items)) {
@@ -111,8 +131,14 @@
     return slice;
   }
 
+  /* Search normalization: NFD, drop combining marks (Greek accents, breathings,
+   * iota subscript; Latin accents too), lowercase, fold final sigma to sigma. */
   function norm(s) {
-    return String(s || "").toLowerCase();
+    return String(s || "")
+      .normalize("NFD")
+      .replace(/\p{M}+/gu, "")
+      .toLowerCase()
+      .replace(/\u03c2/g, "\u03c3");
   }
 
   function searchSlice(slice, query, filters) {
@@ -157,5 +183,6 @@
     englishHtml,
     fileFor,
     shardFor,
+    norm,
   };
 })(typeof window !== "undefined" ? window : globalThis);

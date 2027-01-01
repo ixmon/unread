@@ -3574,13 +3574,23 @@ async function UnreadHubListSearch(s) {
     const greekHits = greekAll.slice((Math.min(page, greekPages) - 1) * limit, Math.min(page, greekPages) * limit);
     let data = null;
     let apiError = null;
+    // /api/search answers 400 to an empty q with no period, genre or site filter.
+    // A Greek-only list filter (tradition=greece, or language Greek) is answered
+    // from the Greek shards, so skip that call instead of failing the search.
+    const apiWouldReject = !q && !(genre || (period && period !== "__custom__") || site);
+    const greekOnlyFilter = /^(greece|greek)$/i.test(tradition) || /^(greek|grc)$/i.test(language);
+    const skipApi = apiWouldReject && greekOnlyFilter;
     try {
+      if (skipApi) {
+        data = { hits: [], total: 0, pages: 1 };
+      } else {
       const r = await fetch("/api/search?" + params.toString(), {
         headers: { Accept: "application/json" },
         signal: ctl?.signal,
       });
       if (!r.ok) throw new Error("HTTP " + r.status);
       data = await r.json();
+      }
     } catch (err) {
       if (err?.name === "AbortError") throw err;
       apiError = err;
@@ -3635,7 +3645,7 @@ async function UnreadHubListSearch(s) {
     if (results) {
       const greekHtml = greekHits.length
         ? `<div class="greek-list-hits"><p class="snip-kind">Greek papyri · ${greekAll.length}</p>${greekHits.map((h) => {
-            const snip = h.snippet ? `<div class="snip"><span class="snip-kind">Machine draft</span> ${escapeHtml(h.snippet)}</div>` : "";
+            const snip = h.snippet ? `<div class="snip">${escapeHtml(h.snippet)}</div>` : "";
             return `<article class="list-hit" data-open="${escapeAttr(h.id)}"><div><a class="id" href="map.html?id=${encodeURIComponent(h.id)}" data-open="${escapeAttr(h.id)}">${escapeHtml(h.id)}</a> <span class="title">${escapeHtml(h.designation || h.id)}</span></div><div class="meta">${escapeHtml([h.language, h.genre].filter(Boolean).join(" · "))}</div>${snip}</article>`;
           }).join("")}</div>`
         : "";

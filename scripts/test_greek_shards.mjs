@@ -58,6 +58,22 @@ const shardFetches = fetched.filter((u) => u.includes("search-shards"));
 check("search loads every shard once", shardFetches.length === 4, JSON.stringify(shardFetches));
 check("English word search finds the papyrus", G.searchSlice(slice, "village", {}).some((r) => r.id === "tm:3725"));
 check("Greek word search finds the papyrus", G.searchSlice(slice, "ἀντίγραφον", {}).some((r) => r.id === "tm:1"));
+// Accent-insensitive Greek search: NFD, strip marks, lowercase, final sigma -> sigma.
+slice.search.items.push({ id: "tm:750", tm_id: "750", designation: "P.Cair. Zen. 1 59098", greek: "Ἱεροκλῆς Ζήνωνι χαίρειν", english: "Hierocles to Zenon, greeting.", tradition: "greece", language: "Greek" });
+slice.search.items.push({ id: "tm:751", tm_id: "751", designation: "test", greek: "λόγος βασιλεύς", english: "A word", tradition: "greece", language: "Greek" });
+const hitIds = (q) => G.searchSlice(slice, q, {}).map((r) => r.id).sort().join(",");
+check("accented Greek query finds the accented text", hitIds("ζήνωνι") === "tm:750", hitIds("ζήνωνι"));
+check("unaccented Greek query finds the accented text", hitIds("ζηνωνι") === "tm:750", hitIds("ζηνωνι"));
+check("uppercase Greek query finds the accented text", hitIds("ΖΗΝΩΝΙ") === "tm:750", hitIds("ΖΗΝΩΝΙ"));
+check("uppercase accented Greek query finds the accented text", hitIds("ΖΉΝΩΝΙ") === "tm:750", hitIds("ΖΉΝΩΝΙ"));
+check("final sigma and medial sigma match each other", hitIds("βασιλευσ") === "tm:751" && hitIds("βασιλεύς") === "tm:751", hitIds("βασιλευσ"));
+check("English search stays case-insensitive", hitIds("VILLAGE") === "tm:3725", hitIds("VILLAGE"));
+check("norm folds accents, case and final sigma", G.norm("Ζήνωνι ς") === "ζηνωνι σ" && G.norm("Café") === "cafe", G.norm("Ζήνωνι ς"));
+const sharedA = G.loadSlice("data");
+const sharedB = G.loadSlice("data");
+check("concurrent loadSlice calls share one slice object", (await sharedA) === (await sharedB));
+await G.ensureSearch(await sharedA);
+check("shared slice keeps its loaded search rows", (await sharedB).search.items.length >= 4, String((await sharedB).search.items.length));
 check("TM id search finds the papyrus", G.searchSlice(slice, "tm:3725", {}).some((r) => r.id === "tm:3725"));
 await G.ensureSearch(slice);
 check("shards are cached after the first search", fetched.filter((u) => u.includes("search-shards")).length === 4);
@@ -81,6 +97,18 @@ check("legacy layout still loads without index.json", old && old.layout === "leg
 await G.ensureSearch(old);
 check("legacy search still works", G.searchSlice(old, "Horos", {}).length === 1 && !fetched2.some((u) => u.includes("search-shards")));
 check("legacy record lookup still works", (await G.loadText(old, "tm:3579")).id === "tm:3579");
+
+// List search: no "Machine draft" label on Greek snippets; Greek-only list filters skip the cuneiform /api/search call.
+const appSrc = fs.readFileSync(path.join(ROOT, "web/js/app.js"), "utf8");
+const greekSnip = appSrc.match(/greekHits\.map\(\(h\) => \{[\s\S]*?\n\s*\}\)\.join/);
+check("Greek list snippet markup found", !!greekSnip);
+check("Greek search snippets carry no Machine draft label", greekSnip && !/Machine draft/i.test(greekSnip[0]) && /h\.snippet/.test(greekSnip[0]));
+check("Greek snippet label removed everywhere in list hits", !/greek-list-hits[\s\S]{0,400}Machine draft/.test(appSrc));
+check("Meta panel still carries the machine draft credit", /metaRow\("Machine draft"/.test(appSrc));
+const listFn = appSrc.slice(appSrc.indexOf("async function UnreadHubListSearch"), appSrc.indexOf("function listPagerHtml"));
+check("list search skips /api/search for Greek-only filters with empty q", /const skipApi = apiWouldReject && greekOnlyFilter;/.test(listFn) && /if \(skipApi\) \{/.test(listFn));
+check("skip only when /api/search would reject (no q, period, genre or site)", /const apiWouldReject = !q && !\(genre \|\| \(period && period !== "__custom__"\) \|\| site\);/.test(listFn));
+check("cuneiform list searches still call /api/search", /fetch\("\/api\/search\?"/.test(listFn));
 
 console.log("greek shard tests:", ok ? "OK" : "FAILED");
 process.exit(ok ? 0 : 1);
