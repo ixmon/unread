@@ -32,6 +32,7 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
@@ -137,16 +138,135 @@ def attribution_for(rec: dict, links: dict) -> str:
     return ". ".join(bits)
 
 
-_TRAILING_CREDIT = re.compile(r"\s+Translation:\s+\S.*\Z", re.S)
+# A leftover "Translation: ..." header on its own first line.
 _LEADING_HEADER = re.compile(r"^Translation:\s+[^\n]*\n+", re.I)
+# An inline leading citation on the same line as the translation, e.g.
+# "Translation: from P.Oxy. 1 Cyrax to Theon, greeting." Only the citation goes.
+_LEADING_INLINE_CITE = re.compile(
+    r"^Translation:\s+from\s*:?\s+(?:P|O|BGU|SB|C)\.[^\s]*\s+\d+\w*(?:\s+\d+\w*)?(?=\s+\S)",
+    re.I,
+)
+# A chunk whose whole output is a credit line, e.g. "Translator: B. Van Beek, BASP 51 (2014) 161".
+_LEADING_CREDIT_ONLY = re.compile(r"^(?:Translation|Translator)\s*:\s*", re.I)
+# A parenthetical credit on the first line, e.g. "(Translation: P. L. Bat. 25.38)".
+_LEADING_PAREN_CREDIT = re.compile(
+    r"^\(\s*Translations?(?:\s+from)?\s*:[^)\n]{0,80}\)\s*",
+    re.I,
+)
+# Any later "Translation:" / "Translator:" marker (also parenthesised).
+_MARKER = re.compile(r"\(?\b(?:Translation|Translator)\s*:", re.I)
+# "Translation: from P.Oxy. 12" is a citation the model copied in front of the
+# next passage. Only the citation itself is removed.
+_FROM_CITE = re.compile(
+    r"\(?\bTranslation\s*:\s+from\s*:?\s+(?:P|O|BGU|SB|C)\.[^\s]*\s+\d+\w*(?:\s+\d+\w*(?=\s+[A-Z]))?",
+    re.I,
+)
+# Publication sigla and credit cues that mark a genuine credit / citation.
+_CREDIT_CUE = re.compile(
+    r"(?:\b(?:P|O|BGU|SB|C|BASP|ZPE|JJP|APF)\.\s?[A-Z]|©|\b(?:BASP|ZPE|JJP|APF)\s+\d|\bwith slight modifications\b|\btransl(?:ated)? by\b)",
+)
+_CREDIT_MAX_CHARS = 120
+_CREDIT_MAX_WORDS = 18
+
+
+def _looks_like_credit(tail: str) -> bool:
+    """True when the text after a later 'Translation:' is a short credit or citation."""
+    t = tail.strip().rstrip(")").strip()
+    if not t:
+        return True
+    if len(t) > _CREDIT_MAX_CHARS or len(t.split()) > _CREDIT_MAX_WORDS:
+        return False
+    return bool(_CREDIT_CUE.search(t))
+
+
+def _strip_later_markers(s: str) -> str:
+    out = []
+    pos = 0
+    for m in _MARKER.finditer(s):
+        if m.start() < pos:
+            continue
+        # Only markers that follow some translation text on the same chunk.
+        if not s[: m.start()].strip():
+            continue
+        line_end = s.find("\n", m.end())
+        if line_end == -1:
+            line_end = len(s)
+        tail = s[m.end() : line_end]
+        cite = _FROM_CITE.match(s, m.start())
+        if cite:
+            # Citation copied in front of the next passage: drop only the citation.
+            out.append(s[pos : m.start()])
+            pos = cite.end()
+            if s.startswith(")", pos) and s[m.start()] == "(":
+                pos += 1
+            continue
+        if _looks_like_credit(tail):
+            # Genuine credit / citation line: drop the marker and that line only.
+            out.append(s[pos : m.start()])
+            pos = line_end
+            continue
+        # Otherwise the words after "Translation:" are translation: drop the label only.
+        out.append(s[pos : m.start()])
+        pos = m.end()
+    out.append(s[pos:])
+    return "".join(out)
 
 
 def reader_english(text: str) -> str:
-    """Display text only. Drop a leftover Translation header or credit the cleaner missed."""
+    """Display text only. Drop leftover Translation headers, inline citation
+    prefixes, and genuine credit / citation lines, but keep translation text
+    that follows a copied "Translation: from P.Oxy. N" citation."""
     s = (text or "").strip()
+    s = _LEADING_PAREN_CREDIT.sub("", s).strip()
     s = _LEADING_HEADER.sub("", s).strip()
-    s = _TRAILING_CREDIT.sub("", s).strip()
-    return s
+    s = _LEADING_INLINE_CITE.sub("", s).strip()
+    m = _LEADING_CREDIT_ONLY.match(s)
+    if m and "\n" not in s and _looks_like_credit(s[m.end():]):
+        s = ""
+    s = _strip_later_markers(s)
+    # Markers can leave doubled spaces or blank lines behind.
+    s = re.sub(r"[ \t]{2,}", " ", s)
+    s = re.sub(r"[ \t]+\n", "\n", s)
+    s = re.sub(r"\n[ \t]+", "\n", s)
+    s = re.sub(r"\n{3,}", "\n\n", s)
+    return s.strip()
+
+
+HIDDEN_LATIN_NOTE = "Source chunk is mostly not Greek; no machine translation is shown."
+HIDDEN_ECHO_NOTE = "Machine output repeated the Greek instead of translating it."
+LATIN_SOURCE_SHARE = 0.5
+GREEK_ECHO_SHARE = 0.5
+
+
+def _script_shares(text: str) -> tuple[float, float, int]:
+    """Share of letters that are Greek, share that are Latin, and letter count."""
+    greek = latin = total = 0
+    for ch in str(text or ""):
+        if not ch.isalpha():
+            continue
+        total += 1
+        name = unicodedata.name(ch, "")
+        if "GREEK" in name:
+            greek += 1
+        elif "LATIN" in name:
+            latin += 1
+    if not total:
+        return 0.0, 0.0, 0
+    return greek / total, latin / total, total
+
+
+def hidden_reason(chunk: dict, shown_text: str) -> str:
+    """Why a chunk must not be shown as a translation, or '' when it may be shown."""
+    src = chunk.get("chunk_greek")
+    if src:
+        greek, latin, total = _script_shares(src)
+        if total >= 8 and latin > LATIN_SOURCE_SHARE and greek < 0.5:
+            return "latin_source"
+    if shown_text:
+        greek, _latin, total = _script_shares(shown_text)
+        if total >= 3 and greek > GREEK_ECHO_SHARE:
+            return "greek_echo"
+    return ""
 
 
 def display_chunk(chunk: dict) -> dict:
@@ -191,6 +311,21 @@ def display_chunk(chunk: dict) -> dict:
         "note": "" if text else "No cleaned machine English is available for this chunk.",
         "label": label,
     }
+
+
+_display_chunk_base = display_chunk
+
+
+def display_chunk(chunk: dict) -> dict:  # noqa: F811
+    item = _display_chunk_base(chunk)
+    reason = hidden_reason(chunk, "" if item.get("hidden") else item.get("text") or "")
+    if reason:
+        item = dict(item)
+        item["hidden"] = True
+        item["text"] = ""
+        item["hidden_reason"] = reason
+        item["note"] = HIDDEN_LATIN_NOTE if reason == "latin_source" else HIDDEN_ECHO_NOTE
+    return item
 
 
 def greek_lines(greek: str) -> list[str]:

@@ -113,6 +113,88 @@ def main() -> int:
         kept = json.loads((older / "out" / "texts" / "tm-3579.json").read_text())
         check("non-cap loop flag does not trim english_clean", report3["written"] == 2 and kept["machine_chunks"][0]["text"] == "Horos, son of Horos" and not kept["machine_chunks"][0]["loop_flag"])
         check("non-cap display_text is not published", "Horos, son of Horos" in kept["english"] and kept["english"] != "Horos")
+
+        # --- credit / citation cleaning (full papyri run) ---
+        re_ = imp.reader_english
+        check(
+            "later 'Translation: from P.Oxy. N' citation keeps the translation after it (tm:4562 c1)",
+            re_("... of the pyrsanoi ... Translation: from P.Oxy. 12\n ... and for the phoricae ... write to me")
+            == "... of the pyrsanoi ...\n... and for the phoricae ... write to me",
+            re_("... of the pyrsanoi ... Translation: from P.Oxy. 12\n ... and for the phoricae ... write to me"),
+        )
+        check(
+            "later same-line 'Translation: from P.Oxy. N' citation keeps the translation after it",
+            re_("... for 200 drachmae. Translation: from P.Oxy. 2 To Eutychius for the tax")
+            == "... for 200 drachmae. To Eutychius for the tax",
+        )
+        check(
+            "later citation-only 'Translation: from P.Oxy. 12' at the end is dropped",
+            re_("Year 6, Payni 20. Translation: from P.Oxy. 12") == "Year 6, Payni 20.",
+        )
+        check(
+            "genuine trailing credit is dropped",
+            re_("I, Didymos, steward, agree. Translation: B. Van Beek in P.Petr.Kleon, p. 108, © Peeters")
+            == "I, Didymos, steward, agree.",
+        )
+        check(
+            "genuine trailing credit with a translator name is dropped",
+            re_("... total 10 dr. Translation: N. Gonis, P. Harr. 3 288") == "... total 10 dr.",
+        )
+        check(
+            "credit line in the middle drops only that line",
+            re_("first part. Translation: B.P. Grenfell – A.S. Hunt, P.Fay. 12\nsecond part.") == "first part.\nsecond part.",
+        )
+        check(
+            "lowercase trailing credit is dropped",
+            re_("... to be ... translation: B. Van Beek in P.Petr.Kleon, p. 113, © Peeters") == "... to be ...",
+        )
+        check(
+            "'Translation:' followed by real translation drops only the label",
+            re_("... the house. Translation: You, the prophet, son of a prophet, Chaeremon")
+            == "... the house. You, the prophet, son of a prophet, Chaeremon",
+        )
+        check(
+            "inline leading 'Translation: from P.Oxy. 1' prefix is stripped, translation kept",
+            re_("Translation: from P.Oxy. 1 Cyrax to Theon, greeting. Give to Lucius, charioteer, one knidian of wine.")
+            == "Cyrax to Theon, greeting. Give to Lucius, charioteer, one knidian of wine.",
+        )
+        check(
+            "leading header line is still stripped",
+            re_("Translation: from P.Oxy. 12\n ... of the assistants ...") == "... of the assistants ...",
+        )
+        check(
+            "leading parenthetical credit is stripped, translation kept",
+            re_("(Translation: P. L. Bat. 25.38)\n (Signed) I, S[alas], son of Pats[e]us") == "(Signed) I, S[alas], son of Pats[e]us",
+        )
+        check(
+            "chunk that is only a credit becomes empty",
+            re_("Translator: B. Van Beek, BASP 51 (2014) 161") == "" and re_("(Translation: P. L. Bat. 19.36)") == "",
+        )
+        check(
+            "two later citations are both removed and both passages kept",
+            re_("25th. To the Iseum. Translation: from P.Oxy. 13\n 26th. To the temple. Translation: from P.Oxy. 14\n 27th.")
+            == "25th. To the Iseum.\n26th. To the temple.\n27th.",
+            
+        )
+
+        # --- trimming only on cap hits; hiding Latin-source and Greek-echo chunks ---
+        normal = {"english_clean": "Horos, son of Horos, to Horos, greeting.", "cap_hit": False, "loop_flag": True,
+                  "display_text": "Horos", "chunk_greek": "Ὧρος Ὥρου Ὥρωι χαίρειν"}
+        check("EOS row with loop_flag is not trimmed", imp.display_chunk(normal)["text"] == "Horos, son of Horos, to Horos, greeting.")
+        capped = {"english_clean": "a b c a b c a b c", "cap_hit": True, "loop_flag": True, "display_text": "a b c",
+                  "chunk_greek": "α β γ"}
+        check("cap-hit loop row uses display_text", imp.display_chunk(capped)["text"] == "a b c")
+        latin = {"english_clean": "Licinn ... date above ... thirty", "cap_hit": False,
+                 "chunk_greek": "… Licinn ……qu……… triginta date suprascripta uinis ……"}
+        lat_item = imp.display_chunk(latin)
+        check("mostly Latin source chunk is hidden", lat_item["hidden"] and lat_item["text"] == "" and lat_item.get("hidden_reason") == "latin_source")
+        echo = {"english_clean": "χρείαν διὰ χειρὸς ἐξ οἴκου σου κεφαλαίου", "cap_hit": False, "chunk_greek": "χρείαν διὰ χειρὸς ἐξ οἴκου σου κεφαλαίου"}
+        echo_item = imp.display_chunk(echo)
+        check("Greek-echo output is hidden", echo_item["hidden"] and echo_item["text"] == "" and echo_item.get("hidden_reason") == "greek_echo")
+        mixed = {"english_clean": "Isidorus, vir perfectissimus, prefect of Egypt", "cap_hit": False,
+                 "chunk_greek": "Ἰσίδωρος … καὶ … στρατηγὸς … νομοῦ … βασιλικὸς … γραμματεὺς …"}
+        check("Greek source with Latin names in the English stays shown", not imp.display_chunk(mixed)["hidden"])
+
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
