@@ -39,6 +39,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import validate_artifact as va  # noqa: E402
+import hgv_context as hc  # noqa: E402
 import align_papyri as align  # noqa: E402
 
 LABEL = (
@@ -52,6 +53,7 @@ SRC_MT = "ua:src:unread-greek-mt"
 SRC_DDB = "ua:src:papyri-ddbdp"
 SRC_DCLP = "ua:src:papyri-dclp"
 RETRIEVED = "2026-12-29"
+RETRIEVED_META = "2027-01-01"
 
 
 def sha256_text(s: str) -> str:
@@ -466,13 +468,17 @@ def artifact_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> di
     greek_rights = rights("CC-BY-3.0", ["eval", "display", "link"], attr, src_id)
     mt_rights = rights("CC-BY-3.0", ["display", "link"], attr, SRC_MT)
     domain = rec.get("domain") or ("papyrus_literary" if source_kind(rec) == "dclp" else "papyrus_documentary")
+    meta = rec.get("_meta") or {}
+    context = dict(meta.get("context") or {})
+    context["note"] = domain
+    prov_meta = list(meta.get("provenance") or [])
     return {
         "schema": "unread-artifact/0.2",
         "id": artifact_id,
         "record_type": "artifact",
         "identifiers": identifiers(rec),
         "object": {"type": "papyrus"},
-        "context": {"note": domain},
+        "context": context,
         "metadata_rights": greek_rights,
         "texts": [
             {
@@ -525,7 +531,7 @@ def artifact_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> di
                 "sha256": sha256_text(mt_blob),
                 "note": "Machine draft. Eval-excluded and not for training.",
             },
-        ],
+        ] + prov_meta,
         "references": [
             {"type": "online-record", "cite": f"papyri.info TM {rec.get('tm_id')}", "url": links.get("tm") or links.get("edition")}
         ] if (links.get("tm") or links.get("edition")) else [],
@@ -552,7 +558,7 @@ def reader_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> dict
     english_bits = [seg["text"] for seg in aligned["segments"] if seg.get("text")]
     expected = chunks[0].get("chunk_count") if chunks else 0
     missing = max(0, (expected or 0) - len(chunks))
-    return {
+    out = {
         "id": rec["id"],
         "file": file_id(rec["id"]),
         "designation": designation,
@@ -595,7 +601,69 @@ def reader_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> dict
         "status": "greek-sample",
         "open_english": False,
     }
+    meta = rec.get("_meta") or {}
+    if meta:
+        summary = meta.get("summary") or {}
+        out["context"] = dict(meta.get("context") or {})
+        for k in ("period", "provenience", "site"):
+            out[k] = summary.get(k) or ""
+        if summary.get("year") is not None:
+            out["year"] = summary["year"]
+        if summary.get("date_from") is not None:
+            out["date_from"] = summary["date_from"]
+        if summary.get("date_to") is not None:
+            out["date_to"] = summary["date_to"]
+        if summary.get("lat") is not None and summary.get("lon") is not None:
+            out["lat"] = summary["lat"]
+            out["lon"] = summary["lon"]
+        if meta.get("date_text"):
+            out["date_text"] = meta["date_text"]
+    return out
 
+
+
+SRC_HGV = "ua:src:papyri-hgv-meta"
+
+
+def attach_metadata(sources: dict, hgv_dir: Path | None, dclp_dir: Path | None,
+                    pleiades_csv: Path | None, snapshot: str = "") -> dict:
+    """Join HGV (or DCLP) metadata onto each source record as rec["_meta"]."""
+    index = hc.MetaIndex(hgv_dir, dclp_dir)
+    pleiades = hc.load_pleiades(pleiades_csv)
+    stats = {"hgv": 0, "dclp": 0, "none": 0, "pleiades_places": len(pleiades)}
+    cache: dict = {}
+    for pid, rec in sources.items():
+        hits = index.lookup(rec)
+        if not hits:
+            stats["none"] += 1
+            continue
+        metas = []
+        prov = []
+        for label, mid, path in hits:
+            key = str(path)
+            if key not in cache:
+                cache[key] = hc.parse_meta(path)
+            metas.append((label, mid, cache[key]))
+            stats[label.lower()] += 1
+            prov.append({
+                "field": "context",
+                "source": SRC_HGV if label == "HGV" else "ua:src:papyri-dclp",
+                "retrieved": RETRIEVED_META,
+                "retrieved_basis": snapshot or "git clone of papyri/idp.data",
+                "sha256": hc.sha256_file(path),
+                "snapshot": f"{snapshot + ':' if snapshot else ''}{label}/{path.parent.name}/{path.name}",
+                "note": "Dates and places from the HGV metadata EpiDoc." if label == "HGV"
+                        else "Dates and places from the DCLP EpiDoc header (no HGV record).",
+            })
+        built = hc.build_context(metas, pleiades)
+        texts = [d.get("text") for d in built["context"].get("dates", []) if d.get("kind") == "composition" and d.get("text")]
+        rec["_meta"] = {
+            "context": built["context"],
+            "summary": built["summary"],
+            "provenance": prov,
+            "date_text": " / ".join(dict.fromkeys(texts)) if texts else "",
+        }
+    return stats
 
 def catalog_item(reader: dict) -> dict:
     search = " ".join(
@@ -608,7 +676,7 @@ def catalog_item(reader: dict) -> dict:
             "Greek papyrus",
         ]
     )
-    return {
+    item = {
         "id": reader["id"],
         "file": reader["file"],
         "designation": reader["designation"],
@@ -616,9 +684,9 @@ def catalog_item(reader: dict) -> dict:
         "language": reader["language"],
         "tradition": "greece",
         "record_type": "artifact",
-        "period": "",
-        "provenience": "",
-        "site": "",
+        "period": reader.get("period") or "",
+        "provenience": reader.get("provenience") or "",
+        "site": reader.get("site") or "",
         "content_lines": reader["content_lines"],
         "licence": reader["licence"],
         "tm_id": reader.get("tm_id"),
@@ -630,6 +698,10 @@ def catalog_item(reader: dict) -> dict:
         "open_english": False,
         "search": search,
     }
+    for k in ("year", "date_from", "date_to", "lat", "lon"):
+        if reader.get(k) is not None:
+            item[k] = reader[k]
+    return item
 
 
 def search_row(reader: dict) -> dict:
@@ -684,7 +756,8 @@ def write_json(path: Path, obj) -> None:
 SEARCH_SHARDS = 64
 INDEX_FIELDS = (
     "id", "file", "designation", "genre", "language", "tradition", "record_type",
-    "period", "provenience", "site", "content_lines", "licence", "tm_id",
+    "period", "provenience", "site", "year", "date_from", "date_to", "lat", "lon",
+    "content_lines", "licence", "tm_id",
     "eval_excluded", "not_for_training", "has_machine_draft", "open_english",
 )
 
@@ -710,8 +783,10 @@ def slim_item(item: dict) -> dict:
     return {k: item.get(k) for k in INDEX_FIELDS if k in item}
 
 
-def import_corpus(src_paths: list[Path], mt_paths: list[Path], out: Path, validate: bool = True) -> dict:
+def import_corpus(src_paths: list[Path], mt_paths: list[Path], out: Path, validate: bool = True,
+                 meta: tuple | None = None) -> dict:
     sources, chunks = load_inputs(src_paths, mt_paths)
+    meta_stats = attach_metadata(sources, *meta) if meta else None
     out.mkdir(parents=True, exist_ok=True)
     (out / "texts").mkdir(exist_ok=True)
     (out / "artifacts").mkdir(exist_ok=True)
@@ -776,6 +851,7 @@ def import_corpus(src_paths: list[Path], mt_paths: list[Path], out: Path, valida
     report = {
         "sources": len(sources),
         "written": len(catalog),
+        **({"metadata": meta_stats} if meta_stats is not None else {}),
         "failures": failures,
         "out": str(out),
         "alignment": {
@@ -800,6 +876,10 @@ def main(argv=None) -> int:
     ap.add_argument("--dir", type=Path, help="directory of *src*.jsonl and *mt*.jsonl files")
     ap.add_argument("--out", type=Path, default=ROOT / "data" / "greek")
     ap.add_argument("--no-validate", action="store_true")
+    ap.add_argument("--hgv-dir", type=Path, help="HGV_meta_EpiDoc directory from papyri/idp.data (dates and places)")
+    ap.add_argument("--dclp-dir", type=Path, help="DCLP directory from papyri/idp.data, used for literary papyri with no HGV record")
+    ap.add_argument("--pleiades", type=Path, help="Pleiades places.csv, for coordinates of places with a Pleiades id")
+    ap.add_argument("--meta-snapshot", default="", help="snapshot label written to artifact provenance, e.g. git:papyri/idp.data@fe57e84c1c02")
     args = ap.parse_args(argv)
     src_paths = list(args.src or [])
     mt_paths = list(args.mt or [])
@@ -812,7 +892,14 @@ def main(argv=None) -> int:
     for path in src_paths + mt_paths:
         if not path.is_file():
             raise SystemExit(f"missing file: {path}")
-    report = import_corpus(src_paths, mt_paths, args.out, validate=not args.no_validate)
+    meta_stats = None
+    if args.hgv_dir or args.dclp_dir:
+        for d in (args.hgv_dir, args.dclp_dir, args.pleiades):
+            if d is not None and not d.exists():
+                raise SystemExit(f"missing metadata path: {d}")
+    report = import_corpus(src_paths, mt_paths, args.out, validate=not args.no_validate,
+                           meta=(args.hgv_dir, args.dclp_dir, args.pleiades, args.meta_snapshot)
+                           if (args.hgv_dir or args.dclp_dir) else None)
     print(
         f"import_papyri_mt: sources {report['sources']} · written {report['written']} · "
         f"failures {len(report['failures'])} · out {report['out']}"

@@ -110,5 +110,29 @@ check("list search skips /api/search for Greek-only filters with empty q", /cons
 check("skip only when /api/search would reject (no q, period, genre or site)", /const apiWouldReject = !q && !\(genre \|\| \(period && period !== "__custom__"\) \|\| site\);/.test(listFn));
 check("cuneiform list searches still call /api/search", /fetch\("\/api\/search\?"/.test(listFn));
 
+
+// Period and site filters apply to Greek list results (period=Ur III must not list every papyrus).
+{
+  const items = [
+    { id: "tm:1", file: "tm-1", period: "Ptolemaic", site: "Pathyris", provenience: "Pathyris" },
+    { id: "tm:2", file: "tm-2", period: "Roman", site: "Oxyrhynchos", provenience: "Oxyrhynchos" },
+    { id: "tm:3", file: "tm-3", period: "", site: "", provenience: "" },
+  ];
+  const pf = { "data/greek/index.json": { count: 3, format: "greek-index/1", search: { shards: 2, path: "search-shards" }, items } };
+  for (let n = 0; n < 2; n++) pf["data/greek/search-shards/0" + n + ".json"] = { shard: n, items: [] };
+  for (const it of items) pf["data/greek/search-shards/0" + G.shardFor(it.id, 2) + ".json"].items.push({ id: it.id, tm_id: it.id.slice(3), designation: it.id, greek: "", english: "papyrus text", tradition: "greece", language: "Greek" });
+  ctx.fetch = async (url) => (url in pf ? { ok: true, json: async () => pf[url] } : { ok: false, json: async () => null });
+  const ps = await G.loadSlice("data");
+  await G.ensureSearch(ps);
+  const ids = (f) => G.searchSlice(ps, "", f).map((r) => r.id).sort().join(",");
+  check("period=Ur III returns no Greek rows", ids({ period: "Ur III" }) === "", ids({ period: "Ur III" }));
+  check("period=Roman returns only Roman papyri", ids({ period: "Roman" }) === "tm:2", ids({ period: "Roman" }));
+  check("period=Ptolemaic returns only Ptolemaic papyri", ids({ period: "Ptolemaic" }) === "tm:1", ids({ period: "Ptolemaic" }));
+  check("no period filter keeps all Greek rows", ids({}) === "tm:1,tm:2,tm:3", ids({}));
+  check("site filter applies to Greek rows", ids({ site: "Oxyrhynchos" }) === "tm:2", ids({ site: "Oxyrhynchos" }));
+  check("list search passes period and site to the Greek search", /searchSlice\(state\.greekSlice, q, \{ language, genre, tradition, recordType, period, site \}\)/.test(appSrc));
+  check("map filter compares period facet keys", /periodFacetKey\(item\.period\) !== period/.test(appSrc));
+}
+
 console.log("greek shard tests:", ok ? "OK" : "FAILED");
 process.exit(ok ? 0 : 1);

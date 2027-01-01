@@ -141,6 +141,17 @@
       .replace(/\u03c2/g, "\u03c3");
   }
 
+  /* Period facet key, same folding as periodFacetKey() in app.js for plain labels. */
+  function periodKey(p) {
+    if (!p) return "";
+    return String(p)
+      .replace(/\s*\((?:ca\.|c\.)?[^)]*\d[^)]*\)\s*/g, " ")
+      .replace(/\s+/g, " ")
+      .replace(/\?+\s*$/, "")
+      .replace(/\.$/, "")
+      .trim();
+  }
+
   function searchSlice(slice, query, filters) {
     if (!slice) return [];
     const q = norm(query).trim();
@@ -151,6 +162,12 @@
       if (f.recordType && (row.record_type || "artifact") !== f.recordType) return false;
       if (f.language && row.language !== f.language && f.language !== "grc") return false;
       if (f.genre && row.genre !== f.genre) return false;
+      // Period and site live on the slim index item, not on the search row.
+      if ((f.period && f.period !== "__custom__") || f.site) {
+        const item = byId(slice).get(row.id) || {};
+        if (f.period && f.period !== "__custom__" && periodKey(item.period) !== f.period) return false;
+        if (f.site && item.site !== f.site && item.provenience !== f.site) return false;
+      }
       if (!q) return true;
       const hay = norm([row.id, row.designation, "tm " + (row.tm_id || ""), row.greek, row.english].join(" "));
       const tm = String(query || "").trim().match(/^(?:tm[:\s]*)(\d+)$/i);
@@ -180,6 +197,7 @@
     loadText,
     ensureSearch,
     searchSlice,
+    periodKey,
     englishHtml,
     fileFor,
     shardFor,

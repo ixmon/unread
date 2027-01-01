@@ -38,3 +38,54 @@ The committed tree holds only the imported sample used by the local reader. Do n
 `web/data` is a gitignored symlink to `data/`. The map reader loads `data/catalog.json` for cuneiform and `data/greek/catalog.json` for this slice. Search on the list view merges local Greek hits with the cuneiform `/api/search` results and does not change cuneiform totals from that API.
 
 Cuneiform `corpus_stats.json` counts stay the live cuneiform figures.
+
+
+## Dates and places
+
+The source JSONL has no dates or places, so the importer joins metadata when `--hgv-dir` is given:
+
+```
+python3 scripts/pipeline/import_papyri_mt.py \
+  --src papyri_src_full.jsonl --mt shard_0000_mt.jsonl [--mt ...] \
+  --hgv-dir <idp.data>/HGV_meta_EpiDoc \
+  --dclp-dir <idp.data>/DCLP \
+  --pleiades <pleiades>/places.csv \
+  --meta-snapshot git:papyri/idp.data@<commit> \
+  --out /path/outside/git
+```
+
+Sources: papyri.info `idp.data` `HGV_meta_EpiDoc` (Heidelberger Gesamtverzeichnis, CC BY 3.0), joined on `source_ids.hgv` (several ids when a record lists several). The 2,068 literary papyri with no HGV id and no HGV file use their own DCLP EpiDoc header (`--dclp-dir`, joined on the TM id), which carries the same `origDate` and `provenance` markup. Coordinates are the Pleiades representative point for the Pleiades id in the placeName `ref` (Pleiades, CC BY 3.0). Mapping code: `scripts/pipeline/hgv_context.py`.
+
+What goes into schema 0.2 `context` (text files and `artifacts/`):
+
+| HGV | `context` |
+|---|---|
+| `origDate/@when` | one `dates[]` entry, `from` = `to` = year, `iso_from` = `iso_to` = the value as given (day or month kept) |
+| `origDate/@notBefore`, `@notAfter` | `from`, `to`, `iso_from`, `iso_to`; a missing side stays missing (open bound, "nach"/"vor") |
+| HGV wording ("Mitte III v.Chr.") | `text` |
+| `precision="low"`, `<precision degree>` ("ca.") | `certainty: probable` |
+| `cert="low"`, `<certainty match="..year-from-date(..)">` | `certainty: uncertain` |
+| `<certainty match="..day/month-from-date(..)">` | precision lowered to month/year, noted in `basis` |
+| `<offset type="after/before">` | noted in `basis` |
+| several `origDate` (dateAlternativeX/Y) | one entry each, `basis` names the alternative |
+| several HGV ids | entries from each file, `basis` names the HGV id |
+| `<date type="mentioned">` | `dates[]` with `kind: mentioned` (not used for period or range) |
+| `date_range` | envelope of the composition dates; not written when a bound is open |
+| `date_point` | set when every composition date is the same single year |
+| provenance places | `findspot`: the place found (`type="found"`) when given, else the place located, else the place written; most specific place first, nome/region in `part_of`, modern name in `modern_name`, Pleiades/TM ids in `ids`, Pleiades coordinates in `lat`/`lon`. Other provenance places go to `places[]`. |
+| origPlace text | kept as the index `provenience`; "(?)" marks the findspot `certainty: uncertain` |
+
+`precision` on a `dates[]` entry: day or month from the ISO shape; a range within one month with days is `day`, within one year `month` or `year`, up to 10 years `decade`, up to 100 years `century`, wider `unknown`.
+
+Coarse `period` (index, text files, `context.period`), from the midpoint of the composition dates:
+
+| Period | Years |
+|---|---|
+| Pre-Ptolemaic | to 333 BCE |
+| Ptolemaic | 332 BCE to 31 BCE |
+| Roman | 30 BCE to 283 CE |
+| Byzantine | 284 CE to 640 CE |
+| Early Arabic | 641 CE to 969 CE |
+| Medieval | 970 CE on |
+
+Index items also carry `year` (midpoint), `date_from`, `date_to`, and `lat`/`lon` when the most specific place is a site or nome (region-only places are not pinned). The text file carries `date_text`, the HGV date wording, shown as "Date" in the Meta panel. The list search applies the period and site filters to Greek rows by looking them up in the index, so the search shards are unchanged.
