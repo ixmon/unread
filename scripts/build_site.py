@@ -65,6 +65,11 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(ROOT / "dist"))
     ap.add_argument("--no-clean", action="store_true")
+    ap.add_argument(
+        "--include-greek",
+        action="store_true",
+        help="copy the repo's data/greek sample into the build (off by default so a deploy cannot overwrite the live full Greek set)",
+    )
     a = ap.parse_args()
     out = Path(a.out).resolve()
     if out in (ROOT, WEB, DATA) or out == Path("/"):
@@ -148,7 +153,11 @@ def main() -> None:
     (dd / "texts" / "manifest.json").write_text(json.dumps(shipped, ensure_ascii=False, separators=(",", ":")))
 
     greek = DATA / "greek"
-    if greek.is_dir() and (greek / "catalog.json").is_file():
+    # The repo keeps only the 144-papyrus Greek sample. The live site carries the
+    # full machine-translated set, so a site build leaves data/greek out unless
+    # --include-greek is passed. This keeps a deploy from putting the sample
+    # catalog back over the full one.
+    if a.include_greek and greek.is_dir() and (greek / "catalog.json").is_file():
         copy_tree(greek, dd / "greek")
         gcat = json.loads((greek / "catalog.json").read_text())
         for it in gcat.get("items", []):

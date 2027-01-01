@@ -3563,6 +3563,10 @@ async function UnreadHubListSearch(s) {
     if (!state.greekSlice && window.UnreadGreekCorpus) {
       try { state.greekSlice = await UnreadGreekCorpus.loadSlice(DATA_BASE); } catch (_) { state.greekSlice = null; }
     }
+    if (window.UnreadGreekCorpus && state.greekSlice && UnreadGreekCorpus.ensureSearch) {
+      // Full-set layout: search shards are fetched only when someone searches.
+      try { await UnreadGreekCorpus.ensureSearch(state.greekSlice); } catch (_) { /* search stays empty */ }
+    }
     const greekAll = window.UnreadGreekCorpus
       ? UnreadGreekCorpus.searchSlice(state.greekSlice, q, { language, genre, tradition, recordType })
       : [];

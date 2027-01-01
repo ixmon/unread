@@ -195,6 +195,50 @@ def main() -> int:
                  "chunk_greek": "Ἰσίδωρος … καὶ … στρατηγὸς … νομοῦ … βασιλικὸς … γραμματεὺς …"}
         check("Greek source with Latin names in the English stays shown", not imp.display_chunk(mixed)["hidden"])
 
+
+        # --- fraction-run loops on cap hits only ---
+        frac_loop = "The 14th year of Trajanus Hadrianus Augustus, Choiak 20. Heraclides paid 6 1/21 1/13 1/23 1/33 1/43 1/53 1/63 1/73 1/83 1/93 1/103 1/113"
+        trimmed, cut = imp.trim_fraction_loop(frac_loop)
+        check("fraction-run loop is cut after the first fraction", cut and trimmed == "The 14th year of Trajanus Hadrianus Augustus, Choiak 20. Heraclides paid 6 1/21", trimmed)
+        doubling = "wine, private money: 1/2 1/8 1/16 1/32 1/64 1/128 1/256 1/512 1/1024 1/2048 1/4096"
+        trimmed2, cut2 = imp.trim_fraction_loop(doubling)
+        check("doubling fraction loop is cut", cut2 and trimmed2 == "wine, private money: 1/2", trimmed2)
+        comma = "For sown land 2,535 1/2 1/6 1/8 1/12 1/24 1/36 1/48 1/60 1/72 1/96 1/120 1/144 1/192 1/288 1/384 1/576 1/768 1/1,152 1/1,536"
+        trimmed3, cut3 = imp.trim_fraction_loop(comma)
+        check("fraction loop with thousands separators is cut", cut3 and trimmed3.endswith("2,535 1/2"), trimmed3)
+        short = "of wheat 3 1/2 1/4 1/8 1/16 1/32 1/64 artabas"
+        check("short real fraction series is kept", imp.trim_fraction_loop(short) == (short, False))
+        cap_row = {"english_clean": frac_loop, "display_text": frac_loop, "cap_hit": True, "loop_flag": True, "chunk_greek": "ἔτους"}
+        cap_item = imp.display_chunk(cap_row)
+        check("cap-hit chunk uses the fraction trim", cap_item["text"] == trimmed and cap_item.get("fraction_loop_trimmed") is True and cap_item["note"] == imp.FRACTION_LOOP_NOTE)
+        eos_row = {"english_clean": frac_loop, "display_text": "Heraclides", "cap_hit": False, "loop_flag": False, "chunk_greek": "ἔτους"}
+        eos_item = imp.display_chunk(eos_row)
+        check("EOS chunk with a fraction run is never trimmed", eos_item["text"] == frac_loop and not eos_item.get("fraction_loop_trimmed"))
+        eos_loopflag = {"english_clean": frac_loop, "display_text": "Heraclides", "cap_hit": False, "loop_flag": True, "chunk_greek": "ἔτους"}
+        check("EOS chunk with a stale loop flag is never trimmed", imp.display_chunk(eos_loopflag)["text"] == frac_loop)
+
+        # --- slim index and search shards ---
+        idx_dir = Path(tempfile.mkdtemp(prefix="papyri-index-"))
+        try:
+            rep = imp.import_corpus([FIX / "papyri_src_sample.jsonl"], [FIX / "papyri_mt_sample.jsonl"], idx_dir, validate=True)
+            index = json.loads((idx_dir / "index.json").read_text())
+            check("index.json lists the fixture papyri", rep["written"] == 2 and index["count"] == 2 and {i["id"] for i in index["items"]} == {"tm:3579", "tm:4175"})
+            check("index.json carries no Greek or English text", all(not ({"search", "greek", "english"} & set(i)) for i in index["items"]))
+            check("index.json keeps browse and filter fields", all({"id", "file", "designation", "genre", "language", "tradition", "content_lines"} <= set(i) for i in index["items"]))
+            n = index["search"]["shards"]
+            shard_files = sorted((idx_dir / "search-shards").glob("*.json"))
+            check("search shards are written", n == imp.SEARCH_SHARDS and len(shard_files) == n)
+            found = {}
+            for sf in shard_files:
+                sd = json.loads(sf.read_text())
+                for row in sd["items"]:
+                    found[row["id"]] = (int(sf.stem), sd["shard"])
+            check("every search row is in the shard its id hashes to", set(found) == {"tm:3579", "tm:4175"} and all(imp.shard_for(pid, n) == a == b for pid, (a, b) in found.items()), found)
+            check("shard lookup is stable", imp.shard_for("tm:3725") == imp.shard_for("tm:3725") and 0 <= imp.shard_for("tm:3725") < n)
+            check("legacy catalog.json is still written", json.loads((idx_dir / "catalog.json").read_text())["count"] == 2)
+        finally:
+            shutil.rmtree(idx_dir, ignore_errors=True)
+
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 

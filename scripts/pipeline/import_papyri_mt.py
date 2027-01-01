@@ -232,6 +232,67 @@ def reader_english(text: str) -> str:
     return s.strip()
 
 
+FRACTION_LOOP_NOTE = "Machine output was cut at a repeated fraction run."
+_FRAC_TOKEN = re.compile(r"\S+")
+_FRAC_SHAPE = re.compile(r"(\d*)/(\d[\d,]*)")
+
+
+def _fraction_denominator(token: str):
+    w = token.strip(",;.():")
+    m = _FRAC_SHAPE.fullmatch(w)
+    if not m:
+        return None
+    try:
+        return int(m.group(2).replace(",", ""))
+    except ValueError:
+        return None
+
+
+def _fraction_runs(text: str, min_len: int = 6) -> list[list[tuple[int, int, int]]]:
+    toks = []
+    for m in _FRAC_TOKEN.finditer(text):
+        toks.append((m.start(), m.end(), _fraction_denominator(m.group(0))))
+    runs = []
+    i = 0
+    while i < len(toks):
+        if toks[i][2] is None:
+            i += 1
+            continue
+        j = i
+        while j + 1 < len(toks) and toks[j + 1][2] is not None:
+            j += 1
+        if j - i + 1 >= min_len:
+            runs.append(toks[i : j + 1])
+        i = j + 1
+    return runs
+
+
+def _is_fraction_loop(run: list[tuple[int, int, int]]) -> bool:
+    dens = [d for _, _, d in run]
+    steps = len(dens) - 1
+    if steps <= 0:
+        return False
+    rising = sum(1 for a, b in zip(dens, dens[1:]) if b > a) / steps
+    if rising < 0.8:
+        return False
+    # A runaway run either reaches denominators no real fraction series uses,
+    # or simply counts on for a dozen or more terms.
+    return max(dens) >= 256 or len(run) >= 12
+
+
+def trim_fraction_loop(text: str) -> tuple[str, bool]:
+    """Cut a cap-hit output at the first runaway fraction run. Returns (text, cut)."""
+    s = text or ""
+    for run in _fraction_runs(s):
+        if not _is_fraction_loop(run):
+            continue
+        # Keep the first fraction of the run (often a real amount), drop the rest of it.
+        cut_at = run[1][0]
+        kept = s[:cut_at].rstrip(" ,;")
+        return kept.rstrip(), True
+    return s, False
+
+
 HIDDEN_LATIN_NOTE = "Source chunk is mostly not Greek; no machine translation is shown."
 HIDDEN_ECHO_NOTE = "Machine output repeated the Greek instead of translating it."
 LATIN_SOURCE_SHARE = 0.5
@@ -291,13 +352,15 @@ def display_chunk(chunk: dict) -> dict:
                 "note": LOOP_NOTE,
                 "label": label,
             }
+        text, frac_cut = trim_fraction_loop(text)
         return {
             "chunk_idx": chunk.get("chunk_idx"),
             "chunk_count": chunk.get("chunk_count"),
             "loop_flag": True,
-            "hidden": False,
+            "hidden": not text,
             "text": text,
-            "note": LOOP_NOTE,
+            "fraction_loop_trimmed": frac_cut,
+            "note": FRACTION_LOOP_NOTE if frac_cut else LOOP_NOTE,
             "display_truncated": bool(chunk.get("display_truncated")),
             "label": label,
         }
@@ -618,6 +681,35 @@ def write_json(path: Path, obj) -> None:
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+SEARCH_SHARDS = 64
+INDEX_FIELDS = (
+    "id", "file", "designation", "genre", "language", "tradition", "record_type",
+    "period", "provenience", "site", "content_lines", "licence", "tm_id",
+    "eval_excluded", "not_for_training", "has_machine_draft", "open_english",
+)
+
+
+def write_json_compact(path: Path, obj) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
+def shard_for(papyrus_id: str, shards: int = SEARCH_SHARDS) -> int:
+    """Stable shard number for a papyrus id (FNV-1a 32-bit over UTF-8, mod shards).
+
+    web/js/greek-corpus.js uses the same function.
+    """
+    h = 0x811C9DC5
+    for b in str(papyrus_id).encode("utf-8"):
+        h ^= b
+        h = (h * 0x01000193) & 0xFFFFFFFF
+    return h % shards
+
+
+def slim_item(item: dict) -> dict:
+    return {k: item.get(k) for k in INDEX_FIELDS if k in item}
+
+
 def import_corpus(src_paths: list[Path], mt_paths: list[Path], out: Path, validate: bool = True) -> dict:
     sources, chunks = load_inputs(src_paths, mt_paths)
     out.mkdir(parents=True, exist_ok=True)
@@ -664,6 +756,23 @@ def import_corpus(src_paths: list[Path], mt_paths: list[Path], out: Path, valida
     })
     write_json(out / "search.json", {"count": len(search), "items": search})
     write_json(out / "texts" / "manifest.json", manifest)
+    # Slim index for first load: metadata only, no Greek or English text.
+    write_json_compact(out / "index.json", {
+        "generated": "import_papyri_mt.py",
+        "count": len(catalog),
+        "tradition": "greece",
+        "format": "greek-index/1",
+        "search": {"shards": SEARCH_SHARDS, "path": "search-shards", "hash": "fnv1a32"},
+        "note": "Greek papyrus slice. Not part of the cuneiform catalogue counts.",
+        "items": [slim_item(it) for it in catalog],
+    })
+    buckets = {i: [] for i in range(SEARCH_SHARDS)}
+    for row in search:
+        buckets[shard_for(row["id"])].append(row)
+    shard_dir = out / "search-shards"
+    shard_dir.mkdir(exist_ok=True)
+    for i, rows in buckets.items():
+        write_json_compact(shard_dir / f"{i:02d}.json", {"shard": i, "shards": SEARCH_SHARDS, "count": len(rows), "items": rows})
     report = {
         "sources": len(sources),
         "written": len(catalog),
