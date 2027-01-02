@@ -1171,6 +1171,7 @@ function applyFilters() {
   const mode = modes.length ? ` · ${modes.join(" + ")}` : "";
   const rc = $("#results-count"); if (rc) rc.textContent = `${state.filtered.length} works${mode}`;
   renderUnpinnedGreekBrowse();
+  document.dispatchEvent(new CustomEvent("unread:filters"));
 }
 
 function renderUnpinnedGreekBrowse() {
@@ -1847,6 +1848,7 @@ function renderMetaCol(text) {
         ${metaRow("Subgenre", text.subgenre)}
         ${metaRow("Language", text.language)}
         ${metaRow("Period", text.period)}
+        ${metaRow("Date", text.date_text)}
         ${metaRow("Approx. year", yearLabel)}
         ${metaRow("Provenience", text.provenience || text.site)}
         ${metaRow("Site (normalized)", text.site && text.site !== text.provenience ? text.site : null)}
@@ -3142,6 +3144,17 @@ function applyPeriodMenuToTimeline() {
     }
     const r = lookupPeriodRange(v);
     if (r) setTimelineRange(r[0], r[1], { activate: true, syncPeriod: false, fromMenu: true, snap: false });
+    else if (["Pre-Ptolemaic", "Ptolemaic", "Roman", "Byzantine", "Early Arabic", "Medieval"].includes(v)) {
+      // These periods extend beyond the cuneiform timeline (which ends in 50 BCE).
+      // Filter by the exact period name and leave the timeline at its full range.
+      state.timeFade = false;
+      state.timelineFrom = YEAR_MIN;
+      state.timelineTo = YEAR_MAX;
+      if (window.UnreadHub?.set) window.UnreadHub.set({ period: v, yearFrom: null, yearTo: null }, { hist: "replace", debounce: 120 });
+      scheduleTimelineFrame();
+      clearTimeout(timelineSortTimer);
+      timelineSortTimer = setTimeout(applyFilters, 180);
+    }
     else {
       // Unknown band: keep bar, still filter by exact period name via hub
       state.timeFade = true;
@@ -3563,20 +3576,34 @@ async function UnreadHubListSearch(s) {
     if (!state.greekSlice && window.UnreadGreekCorpus) {
       try { state.greekSlice = await UnreadGreekCorpus.loadSlice(DATA_BASE); } catch (_) { state.greekSlice = null; }
     }
+    if (window.UnreadGreekCorpus && state.greekSlice && UnreadGreekCorpus.ensureSearch) {
+      // Full-set layout: search shards are fetched only when someone searches.
+      try { await UnreadGreekCorpus.ensureSearch(state.greekSlice); } catch (_) { /* search stays empty */ }
+    }
     const greekAll = window.UnreadGreekCorpus
-      ? UnreadGreekCorpus.searchSlice(state.greekSlice, q, { language, genre, tradition, recordType })
+      ? UnreadGreekCorpus.searchSlice(state.greekSlice, q, { language, genre, tradition, recordType, period, site })
       : [];
     const greekPages = Math.max(1, Math.ceil(greekAll.length / limit) || 1);
     const greekHits = greekAll.slice((Math.min(page, greekPages) - 1) * limit, Math.min(page, greekPages) * limit);
     let data = null;
     let apiError = null;
+    // /api/search answers 400 to an empty q with no period, genre or site filter.
+    // A Greek-only list filter (tradition=greece, or language Greek) is answered
+    // from the Greek shards, so skip that call instead of failing the search.
+    const apiWouldReject = !q && !(genre || (period && period !== "__custom__") || site);
+    const greekOnlyFilter = /^(greece|greek)$/i.test(tradition) || /^(greek|grc)$/i.test(language);
+    const skipApi = apiWouldReject && greekOnlyFilter;
     try {
+      if (skipApi) {
+        data = { hits: [], total: 0, pages: 1 };
+      } else {
       const r = await fetch("/api/search?" + params.toString(), {
         headers: { Accept: "application/json" },
         signal: ctl?.signal,
       });
       if (!r.ok) throw new Error("HTTP " + r.status);
       data = await r.json();
+      }
     } catch (err) {
       if (err?.name === "AbortError") throw err;
       apiError = err;
@@ -3631,7 +3658,7 @@ async function UnreadHubListSearch(s) {
     if (results) {
       const greekHtml = greekHits.length
         ? `<div class="greek-list-hits"><p class="snip-kind">Greek papyri · ${greekAll.length}</p>${greekHits.map((h) => {
-            const snip = h.snippet ? `<div class="snip"><span class="snip-kind">Machine draft</span> ${escapeHtml(h.snippet)}</div>` : "";
+            const snip = h.snippet ? `<div class="snip">${escapeHtml(h.snippet)}</div>` : "";
             return `<article class="list-hit" data-open="${escapeAttr(h.id)}"><div><a class="id" href="map.html?id=${encodeURIComponent(h.id)}" data-open="${escapeAttr(h.id)}">${escapeHtml(h.id)}</a> <span class="title">${escapeHtml(h.designation || h.id)}</span></div><div class="meta">${escapeHtml([h.language, h.genre].filter(Boolean).join(" · "))}</div>${snip}</article>`;
           }).join("")}</div>`
         : "";

@@ -218,6 +218,7 @@
   }
 
   async function showAll() {
+    sm.emptyArchive = null;
     const my = ++sm.seq;
     sm.query = { ...EMPTY };
     sm.all = true;
@@ -261,6 +262,7 @@
     $("#smap-open").href = searchPageUrl(s);
     setChip(spin("Searching the corpus…"), "busy");
     closePanel();
+    sm.emptyArchive = null;
     let d;
     try {
       d = await api("/search/sites?" + apiParams(s), (m) => my === sm.seq && setChip(spin(m), "busy"));
@@ -271,10 +273,12 @@
     }
     if (my !== sm.seq) return;
     sm.data = d;
-    const label = s.q ? `“${esc(s.q)}”` : "this filter";
+    const label = s.q ? "“" + esc(s.q) + "”" : "this filter";
     if (!d.total) {
-      setChip(`No tablets match ${label}.`);
+      sm.emptyArchive = { data: d, label, request: s };
+      setChip("No tablets match " + label + ".");
       draw();
+      updateGreekChip();
       return;
     }
     const capped = d.total_is_capped ? "+" : "";
@@ -291,7 +295,38 @@
     draw(true);
   }
 
+  // Greek papyri are stored in static files and are not returned by the archive search API.
+  function updateGreekChip() {
+    const empty = sm.emptyArchive;
+    if (!empty || sm.data !== empty.data || sm.all) return;
+    const s = empty.request;
+    const chip = $("#smap-chip");
+    if (!chip || chip.hidden || chip.classList.contains("busy") || chip.classList.contains("error")) return;
+    const period = $("#filter-period")?.value || "";
+    const site = $("#filter-site")?.value || "";
+    let count = 0, unlocated = 0;
+    const sites = new Set();
+    if (!s.q && !s.src && (s.period || s.site) && s.period === period && s.site === site) {
+      for (const it of state.filtered || []) {
+        if (!isGreekishItem(it)) continue;
+        count++;
+        if (hasKnownFindspot(it)) sites.add(it.lat + "," + it.lon);
+        else unlocated++;
+      }
+    }
+    if (count) {
+      const noun = count === 1 ? "Greek papyrus" : "Greek papyri";
+      setChip("<strong>" + fmt(count) + "</strong> " + noun + " at <strong>" + fmt(sites.size) + "</strong> map point" +
+        (sites.size === 1 ? "" : "s") + ' <span class="smap-dim">(' + fmt(unlocated) + " without a map pin)</span>");
+      chip.title = "Greek papyri matching the selected filters.";
+    } else {
+      setChip("No tablets match " + empty.label + ".");
+      chip.title = "";
+    }
+  }
+
   function clear({ pushUrl = true } = {}) {
+    sm.emptyArchive = null;
     sm.seq++;
     sm.query = null;
     sm.data = null;
@@ -596,6 +631,8 @@
       else showAll();
     }
   }
+
+  document.addEventListener("unread:filters", updateGreekChip);
 
   window.UnreadSearchMap = { run: (s, opts) => run({ q: "", in: "all", period: "", genre: "", site: "", src: "", ...s }, opts), clear, showAll, state: sm };
   document.addEventListener("DOMContentLoaded", init);

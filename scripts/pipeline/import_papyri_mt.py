@@ -32,12 +32,14 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import validate_artifact as va  # noqa: E402
+import hgv_context as hc  # noqa: E402
 import align_papyri as align  # noqa: E402
 
 LABEL = (
@@ -51,6 +53,7 @@ SRC_MT = "ua:src:unread-greek-mt"
 SRC_DDB = "ua:src:papyri-ddbdp"
 SRC_DCLP = "ua:src:papyri-dclp"
 RETRIEVED = "2026-12-29"
+RETRIEVED_META = "2027-01-01"
 
 
 def sha256_text(s: str) -> str:
@@ -137,16 +140,196 @@ def attribution_for(rec: dict, links: dict) -> str:
     return ". ".join(bits)
 
 
-_TRAILING_CREDIT = re.compile(r"\s+Translation:\s+\S.*\Z", re.S)
+# A leftover "Translation: ..." header on its own first line.
 _LEADING_HEADER = re.compile(r"^Translation:\s+[^\n]*\n+", re.I)
+# An inline leading citation on the same line as the translation, e.g.
+# "Translation: from P.Oxy. 1 Cyrax to Theon, greeting." Only the citation goes.
+_LEADING_INLINE_CITE = re.compile(
+    r"^Translation:\s+from\s*:?\s+(?:P|O|BGU|SB|C)\.[^\s]*\s+\d+\w*(?:\s+\d+\w*)?(?=\s+\S)",
+    re.I,
+)
+# A chunk whose whole output is a credit line, e.g. "Translator: B. Van Beek, BASP 51 (2014) 161".
+_LEADING_CREDIT_ONLY = re.compile(r"^(?:Translation|Translator)\s*:\s*", re.I)
+# A parenthetical credit on the first line, e.g. "(Translation: P. L. Bat. 25.38)".
+_LEADING_PAREN_CREDIT = re.compile(
+    r"^\(\s*Translations?(?:\s+from)?\s*:[^)\n]{0,80}\)\s*",
+    re.I,
+)
+# Any later "Translation:" / "Translator:" marker (also parenthesised).
+_MARKER = re.compile(r"\(?\b(?:Translation|Translator)\s*:", re.I)
+# "Translation: from P.Oxy. 12" is a citation the model copied in front of the
+# next passage. Only the citation itself is removed.
+_FROM_CITE = re.compile(
+    r"\(?\bTranslation\s*:\s+from\s*:?\s+(?:P|O|BGU|SB|C)\.[^\s]*\s+\d+\w*(?:\s+\d+\w*(?=\s+[A-Z]))?",
+    re.I,
+)
+# Publication sigla and credit cues that mark a genuine credit / citation.
+_CREDIT_CUE = re.compile(
+    r"(?:\b(?:P|O|BGU|SB|C|BASP|ZPE|JJP|APF)\.\s?[A-Z]|©|\b(?:BASP|ZPE|JJP|APF)\s+\d|\bwith slight modifications\b|\btransl(?:ated)? by\b)",
+)
+_CREDIT_MAX_CHARS = 120
+_CREDIT_MAX_WORDS = 18
+
+
+def _looks_like_credit(tail: str) -> bool:
+    """True when the text after a later 'Translation:' is a short credit or citation."""
+    t = tail.strip().rstrip(")").strip()
+    if not t:
+        return True
+    if len(t) > _CREDIT_MAX_CHARS or len(t.split()) > _CREDIT_MAX_WORDS:
+        return False
+    return bool(_CREDIT_CUE.search(t))
+
+
+def _strip_later_markers(s: str) -> str:
+    out = []
+    pos = 0
+    for m in _MARKER.finditer(s):
+        if m.start() < pos:
+            continue
+        # Only markers that follow some translation text on the same chunk.
+        if not s[: m.start()].strip():
+            continue
+        line_end = s.find("\n", m.end())
+        if line_end == -1:
+            line_end = len(s)
+        tail = s[m.end() : line_end]
+        cite = _FROM_CITE.match(s, m.start())
+        if cite:
+            # Citation copied in front of the next passage: drop only the citation.
+            out.append(s[pos : m.start()])
+            pos = cite.end()
+            if s.startswith(")", pos) and s[m.start()] == "(":
+                pos += 1
+            continue
+        if _looks_like_credit(tail):
+            # Genuine credit / citation line: drop the marker and that line only.
+            out.append(s[pos : m.start()])
+            pos = line_end
+            continue
+        # Otherwise the words after "Translation:" are translation: drop the label only.
+        out.append(s[pos : m.start()])
+        pos = m.end()
+    out.append(s[pos:])
+    return "".join(out)
 
 
 def reader_english(text: str) -> str:
-    """Display text only. Drop a leftover Translation header or credit the cleaner missed."""
+    """Display text only. Drop leftover Translation headers, inline citation
+    prefixes, and genuine credit / citation lines, but keep translation text
+    that follows a copied "Translation: from P.Oxy. N" citation."""
     s = (text or "").strip()
+    s = _LEADING_PAREN_CREDIT.sub("", s).strip()
     s = _LEADING_HEADER.sub("", s).strip()
-    s = _TRAILING_CREDIT.sub("", s).strip()
-    return s
+    s = _LEADING_INLINE_CITE.sub("", s).strip()
+    m = _LEADING_CREDIT_ONLY.match(s)
+    if m and "\n" not in s and _looks_like_credit(s[m.end():]):
+        s = ""
+    s = _strip_later_markers(s)
+    # Markers can leave doubled spaces or blank lines behind.
+    s = re.sub(r"[ \t]{2,}", " ", s)
+    s = re.sub(r"[ \t]+\n", "\n", s)
+    s = re.sub(r"\n[ \t]+", "\n", s)
+    s = re.sub(r"\n{3,}", "\n\n", s)
+    return s.strip()
+
+
+FRACTION_LOOP_NOTE = "Machine output was cut at a repeated fraction run."
+_FRAC_TOKEN = re.compile(r"\S+")
+_FRAC_SHAPE = re.compile(r"(\d*)/(\d[\d,]*)")
+
+
+def _fraction_denominator(token: str):
+    w = token.strip(",;.():")
+    m = _FRAC_SHAPE.fullmatch(w)
+    if not m:
+        return None
+    try:
+        return int(m.group(2).replace(",", ""))
+    except ValueError:
+        return None
+
+
+def _fraction_runs(text: str, min_len: int = 6) -> list[list[tuple[int, int, int]]]:
+    toks = []
+    for m in _FRAC_TOKEN.finditer(text):
+        toks.append((m.start(), m.end(), _fraction_denominator(m.group(0))))
+    runs = []
+    i = 0
+    while i < len(toks):
+        if toks[i][2] is None:
+            i += 1
+            continue
+        j = i
+        while j + 1 < len(toks) and toks[j + 1][2] is not None:
+            j += 1
+        if j - i + 1 >= min_len:
+            runs.append(toks[i : j + 1])
+        i = j + 1
+    return runs
+
+
+def _is_fraction_loop(run: list[tuple[int, int, int]]) -> bool:
+    dens = [d for _, _, d in run]
+    steps = len(dens) - 1
+    if steps <= 0:
+        return False
+    rising = sum(1 for a, b in zip(dens, dens[1:]) if b > a) / steps
+    if rising < 0.8:
+        return False
+    # A runaway run either reaches denominators no real fraction series uses,
+    # or simply counts on for a dozen or more terms.
+    return max(dens) >= 256 or len(run) >= 12
+
+
+def trim_fraction_loop(text: str) -> tuple[str, bool]:
+    """Cut a cap-hit output at the first runaway fraction run. Returns (text, cut)."""
+    s = text or ""
+    for run in _fraction_runs(s):
+        if not _is_fraction_loop(run):
+            continue
+        # Keep the first fraction of the run (often a real amount), drop the rest of it.
+        cut_at = run[1][0]
+        kept = s[:cut_at].rstrip(" ,;")
+        return kept.rstrip(), True
+    return s, False
+
+
+HIDDEN_LATIN_NOTE = "Source chunk is mostly not Greek; no machine translation is shown."
+HIDDEN_ECHO_NOTE = "Machine output repeated the Greek instead of translating it."
+LATIN_SOURCE_SHARE = 0.5
+GREEK_ECHO_SHARE = 0.5
+
+
+def _script_shares(text: str) -> tuple[float, float, int]:
+    """Share of letters that are Greek, share that are Latin, and letter count."""
+    greek = latin = total = 0
+    for ch in str(text or ""):
+        if not ch.isalpha():
+            continue
+        total += 1
+        name = unicodedata.name(ch, "")
+        if "GREEK" in name:
+            greek += 1
+        elif "LATIN" in name:
+            latin += 1
+    if not total:
+        return 0.0, 0.0, 0
+    return greek / total, latin / total, total
+
+
+def hidden_reason(chunk: dict, shown_text: str) -> str:
+    """Why a chunk must not be shown as a translation, or '' when it may be shown."""
+    src = chunk.get("chunk_greek")
+    if src:
+        greek, latin, total = _script_shares(src)
+        if total >= 8 and latin > LATIN_SOURCE_SHARE and greek < 0.5:
+            return "latin_source"
+    if shown_text:
+        greek, _latin, total = _script_shares(shown_text)
+        if total >= 3 and greek > GREEK_ECHO_SHARE:
+            return "greek_echo"
+    return ""
 
 
 def display_chunk(chunk: dict) -> dict:
@@ -171,13 +354,15 @@ def display_chunk(chunk: dict) -> dict:
                 "note": LOOP_NOTE,
                 "label": label,
             }
+        text, frac_cut = trim_fraction_loop(text)
         return {
             "chunk_idx": chunk.get("chunk_idx"),
             "chunk_count": chunk.get("chunk_count"),
             "loop_flag": True,
-            "hidden": False,
+            "hidden": not text,
             "text": text,
-            "note": LOOP_NOTE,
+            "fraction_loop_trimmed": frac_cut,
+            "note": FRACTION_LOOP_NOTE if frac_cut else LOOP_NOTE,
             "display_truncated": bool(chunk.get("display_truncated")),
             "label": label,
         }
@@ -191,6 +376,21 @@ def display_chunk(chunk: dict) -> dict:
         "note": "" if text else "No cleaned machine English is available for this chunk.",
         "label": label,
     }
+
+
+_display_chunk_base = display_chunk
+
+
+def display_chunk(chunk: dict) -> dict:  # noqa: F811
+    item = _display_chunk_base(chunk)
+    reason = hidden_reason(chunk, "" if item.get("hidden") else item.get("text") or "")
+    if reason:
+        item = dict(item)
+        item["hidden"] = True
+        item["text"] = ""
+        item["hidden_reason"] = reason
+        item["note"] = HIDDEN_LATIN_NOTE if reason == "latin_source" else HIDDEN_ECHO_NOTE
+    return item
 
 
 def greek_lines(greek: str) -> list[str]:
@@ -268,13 +468,17 @@ def artifact_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> di
     greek_rights = rights("CC-BY-3.0", ["eval", "display", "link"], attr, src_id)
     mt_rights = rights("CC-BY-3.0", ["display", "link"], attr, SRC_MT)
     domain = rec.get("domain") or ("papyrus_literary" if source_kind(rec) == "dclp" else "papyrus_documentary")
+    meta = rec.get("_meta") or {}
+    context = dict(meta.get("context") or {})
+    context["note"] = domain
+    prov_meta = list(meta.get("provenance") or [])
     return {
         "schema": "unread-artifact/0.2",
         "id": artifact_id,
         "record_type": "artifact",
         "identifiers": identifiers(rec),
         "object": {"type": "papyrus"},
-        "context": {"note": domain},
+        "context": context,
         "metadata_rights": greek_rights,
         "texts": [
             {
@@ -327,7 +531,7 @@ def artifact_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> di
                 "sha256": sha256_text(mt_blob),
                 "note": "Machine draft. Eval-excluded and not for training.",
             },
-        ],
+        ] + prov_meta,
         "references": [
             {"type": "online-record", "cite": f"papyri.info TM {rec.get('tm_id')}", "url": links.get("tm") or links.get("edition")}
         ] if (links.get("tm") or links.get("edition")) else [],
@@ -354,7 +558,7 @@ def reader_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> dict
     english_bits = [seg["text"] for seg in aligned["segments"] if seg.get("text")]
     expected = chunks[0].get("chunk_count") if chunks else 0
     missing = max(0, (expected or 0) - len(chunks))
-    return {
+    out = {
         "id": rec["id"],
         "file": file_id(rec["id"]),
         "designation": designation,
@@ -397,7 +601,69 @@ def reader_record(rec: dict, chunks: list[dict], links: dict, attr: str) -> dict
         "status": "greek-sample",
         "open_english": False,
     }
+    meta = rec.get("_meta") or {}
+    if meta:
+        summary = meta.get("summary") or {}
+        out["context"] = dict(meta.get("context") or {})
+        for k in ("period", "provenience", "site"):
+            out[k] = summary.get(k) or ""
+        if summary.get("year") is not None:
+            out["year"] = summary["year"]
+        if summary.get("date_from") is not None:
+            out["date_from"] = summary["date_from"]
+        if summary.get("date_to") is not None:
+            out["date_to"] = summary["date_to"]
+        if summary.get("lat") is not None and summary.get("lon") is not None:
+            out["lat"] = summary["lat"]
+            out["lon"] = summary["lon"]
+        if meta.get("date_text"):
+            out["date_text"] = meta["date_text"]
+    return out
 
+
+
+SRC_HGV = "ua:src:papyri-hgv-meta"
+
+
+def attach_metadata(sources: dict, hgv_dir: Path | None, dclp_dir: Path | None,
+                    pleiades_csv: Path | None, snapshot: str = "") -> dict:
+    """Join HGV (or DCLP) metadata onto each source record as rec["_meta"]."""
+    index = hc.MetaIndex(hgv_dir, dclp_dir)
+    pleiades = hc.load_pleiades(pleiades_csv)
+    stats = {"hgv": 0, "dclp": 0, "none": 0, "pleiades_places": len(pleiades)}
+    cache: dict = {}
+    for pid, rec in sources.items():
+        hits = index.lookup(rec)
+        if not hits:
+            stats["none"] += 1
+            continue
+        metas = []
+        prov = []
+        for label, mid, path in hits:
+            key = str(path)
+            if key not in cache:
+                cache[key] = hc.parse_meta(path)
+            metas.append((label, mid, cache[key]))
+            stats[label.lower()] += 1
+            prov.append({
+                "field": "context",
+                "source": SRC_HGV if label == "HGV" else "ua:src:papyri-dclp",
+                "retrieved": RETRIEVED_META,
+                "retrieved_basis": snapshot or "git clone of papyri/idp.data",
+                "sha256": hc.sha256_file(path),
+                "snapshot": f"{snapshot + ':' if snapshot else ''}{label}/{path.parent.name}/{path.name}",
+                "note": "Dates and places from the HGV metadata EpiDoc." if label == "HGV"
+                        else "Dates and places from the DCLP EpiDoc header (no HGV record).",
+            })
+        built = hc.build_context(metas, pleiades)
+        texts = [d.get("text") for d in built["context"].get("dates", []) if d.get("kind") == "composition" and d.get("text")]
+        rec["_meta"] = {
+            "context": built["context"],
+            "summary": built["summary"],
+            "provenance": prov,
+            "date_text": " / ".join(dict.fromkeys(texts)) if texts else "",
+        }
+    return stats
 
 def catalog_item(reader: dict) -> dict:
     search = " ".join(
@@ -410,7 +676,7 @@ def catalog_item(reader: dict) -> dict:
             "Greek papyrus",
         ]
     )
-    return {
+    item = {
         "id": reader["id"],
         "file": reader["file"],
         "designation": reader["designation"],
@@ -418,9 +684,9 @@ def catalog_item(reader: dict) -> dict:
         "language": reader["language"],
         "tradition": "greece",
         "record_type": "artifact",
-        "period": "",
-        "provenience": "",
-        "site": "",
+        "period": reader.get("period") or "",
+        "provenience": reader.get("provenience") or "",
+        "site": reader.get("site") or "",
         "content_lines": reader["content_lines"],
         "licence": reader["licence"],
         "tm_id": reader.get("tm_id"),
@@ -432,6 +698,10 @@ def catalog_item(reader: dict) -> dict:
         "open_english": False,
         "search": search,
     }
+    for k in ("year", "date_from", "date_to", "lat", "lon"):
+        if reader.get(k) is not None:
+            item[k] = reader[k]
+    return item
 
 
 def search_row(reader: dict) -> dict:
@@ -483,8 +753,40 @@ def write_json(path: Path, obj) -> None:
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def import_corpus(src_paths: list[Path], mt_paths: list[Path], out: Path, validate: bool = True) -> dict:
+SEARCH_SHARDS = 64
+INDEX_FIELDS = (
+    "id", "file", "designation", "genre", "language", "tradition", "record_type",
+    "period", "provenience", "site", "year", "date_from", "date_to", "lat", "lon",
+    "content_lines", "licence", "tm_id",
+    "eval_excluded", "not_for_training", "has_machine_draft", "open_english",
+)
+
+
+def write_json_compact(path: Path, obj) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
+def shard_for(papyrus_id: str, shards: int = SEARCH_SHARDS) -> int:
+    """Stable shard number for a papyrus id (FNV-1a 32-bit over UTF-8, mod shards).
+
+    web/js/greek-corpus.js uses the same function.
+    """
+    h = 0x811C9DC5
+    for b in str(papyrus_id).encode("utf-8"):
+        h ^= b
+        h = (h * 0x01000193) & 0xFFFFFFFF
+    return h % shards
+
+
+def slim_item(item: dict) -> dict:
+    return {k: item.get(k) for k in INDEX_FIELDS if k in item}
+
+
+def import_corpus(src_paths: list[Path], mt_paths: list[Path], out: Path, validate: bool = True,
+                 meta: tuple | None = None) -> dict:
     sources, chunks = load_inputs(src_paths, mt_paths)
+    meta_stats = attach_metadata(sources, *meta) if meta else None
     out.mkdir(parents=True, exist_ok=True)
     (out / "texts").mkdir(exist_ok=True)
     (out / "artifacts").mkdir(exist_ok=True)
@@ -529,9 +831,27 @@ def import_corpus(src_paths: list[Path], mt_paths: list[Path], out: Path, valida
     })
     write_json(out / "search.json", {"count": len(search), "items": search})
     write_json(out / "texts" / "manifest.json", manifest)
+    # Slim index for first load: metadata only, no Greek or English text.
+    write_json_compact(out / "index.json", {
+        "generated": "import_papyri_mt.py",
+        "count": len(catalog),
+        "tradition": "greece",
+        "format": "greek-index/1",
+        "search": {"shards": SEARCH_SHARDS, "path": "search-shards", "hash": "fnv1a32"},
+        "note": "Greek papyrus slice. Not part of the cuneiform catalogue counts.",
+        "items": [slim_item(it) for it in catalog],
+    })
+    buckets = {i: [] for i in range(SEARCH_SHARDS)}
+    for row in search:
+        buckets[shard_for(row["id"])].append(row)
+    shard_dir = out / "search-shards"
+    shard_dir.mkdir(exist_ok=True)
+    for i, rows in buckets.items():
+        write_json_compact(shard_dir / f"{i:02d}.json", {"shard": i, "shards": SEARCH_SHARDS, "count": len(rows), "items": rows})
     report = {
         "sources": len(sources),
         "written": len(catalog),
+        **({"metadata": meta_stats} if meta_stats is not None else {}),
         "failures": failures,
         "out": str(out),
         "alignment": {
@@ -556,6 +876,10 @@ def main(argv=None) -> int:
     ap.add_argument("--dir", type=Path, help="directory of *src*.jsonl and *mt*.jsonl files")
     ap.add_argument("--out", type=Path, default=ROOT / "data" / "greek")
     ap.add_argument("--no-validate", action="store_true")
+    ap.add_argument("--hgv-dir", type=Path, help="HGV_meta_EpiDoc directory from papyri/idp.data (dates and places)")
+    ap.add_argument("--dclp-dir", type=Path, help="DCLP directory from papyri/idp.data, used for literary papyri with no HGV record")
+    ap.add_argument("--pleiades", type=Path, help="Pleiades places.csv, for coordinates of places with a Pleiades id")
+    ap.add_argument("--meta-snapshot", default="", help="snapshot label written to artifact provenance, e.g. git:papyri/idp.data@fe57e84c1c02")
     args = ap.parse_args(argv)
     src_paths = list(args.src or [])
     mt_paths = list(args.mt or [])
@@ -568,7 +892,14 @@ def main(argv=None) -> int:
     for path in src_paths + mt_paths:
         if not path.is_file():
             raise SystemExit(f"missing file: {path}")
-    report = import_corpus(src_paths, mt_paths, args.out, validate=not args.no_validate)
+    meta_stats = None
+    if args.hgv_dir or args.dclp_dir:
+        for d in (args.hgv_dir, args.dclp_dir, args.pleiades):
+            if d is not None and not d.exists():
+                raise SystemExit(f"missing metadata path: {d}")
+    report = import_corpus(src_paths, mt_paths, args.out, validate=not args.no_validate,
+                           meta=(args.hgv_dir, args.dclp_dir, args.pleiades, args.meta_snapshot)
+                           if (args.hgv_dir or args.dclp_dir) else None)
     print(
         f"import_papyri_mt: sources {report['sources']} · written {report['written']} · "
         f"failures {len(report['failures'])} · out {report['out']}"
