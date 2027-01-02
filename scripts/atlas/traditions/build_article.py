@@ -146,7 +146,6 @@ CHROME_HEAD = """<!doctype html>
 
 </head>
 <body class="static-page">
-<div class="preview-banner">Preview only — Sumeripedia demo article. Not linked from the live site. Tablet links go to the live unreadatlas.com pages.</div>
 <header class="static-header has-nav-toggle">
 <a class="brand" href="/index.html" title="Unread Atlas home"><img class="brand-mark" src="/assets/logo/logo.svg" width="58" height="28" alt="" /><h1><!--site:name-->Unread Atlas<!--/site:name--> <span class="sub"><!--site:tagline-->first readings · open corpus<!--/site:tagline--></span></h1></a>
 <button type="button" class="nav-toggle" aria-controls="header-nav" aria-expanded="false" aria-label="Menu"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
