@@ -1,0 +1,7 @@
+/unread-import
+/unread-mcp
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.building
